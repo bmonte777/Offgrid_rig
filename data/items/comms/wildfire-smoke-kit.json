@@ -1,0 +1,59 @@
+{
+  "id": "wildfire-smoke-kit",
+  "category": "comms",
+  "subcategory": "Safety & security",
+  "name": "Wildfire smoke masks and goggles",
+  "quantity": 1,
+  "priority": "recommended",
+  "purpose": "FFP3 respirators and sealed goggles for smoke and ash from wildfires, with enough for the whole family. They do not stop carbon monoxide, so the real defence is to drive away early.",
+  "why_this_one": "The 3M Aura 9332+ FFP3 costs about EUR 2.50 each in tens and the uvex ultrasonic goggles seal fully for EUR 12-14. Adult masks will not seal on small children.",
+  "pick": {
+    "make": "3M / uvex",
+    "model": "Aura 9332+ FFP3 NR D (2 x 10-pack) + ultrasonic 9302 goggles x4",
+    "part_number": null,
+    "price_eur": 97.94,
+    "price_basis": "incl_vat",
+    "price_source": "heise Preisvergleich: 2 x EUR 24.99 + 4 x EUR 11.99",
+    "weight_kg": 0.7,
+    "dimensions_mm": null,
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {
+      "masks": 20,
+      "goggles": 4,
+      "combined_weight_kg_estimate": 0.7,
+      "child_guidance": "CDC: children from age 2 can wear respirators but approved ones rarely fit very young children; Manitoba: under 2 no mask, age 2-3 medical or 3-layer cloth, age 4+ child-size N95-class (most labelled 4-10)"
+    },
+    "eu_availability": null
+  },
+  "location": {
+    "zone": "cab_rear",
+    "notes": "Cab grab bag or door pockets."
+  },
+  "install_notes": "Carry small-size FFP2 respirators for children aged about 4+ and leave early with the cab on recirculation for younger ones. Never use a mask on a sleeping child.",
+  "runner_up": {
+    "make": null,
+    "model": null,
+    "price_eur": null,
+    "weight_kg": null,
+    "why": ""
+  },
+  "confidence": "partly_sourced",
+  "gaps": [
+    "Weights of masks and goggles not found; 0.7 kg combined is the notes' estimate.",
+    "No child-size FFP2 product or reusable half-mask researched.",
+    "No runner-up named in the notes.",
+    "Weight 0.7 kg is the notes' combined estimate for masks and goggles (kit total)."
+  ],
+  "sources": [
+    "heise Preisvergleich 3M Aura 9332+ and uvex ultrasonic",
+    "CDC",
+    "Government of Manitoba",
+    "US EPA"
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "lpg-gas-30-day",
+  "category": "food",
+  "subcategory": "Fuel",
+  "name": "LPG gas (30-day supply)",
+  "quantity": 6,
+  "priority": "essential",
+  "purpose": "Cooking gas for 30 days for a family of four at about 200 g a day, quantity in kilograms.",
+  "why_this_one": "Based on boiling about 8 L a day and simmering dry staples with lids, a windshield and a pressure cooker (150-200 g/day), with 200 g/day as the plan.",
+  "pick": {
+    "make": null,
+    "model": "Autogas propane/butane",
+    "part_number": null,
+    "price_eur": null,
+    "price_basis": null,
+    "price_source": "Autogas in Portugal averages EUR 1.04/L (myLPG.eu, 8 Dec 2026)",
+    "weight_kg": 1.0,
+    "dimensions_mm": null,
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {
+      "unit": "kg of LPG",
+      "plan_g_per_day": 200,
+      "kg_30_60_90_days": "6 / 12 / 18",
+      "winter_allowance": "add 50%",
+      "energy_basis_kwh_per_kg": 12.8
+    },
+    "eu_availability": "560 mapped LPG stations in Portugal (another source counts just over 340)"
+  },
+  "location": {
+    "zone": "carried",
+    "notes": "Weight is carried inside the LPG cylinder; see the cylinder item."
+  },
+  "install_notes": "Quantity is kilograms. Weight is not additional to the filled cylinder's contents; counted here so food-category totals include fuel.",
+  "runner_up": {
+    "make": null,
+    "model": null,
+    "price_eur": null,
+    "weight_kg": null,
+    "why": null
+  },
+  "confidence": "estimate",
+  "gaps": [
+    "The 200 g/day figure is the notes' calculation, with no measured family-scale consumption.",
+    "Price per kg not sourced (per litre only).",
+    "Station count conflicts (560 versus about 340)."
+  ],
+  "sources": [
+    "myLPG.eu Portugal",
+    "Selectra PT",
+    "REI fuel guidance",
+    "Primus fuel guidance"
+  ]
+}

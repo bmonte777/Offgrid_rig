@@ -1,0 +1,62 @@
+{
+  "id": "lpg-cylinder",
+  "category": "food",
+  "subcategory": "Fuel",
+  "name": "Refillable LPG cylinder (11 kg)",
+  "quantity": 1,
+  "priority": "essential",
+  "purpose": "A refillable aluminium propane cylinder that feeds the main stove, filled at autogas pumps where the station allows it. An automatic stop prevents overfilling.",
+  "why_this_one": "Alugas's 80% auto-stop valve makes pump filling straightforward, and autogas costs about EUR 1.04/L in Portugal. One cylinder covers about 57 days at the planned 200 g/day.",
+  "pick": {
+    "make": "Alugas",
+    "model": "Travelmate 11 kg (25 L) refillable aluminium cylinder",
+    "part_number": null,
+    "price_eur": 404.04,
+    "price_basis": "incl_vat",
+    "price_source": "Carbonzorro (EUR 425.45 with remote filling point)",
+    "weight_kg": 5.5,
+    "dimensions_mm": null,
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {
+      "empty_weight_quoted_kg": "5.2 / 5.5 / 6.6 by different listings",
+      "fill_at_80_pct_kg": 11.4,
+      "fill_litres": "22.8-25",
+      "filled_weight_kg_one_cylinder": "about 17-18",
+      "autogas_price_pt_eur_per_l": 1.04
+    },
+    "eu_availability": "Carbonzorro, Berger Camping (27.2 L unfilled EUR 372), Fritz Berger"
+  },
+  "location": {
+    "zone": "carried",
+    "notes": "Upright and secured in a ventilated spot in the bed or canopy, not inside the cab; exact stowage not researched."
+  },
+  "install_notes": "Ninety days for four needs two cylinders (about 34-36 kg filled) or one cylinder plus petrol cooking for the remainder. Pump-side refilling in Portugal and Spain is unreliable (see the adapters item), so fill before every long stint.",
+  "runner_up": {
+    "make": "Campingaz",
+    "model": "R907 refillable 2.75 kg butane bottle",
+    "price_eur": null,
+    "weight_kg": 3.7,
+    "why": "Widely exchanged small bottle (3.7 kg empty, 6.45 kg full, 20 x 23.5 cm); refill about EUR 24.90 in France, bottle plus fill about EUR 65 at a Spanish camper shop. Lighter-weight alternative: Safefill composite 10 kg (5 kg empty), UK-sourced and not guaranteed at Iberian pumps."
+  },
+  "confidence": "partly_sourced",
+  "gaps": [
+    "Empty weight quoted as 5.2, 5.5 and 6.6 kg; 5.5 kg is used.",
+    "Stowage position and mounting not researched.",
+    "No first-hand report of an Alugas fill at a named Portuguese station in 2025-2026.",
+    "Campingaz R907 bottle-only price not found."
+  ],
+  "sources": [
+    "Carbonzorro",
+    "Berger Camping",
+    "Fritz Berger",
+    "myLPG.eu",
+    "Selectra FR (R907)",
+    "Safefill FAQ"
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "rear-recovery-shackle-block",
+  "category": "vehicle",
+  "subcategory": "Recovery points",
+  "name": "Rear recovery point (receiver shackle block)",
+  "quantity": 1,
+  "priority": "recommended",
+  "purpose": "A rated shackle block that slots into the Class-IV hitch receiver to give a rear recovery point.",
+  "why_this_one": "The truck already has a Class-IV receiver, so a block is the lightest rear solution; a swing-out bumper would add mass behind the axle.",
+  "pick": {
+    "make": null,
+    "model": null,
+    "part_number": null,
+    "price_eur": null,
+    "price_basis": "converted_usd",
+    "price_source": null,
+    "weight_kg": null,
+    "dimensions_mm": null,
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {
+      "net_weight_change_kg": 2,
+      "net_weight_basis": "estimate"
+    },
+    "eu_availability": null
+  },
+  "location": {
+    "zone": "rear_hitch",
+    "notes": "In the factory Class-IV receiver."
+  },
+  "install_notes": "Use a rated block; fit rated shackles. No specific product was sourced.",
+  "runner_up": {
+    "make": null,
+    "model": null,
+    "price_eur": null,
+    "weight_kg": null,
+    "why": null
+  },
+  "confidence": "estimate",
+  "gaps": [
+    "No product, rating, weight or price sourced.",
+    "No runner-up named in the notes."
+  ],
+  "sources": [
+    "Toyota 2025 sourcebook (receiver)"
+  ]
+}

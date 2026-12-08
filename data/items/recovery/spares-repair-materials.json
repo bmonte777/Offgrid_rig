@@ -1,0 +1,50 @@
+{
+  "id": "spares-repair-materials",
+  "category": "recovery",
+  "subcategory": "Spares and fluids",
+  "name": "Repair materials, fixings and workshop sundries",
+  "quantity": 1,
+  "priority": "essential",
+  "purpose": "Hose, adhesives, tapes, wire, fasteners, gloves and rags to patch a leak or loose part and keep working clean.",
+  "why_this_one": "Cheap and light for what they can rescue. The known Tundra faults (fuel line chafing, reverse-lamp moisture) are helped by hose repair and butyl tape.",
+  "pick": {
+    "make": "Generic",
+    "model": "Hose, epoxy, tape, wire, bolts, ties, gloves",
+    "part_number": null,
+    "price_eur": null,
+    "price_basis": null,
+    "price_source": null,
+    "weight_kg": 6.7,
+    "dimensions_mm": null,
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {},
+    "eu_availability": null
+  },
+  "location": {
+    "zone": "carried",
+    "notes": "Bed floor, in a box."
+  },
+  "install_notes": "Weights: hose repair 1.2, adhesives 1.2, ties/tape/wire 2.0, fasteners 1.5, sundries 0.8 kg. Contents: self-amalgamating tape x2, clamps, 1 m each of 8 mm fuel hose and 16/19 mm heater hose, epoxy putty, JB Weld, SteelStik, super glue, RTV, blue thread locker, copper and dielectric grease, 200 ml penetrant, stainless and plastic ties, 5 m steel tie wire, duct and electrical tape, 1.5 and 4 mm2 wire, heat-shrink, butyl tape, M6-M12 bolts/nuts/washers, split pins, clips, spare ratchet strap, nitrile gloves, rags, hand cleaner, funnel, 5 L drain bag.",
+  "runner_up": {
+    "make": null,
+    "model": null,
+    "price_eur": null,
+    "weight_kg": null,
+    "why": "The notes name no runner-up."
+  },
+  "confidence": "estimate",
+  "gaps": [
+    "All weights are researcher estimates.",
+    "No prices.",
+    "No runner-up named in the notes."
+  ],
+  "sources": [
+    "Researcher's notes (unverified)"
+  ]
+}

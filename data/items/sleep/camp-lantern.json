@@ -1,0 +1,58 @@
+{
+  "id": "camp-lantern",
+  "category": "sleep",
+  "subcategory": "Lighting",
+  "name": "Rechargeable lantern with red mode",
+  "quantity": 1,
+  "priority": "recommended",
+  "purpose": "A table lantern for the awning that can start straight in red, so white light never has to come on.",
+  "why_this_one": "It is the one lantern verified to enter red directly from off, with 2,000 lm when white is needed and 10,000 mAh of battery.",
+  "pick": {
+    "make": "Fenix",
+    "model": "CL28R rechargeable lantern",
+    "part_number": null,
+    "price_eur": null,
+    "price_basis": null,
+    "price_source": "No EUR price found",
+    "weight_kg": 0.376,
+    "dimensions_mm": null,
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {
+      "lumens_high": 2000,
+      "high_runtime_h": 9,
+      "low_lm": 10,
+      "red_lm": 9,
+      "red_runtime_h": 170,
+      "battery": "10,000 mAh built-in, USB-C"
+    },
+    "eu_availability": null
+  },
+  "location": {
+    "zone": "carried",
+    "notes": "On the awning table."
+  },
+  "install_notes": "Hold the red button from off for red mode.",
+  "runner_up": {
+    "make": "Ledlenser",
+    "model": "ML4",
+    "price_eur": 33.84,
+    "weight_kg": null,
+    "why": "Only a price seen at a German shop; red mode not confirmed, so check before choosing it."
+  },
+  "confidence": "partly_sourced",
+  "gaps": [
+    "No EUR price for the CL28R.",
+    "Runner-up (and Black Diamond Moji Plus EUR 25.49) specs not checked."
+  ],
+  "sources": [
+    "Fenix Lighting",
+    "REI",
+    "Outdoortrends search"
+  ]
+}

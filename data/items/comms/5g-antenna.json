@@ -1,0 +1,58 @@
+{
+  "id": "5g-antenna",
+  "category": "comms",
+  "subcategory": "Communications",
+  "name": "Roof antenna for the router (Poynting MIMO-3-V2-17)",
+  "quantity": 1,
+  "priority": "recommended",
+  "purpose": "A 7-in-1 roof antenna carrying four cellular, two Wi-Fi and one GPS connection, so the router gets a strong mobile signal from the canopy roof.",
+  "why_this_one": "Its 4x4 cellular plus 2x2 Wi-Fi plus GNSS layout matches the router's port count. The 5-in-1 V2-15 is the cheaper step down.",
+  "pick": {
+    "make": "Poynting",
+    "model": "MIMO-3-V2-17 (A-MIMO-0003-V2-17)",
+    "part_number": null,
+    "price_eur": 296.69,
+    "price_basis": "incl_vat",
+    "price_source": "heise Preisvergleich 8 Dec 2026 (7 offers); black version EUR 294.95",
+    "weight_kg": 1.7,
+    "dimensions_mm": null,
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {
+      "bands": "617-7200 MHz",
+      "cellular": "4x4 LTE/5G MIMO, about 6 dBi",
+      "wifi": "2x2 MIMO",
+      "gnss": "GPS/GLONASS",
+      "weight_note": "US retailer figure of 3.75 lb for the MIMO-3-17, unconfirmed against a Poynting datasheet"
+    },
+    "eu_availability": null
+  },
+  "location": {
+    "zone": "canopy_roof",
+    "notes": "Through-bolted on the canopy roof ahead of the rooftop tent; the metal roof acts as ground plane."
+  },
+  "install_notes": "Needs a hole in the canopy roof; keep the cable tails short.",
+  "runner_up": {
+    "make": "Poynting",
+    "model": "MIMO-3-V2-15",
+    "price_eur": null,
+    "weight_kg": null,
+    "why": "Choose it for a cheaper 5-in-1 (2x cellular, 2x Wi-Fi, GNSS) if the router needs fewer ports."
+  },
+  "confidence": "partly_sourced",
+  "gaps": [
+    "Weight 1.7 kg is an unconfirmed retailer figure; Poynting's page returned 404.",
+    "V2-15 price and weight not found."
+  ],
+  "sources": [
+    "NetXL",
+    "Broadbandbuyer",
+    "Wilson Amplifiers",
+    "heise Preisvergleich Poynting"
+  ]
+}

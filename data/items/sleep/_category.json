@@ -1,0 +1,131 @@
+{
+  "category": "sleep",
+  "title": "Sleep, shelter & climate",
+  "summary": "An Alu-Cab Contour aluminium canopy carries an iKamper Skycamp 4.0 Quad rooftop tent (four sleepers, 211 cm bed) on three load bars, with a 270 degree Alu-Cab Shadow awning and side walls as the wet-weather living room. A Webasto Air Top Pro 25 petrol heater runs from the truck's own tank, ducted by 60 mm hose into the tent, while fans, shade and a vented tent handle heat and condensation; air conditioning is only a heat-wave contingency. Bedding is hydrophobic-down adult bags with liners and grow-with-child kids' bags, and lighting is white/red switchable strips, red-mode headlamps and a lantern. The category is the heaviest on the roof, so the plan keeps it inside the conservative 150 kg dynamic roof rating and everything else heavy low and forward.",
+  "budgets": {
+    "roof_load": {
+      "canopy_rating_manufacturer_kg": {
+        "static": 400,
+        "dynamic": 200
+      },
+      "canopy_rating_planning_kg": {
+        "static": 400,
+        "dynamic": 150,
+        "note": "Dynamic 150 kg is the lower US-retailer figure; manufacturer figure is 200 kg. Use 150 until Alu-Cab confirms in writing."
+      },
+      "load_bar_rating_each_kg": {
+        "static": 300,
+        "dynamic": 150
+      },
+      "actual_dynamic_roof_load_kg": {
+        "tent_all_in_skycamp_4_quad": 82.5,
+        "three_load_bars": 9,
+        "awning": 24,
+        "total": 115.5,
+        "total_with_thule_approach_2l": 101,
+        "note": "Calculated. Notes round the total to about 116 kg. Awning bracketed to the canopy side instead of the bars brings the bar load under about 92 kg. Headroom against the 150 kg planning rating is about 34 kg for solar panels or anything else on the roof."
+      },
+      "static_load_sleeping_kg": {
+        "tent": 82.5,
+        "bars": 9,
+        "people_about": 230,
+        "bedding": 6.1,
+        "total_calculated": 327.6,
+        "note": "Calculated from notes figures (230 kg for four people is the notes' estimate). Within the 400 kg static rating; notes' earlier 3.0-tent figure was about 315-320 kg. Adding the awning on the bars gives about 351.6 kg, still inside 400 kg."
+      }
+    },
+    "centre_of_gravity": "About 105-116 kg sits roughly 2.1-2.3 m above ground, behind the cab and partly behind the rear axle if the tent overhangs rearwards. This raises the centre of gravity, body roll and side-slope sensitivity; the awning adds a 24 kg one-sided load. Mitigations: mount the tent as far forward as the cab allows, keep water, battery and tools low and ahead of the rear axle, put the awning on the opposite side to other heavy side-mounted items, and prefer lower profiles where equal (Thule closed height 28 cm vs Skycamp 35 cm). Plan a rear-suspension upgrade from the start (a Canadian outfitter reported the factory suspension was inadequate) and weigh the build axle by axle on a weighbridge.",
+    "heater": {
+      "fuel_l_per_8h_night": "0.8-2.8 calculated (0.10-0.35 l/h); about 1-1.5 realistic at -10 C with thermostat cycling",
+      "fuel_l_per_30_cold_nights": "30-45 from the truck tank",
+      "power_w_12v": "3.3-20.1 plus a start-up glow-plug peak",
+      "energy_wh_per_8h_night": "26-160 (2-13 Ah at 12.8 V); energy budget line uses 160 Wh",
+      "boost_mode": "2.5 kW, limited to 6 hours",
+      "alternative_lpg_propex_hs2000": "about 1.8 kg gas per 8 h continuous burn"
+    },
+    "other_12v_loads": {
+      "fans_two_on_high_all_night_wh": 72,
+      "lighting_five_strips_all_white_w": 15,
+      "heated_blanket_optional_wh_per_night": "180-380",
+      "air_conditioner_optional_kwh_per_8h": "about 5.1 (Wave 3 at 640 W)"
+    },
+    "weight_kg": {
+      "recommended_core": {
+        "canopy_no_windows": 57,
+        "load_bars": 9,
+        "tent_all_in": 82.5,
+        "awning": 24,
+        "side_walls": 15.2,
+        "heater_unit": 2.95,
+        "fans_two": 2.5,
+        "lantern": 0.38,
+        "subtotal_calculated": 193.5
+      },
+      "recommended_plus_small_items": {
+        "bedding_four": 6.1,
+        "light_strips_five": 0.375,
+        "headlamps_four": 0.232,
+        "mosquito_net": 2.16,
+        "ground_mat": 2.5,
+        "subtotal_calculated": 204.9
+      },
+      "recommended_with_unsourced_allowances": "about 211-217 kg including bar feet and awning brackets 3-5 kg, heater install and ducting 3-5 kg (assumptions)",
+      "lightest_configuration": {
+        "canopy_no_windows": 57,
+        "load_bars": 9,
+        "tent_thule_approach_2l": 68,
+        "awning_2m_shadow": 18.5,
+        "heater_unit": 2.95,
+        "fans_two": 2.5,
+        "lantern": 0.38,
+        "core_total_calculated": 158.3,
+        "with_bedding_lighting_mat_net": "about 170 kg",
+        "note": "James Baroud Vision 180 (57 kg without ladder) could save a further 11 kg against the Thule but ladder weight is unknown. No awning walls, no air conditioner, no heated blanket."
+      },
+      "share_of_payload": "About 30 % of a 680 kg payload for the recommended set, before people, water, fuel, fridge, battery or recovery gear."
+    },
+    "cost_notes": "Bedding for four about EUR 1,533 (EUR 1,666 at Deuter list price). Canopy and heater EUR figures are converted from GBP and carry import costs not included. Heater ducting parts EUR 90-150."
+  },
+  "key_findings": [
+    "The Alu-Cab Contour is the only aluminium canopy confirmed for the 2022+ Tundra 5.5 ft bed: 57 kg (62 kg with windows), 400 kg static and 200 kg dynamic per the maker, but US retailers quote only about 150 kg dynamic. Planning uses 150 kg.",
+    "iKamper's German shop no longer lists the Skycamp 3.0 or DLX; the current range is Skycamp 4.0 (Quad EUR 5,580 from 31.12.2026, Trio EUR 5,280 in stock, Duo EUR 4,880 from 28.02.2027). The Quad's 71 kg figure may exclude the 6 kg ladder and 5.5 kg mattress (82.5 kg all-in).",
+    "The Skycamp has no factory heater port, so the 60 mm hose must enter through a door corner with a fabric collar. A Thule, James Baroud ProLine or Alu-Cab tent has one.",
+    "Webasto Air Top Pro 25 petrol replaces the discontinued Air Top 2000 STC B. The UK kit is GBP 998 ex VAT; no EU-mainland shop price was found. Ask the installer whether the Tundra's pressurised tank can be tapped or whether a small separate petrol tank is needed.",
+    "Externally vented dry heat plus an insulation tent, anti-condensation mat, fans and cracked vents is the documented way to control condensation; unvented gas heaters in tents cause heavy condensation.",
+    "A fuel-fired heater needs a CO alarm in the tent and the canopy.",
+    "Fans, shade and reflective awning fabric are the efficient answer to heat; a battery air conditioner (640 W) would use more than a full 200 Ah bank per night.",
+    "Hella white/red marine strips are the only true 12 V white plus red fixtures found; Hard Korr and Front Runner strips have no red. Hella advises against its dimmer on the dual-colour series.",
+    "Alu-Cab makes no insect room for the Shadow awning; a hang-up box net is lightest. The Shadow side wall kit confirmed at 15.2 kg.",
+    "No 3rd-gen Tundra owner scale weights for canopy plus tent were found; the factory TRD Pro payload quoted was 1,600 lb (about 726 kg)."
+  ],
+  "open_questions": [
+    "Get written quotes (with delivery, duty and VAT) for the Alu-Cab canopy, load bars, feet and awning brackets; no EUR list price exists.",
+    "Ask Alu-Cab to confirm the Contour canopy's dynamic roof rating in writing (200 kg vs about 150 kg).",
+    "Confirm the Skycamp 4.0 Quad weight breakdown, static rating and mattress thickness, and whether the Quad can be ordered before 31.12.2026. Does a Trio suit the family?",
+    "Is a lighter and cheaper tent (James Baroud Vision 180, 57 kg, EUR 2,606-3,129; Thule Approach 2 L, 68 kg) worth the 31 cm loss of bed width and the soft cover?",
+    "Heater install: can the installer tap the i-FORCE MAX fuel system, or is a separate small petrol tank needed? Which tent port solution is preferred?",
+    "Awning: full 2.6 m (24 kg) or 2.0 m (18.5 kg)? Are the side walls (15.2 kg, about EUR 1,464) worth their weight?",
+    "Is an air conditioner wanted at all, or only fans, shade and ventilation?",
+    "Will the owner buy kids' liners (about 0.8 kg) and should Wide or Regular adult bags be used?",
+    "Contour canopy built-in lights: do they have a red mode? Is the Shower Cube (weight and price not found) wanted?",
+    "Moisture absorbers and repellents need products chosen; none were sourced."
+  ],
+  "excluded": [
+    "RSI SmartCap EVOa Adventure canopy: stainless, 90-114 kg, only a runner-up for weight.",
+    "OVS MagPak 2.0 Excursion shell with integrated tent: US-only; not researched further.",
+    "iKamper Skycamp DLX: 86 kg (or 74 kg in one listing), no longer sold by iKamper Germany and superseded by the 4.0.",
+    "iKamper Skycamp 3.0: no longer in iKamper Germany's range; a dealer still lists it at EUR 4,711.",
+    "Alu-Cab RT-4S (about 127 kg) and Bush Company TX27 MAX (about 133 kg): too heavy for the payload.",
+    "Vertical-lift hard shells (James Baroud Grand Raid/Space/ProLine, Autohome Maggiolina/Columbus): bed widths of 160-180 cm, suited to 2 adults + 1 child; Roofnest Condor and Eezi-Awn: no EU listing or specs.",
+    "The Bush Company 270 XT MAX awning (33.5 kg) and Rhino-Rack Batwing (21.5 kg): heavier or less relevant than the Shadow; Bush Company puts large stress on its mounting bars.",
+    "James Baroud Falcon 270 mosquito room (awning 32 kg) and Front Runner Easy-Out net (2 m awning only): do not fit the chosen awning.",
+    "Autoterm/Planar heaters: diesel only. Old Webasto Air Top 2000 STC B: discontinued and sold out. Unvented gas 'Buddy' heaters: heavy condensation and open-flame risk in a tent.",
+    "Propex HS2000 LPG heater (EUR 799): fallback only if LPG is already carried.",
+    "Compressor dehumidifier: not justified on weight and power.",
+    "Roof-mounted vent fan (Maxxfan type): impractical with the tent on the canopy roof.",
+    "Hard Korr tri-colour and Front Runner dual-colour strips, National Luna and Labcraft strips: no red or no dual-colour option found.",
+    "Petzl Tikkid kids' headlamp: no red light.",
+    "iKamper Annex (from EUR 890): the walled awning covers the same need.",
+    "Western Mountaineering and Exped down bags: no hydrophobic treatment mentioned or no EUR price; Exped Comfort kept as lighter alternative only."
+  ]
+}

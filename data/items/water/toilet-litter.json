@@ -1,0 +1,54 @@
+{
+  "id": "toilet-litter",
+  "category": "water",
+  "subcategory": "Toilet",
+  "name": "Coco-fibre litter bricks (30-day supply)",
+  "quantity": 3,
+  "priority": "essential",
+  "purpose": "Compressed coconut-fibre bricks crumbled over each use to absorb moisture and control smell in the solids container. Quantity is bricks.",
+  "why_this_one": "The most compact dry form of litter, widely available at garden centres and pet shops so it can be restocked en route.",
+  "pick": {
+    "make": "Berger",
+    "model": "Coco-fibre brick for dry toilets",
+    "price_eur": 3.99,
+    "price_source": "Fritz Berger",
+    "weight_kg": 0.65,
+    "dimensions_mm": null,
+    "specs": {
+      "use": "crumble and add 1-2 handfuls per deposit",
+      "need_90_days": "about 6-9 bricks (4-6 kg), estimate"
+    },
+    "eu_availability": "Fritz Berger; garden centres and pet shops",
+    "part_number": null,
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "price_basis": "incl_vat"
+  },
+  "location": {
+    "zone": "bed_rear",
+    "notes": "With the toilet."
+  },
+  "install_notes": "Brick weight is from a search summary (attribution to Trelino not certain). About 6-9 bricks over 90 days: carry 3 and restock.",
+  "runner_up": {
+    "make": "Trelino",
+    "model": "Softwood-fibre separating-toilet litter, 7 L pack",
+    "price_eur": null,
+    "weight_kg": null,
+    "why": "Choose it for the maker-matched litter; the price on Trelino's shop was shown ambiguously and the weight is stated as 3 kg on the UK page."
+  },
+  "confidence": "estimate",
+  "gaps": [
+    "Litter quantities are estimates; Trelino's consumption guidance could not be read.",
+    "Yield of 8-9 L per brick is not sourced.",
+    "Trelino litter price ambiguous."
+  ],
+  "sources": [
+    "Fritz Berger",
+    "Trelino shop"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "cb-radio",
+  "category": "comms",
+  "subcategory": "Communications",
+  "name": "CB radio (President Bill II+)",
+  "quantity": 1,
+  "priority": "optional",
+  "purpose": "A pocket-size 27 MHz CB radio for talking to other vehicles and truckers on the road or in convoy.",
+  "why_this_one": "It is the size of a paperback (320 g) against 1.5 kg for the SSB McKinley, which is only worth the weight if long-range 27 MHz SSB will actually be used. A truck that mostly travels alone suits the lighter set.",
+  "pick": {
+    "make": "President",
+    "model": "Bill II+",
+    "part_number": null,
+    "price_eur": null,
+    "price_basis": null,
+    "price_source": "Price not found; the earlier Bill II was EUR 119.00 at Wimo and the Bill II ASC EUR 114.90 on eBay.de",
+    "weight_kg": 0.32,
+    "dimensions_mm": "102 x 25 x 100",
+    "power": {
+      "voltage_v": 12,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {
+      "modes": "AM/FM",
+      "rf_output_w": "4 (Bill II family)",
+      "antenna_socket": "SO-239, 50 ohm"
+    },
+    "eu_availability": "Wimo (Germany); price page blocked"
+  },
+  "location": {
+    "zone": "cab_front",
+    "notes": "Under the dash or on an overhead console."
+  },
+  "install_notes": "Needs a 12 V fused feed and the CB antenna item. Keep coax short.",
+  "runner_up": {
+    "make": "President",
+    "model": "McKinley EU",
+    "price_eur": 348.99,
+    "weight_kg": 1.5,
+    "why": "Choose it only to add SSB for long 27 MHz range, at about 1.2 kg more; EUR 189 (eBay offer) to EUR 348.99 (Conrad)."
+  },
+  "confidence": "partly_sourced",
+  "gaps": [
+    "Price of the Bill II+ not found (Wimo blocked); EUR 115-119 figures are for the Bill II / II ASC.",
+    "CB receive current not found."
+  ],
+  "sources": [
+    "Wimo",
+    "RigPix",
+    "eBay.de",
+    "Conrad"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "astro-cables-connectors",
+  "category": "astro",
+  "subcategory": "Power & data",
+  "name": "Cables and connectors kit",
+  "quantity": 1,
+  "priority": "essential",
+  "purpose": "The short leads and adapters that tie the rig together: power to the mount, camera and focuser, dew straps, and the connector scheme to the truck lead.",
+  "why_this_one": "One connector scheme keeps it simple: Anderson or XT60 class for the truck feed, GX12 to the mount, 5.5 x 2.1 mm centre-positive for cameras and RCA for dew straps. Silicone leads stay flexible in the cold.",
+  "pick": {
+    "make": null,
+    "model": "Powerpole/XT60 kit, GX12 mount lead, 5.5 x 2.1 mm and RCA adapters",
+    "part_number": null,
+    "price_eur": null,
+    "price_basis": "incl_vat",
+    "price_source": null,
+    "weight_kg": null,
+    "dimensions_mm": null,
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {
+      "examples": "TS-Optics 12 V EQ6-R lead 3 m EUR 44.90; Baader 12 V 5 m EUR 45; TS 5.5/2.1 mm 3 m EUR 46.90; coax-to-RCA adapter EUR 21.90; Powerpole parts about EUR 30-60 excluding crimp tool",
+      "weight_note": "weight counted in astro-power-lead"
+    },
+    "eu_availability": "Teleskop-Express, eBay.de marketplace; prefer a ham-radio or marine dealer"
+  },
+  "location": {
+    "zone": "carried",
+    "notes": "Packed in the Peli case with the powerbox."
+  },
+  "install_notes": "Genuine Anderson PP30/PP45 housings, a ratcheting crimper and one Powerpole-to-XT60 adapter for the powerbox input. PP45 contacts take about 10 AWG (5 mm2), so the 6 mm2 main lead needs SB50 or XT90 connectors.",
+  "runner_up": {
+    "make": null,
+    "model": null,
+    "price_eur": null,
+    "weight_kg": null,
+    "why": null
+  },
+  "confidence": "estimate",
+  "gaps": [
+    "No named EU dealer prices for Powerpole/SB50/XT60 parts.",
+    "Connector wire ranges are background knowledge.",
+    "Weight included in the astro power lead item.",
+    "No runner-up in the notes."
+  ],
+  "sources": [
+    "Teleskop-Express power category",
+    "eBay.de listings",
+    "First Light Optics (Pegasus, Lynx)"
+  ]
+}

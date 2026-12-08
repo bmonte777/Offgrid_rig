@@ -1,0 +1,49 @@
+{
+  "id": "tree-trunk-protector",
+  "category": "recovery",
+  "subcategory": "Winch accessories",
+  "name": "Tree trunk protector",
+  "quantity": 1,
+  "priority": "essential",
+  "purpose": "A wide strap that wraps a tree trunk so the winch line or rope can be anchored without damaging the tree or the strap.",
+  "why_this_one": "A 75 mm wide strap rated 12 t, stocked in the EU. Cheaper plain straps do the same job at less than half the price.",
+  "pick": {
+    "make": "ARB",
+    "model": "Tree Trunk Protector 75 mm x 3 m, 12,000 kg",
+    "part_number": null,
+    "price_eur": 82.11,
+    "price_basis": "incl_vat",
+    "price_source": "4x4 Sint Annaland (NL)",
+    "weight_kg": 1.2,
+    "dimensions_mm": "75 wide x 3000 long",
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {},
+    "eu_availability": "4x4 Sint Annaland (NL)"
+  },
+  "location": {
+    "zone": "cab_rear",
+    "notes": "In the recovery bag."
+  },
+  "install_notes": "Weight is an estimate; ARB does not publish it. A 5 m version is also sold (up to EUR 103.06). Use with a soft shackle.",
+  "runner_up": {
+    "make": "Euro4x4parts",
+    "model": "Double-ply strap 3 m, 12 T (loop/loop)",
+    "price_eur": 29.83,
+    "weight_kg": null,
+    "why": "Choose it as the budget option; same rated load, no weight published."
+  },
+  "confidence": "partly_sourced",
+  "gaps": [
+    "Weight not published (1.2 kg is the researcher's estimate)."
+  ],
+  "sources": [
+    "4x4 Sint Annaland",
+    "Euro4x4parts"
+  ]
+}

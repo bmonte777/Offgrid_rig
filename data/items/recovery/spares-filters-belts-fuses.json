@@ -1,0 +1,50 @@
+{
+  "id": "spares-filters-belts-fuses",
+  "category": "recovery",
+  "subcategory": "Spares and fluids",
+  "name": "Air and cabin filters, belts, fuses and bulbs",
+  "quantity": 1,
+  "priority": "essential",
+  "purpose": "Dust filters, a spare belt set, a full fuse and relay assortment and any non-LED bulbs.",
+  "why_this_one": "Dusty tracks clog filters first. Belt part numbers for the hybrid must come from a Toyota dealer by VIN.",
+  "pick": {
+    "make": "Toyota",
+    "model": "Engine air filter 17801-F4010, cabin filter 87139-0C010, accessory belt set, fuses and relays",
+    "part_number": null,
+    "price_eur": null,
+    "price_basis": null,
+    "price_source": null,
+    "weight_kg": 1.4,
+    "dimensions_mm": null,
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {},
+    "eu_availability": null
+  },
+  "location": {
+    "zone": "carried",
+    "notes": "Bed floor."
+  },
+  "install_notes": "Weight 1.4 kg: filters 0.6, belt set 0.4, fuses/relays 0.3, bulbs 0.1. The i-FORCE MAX accessory drive may differ (possibly no belt-driven generator). Spark plugs are not carried. Fuses: mini, low-profile mini, 2 each of the larger J-case/cartridge values and one spare of each main relay type. Optional hybrid battery cooling intake filter if fitted.",
+  "runner_up": {
+    "make": null,
+    "model": null,
+    "price_eur": null,
+    "weight_kg": null,
+    "why": "The notes name no runner-up."
+  },
+  "confidence": "estimate",
+  "gaps": [
+    "Belt part numbers for the hybrid not sourced.",
+    "Weights are estimates; no prices.",
+    "No runner-up named in the notes."
+  ],
+  "sources": [
+    "tundras.com maintenance list"
+  ]
+}

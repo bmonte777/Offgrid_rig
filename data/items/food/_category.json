@@ -1,0 +1,97 @@
+{
+  "category": "food",
+  "title": "Food, fridge & kitchen",
+  "summary": "A 75 L dual-zone 12 V fridge/freezer, gasketed aluminium boxes strapped to rails (instead of a 90-100 kg drawer deck), an LPG two-burner on the tailgate with a petrol backup and a pressure cooker, and a mostly dry-staples food plan. The notes plan on about 200 g of LPG a day, no slide-out galley (the tailgate is the worktop) and about 4,000 kcal per kg of packed food. Thirty days for four people fits easily; 60 days is the practical ceiling and 90 days for four conflicts with the sub-680 kg payload.",
+  "budgets": {
+    "kcal_per_person_per_day": {
+      "adult_planning": 2250,
+      "adult_note": "Assumption, slightly above the 2,100 kcal emergency minimum; raise to 2,500-3,000 for cold weather or hard work",
+      "child_about_7": 1590,
+      "child_about_10": 1985,
+      "child_source": "UK SACN boy/girl averages"
+    },
+    "kcal_per_family_per_day": {
+      "four_people_2_adults_kids_7_and_10": 8100,
+      "three_people_2_adults_child_10": 6500
+    },
+    "food_packed_kg_and_litres": {
+      "basis": "about 4,000 kcal/kg, 10% packaging allowance, 0.6 kg per litre assumed once boxed",
+      "four_people": {
+        "30_days": "67 kg, about 110 L",
+        "60_days": "134 kg, about 220 L",
+        "90_days": "200 kg, about 330 L"
+      },
+      "three_people": {
+        "30_days": "54 kg, about 90 L",
+        "60_days": "107 kg, about 180 L",
+        "90_days": "161 kg, about 270 L"
+      },
+      "per_person_per_day_packed_kg": "adult 0.62, child 0.49, family-of-four average 0.55"
+    },
+    "lpg_kg": {
+      "basis": "200 g/day for four, calculated",
+      "30_days": 6,
+      "60_days": 12,
+      "90_days": 18,
+      "winter": "add 50%",
+      "cylinder_plan": "one Alugas 11 kg (11.4 kg fill) lasts about 57 days; 90 days needs two or one plus petrol"
+    },
+    "fridge_energy": {
+      "published_ah_per_h_12v_32c": 2.45,
+      "calculated_ah_per_day": 59,
+      "calculated_kwh_per_day": 0.71,
+      "planning_ah_per_day_iberian_summer": "60-100 (estimate)",
+      "planning_wh_per_day_summer_at_12v": "about 720-1,200 (arithmetic from the Ah range)",
+      "cool_weather_ah_per_day": "well under 40"
+    },
+    "cooking_water_l_per_person_per_day": "1.5-2 on top of drinking water; 90 days of cooking water alone would exceed 500 L",
+    "kitchen_kit_kg_for_four": "about 8.6 (7.8 with the 3.5 L cooker)",
+    "category_weight_kg_notes_rollup": {
+      "fixed_kit_with_slide": "about 105-112",
+      "fixed_kit_without_slide": "about 86-93",
+      "30_days_one_cylinder_with_slide": "about 190-200",
+      "60_days_one_cylinder_plus_petrol_backup": "about 255-265",
+      "90_days_two_cylinders": "about 340-350",
+      "slide_update": "Slide is now 24.7 kg (SLD75U), not 19.2 kg: add about 5.5 kg to the with-slide totals; kit lighter by 2.4-5.4 kg after the sourced kitchen picks"
+    },
+    "payload_conclusion": "90 days for four (about 345 of 680 kg) is about half of the payload, food alone 29%, so it is not compatible with the sub-680 kg limit unless other categories are stripped back. 30 days is under 30% of payload and fits comfortably; 60 days is the practical ceiling. Skipping the slide saves about 18-24 kg; a DECKED deck instead of boxes adds 50-70 kg. The fridge contents (20-40 kg when full) are additional and overlap partly with the food figure.",
+    "vacuum_sealer": "Not carried in the truck by default (1.8 kg), so excluded from the carried-kit totals"
+  },
+  "key_findings": [
+    "Dometic CFX5 75DZ is the lightest and cheapest EU-stocked 69-75 L dual-zone fridge found (27.04 kg, EUR 1,099); hot-weather consumption under a closed canopy is unmeasured, so budget 60-100 Ah/day in summer.",
+    "The slide that fits the CFX5 75DZ today is the SLD75U at 24.7 kg and EUR 499; skipping it and using the 0.8 kg fixing kit with the fridge at the tailgate end saves about 18-24 kg.",
+    "No 2022+ Tundra drawer system is on sale in the EU (DECKED for the Tundra only for 2007-21 at EUR 2,408; Front Runner's Tundra part is a 55 kg rack frame). Stacked aluminium boxes on airline rails save 50-70 kg.",
+    "Pump-side refilling of portable LPG cylinders is unreliable in Portugal and Spain (Repsol and Disa decline camper fills in Spain). Keep a Portuguese exchange bottle with a clip-on regulator as the dependable fallback, with the petrol OmniFuel as third tier.",
+    "A slide-out galley would add 25-90 kg; cook on the tailgate instead.",
+    "Compact rations (Seven Oceans, NRG-5) are the cheapest and densest long-life calories; supermarket staples repacked in Mylar plus gasketed aluminium boxes beat brand pouches except for egg, milk and butter powder.",
+    "A dry-food diet has almost no vitamin C; the notes recommend a daily multivitamin.",
+    "Induction (about 40-50 Ah per cooked meal for four, estimate) is a sunny-day supplement only; a 1,600 W inverter must not be run at the TILLREDA's top setting."
+  ],
+  "open_questions": [
+    "Do you want a fridge slide at all, or the fixing kit with the fridge at the tailgate end? The slide costs 24.7 kg and EUR 499.",
+    "Is the target 30, 60 or 90 days, and for 3 or 4 people? 90 days for four does not fit the payload.",
+    "Zarges K470 (EUR 326 net each) or Alutec Comfort (EUR 163) for the six aluminium boxes? Do two 60 L boxes fit side by side between the wheel arches?",
+    "Is the Dometic SLD75U actually in stock in Portugal, and will Dometic confirm CFX5 75DZ fitment?",
+    "Which inverter size is planned? That decides the induction hob (TILLREDA 2,000 W or Sterling IHP 1,500 W) and whether to carry one at all.",
+    "Are the children small enough for the Chair One Mini, or do they need full adult chairs (about 1.1 kg more)?",
+    "Can a Portuguese station be found that fills the Alugas cylinder? If not, rely on exchange bottles and consider dropping the EUR 404 refillable.",
+    "Which multivitamin product and dose? Ask a pharmacist."
+  ],
+  "excluded": [
+    "DECKED Tundra drawer deck (91-100 kg, about EUR 2,400, no 2022+ EU listing): heavy and not available in the EU; kept as a runner-up only on the boxes item.",
+    "Front Runner Pro Bed System (about 55 kg) and Load Bed Cargo Slide Large (67.2 kg, 1,800 mm long): too heavy, and the slide is longer than the bed.",
+    "Goose Gear, Alu-Cab, Trekboxx and ARB Outback drawers: seen only at US retailers, no EU price.",
+    "Slide-out galley modules (BusBoxx Kuechenboxx 25.7 kg and EUR 1,698; Vantastic 91 kg): 25-90 kg for little benefit when the tailgate is a worktop.",
+    "Truma Cooler C73 (single zone, 28.2 kg), Engel MT45F-V and ARB Zero as the top fridge: heavier or dearer than the CFX5 75DZ for similar or smaller capacity.",
+    "National Luna and Snomaster fridges: no EU dealer or EUR listing found; special import only.",
+    "Petromax rocket stove rf33 (6.5 kg): poor payload trade; replaced by the 1.0 kg Solo Stove Campfire.",
+    "Coleman Unleaded 2-Burner as the backup: duplicates the main stove's bulk; the 0.4 kg OmniFuel II is preferred.",
+    "Safefill composite cylinder: UK-sourced with a POL outlet, no guarantee at Iberian pumps, no 80% stop confirmed.",
+    "Induction as the primary cooker: roughly 150 Ah/day of electricity for family cooking is more than twice the fridge's hot-weather draw.",
+    "Glass sprouting-jar kit (0.75-1.25 kg): sprouts carry only about 8-39 mg vitamin C per 100 g; sprout lentils and chickpeas in any lidded pot instead.",
+    "BioLite CampStove 2+ (EUR 189.95, not available): adds electronics and cost for little benefit.",
+    "Peli 1620 Protector cases (11.1 kg for 72 L): wrong tool for bulk food on weight.",
+    "Long-life Convar rice, lentils and sugar: cost many times supermarket staples; repack supermarket food instead.",
+    "Bread making: needs no extra kit but adds gas use not in the 200 g/day estimate; no sourcing."
+  ]
+}

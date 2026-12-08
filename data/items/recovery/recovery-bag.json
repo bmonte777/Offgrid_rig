@@ -1,0 +1,50 @@
+{
+  "id": "recovery-bag",
+  "category": "recovery",
+  "subcategory": "Ropes and straps",
+  "name": "Recovery kit bag",
+  "quantity": 1,
+  "priority": "recommended",
+  "purpose": "One roll-top bag that holds the ropes, ring, shackles, damper and protector so the kit can be grabbed in one go.",
+  "why_this_one": "Large capacity at a modest price. It lives behind the rear seat or just inside the canopy door so it is reachable even when the truck is bogged to the sills.",
+  "pick": {
+    "make": "ARB",
+    "model": "Recovery Bag Large",
+    "part_number": null,
+    "price_eur": 91.08,
+    "price_basis": "incl_vat",
+    "price_source": "4x4 Sint Annaland (NL)",
+    "weight_kg": 1.0,
+    "dimensions_mm": null,
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {},
+    "eu_availability": "4x4 Sint Annaland (NL)"
+  },
+  "location": {
+    "zone": "cab_rear",
+    "notes": "Behind the rear seat or just inside the canopy door."
+  },
+  "install_notes": "Weight is an estimate.",
+  "runner_up": {
+    "make": "Nakatanenga",
+    "model": "Mesh rope bag for 24 mm KINTO rope (60 x 35 cm)",
+    "price_eur": 42.0,
+    "weight_kg": null,
+    "why": "Choose it as a lighter, cheaper bag for the rope only."
+  },
+  "confidence": "partly_sourced",
+  "gaps": [
+    "Weight not published (1.0 kg estimate).",
+    "The bag choice itself is an unverified pick."
+  ],
+  "sources": [
+    "4x4 Sint Annaland",
+    "Nakatanenga"
+  ]
+}

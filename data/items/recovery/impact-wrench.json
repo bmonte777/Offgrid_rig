@@ -1,0 +1,52 @@
+{
+  "id": "impact-wrench",
+  "category": "recovery",
+  "subcategory": "Tools",
+  "name": "Cordless impact wrench kit",
+  "quantity": 1,
+  "priority": "essential",
+  "purpose": "Removes wheel nuts quickly. The kit includes a spare battery and a 12 V in-vehicle charger so it can be recharged from the truck.",
+  "why_this_one": "One battery family covers an impact wrench, drill, light and saw, and the M12-18 AC charger runs straight from a 12 V socket (M18 5 Ah in 100 minutes or less).",
+  "pick": {
+    "make": "Milwaukee",
+    "model": "M18 FUEL 1/2 in mid-torque impact wrench M18 FMTIW2F12",
+    "part_number": "M18 FMTIW2F12",
+    "price_eur": null,
+    "price_basis": null,
+    "price_source": "No EUR price found",
+    "weight_kg": 3.5,
+    "dimensions_mm": null,
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {},
+    "eu_availability": "Milwaukee EU dealers"
+  },
+  "location": {
+    "zone": "carried",
+    "notes": "In the cab or bed."
+  },
+  "install_notes": "Weight: wrench with 5 Ah battery 2.3 kg (sourced), plus a spare battery (about 0.7 kg) and charger/sockets (estimate), 3.5 kg total. Breakaway torque 881 Nm. The charger M12-18 AC (4932459205) is stocked by Klium NL, Galaxus DE and Onninen FI. Batteries can also be charged from the bed inverter with the mains charger.",
+  "runner_up": {
+    "make": "Makita",
+    "model": "LXT 18 V with DC18SE vehicle charger",
+    "price_eur": null,
+    "weight_kg": null,
+    "why": "Choose it if already in the Makita ecosystem; unverified."
+  },
+  "confidence": "partly_sourced",
+  "gaps": [
+    "No EUR prices.",
+    "Spare battery and charger weights are estimates.",
+    "Makita and Bosch not researched."
+  ],
+  "sources": [
+    "Milwaukee EU",
+    "Klium",
+    "Galaxus"
+  ]
+}

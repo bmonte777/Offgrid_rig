@@ -1,0 +1,62 @@
+{
+  "id": "food-rations-reserve-30-day",
+  "category": "food",
+  "subcategory": "Food stock",
+  "name": "Emergency rations and freeze-dried meals (30 days)",
+  "quantity": 1,
+  "priority": "essential",
+  "purpose": "Compact emergency bars as a permanent reserve that needs no water or fuel, plus freeze-dried pouches for no-cook days. This is about 10% of the energy in the 30-day plan.",
+  "why_this_one": "Seven Oceans ration is the cheapest and densest long-life calories found: about 5,000 kcal/kg and roughly EUR 4.90 per 2,250 kcal person-day, against EUR 29-52 for freeze-dried pouch meals.",
+  "pick": {
+    "make": "Seven Oceans",
+    "model": "Emergency ration 24 x 500 g carton (2,500 kcal per 500 g)",
+    "part_number": null,
+    "price_eur": null,
+    "price_basis": null,
+    "price_source": "About EUR 130 per 12 kg carton (EUR 10.83/kg) on a German comparison site",
+    "weight_kg": 6.7,
+    "dimensions_mm": null,
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {
+      "eur_per_kg": 10.83,
+      "shelf_life_years": 5,
+      "kg_per_2250_kcal_day": 0.45,
+      "eur_per_2250_kcal_day": 4.9,
+      "weight_basis": "About 10% of the 67 kg packed 30-day total (estimate)",
+      "tiering": "Seven Oceans/NRG-5 permanent reserve; Travellunch doubles or Tactical Foodpack BIG BAG for no-cook days; Real Turmat rotated through leisure trips"
+    },
+    "eu_availability": "German comparison-site marketplace prices; no Portuguese or Spanish stockist found"
+  },
+  "location": {
+    "zone": "bed_front",
+    "notes": "In an aluminium box, kept as the permanent reserve; rotate pouch meals through leisure trips."
+  },
+  "install_notes": "Weight is an estimated 10% share of the 67 kg total and covers rations plus pouches. The full carton is 12 kg, so buy only what the plan needs. Child food: bars are an emergency layer, not daily food for children.",
+  "runner_up": {
+    "make": "Katadyn",
+    "model": "NRG-5 emergency ration 24 x 500 g",
+    "price_eur": 188.0,
+    "weight_kg": 12.0,
+    "why": "Choose it for the longer 20-year shelf life (EUR 188 per 24 x 500 g carton, about EUR 7.70 per person-day, 4,600 kcal/kg). Freeze-dried pouch alternative: Travellunch double portions, about EUR 29 per person-day."
+  },
+  "confidence": "partly_sourced",
+  "gaps": [
+    "Seven Oceans data comes from one German comparison site; the maker's site could not be used.",
+    "No Portuguese or Spanish stockist found.",
+    "Weight is an estimated share, not a sourced package weight.",
+    "Shelf-life for Seven Oceans is 5 years on the page read (an earlier summary said 7).",
+    "Tactical Foodpack and Real Turmat kcal figures come from the first pass."
+  ],
+  "sources": [
+    "Topratgeber24",
+    "Freeze Dried and Co",
+    "Katadyn NRG-5 PDF",
+    "military.eu"
+  ]
+}

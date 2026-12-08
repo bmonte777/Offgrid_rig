@@ -1,0 +1,50 @@
+{
+  "id": "hitch-recovery-point",
+  "category": "recovery",
+  "subcategory": "Ropes and straps",
+  "name": "Rear hitch recovery point (2 in receiver)",
+  "quantity": 1,
+  "priority": "essential",
+  "purpose": "A rated recovery point that slots into the rear receiver. A soft shackle clips onto it for towing or snatch recovery from behind.",
+  "why_this_one": "In stock in the EU, rated 8.8 t, and a quarter to a third the weight of a steel receiver shackle.",
+  "pick": {
+    "make": "MAXTRAX",
+    "model": "Hitch 50",
+    "part_number": null,
+    "price_eur": 260.0,
+    "price_basis": "incl_vat",
+    "price_source": "4x4 Sint Annaland (NL)",
+    "weight_kg": 1.45,
+    "dimensions_mm": null,
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {},
+    "eu_availability": "4x4 Sint Annaland (NL)"
+  },
+  "location": {
+    "zone": "rear_hitch",
+    "notes": "In the 2 in receiver; stow in the bag when not needed."
+  },
+  "install_notes": "CNC 6061 billet aluminium, WLL 8,800 kg, destructive load 44,000 kg, fits 50 mm / 2 in receivers. Confirm the truck's receiver size (US trucks use 2 in) before ordering.",
+  "runner_up": {
+    "make": "Factor 55",
+    "model": "HitchLink 2.0",
+    "price_eur": 144.0,
+    "weight_kg": 0.86,
+    "why": "Choose it to save 0.6 kg; only found on import marketplaces (EUR 144-164.63) with a 9,500 lb rating of unknown basis."
+  },
+  "confidence": "partly_sourced",
+  "gaps": [
+    "Receiver size not confirmed on this truck.",
+    "HitchLink WLL versus MBS basis not confirmed."
+  ],
+  "sources": [
+    "4x4 Sint Annaland",
+    "Desertcart (Factor 55)"
+  ]
+}

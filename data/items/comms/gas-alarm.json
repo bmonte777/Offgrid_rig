@@ -1,0 +1,57 @@
+{
+  "id": "gas-alarm",
+  "category": "comms",
+  "subcategory": "Safety & security",
+  "name": "LPG and CO gas alarm (Thitronik G.A.S.-pro with CO sensor)",
+  "quantity": 1,
+  "priority": "essential",
+  "purpose": "A hard-wired alarm that detects propane/butane leaks and carbon monoxide inside the canopy. It runs on the house battery and draws about 1 W.",
+  "why_this_one": "A standard camper-van gas alarm with separate LPG and CO sensors, mounted by the maker's rules. The G.A.S.-pro III costs more and the notes give no reason to prefer it.",
+  "pick": {
+    "make": "Thitronik",
+    "model": "G.A.S.-pro with LPG sensor + CO sensor",
+    "part_number": null,
+    "price_eur": 258.0,
+    "price_basis": "incl_vat",
+    "price_source": "Reimo: G.A.S.-pro with one sensor EUR 159.00 + CO sensor EUR 99.00",
+    "weight_kg": 0.22,
+    "dimensions_mm": null,
+    "power": {
+      "voltage_v": 12,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": 1.0,
+      "daily_wh": 25
+    },
+    "specs": {
+      "control_unit_kg": 0.14,
+      "co_sensor_kg": 0.08,
+      "current_a": "about 0.080 per sensor, CO sensor about 0.006",
+      "sensor_inputs": 3,
+      "supply_v": "12/24"
+    },
+    "eu_availability": null
+  },
+  "location": {
+    "zone": "bed_rear",
+    "notes": "LPG sensor on a vertical surface 10-30 cm above the floor, below sleeping areas and away from heater outlets and batteries; CO sensor as high as possible near the ceiling."
+  },
+  "install_notes": "Follow the maker's mounting positions. Draw is about 86 mA at 12 V with one LPG and one CO sensor.",
+  "runner_up": {
+    "make": "Thitronik",
+    "model": "G.A.S.-pro III",
+    "price_eur": 245,
+    "weight_kg": null,
+    "why": "Choose it if you want the newer unit; EUR 245 from promobil."
+  },
+  "confidence": "sourced",
+  "gaps": [
+    "G.A.S.-pro III weight and differences not given.",
+    "Sum price and weight are my addition of the two cited parts."
+  ],
+  "sources": [
+    "Thitronik",
+    "Reimo",
+    "promobil"
+  ]
+}

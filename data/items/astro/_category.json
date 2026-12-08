@@ -1,0 +1,89 @@
+{
+  "category": "astro",
+  "title": "Astrophotography field support",
+  "summary": "Field-support gear only: the owner already has the camera, lenses, star tracker, telescope and GoTo mount. The full GoTo rig runs from the truck's house battery through one fused 6 mm2 lead, an optional isolated Victron Orion-Tr converter and a Pegasus Ultimate Powerbox v3 on the scope; a fanless N100 mini-PC at the mount (laptop as the alternative) cuts computing load to about a fifth. A 245 Wh EcoFlow River 3 serves the light star-tracker rig or a remote spot. The tripod stands on the ground on vibration pads, never on the truck, and everything on the dark side is red-only.",
+  "budgets": {
+    "energy_wh_10h_winter_night": {
+      "tracker_rig_first_pass": "Star tracker + Sony, no computer: 75-135 Wh at the loads, about 90-160 Wh with about 85 % pack efficiency (assumption). 8 h night: about 70-130 Wh. About 7-13 Ah at 12.8 V from the house battery.",
+      "tracker_rig_followup": "Measured figures tighten it: Sony body 3.3-4.3 W, SkyGuider-class tracker about 0.6-0.75 W (150 mA), so about 70-130 Wh per night; fits a 245 Wh River 3 with margin.",
+      "goto_rig_mini_pc": "Mount 110-130, cooled camera electronics 47, cooler (winter) 80-150, guide camera/focuser/hub 30-50, dew 80-160, mini-PC 60-110: 410-650 Wh at the loads (41-65 W average). Via Orion-Tr (87 %, plus 13 %): about 470-750 Wh. Amp-hours at 12.8 V: 32-51 Ah (37-59 Ah via Orion-Tr). 8 h night: about 330-520 Wh.",
+      "goto_rig_laptop": "Laptop powered all night at 30-45 W (assumption) instead of the mini-PC: 650-990 Wh (65-99 W average). Via Orion-Tr: about 750-1,140 Wh. Amp-hours: 51-77 Ah (59-89 Ah via Orion-Tr).",
+      "overall_planning_range": "450-1,000 Wh (35-80 Ah at 12.8 V) per winter night for the deep-sky rig.",
+      "summer": "Cooler load 20-30 W on hot nights but nights are only 6-7 h and dew heating is minimal, so summer totals are lower."
+    },
+    "needs_from_truck": {
+      "voltage": "Nominal 12-13.8 V (powerbox window 12-14 V); isolated converter set to about 13.0 V if fitted",
+      "current": "Average 4-8 A all night; peaks about 12-15 A (about 105 W / 8.5 A with mini-PC; about 170 W / 14 A with a laptop charging at 65 W)",
+      "ah_per_night": "About 35-80 Ah at 12.8 V (32-51 Ah mini-PC case; 51-77 Ah laptop case; 37-89 Ah via Orion-Tr)",
+      "outlet": "Dedicated, permanently live 12 V DC astro outlet, SB50/Anderson/XT90-class connector (not a cigarette socket); plus one USB-C PD outlet of 100 W or more if the laptop is charged from DC",
+      "fusing": "25-30 A at the battery end for 6 mm2; the powerbox adds per-port protection (20 A maximum)",
+      "location": "Rear of the canopy, tailgate side or rear corner nearest the set-up spot; fed in 6-10 mm2 from the house battery; voltage drop about 0.29 V at 10 A over 5 m of 6 mm2",
+      "charging_sources": "Solar is irrelevant at night; alternator DC-DC should be off during imaging unless the Orion-Tr is fitted"
+    },
+    "measured_power_figures": {
+      "mount_eq6": "About 11 W tracking, 22 W slew (older EQ6 Pro, 13 kg payload); forum: 0.50 A parked, 0.76 A tracking, 1.90 A slewing at 12 V; both heater strips 0.37 A (search summary)",
+      "cooled_camera_asi2600": "Electronics 4.7 W; cooler supply sized 12 V / 3 A (36 W ceiling); winter cooler assumed 8-15 W",
+      "dew_straps_w": "DH20 2, DH30 6, DH40 8, DH60 12, DH70 14, DH120 24; 30 cm strap measured 6.4 W / 0.53 A",
+      "mini_pc_n100_w": "6.1 idle, 11.2 video, 18 stress, 1.1 sleep (another review 4.2 idle, 18.7 max)",
+      "laptop_w": "30-60 generic; no measured NINA + PHD2 figure found (the owner can measure with a USB-C meter)",
+      "sony_a7s3_w": "3.3-4.3 stills, 7.3-7.6 movies",
+      "skyguider_pro": "About 150 mA at 3.7-5 V",
+      "whole_rig_reports": "About 44 W average over 6 h from a 268 Wh pack; EQ8-R rig with cooled camera and heaters used about 55 % of a 1,229 Wh station in one night (about 676 Wh); ZWO AM3 rig 12.6 V at 2.5-3.0 A plus heaters 0.8 A; maker planning range 5.6-6.6 A average; station overhead 7-9 W",
+      "advice": "Log two real nights with the powerbox and replace the estimates."
+    },
+    "keeping_the_tundra_dark": {
+      "switches": "Before dark set the cab interior-light rocker (left of the lower button cluster, knee height) to OFF, not DOOR, and the bed/cargo lamp control to OFF; owner reports say anything left on is cut by a roughly 20-minute battery saver",
+      "key_proximity": "Two owner threads blame the proximity key for waking interior, ambient or bed lights; keep the key away or in a signal-blocking pouch",
+      "access": "Unlock and open everything needed in daylight, then do not lock or unlock with the fob; reach astro gear through the canopy's own doors so factory door-triggered circuits stay undisturbed",
+      "engine": "Do not start the engine or switch ignition on, which avoids DRLs, the instrument cluster and the 14 inch screen",
+      "latch_trick": "If a lamp ignores switches, close the latch by hand (screwdriver or carabiner) so the body computer sees it as shut; sourced for the 4Runner tailgate, unverified on the Tundra",
+      "cover": "Red gel or black tape on puddle lamps, ambient strips, switch back-lighting and charge indicators",
+      "not_found": "No Tundra 2022+ source for disabling welcome lighting, puddle lamps, DRL behaviour when parked or a screen-off procedure; Toyota's customisation table (generic) lists DRL and welcome-lamp on/off; a hidden blackout switch is an electrical-design decision; North American manual and menus apply to an imported truck (reasoning)"
+    },
+    "planning_apps_portugal": {
+      "primary": "Clear Outside (free, 7 days, cloud by level, dew point, humidity, frost, darkness times, sky-quality estimate; verified for Alqueva)",
+      "seeing": "meteoblue Astronomy Seeing (verified for Evora; free page 3 days, 7 days needs paid point+ listed at EUR 50)",
+      "offline_sky": "Stellarium Mobile works without a connection",
+      "not_for_portugal": "Astrospheric's core models (RDPS, NAM, RAP, NBM) are North American; do not rely on it",
+      "practice": "None advertises offline forecasts; save PDFs or screenshots for 3-7 days before leaving coverage and download offline maps; NINA/PHD2 need no connection once the sky-atlas cache and plate-solver index files are installed; Windy, lightpollutionmap.info and SkySafari not checked"
+    },
+    "category_weight_kg": {
+      "full_kit": "About 37-40 kg (19.9 kg sourced plus about 17-20 kg estimated). Main blocks: Peli case 7.98, second case or bags 6-8, River 3 3.54, chair 4.9, tarp and windbreak about 2.5, pads plus plates plus level about 2.0, lead and short leads 1.7, TeleGizmos cover 1.4, Orion-Tr 1.3, laptop hood/crate/table share 2-3.",
+      "minimum_kit": "About 22-25 kg: drop the chair (-4.9), use Oklop bags instead of a second hard case (-4 to -5), omit the River 3 when only the deep-sky rig is carried (-3.5), 12/12-9 converter (0.42 kg) or none (-1.3).",
+      "note": "The owner's own imaging gear (mount, counterweights, tripod, telescope, cameras, laptop) is not included and likely weighs more; roughly half of this weight is estimated."
+    },
+    "cost_note": "Notes' partial roll-up of top picks with EUR prices: about EUR 2,860-3,035 before the River 3, cables, headlamp, dummy battery, dew straps, second case or bags, table and site tools."
+  },
+  "key_findings": [
+    "The deep-sky rig is best fed from the house battery: capacity is already aboard and a 245 Wh River 3 cannot carry a full winter night (450-1,000 Wh) within its 126 W DC limit.",
+    "The powerbox input window is 12-14 V while a LiFePO4 bank exceeds 14 V when charging, so either keep chargers off or fit the isolated Orion-Tr (12.2 V +/-0.2 V, 2 mV rms noise, 87 % efficient).",
+    "A power station carries 7-9 W of own overhead, as much as a mini-PC, so it is kept for the tracker rig and remote spots.",
+    "A fanless mini-PC (6-11 W) saves about 250-450 Wh per night against a laptop and lets the operator stay in the cab or tent; its price has risen to about EUR 529.",
+    "Never mount the scope on the vehicle; tripod 3-5 m away on pads, plates on soft ground.",
+    "Power figures: avoid cigarette-lighter plugs (about 10 A); 6 mm2 twin-core of 5-6 m, fused 25-30 A.",
+    "Red-only gear (torches, headlamp) cannot show white by accident; dual-colour lamps can. Single-button colour-cycling lamps should be avoided at the scope.",
+    "Pack heavy items low and forward; leave cases open by day after dew; Peli Air is the heaviest item at about 8 kg."
+  ],
+  "open_questions": [
+    "Which exact mount, telescope aperture, camera body, laptop and tracker does the owner have? Strap sizes, covers, cases, hoods and dummy battery all depend on it.",
+    "Is observing visual as well as imaging? If imaging only, drop the chair (about 5 kg).",
+    "Will the truck have a dedicated astro outlet and a hidden blackout switch for door-triggered lamps? This is for the electrical designer.",
+    "Does the owner want to measure laptop draw with NINA + PHD2 (USB-C meter) before deciding between mini-PC and laptop?",
+    "Do any of the Tundra's welcome lights, puddle lamps and DRLs have a setting to disable them? Check on the truck at dusk.",
+    "Mele price has more than doubled: buy it, pick a cheaper fanless N100/N150, or take the EAGLE6 instead?"
+  ],
+  "excluded": [
+    "Camera, lenses, star tracker, telescope and GoTo mount: already owned, so no items.",
+    "Mounting the scope on the vehicle: arc-minute movement from people, wind and the fridge ruins polar alignment.",
+    "EcoFlow River 3 as the sole supply for the full GoTo rig: too small and DC-limited for a winter night.",
+    "Celestron PowerTank Lithium Pro as top pack: only a 5 A telescope port and no USB-C PD (kept as runner-up).",
+    "Omegon PowerTank 96k: out of stock and unregulated cigarette socket.",
+    "Cigarette-lighter plugs for the main feed: loosen and limited to about 10 A.",
+    "Orion RedBeam headlamp: legacy; Orion Telescopes ceased trading in 2024 (background knowledge).",
+    "Single-button colour-cycling headlamps (Petzl Tactikka RGB, Tikka Core, Black Diamond Storm) for scope-side use: a mis-press gives white.",
+    "Original Nitecore NU25: discontinued at the retailer checked.",
+    "Wanderer Astro power boxes: no specs found.",
+    "Astrospheric for Portugal: North American models.",
+    "Mounting on a pier or Berlebach Graviton: not needed for the loads described."
+  ]
+}

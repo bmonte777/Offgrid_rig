@@ -1,0 +1,57 @@
+{
+  "id": "powder-extinguisher",
+  "category": "comms",
+  "subcategory": "Safety & security",
+  "name": "General-purpose extinguisher (Gloria P 2 GM, 2 kg ABC powder)",
+  "quantity": 1,
+  "priority": "essential",
+  "purpose": "The main extinguisher for fuel, cooking and brush fires, mounted on a vehicle bracket near the kitchen side of the canopy. It covers solids, liquid fuel and gas in one unit.",
+  "why_this_one": "It works from -30 to +60 C, comes with a bracket and gauge and costs about EUR 30. The drawbacks are a short discharge of about 10 s and corrosive residue.",
+  "pick": {
+    "make": "Gloria",
+    "model": "P 2 GM",
+    "part_number": "001473.0000",
+    "price_eur": 29.99,
+    "price_basis": "incl_vat",
+    "price_source": "heise Preisvergleich (22 offers)",
+    "weight_kg": 3.5,
+    "dimensions_mm": null,
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {
+      "agent": "ABC powder, 2 kg",
+      "rating": "4 LE",
+      "operating_c": "-30 to +60",
+      "discharge_s": "about 10",
+      "throw_m": "about 4"
+    },
+    "eu_availability": null
+  },
+  "location": {
+    "zone": "canopy_wall_left",
+    "notes": "Just inside the canopy side door nearest the kitchen/tailgate, reachable from outside and away from the stove."
+  },
+  "install_notes": "On its vehicle bracket.",
+  "runner_up": {
+    "make": "Firexo",
+    "model": "2 L all-class liquid unit",
+    "price_eur": 50.39,
+    "weight_kg": null,
+    "why": "Choose it for a liquid agent with less clean-up; EUR 50.39 home version to EUR 89.99 stainless; frost resistance and weight not verified."
+  },
+  "confidence": "sourced",
+  "gaps": [
+    "Gloria F 2 GM Kfz agent type unresolved (foam vs powder).",
+    "Firexo weight and temperature range not found.",
+    "Water-mist extinguishers not found at EU retailers."
+  ],
+  "sources": [
+    "heise Preisvergleich Gloria P 2 GM",
+    "heise Preisvergleich Firexo"
+  ]
+}

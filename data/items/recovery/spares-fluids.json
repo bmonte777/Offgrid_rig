@@ -1,0 +1,51 @@
+{
+  "id": "spares-fluids",
+  "category": "recovery",
+  "subcategory": "Spares and fluids",
+  "name": "Coolant, ATF, gear oil and brake fluid",
+  "quantity": 1,
+  "priority": "essential",
+  "purpose": "Top-up fluids and sealing washers for the cooling circuits, transmission, transfer case, differentials and brakes.",
+  "why_this_one": "The hybrid has three coolant circuits (18.9 L total), and ATF WS covers both transmission and transfer case. Only 1.5 L of 75W-85 is carried for one front-diff refill.",
+  "pick": {
+    "make": "Toyota",
+    "model": "Super Long Life coolant 2 L; ATF WS 2 L; 75W-85 GL-5 1.5 L; brake fluid 0.5 L; crush washers",
+    "part_number": null,
+    "price_eur": null,
+    "price_basis": null,
+    "price_source": null,
+    "weight_kg": 6.4,
+    "dimensions_mm": null,
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {},
+    "eu_availability": null
+  },
+  "location": {
+    "zone": "carried",
+    "notes": "Bed floor, upright."
+  },
+  "install_notes": "Weights: coolant 2.3, ATF 1.9, gear oil 1.5, brake fluid 0.6, washers 0.1 (researcher arithmetic). The transfer case takes ATF WS, not gear oil (correction to the first pass). Washers: 12157-10010 x4, 90430-24017 x1, 90430-12008 x1; transfer plug 36136-0C020 x1. The rear diff needs 5.5 L so is not carried. Coolant type and brake-fluid grade are not sourced.",
+  "runner_up": {
+    "make": "Local purchase",
+    "model": "Buy in Portugal on the trip",
+    "price_eur": null,
+    "weight_kg": null,
+    "why": "Choose it for a shorter remote trip."
+  },
+  "confidence": "partly_sourced",
+  "gaps": [
+    "Coolant type and brake-fluid grade not sourced.",
+    "No Toyota Portugal prices.",
+    "Fluids table is a third-party US-market compilation."
+  ],
+  "sources": [
+    "Toyota-Club.net fluids table",
+    "tundras.com diff/transfer reference"
+  ]
+}

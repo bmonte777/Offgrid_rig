@@ -1,0 +1,54 @@
+{
+  "id": "console-safe",
+  "category": "vehicle",
+  "subcategory": "Protection",
+  "name": "In-cab console safe",
+  "quantity": 1,
+  "priority": "optional",
+  "purpose": "A lockable steel safe that replaces the centre-console insert for passports, keys and valuables.",
+  "why_this_one": "Sold for the 2022-2026/2027 Tundra console in heavy-gauge steel; hybrid owners have little other lockable storage because the traction battery occupies the space under the rear seat.",
+  "pick": {
+    "make": "Console Vault",
+    "model": "Toyota Tundra centre console safe 2022-2027",
+    "part_number": "1131-KL",
+    "price_eur": 294,
+    "price_basis": "converted_usd",
+    "price_source": "US $319 (also $299 and $490 listings); shipping/import extra",
+    "weight_kg": null,
+    "dimensions_mm": null,
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {
+      "net_weight_change_kg": null,
+      "estimated_weight_kg": "5-7 (estimate)",
+      "material": "cold-rolled plate steel"
+    },
+    "eu_availability": "US import; no EU retailer found."
+  },
+  "location": {
+    "zone": "cab_front",
+    "notes": "Centre console."
+  },
+  "install_notes": "Replaces or fills the console insert; stock removed weight unknown. Allow 5-7 kg until the shipping weight is known.",
+  "runner_up": {
+    "make": "Tuffy Security Products",
+    "model": "761-01 console safe, keyed lock, 16-gauge steel",
+    "price_eur": null,
+    "weight_kg": null,
+    "why": "Choose it as the keyed-lock alternative; price and weight not found."
+  },
+  "confidence": "partly_sourced",
+  "gaps": [
+    "Weights, lock options and EU availability of both safes not found."
+  ],
+  "sources": [
+    "Console Vault",
+    "Tuffy",
+    "ESP Truck"
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "id": "hygiene-soap",
+  "category": "water",
+  "subcategory": "Hygiene",
+  "name": "Multi-purpose biodegradable soap (30-day supply)",
+  "quantity": 2,
+  "priority": "essential",
+  "purpose": "One concentrated biodegradable soap for body, hair, dishes and laundry. Quantity is 250 ml bottles.",
+  "why_this_one": "One product for everything, so less to carry: 295 g per bottle and about 6 EUR.",
+  "pick": {
+    "make": "Sea to Summit",
+    "model": "Wilderness Wash 250 ml",
+    "price_eur": 5.99,
+    "price_source": "Sportokay (list 6.99; 7.43 at Varuste)",
+    "weight_kg": 0.295,
+    "dimensions_mm": "80 x 40 x 140",
+    "specs": {
+      "claims": "biodegradable, phosphate-, paraben- and fragrance-free",
+      "use_distance": "at least about 90 m from water"
+    },
+    "eu_availability": "Sportokay, Varuste, Bergzeit, Galaxus",
+    "part_number": null,
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "price_basis": "incl_vat"
+  },
+  "location": {
+    "zone": "carried",
+    "notes": "In the hygiene bag."
+  },
+  "install_notes": "3-4 bottles for 90 days (about 0.9-1.2 kg), so 2 for a 30-day baseline.",
+  "runner_up": {
+    "make": "Dr. Bronner's",
+    "model": "Liquid castile soap",
+    "price_eur": null,
+    "weight_kg": null,
+    "why": "Choose it for a well-known alternative multi-purpose soap; it was not sourced in the follow-up."
+  },
+  "confidence": "partly_sourced",
+  "gaps": [
+    "Consumption rate is an estimate.",
+    "Dr. Bronner's price and weight not retrieved."
+  ],
+  "sources": [
+    "Bergzeit",
+    "Sportokay",
+    "Varuste"
+  ]
+}

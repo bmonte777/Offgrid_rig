@@ -1,0 +1,55 @@
+{
+  "id": "shower-cubicle",
+  "category": "water",
+  "subcategory": "Shower",
+  "name": "Shower / toilet privacy cubicle",
+  "quantity": 1,
+  "priority": "recommended",
+  "purpose": "A pop-up cubicle that gives privacy for the shower and the toilet. The frame slides into two brackets on the canopy rack and the curtain packs into a bag.",
+  "why_this_one": "At 2.9 kg and 259 EUR it is far lighter than the Alu-Cab Shower Cube (9 kg) and deploys quickly.",
+  "pick": {
+    "make": "Front Runner (Dometic)",
+    "model": "Rack Mount Shower Cubicle (RRAC178)",
+    "part_number": "RRAC178",
+    "price_eur": 259.0,
+    "price_source": "Dometic AT",
+    "weight_kg": 2.9,
+    "dimensions_mm": "1004 x 1065 x 1700 (deployed)",
+    "specs": {
+      "frame": "stainless",
+      "curtain": "240 gsm ripstop"
+    },
+    "eu_availability": "Dometic Austria store",
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "price_basis": "incl_vat"
+  },
+  "location": {
+    "zone": "canopy_wall_left",
+    "notes": "Slides into two rack brackets on the canopy side."
+  },
+  "install_notes": "Needs Front Runner rack slats or an adapter rail on the canopy side. It is assumed to double as the toilet enclosure. A free-standing alternative is the Joolca ENSUITE Double (199 EUR, weight not published), and generic pop-up tents run about 2.4-2.8 kg for 34-112 EUR.",
+  "runner_up": {
+    "make": "Alu-Cab",
+    "model": "Shower Cube",
+    "price_eur": null,
+    "weight_kg": 9.0,
+    "why": "Choose it for a hard-case unit that bolts permanently to a canopy or rack and deploys in seconds; it is 6.1 kg heavier. No EUR price found (454 GBP on sale in the UK)."
+  },
+  "confidence": "partly_sourced",
+  "gaps": [
+    "Fit to the chosen canopy is unverified.",
+    "Alu-Cab EUR price not found; one retailer lists 9.9 kg.",
+    "Weights of the Joolca ENSUITE tents were not published."
+  ],
+  "sources": [
+    "Dometic AT",
+    "Alu-Cab",
+    "Joolca Europe"
+  ]
+}

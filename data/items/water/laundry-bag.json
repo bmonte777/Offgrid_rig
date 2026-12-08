@@ -1,0 +1,55 @@
+{
+  "id": "laundry-bag",
+  "category": "water",
+  "subcategory": "Hygiene",
+  "name": "Wash bag for laundry",
+  "quantity": 2,
+  "priority": "recommended",
+  "purpose": "A washboard in a dry bag that gives a real hand wash using only 3-6 L of water per load. Two bags suit a family; it doubles as a dry bag.",
+  "why_this_one": "About 150 g and 52 EUR for a proper wash plus rinse with very little water.",
+  "pick": {
+    "make": "Scrubba",
+    "model": "Wash Bag (standard)",
+    "price_eur": 51.95,
+    "price_source": "Bergfreunde (48-55 EUR range)",
+    "weight_kg": 0.15,
+    "dimensions_mm": null,
+    "specs": {
+      "weight_range_g": "145-157",
+      "water_per_load_l": "3-6"
+    },
+    "eu_availability": "Bergfreunde, Galaxus, Outdoortrends",
+    "part_number": null,
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "price_basis": "incl_vat"
+  },
+  "location": {
+    "zone": "carried",
+    "notes": "In a drawer."
+  },
+  "install_notes": "Do laundry at the water source, not from the tank: about 6-10 L per load including rinse.",
+  "runner_up": {
+    "make": "Scrubba",
+    "model": "Wash Bag Mini",
+    "price_eur": null,
+    "weight_kg": 0.07,
+    "why": "Choose it only as a lighter small-load bag (70 g, 3 L); it is too small for family loads."
+  },
+  "confidence": "partly_sourced",
+  "gaps": [
+    "Mini price not retrieved.",
+    "Weights vary 145-157 g between retailers."
+  ],
+  "sources": [
+    "Bergfreunde",
+    "testbericht.de",
+    "Galaxus",
+    "Outdoortrends"
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "winch-ring",
+  "category": "recovery",
+  "subcategory": "Winch accessories",
+  "name": "Winch snatch ring (double the pull)",
+  "quantity": 1,
+  "priority": "essential",
+  "purpose": "A smooth aluminium ring that turns the winch line back on itself to double the pull and take the load off the winch motor. It works with a soft shackle on synthetic rope.",
+  "why_this_one": "A billet ring at 0.62 kg, rated for soft shackles and synthetic rope. At 3.7 t the winch is marginal, so doubling the line is the main safety margin.",
+  "pick": {
+    "make": "MAXTRAX",
+    "model": "Winch Ring 120",
+    "part_number": null,
+    "price_eur": 200.0,
+    "price_basis": "incl_vat",
+    "price_source": "4x4 Sint Annaland (NL)",
+    "weight_kg": 0.62,
+    "dimensions_mm": "120 (ring diameter)",
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {},
+    "eu_availability": "4x4 Sint Annaland (NL), in stock"
+  },
+  "location": {
+    "zone": "cab_rear",
+    "notes": "In the recovery bag."
+  },
+  "install_notes": "120 mm ring, 6061 billet aluminium, WLL 12,500 kg, destructive load 62,508 kg. Use with a soft shackle.",
+  "runner_up": {
+    "make": "Nakatanenga",
+    "model": "NMP pulley for synthetic ropes (18 t)",
+    "price_eur": 79.0,
+    "weight_kg": 1.65,
+    "why": "Choose it for the lower price; it is 1 kg heavier and also usable as a true pulley."
+  },
+  "confidence": "sourced",
+  "gaps": [
+    "VAT basis of the shop price is assumed to be incl. VAT."
+  ],
+  "sources": [
+    "4x4 Sint Annaland",
+    "Nakatanenga"
+  ]
+}

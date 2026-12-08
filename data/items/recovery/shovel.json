@@ -1,0 +1,52 @@
+{
+  "id": "shovel",
+  "category": "recovery",
+  "subcategory": "Traction and digging",
+  "name": "Recovery shovel",
+  "quantity": 1,
+  "priority": "essential",
+  "purpose": "A strong, collapsible shovel for digging out wheels, clearing snow and burying the ground anchor.",
+  "why_this_one": "Aluminium, 1.6-1.8 kg and collapses to 74 cm. It appears to be US-sold only, so EU buyers would import it.",
+  "pick": {
+    "make": "DMOS",
+    "model": "Delta Pro",
+    "part_number": null,
+    "price_eur": null,
+    "price_basis": null,
+    "price_source": "US retailers list USD 279-399.95; no EU price found",
+    "weight_kg": 1.7,
+    "dimensions_mm": "740 (collapsed length)",
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {},
+    "eu_availability": "US import"
+  },
+  "location": {
+    "zone": "canopy_wall_left",
+    "notes": "Strapped outside the canopy or inside the door, within reach."
+  },
+  "install_notes": "Three working lengths: 74 / 104 / 130 cm. Weight 1.7 kg is the midpoint of the sourced 1.6-1.8 kg range.",
+  "runner_up": {
+    "make": "REVEX",
+    "model": "Aluminium spade 104 x 24 x 11 cm",
+    "price_eur": 60.79,
+    "weight_kg": null,
+    "why": "Choose it for EU stock and lower cost; fixed 104 cm length, weight not published. The take-down Bushranger Diggar is EUR 146.01."
+  },
+  "confidence": "partly_sourced",
+  "gaps": [
+    "No EU price or stockist for the DMOS.",
+    "Weights of the EU-stocked shovels not published."
+  ],
+  "sources": [
+    "REI",
+    "Cascade Rack",
+    "4x4 Sint Annaland",
+    "Euro4x4parts"
+  ]
+}

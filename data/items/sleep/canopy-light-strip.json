@@ -1,0 +1,62 @@
+{
+  "id": "canopy-light-strip",
+  "category": "sleep",
+  "subcategory": "Lighting",
+  "name": "12 V white/red strip light",
+  "quantity": 5,
+  "priority": "recommended",
+  "purpose": "Fixed lights with a switch that picks white or red. Red can be selected before any white comes on, so night vision and astrophotography are not spoiled.",
+  "why_this_one": "It is the only true 12 V white plus red fixture from an EU-available brand; popular tri-colour strips are white/orange with no red. At 75 g and under 3 W each, five weigh about 0.4 kg and draw under 1.2 A.",
+  "pick": {
+    "make": "Hella marine",
+    "model": "Surface Mount Strip Lamp with switch, White & Red, 12 V",
+    "part_number": "2JA 958 121-001",
+    "price_eur": 99.95,
+    "price_basis": "incl_vat",
+    "price_source": "CH Marine, Ireland (search snippet)",
+    "weight_kg": 0.075,
+    "dimensions_mm": null,
+    "power": {
+      "voltage_v": 12,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": 3,
+      "daily_wh": null
+    },
+    "specs": {
+      "lumens_white": 250,
+      "colour_temp_k": "5000 or 2700",
+      "cri": 85,
+      "ip_rating": "IP67",
+      "cable_mm": 500,
+      "draw_basis": "under 3.0 W each (under 0.25 A)"
+    },
+    "eu_availability": "Marine chandlers; Irish retailer price from snippet"
+  },
+  "location": {
+    "zone": "canopy_wall_left",
+    "notes": "Suggested: two inside the canopy, one over the tailgate, two under the awning side."
+  },
+  "install_notes": "Each strip's switch picks white or red. Hella advises against its dimmer on this dual-colour series, so brightness is set by how many strips are on. The Skycamp 4.0's built-in red channel covers the tent.",
+  "runner_up": {
+    "make": null,
+    "model": "Separate single-colour red 12 V strip on its own PWM dimmer (no product sourced)",
+    "price_eur": null,
+    "weight_kg": null,
+    "why": "Choose it if true dimming of red is essential."
+  },
+  "confidence": "partly_sourced",
+  "gaps": [
+    "Price is from a search snippet (SKU shown without -001 suffix); no German or Portuguese marine-shop price.",
+    "Length and red-mode output not captured.",
+    "Whether the Contour canopy's three built-in lights have a red mode is unknown.",
+    "Runner-up has no product."
+  ],
+  "sources": [
+    "Hella marine",
+    "CH Marine",
+    "Seamark Nunn",
+    "Zoro",
+    "Alu-Cab RT-4S page"
+  ]
+}

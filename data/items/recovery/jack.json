@@ -1,0 +1,53 @@
+{
+  "id": "jack",
+  "category": "recovery",
+  "subcategory": "Lifting",
+  "name": "Hydraulic recovery jack",
+  "quantity": 1,
+  "priority": "essential",
+  "purpose": "A long-travel jack for changing a wheel or lifting out of ruts with a lifted, loaded truck. It lowers under control and has no kick-back.",
+  "why_this_one": "2,000 kg capacity, 10.5 kg, 160-1,230 mm lift. Heavier off-road floor jacks weigh 24-31 kg and have no EU dealer.",
+  "pick": {
+    "make": "ARB",
+    "model": "Hydraulic Jack",
+    "part_number": "1060001",
+    "price_eur": 1379.06,
+    "price_basis": "incl_vat",
+    "price_source": "4x4 Sint Annaland (NL)",
+    "weight_kg": 10.5,
+    "dimensions_mm": "890 compressed height, 1432 extended",
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {},
+    "eu_availability": "4x4 Sint Annaland (NL)"
+  },
+  "location": {
+    "zone": "canopy_wall_left",
+    "notes": "Lying flat in the bed or in its bag along the canopy side."
+  },
+  "install_notes": "Needs solid lift points (steel bumper, sliders, recovery points) or a wheel-lift strap, so the vehicle-mods category must provide them. Aircraft-grade 6061-T6 aluminium, up to 13 mm per stroke, compressed 890 mm, extended 1,432 mm. A second page also shows 9.5 kg. A ratchet strap doubles as a wheel-lift strap.",
+  "runner_up": {
+    "make": "Truck bottle jack",
+    "model": "Safe Jack-style extension kit and base plate",
+    "price_eur": null,
+    "weight_kg": null,
+    "why": "Choose it for lifting under the axle or lower arm on soft ground; the Safe Jack kit (USD 288 without jack) appears US-only. A 300 x 300 mm plywood base does the flotation job for a few hundred grams."
+  },
+  "confidence": "partly_sourced",
+  "gaps": [
+    "VAT basis of the shop price not stated; Rindab (SE) lists EUR 1,046.19 ex VAT, out of stock.",
+    "OEM Tundra jack type, capacity and jacking points not found.",
+    "No Iberian stockist checked."
+  ],
+  "sources": [
+    "4x4 Sint Annaland",
+    "Rindab",
+    "ARB USA",
+    "Pro Eagle FAQ"
+  ]
+}

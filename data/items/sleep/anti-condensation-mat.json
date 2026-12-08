@@ -1,0 +1,53 @@
+{
+  "id": "anti-condensation-mat",
+  "category": "sleep",
+  "subcategory": "Tent",
+  "name": "Anti-condensation mat (under mattress)",
+  "quantity": 1,
+  "priority": "recommended",
+  "purpose": "A 3D-mesh mat under the mattress that lets air circulate and stops damp building up beneath the sleepers.",
+  "why_this_one": "A mat under the mattress is worthwhile in every rooftop tent used in cold or humid weather. The Thule/Tepui mat is the only one with a EUR price, but the size must match the chosen tent.",
+  "pick": {
+    "make": "Thule (Tepui)",
+    "model": "Anti-condensation mat, size L",
+    "part_number": null,
+    "price_eur": 179.95,
+    "price_basis": "incl_vat",
+    "price_source": "Thule Ireland",
+    "weight_kg": null,
+    "dimensions_mm": null,
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {
+      "note": "Sized for the Thule Approach L footprint; not confirmed for the Skycamp 4.0 Quad bed (about 215 x 211 cm)"
+    },
+    "eu_availability": "Thule webshops"
+  },
+  "location": {
+    "zone": "rooftop_tent",
+    "notes": "Under the tent mattress."
+  },
+  "install_notes": "Buy the size made for the chosen tent. Check first whether the Skycamp 4.0's cork floor makes it unnecessary (not stated by iKamper).",
+  "runner_up": {
+    "make": "James Baroud",
+    "model": "Anti-condensation Pad",
+    "price_eur": 239,
+    "weight_kg": null,
+    "why": "Choose it only with a James Baroud tent; price EUR 239-273 depending on size."
+  },
+  "confidence": "partly_sourced",
+  "gaps": [
+    "Fit for the Skycamp 4.0 Quad not confirmed; no iKamper mat was found.",
+    "Weight not published.",
+    "Runner-up price is the low end of EUR 239-273."
+  ],
+  "sources": [
+    "Thule Ireland",
+    "James Baroud Grand Raid page"
+  ]
+}

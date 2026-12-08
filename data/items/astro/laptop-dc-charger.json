@@ -1,0 +1,54 @@
+{
+  "id": "laptop-dc-charger",
+  "category": "astro",
+  "subcategory": "Computing",
+  "name": "Laptop DC charger (USB-C PD car charger)",
+  "quantity": 1,
+  "priority": "optional",
+  "purpose": "Charges the laptop from the truck's 12 V system instead of through the inverter, avoiding double conversion and idle losses. Only needed if the laptop is the main controller.",
+  "why_this_one": "A 100 W USB-C PD source is enough for a dimmed-screen laptop and needs about 9 A. A 140 W unit needs about 12 A, more than a standard accessory socket should carry.",
+  "pick": {
+    "make": null,
+    "model": "100 W USB-C PD 12 V charger (no specific model sourced)",
+    "part_number": null,
+    "price_eur": null,
+    "price_basis": "incl_vat",
+    "price_source": null,
+    "weight_kg": null,
+    "dimensions_mm": null,
+    "power": {
+      "voltage_v": 12,
+      "capacity_wh": null,
+      "output_w": 100,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {
+      "input_current_a": "about 9 at 100 W",
+      "alt_140w_input_a": "about 12-15"
+    },
+    "eu_availability": "Not researched"
+  },
+  "location": {
+    "zone": "cab_front",
+    "notes": "Cab or canopy, on a dedicated fused outlet."
+  },
+  "install_notes": "Feed from a dedicated 15-20 A fused outlet with a proper connector, not a 10 A accessory socket. The laptop lives in the cab or tent as a remote client when the mini-PC is used.",
+  "runner_up": {
+    "make": null,
+    "model": null,
+    "price_eur": null,
+    "weight_kg": null,
+    "why": null
+  },
+  "confidence": "estimate",
+  "gaps": [
+    "No EU model, price or weight sourced.",
+    "140 W PD 3.1 car chargers need 12 V/15 A at the socket per one listing.",
+    "No runner-up in the notes."
+  ],
+  "sources": [
+    "Newegg listing",
+    "Notes: laptop section"
+  ]
+}

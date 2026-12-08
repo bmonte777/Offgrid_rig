@@ -1,0 +1,55 @@
+{
+  "id": "encrypted-ssd",
+  "category": "comms",
+  "subcategory": "Safety & security",
+  "name": "Hardware-encrypted SSD (iStorage diskAshur M2, 1 TB)",
+  "quantity": 1,
+  "priority": "recommended",
+  "purpose": "A PIN-locked encrypted drive holding scans of all documents, offline map files, manuals and medical references. A second copy goes in the walk-away pack.",
+  "why_this_one": "It unlocks from its own keypad with no software, so it works on the tablet, a phone or a borrowed PC, and it is dust- and immersion-proof at 86 g.",
+  "pick": {
+    "make": "iStorage",
+    "model": "diskAshur M2 1 TB (IS-DAM2-256-1000)",
+    "part_number": null,
+    "price_eur": 489.0,
+    "price_basis": "incl_vat",
+    "price_source": "heise Preisvergleich (Galaxus)",
+    "weight_kg": 0.086,
+    "dimensions_mm": "111 x 45 x 12",
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {
+      "encryption": "256-bit AES hardware, FIPS 140-3 Level 3",
+      "ip_rating": "IP68",
+      "interface": "USB 3.0 with USB-A and USB-C cables",
+      "warranty_years": 3,
+      "other_capacities": "240 GB EUR 227.78, 500 GB EUR 388.45, 2 TB EUR 723.97"
+    },
+    "eu_availability": null
+  },
+  "location": {
+    "zone": "cab_rear",
+    "notes": "One in the cab safe, one in the walk-away pack."
+  },
+  "install_notes": "Keep the two copies separate.",
+  "runner_up": {
+    "make": "Samsung",
+    "model": "T7 Shield (software password)",
+    "price_eur": null,
+    "weight_kg": null,
+    "why": "Choose it for a cheaper, faster rugged SSD; needs an app to unlock; price not retrieved."
+  },
+  "confidence": "sourced",
+  "gaps": [
+    "Shock and crush resistance not listed.",
+    "Samsung T7 Shield and Kingston IronKey prices not retrieved."
+  ],
+  "sources": [
+    "heise Preisvergleich diskAshur M2"
+  ]
+}

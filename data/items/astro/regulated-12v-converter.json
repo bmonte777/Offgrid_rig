@@ -1,0 +1,60 @@
+{
+  "id": "regulated-12v-converter",
+  "category": "astro",
+  "subcategory": "Power & data",
+  "name": "Isolated DC-DC converter (regulated 12 V feed)",
+  "quantity": 1,
+  "priority": "recommended",
+  "purpose": "Turns the truck's house-battery voltage into a clean, steady 13 V for the astro gear and isolates it from the charger, fridge and inverter noise. It protects the powerbox from the high voltage seen while charging.",
+  "why_this_one": "A LiFePO4 bank sits above 14 V during charging, outside the powerbox's 12-14 V window. The Victron Orion-Tr holds 12.2 V +/-0.2 V with 2 mV rms noise and galvanic isolation.",
+  "pick": {
+    "make": "Victron",
+    "model": "Orion-Tr 12/12-18 isolated (220 W)",
+    "part_number": "ORI121222110",
+    "price_eur": 123.4,
+    "price_basis": "incl_vat",
+    "price_source": "Offgridtec, 8 Dec 2026 (incl. 19 % VAT)",
+    "weight_kg": 1.3,
+    "dimensions_mm": "130 x 186 x 70",
+    "power": {
+      "voltage_v": 12.2,
+      "capacity_wh": null,
+      "output_w": 220,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {
+      "input_v": "8-17",
+      "output_v": "12.2 nominal, adjustable 10-15 (set about 13.0)",
+      "efficiency_pct": 87,
+      "continuous_a": "18 at 40 C (25 A for 10 s)",
+      "noise_mv_rms": 2,
+      "isolation": "200 V DC",
+      "operating_temp_c": "-20 to +55",
+      "ip_rating": "IP43 (terminals down)",
+      "no_load_draw_ma": "<80"
+    },
+    "eu_availability": "Offgridtec, 1-3 working days; widely stocked by Victron dealers"
+  },
+  "location": {
+    "zone": "bed_rear",
+    "notes": "Inside the canopy next to the astro outlet at the rear."
+  },
+  "install_notes": "Set output to about 13.0 V. Fit next to the astro outlet. The 87 % efficiency adds about 13 % to the energy drawn from the house battery. The 12/12-18 terminals take 16 mm2. Not intended for battery charging.",
+  "runner_up": {
+    "make": "Victron",
+    "model": "Orion-Tr 12/12-9 (110 W)",
+    "price_eur": null,
+    "weight_kg": 0.42,
+    "why": "Lighter option (0.42 kg, 9 A, terminals to 6 mm2) if measured peak draw stays under about 8 A. The notes' other fallback is no converter: a direct fused lead from the house battery with zero conversion loss, workable at night when nothing is charging (LiFePO4 rests at about 12.8-13.2 V). EUR price for the 12/12-9 not retrieved."
+  },
+  "confidence": "sourced",
+  "gaps": [
+    "Victron list price not consulted; one dealer price only.",
+    "12/12-9 EUR price not retrieved."
+  ],
+  "sources": [
+    "Victron datasheet",
+    "Offgridtec"
+  ]
+}

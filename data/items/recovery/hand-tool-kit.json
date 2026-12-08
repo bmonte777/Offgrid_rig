@@ -1,0 +1,56 @@
+{
+  "id": "hand-tool-kit",
+  "category": "recovery",
+  "subcategory": "Tools",
+  "name": "Hand-tool kit in textile rolls",
+  "quantity": 1,
+  "priority": "essential",
+  "purpose": "A weight-conscious set of sockets, spanners, pliers, torque wrench and electrical tools to cover roadside repairs on the Tundra.",
+  "why_this_one": "A textile-box socket set and tool rolls instead of a hard case save about 1.5 kg against the first estimate. A 40-200 Nm click wrench covers the wheel-nut figures.",
+  "pick": {
+    "make": "Wera (core set; mixed brands)",
+    "model": "8100 SB 6 sockets, Click-Torque C 3, Tool-Check PLUS, Knipex Cobra 250, Fluke 117",
+    "part_number": null,
+    "price_eur": null,
+    "price_basis": null,
+    "price_source": "Only part of the kit priced: Wera 8100 SB 2 EUR 225-317",
+    "weight_kg": 14.4,
+    "dimensions_mm": null,
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {},
+    "eu_availability": "EU tool dealers"
+  },
+  "location": {
+    "zone": "bed_front",
+    "notes": "Low and forward in the bed, or under the rear seat."
+  },
+  "install_notes": "Target 14.4 kg, about 2.8 kg sourced: 3/8 in sockets 1.9 kg (SB 6 is 1.68 kg and lacks a 14 mm socket; add 14 mm and deep 10/12/14), 1/4 in bits 0.7, wheel/torque 3.6 (Click-Torque C 3 40-200 Nm, 510 mm; 1/2 in breaker bar 600 mm; 21/22 mm impact sockets; extension), pliers 1.9 (Cobra 250 is 335 g), spanners 8-19 mm 1.5, drivers and keys 0.8, striking/cutting 2.0, electrical 1.5 (Fluke 117 is 0.55 kg), two rolls 0.5. Toyota fasteners: 10/12/14/17/19 mm. Wheel nuts M14 x 1.5: 131 N m aluminium, 209 N m steel; if the spare is steel use the Click-Torque C 4 (60-300 Nm). The five-Cobra Knipex roll (1.57 kg, EUR 262.85) is not recommended. A Fluke 101-class meter saves about 0.4 kg.",
+  "runner_up": {
+    "make": "Wera",
+    "model": "8100 SB 2 Zyklop Speed set (43 pieces)",
+    "price_eur": 225.09,
+    "weight_kg": 3.51,
+    "why": "Choose it for the complete 6-24 mm socket range; leave the metal case at home (EUR 225-317; one retailer lists 2.8 kg)."
+  },
+  "confidence": "estimate",
+  "gaps": [
+    "About 11.6 kg of the weight is estimated.",
+    "No sourced price or weight for Tool-Check PLUS, Click-Torque C 3, breaker bar, spanners, crimper, or Fluke 117 price.",
+    "EU tool-roll options not researched.",
+    "8100 SB 6 contents (no 14 mm) come from a retailer FAQ."
+  ],
+  "sources": [
+    "Wera datasheet",
+    "toom",
+    "Wera",
+    "Knipex via RS",
+    "Fluke",
+    "SDHQ install instructions PDF"
+  ]
+}

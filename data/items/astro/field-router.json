@@ -1,0 +1,51 @@
+{
+  "id": "field-router",
+  "category": "astro",
+  "subcategory": "Computing",
+  "name": "Travel router (private field network)",
+  "quantity": 1,
+  "priority": "optional",
+  "purpose": "A small USB-powered router that makes a private Wi-Fi network so the cab or tent can reach the mini-PC at the mount.",
+  "why_this_one": "NINA and PHD2 run on the mini-PC, so a dropped link does not stop the sequence.",
+  "pick": {
+    "make": null,
+    "model": "GL.iNet-class travel router (no model sourced)",
+    "part_number": null,
+    "price_eur": null,
+    "price_basis": "incl_vat",
+    "price_source": null,
+    "weight_kg": null,
+    "dimensions_mm": null,
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {
+      "weight_note": "notes estimate router plus USB cables about 0.3 kg"
+    },
+    "eu_availability": "Not researched"
+  },
+  "location": {
+    "zone": "carried",
+    "notes": "Beside the mini-PC or in the cab."
+  },
+  "install_notes": "Power from USB.",
+  "runner_up": {
+    "make": null,
+    "model": null,
+    "price_eur": null,
+    "weight_kg": null,
+    "why": null
+  },
+  "confidence": "estimate",
+  "gaps": [
+    "No model, price or weight sourced.",
+    "No runner-up in the notes."
+  ],
+  "sources": [
+    "Notes: mini-PC section"
+  ]
+}

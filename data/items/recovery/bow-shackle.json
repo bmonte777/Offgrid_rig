@@ -1,0 +1,50 @@
+{
+  "id": "bow-shackle",
+  "category": "recovery",
+  "subcategory": "Ropes and straps",
+  "name": "Steel bow shackle, 4.75 t",
+  "quantity": 1,
+  "priority": "essential",
+  "purpose": "A steel shackle for sharp-edged steel recovery points where a soft shackle could be cut.",
+  "why_this_one": "Stainless 22 mm, 4.75 t rated with 28.5 t breaking load, stocked in the EU. Only one is needed beside the soft shackles.",
+  "pick": {
+    "make": "Nakatanenga",
+    "model": "Stainless shackle 22 mm, 4.75 t",
+    "part_number": null,
+    "price_eur": 55.0,
+    "price_basis": "incl_vat",
+    "price_source": "Nakatanenga (DE)",
+    "weight_kg": 1.0,
+    "dimensions_mm": null,
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {},
+    "eu_availability": "Nakatanenga (DE)"
+  },
+  "location": {
+    "zone": "cab_rear",
+    "notes": "In the recovery bag."
+  },
+  "install_notes": "Weight is an estimate (not published). The first pass said carry one or two; the follow-up table uses one.",
+  "runner_up": {
+    "make": "ARB",
+    "model": "Bow Shackle 19 mm 4.75 T Type S",
+    "price_eur": 51.49,
+    "weight_kg": null,
+    "why": "Choose it for a branded shackle; found at an import marketplace."
+  },
+  "confidence": "partly_sourced",
+  "gaps": [
+    "Weight not published (1.0 kg estimate)."
+  ],
+  "sources": [
+    "Nakatanenga",
+    "TuningSupply",
+    "Euro4x4parts"
+  ]
+}

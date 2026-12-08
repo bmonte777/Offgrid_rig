@@ -1,0 +1,48 @@
+{
+  "id": "tyre-inflation-hose",
+  "category": "recovery",
+  "subcategory": "Tyres and air",
+  "name": "Multi-tyre inflation/deflation hose (4 tyres)",
+  "quantity": 1,
+  "priority": "recommended",
+  "purpose": "Inflates or deflates all four tyres at once and evens them out, saving time on and off soft ground.",
+  "why_this_one": "In stock in the EU and light at 2.8 kg. It has its own gauge, so the separate inflation kit is not needed.",
+  "pick": {
+    "make": "MAXTRAX",
+    "model": "Indeflate 4 Hose",
+    "part_number": null,
+    "price_eur": 363.0,
+    "price_basis": "incl_vat",
+    "price_source": "4x4 Sint Annaland (NL)",
+    "weight_kg": 2.8,
+    "dimensions_mm": null,
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {},
+    "eu_availability": "4x4 Sint Annaland (NL), in stock"
+  },
+  "location": {
+    "zone": "carried",
+    "notes": "With the compressor."
+  },
+  "install_notes": "Four 3.0 m hoses with gauge to 700 kPa; weight is a shipping weight. On a 3.7 m wheelbase CrewMax, sit the unit at mid-wheelbase with hoses under the truck; reach is tight, so check before a trip (researcher estimate).",
+  "runner_up": {
+    "make": "Clearview",
+    "model": "Tyre Spider (CV-TSP-01)",
+    "price_eur": 340.82,
+    "weight_kg": 5.0,
+    "why": "Choose it for longer hoses (2 x 5 m, 2 x 8 m) and front/rear pressure stagger. The lighter compromise is the Indeflate 2 Hose, EUR 230.50, 1.6 kg, one axle at a time."
+  },
+  "confidence": "partly_sourced",
+  "gaps": [
+    "Hose reach on this truck unverified."
+  ],
+  "sources": [
+    "4x4 Sint Annaland"
+  ]
+}

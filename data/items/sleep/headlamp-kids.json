@@ -1,0 +1,57 @@
+{
+  "id": "headlamp-kids",
+  "category": "sleep",
+  "subcategory": "Lighting",
+  "name": "Headlamp with red mode (children)",
+  "quantity": 2,
+  "priority": "recommended",
+  "purpose": "A light, rechargeable headlamp for each child with a red light option.",
+  "why_this_one": "At 28 g and under EUR 18 it is cheap and light enough for children. The Petzl Tikkid has no red light, so it was ruled out.",
+  "pick": {
+    "make": "Ledlenser",
+    "model": "Kidled4R",
+    "part_number": null,
+    "price_eur": 17.99,
+    "price_basis": "incl_vat",
+    "price_source": "Outdoortrends (Germany)",
+    "weight_kg": 0.028,
+    "dimensions_mm": null,
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {
+      "lumens": "40 / 5",
+      "colours": "white, red, blue",
+      "runtime_h": "2 at 40 lm, 18 at 5 lm",
+      "charging": "micro-USB",
+      "ip": "IPX4",
+      "age": "not under 36 months"
+    },
+    "eu_availability": "Outdoortrends (Germany)"
+  },
+  "location": {
+    "zone": "carried",
+    "notes": "One per child, kept in the tent."
+  },
+  "install_notes": "Check in hand whether it can start in red without cycling through white.",
+  "runner_up": {
+    "make": null,
+    "model": null,
+    "price_eur": null,
+    "weight_kg": null,
+    "why": null
+  },
+  "confidence": "sourced",
+  "gaps": [
+    "Notes name no true runner-up; Petzl Tikkid (EUR 21.89) has no red light; Black Diamond Wiz Kid and Ledlenser Kidled2 specs not checked.",
+    "Whether it starts in red directly is unverified."
+  ],
+  "sources": [
+    "Outdoortrends Ledlenser Kidled4R",
+    "Outdoortrends Petzl Tikkid"
+  ]
+}

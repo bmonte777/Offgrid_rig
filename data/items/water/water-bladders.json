@@ -1,0 +1,59 @@
+{
+  "id": "water-bladders",
+  "category": "water",
+  "subcategory": "Storage",
+  "name": "Collapsible water bladders, 10 L (surge capacity)",
+  "quantity": 4,
+  "priority": "optional",
+  "purpose": "Rolls up to almost nothing when empty and adds up to 40 L of temporary water for dry stretches. Several small bags can be laid low and forward instead of one heavy lump.",
+  "why_this_one": "The most abrasion-resistant bladder in the group, with lash points for strapping down, and 40 L costs about 1.1 kg of containers against 4.98 kg for the footwell tank.",
+  "pick": {
+    "make": "MSR",
+    "model": "Dromedary Bag 10 L",
+    "price_eur": 47.54,
+    "price_source": "Bergfreunde (list 60.95; 49.60 at Varuste, 51.90 at Snowleader)",
+    "weight_kg": 0.28,
+    "dimensions_mm": null,
+    "specs": {
+      "capacity_l": 10,
+      "weight_range_g": "241-284 depending on retailer",
+      "full_weight_kg": 10.3,
+      "material": "food-safe inner coating, BPA-free",
+      "cap": "3-in-1 cap for filling, drinking, pouring"
+    },
+    "eu_availability": "Bergfreunde, Varuste, Snowleader; delivery 2-4 working days",
+    "part_number": null,
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "price_basis": "incl_vat"
+  },
+  "location": {
+    "zone": "bed_front",
+    "notes": "Stow empty in a drawer (bed_rear); when full, lay flat on the bed floor against the front bulkhead."
+  },
+  "install_notes": "Quantity 4 gives the 100 L mode (60.5 L fixed plus 40 L); two bags (20 L, about 0.5 kg) is the middle option. Soft bladders freeze through quickly: in freezing conditions keep them inside the canopy or in the cab. This replaces the 40 L footwell tank as the 100 L mode in the first pass.",
+  "runner_up": {
+    "make": "HydraPak",
+    "model": "Seeker 10 L",
+    "price_eur": 58.46,
+    "weight_kg": null,
+    "why": "Choose it if you want a camp water point: it comes with a Camp Tap and takes a 28 mm inline filter. Weight is not listed; the lighter-fabric MSR DromLite (130 g for the smaller sizes) is another option."
+  },
+  "confidence": "partly_sourced",
+  "gaps": [
+    "Dromedary 10 L weight varies 241-284 g between retailers; the maker's page could not be read. 0.28 kg used.",
+    "No 20-50 L single-piece food-grade bladder with a sourced weight and EU price was found.",
+    "HydraPak Seeker weight not listed."
+  ],
+  "sources": [
+    "Bergfreunde",
+    "Varuste",
+    "Snowleader",
+    "Australian Hiker"
+  ]
+}

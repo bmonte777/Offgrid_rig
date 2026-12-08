@@ -1,0 +1,57 @@
+{
+  "id": "gps-tracker",
+  "category": "comms",
+  "subcategory": "Safety & security",
+  "name": "Vehicle GPS tracker (PAJ Power Finder 4G)",
+  "quantity": 1,
+  "priority": "recommended",
+  "purpose": "A hidden magnetic tracker that reports the truck's position if it is stolen, with up to 90 days per charge and no wiring to trace.",
+  "why_this_one": "It works in 100+ countries with a pre-installed multi-network SIM, at EUR 99.99. A second, independent 30 g Invoxia tracker can sit inside the cab trim.",
+  "pick": {
+    "make": "PAJ GPS",
+    "model": "Power Finder 4G",
+    "part_number": null,
+    "price_eur": 99.99,
+    "price_basis": "incl_vat",
+    "price_source": "PAJ GPS / heise Preisvergleich",
+    "weight_kg": 0.1,
+    "dimensions_mm": null,
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {
+      "battery": "up to 90 days",
+      "ip_rating": "IP65",
+      "alarms": "movement, vibration/shock, geofence, speed, tamper (light sensor), low battery",
+      "subscription": "service subscription required; price not shown",
+      "network_note": "cannot report when mobile networks are down; inReach tracking still works"
+    },
+    "eu_availability": null
+  },
+  "location": {
+    "zone": "underbody",
+    "notes": "Hidden on a chassis or canopy steel member by magnet."
+  },
+  "install_notes": "A hard-wired alternative with no charging chore is the Thitronik Pro-finder add-on to the WiPro alarm.",
+  "runner_up": {
+    "make": "Invoxia",
+    "model": "GPS Tracker Pro",
+    "price_eur": 149.99,
+    "weight_kg": 0.03,
+    "why": "Choose it as a 30 g hidden second unit inside the cab trim (105 x 27 x 9.5 mm, 300 mAh); the cheaper Invoxia GPS Tracker is EUR 79.99."
+  },
+  "confidence": "partly_sourced",
+  "gaps": [
+    "Weight of PAJ tracker and subscription costs for PAJ and Invoxia not found.",
+    "Invoxia network technology and coverage not confirmed.",
+    "Weight 0.1 kg is the first-pass estimate for the tracker."
+  ],
+  "sources": [
+    "PAJ GPS",
+    "heise Preisvergleich PAJ and Invoxia"
+  ]
+}

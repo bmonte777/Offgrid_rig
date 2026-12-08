@@ -1,0 +1,55 @@
+{
+  "id": "grayl-geopress",
+  "category": "water",
+  "subcategory": "Purification",
+  "name": "Personal purifier bottle",
+  "quantity": 1,
+  "priority": "optional",
+  "purpose": "A one-person bottle that purifies water on day hikes away from the truck, including viruses, with a carbon stage for chemicals.",
+  "why_this_one": "Virus-rated (unlike the 72 g Katadyn BeFree) at 0.45 kg and about 120 EUR, with 5 L/min flow.",
+  "pick": {
+    "make": "Grayl",
+    "model": "GeoPress Purifier",
+    "price_eur": 119.95,
+    "price_source": "Bergfreunde (out of stock when checked; 120.26 at Kaufland)",
+    "weight_kg": 0.45,
+    "dimensions_mm": null,
+    "specs": {
+      "cartridge_life": "up to 350 presses (about 250 L)",
+      "flow_l_min": 5,
+      "claims": "99.99 % viruses, 99.9999 % bacteria, 99.9 % protozoan cysts, plus carbon",
+      "replacement_cartridge_eur": 34.9
+    },
+    "eu_availability": "Bergfreunde (out of stock), Kaufland",
+    "part_number": null,
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "price_basis": "incl_vat"
+  },
+  "location": {
+    "zone": "carried",
+    "notes": "In a day pack or cab door pocket."
+  },
+  "install_notes": "At about 250 L per cartridge carry one spare cartridge (about 35 EUR) for a 3-month trip.",
+  "runner_up": {
+    "make": "Katadyn",
+    "model": "BeFree AC 1 L",
+    "price_eur": 49.95,
+    "weight_kg": 0.072,
+    "why": "Choose it when weight matters most; it removes bacteria, protozoa and taste but has no virus claim."
+  },
+  "confidence": "partly_sourced",
+  "gaps": [
+    "Out of stock at the retailer checked.",
+    "Cartridge price comes from a search summary."
+  ],
+  "sources": [
+    "Bergfreunde",
+    "Kaufland"
+  ]
+}

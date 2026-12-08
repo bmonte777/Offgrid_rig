@@ -1,0 +1,67 @@
+{
+  "id": "aluminium-canopy",
+  "category": "sleep",
+  "subcategory": "Canopy",
+  "name": "Aluminium canopy (Tundra 5.5 ft bed)",
+  "quantity": 1,
+  "priority": "essential",
+  "purpose": "A lockable aluminium hard canopy over the 5.5 ft bed. It keeps the load dry and dust-free and carries the rooftop tent, awning and load bars on its roof.",
+  "why_this_one": "The only aluminium canopy confirmed for the 2022+ Tundra 5.5 ft bed, and 30-50 kg lighter than the stainless RSI alternative for an equal or higher roof rating. That weight saving matters with a payload under 680 kg.",
+  "pick": {
+    "make": "Alu-Cab",
+    "model": "Contour Canopy, Full-Size, Tundra 5.5 ft 2022+ (C2-FSS-TUN22-B solid sides; -B-W with side windows)",
+    "part_number": "C2-FSS-TUN22-B",
+    "price_eur": 6050,
+    "price_basis": "converted_gbp",
+    "price_source": "Xperts4x4 UK GBP 5,270 (snippet), converted at assumed 1.15 EUR/GBP; low end of EUR 6,050-6,350",
+    "weight_kg": 57,
+    "dimensions_mm": null,
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {
+      "weight_with_side_windows_kg": 62,
+      "roof_load_static_kg_manufacturer": 400,
+      "roof_load_dynamic_kg_manufacturer": 200,
+      "roof_load_dynamic_kg_planning_value": 150,
+      "features": "Powder-coated; full rear and side-door access; double-seal weatherproofing; positive-pressure vent; three built-in lights on swivel brackets; high-level brake light; integrated roof rails",
+      "fixing": "Clamps to bed rails with Alu-Cab hardware; drop-in bed liner must be removed or modified"
+    },
+    "eu_availability": "Xperts4x4 (UK and Belgian storefronts) with free delivery in Europe; Alu-Cab dealer locator; Iberian dealer Sahara4x4 does not list the canopy"
+  },
+  "location": {
+    "zone": "canopy_roof",
+    "notes": "Covers the whole bed; roof carries the load bars, tent and awning."
+  },
+  "install_notes": "Windowless version (57 kg) is the pick; side windows add 5 kg and need security grids. Clamps to the bed rails; remove or modify any drop-in bed liner. Use the lower 150 kg dynamic roof rating for planning until Alu-Cab confirms the figure in writing. Optional Alu-Cab extras: side-window grids, rear security grid, kitchen kit, Shower Cube. The canopy's three built-in lights and brake light need wiring to the truck. Keep the positive-pressure vent and side doors free: they are the canopy's fresh-air path when a heater draws air from it.",
+  "runner_up": {
+    "make": "RSI",
+    "model": "SmartCap EVOa Adventure EA1310-MB",
+    "price_eur": null,
+    "weight_kg": 90,
+    "why": "Choose it only if a stainless canopy with US-market support is wanted; fitment is confirmed but it is 30-50 kg heavier (90-114 kg, retailers disagree), rated 349 kg static / 150 kg dynamic, and only seen at US retailers."
+  },
+  "confidence": "partly_sourced",
+  "gaps": [
+    "EUR price not listed anywhere; GBP 5,270 is from a search snippet and the page returned HTTP 429. EUR figure is a calculation at an assumed exchange rate.",
+    "Whether the UK price includes VAT, and the duty/VAT on UK-to-Portugal shipping, is not stated; get a written quote.",
+    "Roof load conflict: Alu-Cab says 400 kg static / 200 kg dynamic; US retailers quote about 150 kg dynamic. Planning uses 150.",
+    "Whether side doors are top-hinged, lock type and interior panel options not stated.",
+    "No EU-made aluminium canopy with 3rd-gen Tundra fitment found (unverified).",
+    "Runner-up weight 90 kg is the lowest of three retailer figures (90, 103, 114 kg); runner-up price not found."
+  ],
+  "sources": [
+    "Alu-Cab Full-Size Contour Canopy page",
+    "Xperts4x4 UK",
+    "Offroadtents",
+    "OK4WD",
+    "Rack Attack",
+    "Recon Recovery",
+    "Rave Offroad",
+    "Sahara4x4"
+  ]
+}

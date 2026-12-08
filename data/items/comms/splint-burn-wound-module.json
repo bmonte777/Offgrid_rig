@@ -1,0 +1,56 @@
+{
+  "id": "splint-burn-wound-module",
+  "category": "comms",
+  "subcategory": "Medical",
+  "name": "Splint, burn and wound-care module",
+  "quantity": 1,
+  "priority": "recommended",
+  "purpose": "Adds fracture, burn and wound care to the main kit: a 36-inch SAM splint, hydrogel burn dressings, an irrigation syringe, closure strips and film dressings. Burns matter on this trip because of the stove, petrol heater and wildfire.",
+  "why_this_one": "Each part comes from the NOLS and CDC kit lists and is available in the EU. A SAM splint is also used as a child splint by trimming.",
+  "pick": {
+    "make": "SAM / Burnshield / NOLS-list items",
+    "model": "SAM Splint 36 in + 2 x Burnshield 10x10 + 1 x 20x20 + 125 ml spray + wound top-ups",
+    "part_number": null,
+    "price_eur": 64.4,
+    "price_basis": "incl_vat",
+    "price_source": "heise Preisvergleich: SAM EUR 14.99 + Junior EUR 18.33 + Burnshield 2 x 6.19, 13.21, 5.49 (wound-care top-ups unpriced)",
+    "weight_kg": 1.1,
+    "dimensions_mm": null,
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {
+      "sam_splint": "36 in (91.4 x 11 cm) EUR 14.99-17.53; Junior 18 in EUR 18.33",
+      "burn_set": "2 x 10x10 cm EUR 6.19, 1 x 20x20 cm foam EUR 13.21, 125 ml spray EUR 5.49, cling film",
+      "wound_topups": "12-20 ml irrigation syringe, povidone-iodine, extra closure strips, transparent film dressings, 2nd Skin, benzoin swabs",
+      "weight_basis": "estimate: splints 0.2 + burns 0.3 + wound top-ups 0.6 kg"
+    },
+    "eu_availability": null
+  },
+  "location": {
+    "zone": "canopy_wall_right",
+    "notes": "Labelled pouches in the main kit box."
+  },
+  "install_notes": "Also add two extra triangular bandages, elastic and self-adhering wraps, tweezers and a tick hook, antihistamine and hydrocortisone.",
+  "runner_up": {
+    "make": null,
+    "model": null,
+    "price_eur": null,
+    "weight_kg": null,
+    "why": ""
+  },
+  "confidence": "estimate",
+  "gaps": [
+    "Weights not found; 1.1 kg is the notes' summed estimate.",
+    "Price covers only the SAM splints and burn items; wound top-ups unpriced.",
+    "Tick tool and sting items not priced."
+  ],
+  "sources": [
+    "heise Preisvergleich SAM and Burnshield",
+    "NOLS 27 considerations"
+  ]
+}

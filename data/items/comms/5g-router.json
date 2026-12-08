@@ -1,0 +1,61 @@
+{
+  "id": "5g-router",
+  "category": "comms",
+  "subcategory": "Communications",
+  "name": "5G/LTE router (Teltonika RUTM50)",
+  "quantity": 1,
+  "priority": "recommended",
+  "purpose": "A dual-SIM 5G router that gives the family mobile data and Wi-Fi from the roof antenna, with failover to Starlink. It runs straight from the 12 V house battery.",
+  "why_this_one": "It draws only 3.6-4.5 W, takes 9-50 V DC directly, weighs 519 g and costs about EUR 580. The Peplink BR1 Pro 5G is the choice only if automatic Starlink and 5G bonding matters.",
+  "pick": {
+    "make": "Teltonika",
+    "model": "RUTM50 (EU RUTM50A00600)",
+    "part_number": "RUTM50A00600",
+    "price_eur": 580.93,
+    "price_basis": "incl_vat",
+    "price_source": "heise Preisvergleich 8 Dec 2026 (5 offers)",
+    "weight_kg": 0.519,
+    "dimensions_mm": "132 x 44.2 x 95.1",
+    "power": {
+      "voltage_v": 12,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": 4.5,
+      "daily_wh": 108
+    },
+    "specs": {
+      "input_v": "9-50 DC",
+      "idle_w": 3.57,
+      "typical_w": 4.5,
+      "max_w": 9.11,
+      "sims": "dual SIM",
+      "worst_case_daily_wh": 219,
+      "esim": "unconfirmed; RUTM50 datasheet v1.23 (15 Jun 2026) should be checked"
+    },
+    "eu_availability": null
+  },
+  "location": {
+    "zone": "bed_front",
+    "notes": "Inside the canopy electrical bay or behind the rear seat."
+  },
+  "install_notes": "Feed from a fused 12 V house-battery circuit. The WAN port can take the Starlink Mini's Ethernet for automatic failover (unverified). Use one Portuguese home data SIM and one EU-roaming data SIM (or a SIM-format eSIM adapter); keep phone travel eSIMs as a third path.",
+  "runner_up": {
+    "make": "Peplink",
+    "model": "MAX BR1 Pro 5G",
+    "price_eur": null,
+    "weight_kg": null,
+    "why": "Choose it for SpeedFusion bonding and failover with Starlink if working full-time on the road; weight, power and price were not found."
+  },
+  "confidence": "partly_sourced",
+  "gaps": [
+    "RUTM50 eSIM support unconfirmed.",
+    "Peplink weight, power draw, price and eSIM not found.",
+    "Portuguese retail price not checked."
+  ],
+  "sources": [
+    "Teltonika flyer",
+    "Teltonika wiki power consumption",
+    "heise Preisvergleich RUTM50",
+    "Peplink"
+  ]
+}

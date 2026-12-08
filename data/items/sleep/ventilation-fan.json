@@ -1,0 +1,54 @@
+{
+  "id": "ventilation-fan",
+  "category": "sleep",
+  "subcategory": "Ventilation",
+  "name": "12 V gimbal fan",
+  "quantity": 2,
+  "priority": "recommended",
+  "purpose": "A quiet, low-power fan: one hard-wired in the canopy and one on a plug-in lead clipped inside the tent. Moving air is the cheapest cooling and also reduces condensation.",
+  "why_this_one": "It draws only 0.12-0.35 A and weighs 1.25 kg, against hundreds of watts for air conditioning. A roof vent fan is impractical with the tent sitting on the canopy roof.",
+  "pick": {
+    "make": "Caframo (SEEKR)",
+    "model": "Sirocco II 12/24 V gimbal fan",
+    "part_number": null,
+    "price_eur": 199,
+    "price_basis": "incl_vat",
+    "price_source": "Reimo (Germany)",
+    "weight_kg": 1.25,
+    "dimensions_mm": null,
+    "power": {
+      "voltage_v": 12,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": 4.5,
+      "daily_wh": 36
+    },
+    "specs": {
+      "current_a_12v": "0.12 (low) to 0.35 (high)",
+      "draw_w_basis": "0.35 A x 12.8 V calculated high-speed draw",
+      "daily_wh_basis": "calculated per fan on high for 8 h (2.8 Ah); two fans about 72 Wh"
+    },
+    "eu_availability": "Reimo (Germany)"
+  },
+  "location": {
+    "zone": "rooftop_tent",
+    "notes": "One fan hard-wired in the canopy; one on a plug-in lead clipped inside the tent."
+  },
+  "install_notes": "Park with the awning shading the canopy side and the tent catching the night breeze; keep mesh windows open. A tent fan also helps the heater's dry air circulate.",
+  "runner_up": {
+    "make": null,
+    "model": null,
+    "price_eur": null,
+    "weight_kg": null,
+    "why": null
+  },
+  "confidence": "sourced",
+  "gaps": [
+    "Notes name no runner-up fan; runner-up left null.",
+    "Watt figures are calculated from the amp rating."
+  ],
+  "sources": [
+    "Caframo",
+    "Reimo"
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "id": "rooftop-tent",
+  "category": "sleep",
+  "subcategory": "Tent",
+  "name": "Rooftop tent (2 adults + 2 children)",
+  "quantity": 1,
+  "priority": "essential",
+  "purpose": "A fold-out hard-lid rooftop tent that gives the family a dry, raised bed on top of the canopy. It sleeps four.",
+  "why_this_one": "It has the widest bed found (211 cm, about 53 cm per sleeper) at a reasonable weight, a hard lid that packs quickly and sheds wind and snow, and built-in dimmable red lighting for astrophotography nights. The older Skycamp 3.0 is no longer sold by iKamper Germany.",
+  "pick": {
+    "make": "iKamper",
+    "model": "Skycamp 4.0 QUAD",
+    "part_number": null,
+    "price_eur": 5580,
+    "price_basis": "incl_vat",
+    "price_source": "iKamper DE, available from 31.12.2026",
+    "weight_kg": 82.5,
+    "dimensions_mm": "Closed 2170 x 1400 x 350; bed 2150 x 2110",
+    "power": {
+      "voltage_v": 5,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {
+      "tent_weight_kg_with_brackets": 71,
+      "ladder_kg": 6,
+      "foam_mattress_kg": 5.5,
+      "weight_basis": "71 + 6 + 5.5 calculated; page also says 71-79 kg",
+      "sleeps": "3-4",
+      "roof_dynamic_load_minimum_kg": 89,
+      "crossbar_spacing_cm": "76-152",
+      "lighting": "Integrated dimmable white, amber and red, 5 V DC (6.25 W / 5.15 W / 5.55 W)",
+      "construction": "Double-layer FRP shell, cork-topped honeycomb-aluminium floor, 320 gsm poly-cotton blackout canvas, pass-throughs; no dedicated heater port",
+      "optional_mattress": "3-inch air/foam RTT Comfort LT, 8 kg; self-inflating comfort mattress from EUR 389"
+    },
+    "eu_availability": "iKamper DE shop (Campwerk is the D-A-CH/Benelux importer); Quad available from 31.12.2026"
+  },
+  "location": {
+    "zone": "rooftop_tent",
+    "notes": "On the canopy bars, pushed forward over the cab as far as allowed; the closed tent covers most of the canopy roof."
+  },
+  "install_notes": "No heater port: the 60 mm warm-air hose enters through a partly unzipped door or window with a fabric collar and an inlet adapter. Pair with the insulation tent and anti-condensation mat. Run the heater 20-30 minutes before packing to dry the fabric. Entrance-mounted accessories from older Skycamps do not fit the 4.0. Weigh the finished build on a public weighbridge, axle by axle.",
+  "runner_up": {
+    "make": "James Baroud",
+    "model": "Vision 180",
+    "price_eur": null,
+    "weight_kg": 57,
+    "why": "Choose it to save about 20-25 kg and EUR 2,500-3,000: soft-shell fold-out, 180 x 220 cm bed, 57 kg without ladder, rated to 120 km/h gusts, EUR 2,606-3,129 (range for 150/180 sizes). Other light options are Thule Approach 2 L (68 kg, EUR 3,349.95, factory heater port, 28 cm closed height) and Autohome Overland Large (about 69 kg)."
+  },
+  "confidence": "partly_sourced",
+  "gaps": [
+    "Weight breakdown is uncertain: 71 kg may exclude ladder and mattress; confirm with the dealer. 82.5 kg is a calculated all-in figure.",
+    "Static load rating and mattress thickness of the 4.0 not found.",
+    "Skycamp 4.0 TRIO (EUR 5,280, in stock) size and weight not read; may suit smaller children.",
+    "Quad not available until 31.12.2026.",
+    "Runner-up price is a range for two sizes and its ladder weight is not given.",
+    "No independent four-season or condensation test data for any tent."
+  ],
+  "sources": [
+    "iKamper DE Skycamp 4.0 QUAD",
+    "iKamper DE Skycamp series",
+    "Thule Ireland Approach 2 L",
+    "James Baroud Vision",
+    "AlpacaCamping"
+  ]
+}

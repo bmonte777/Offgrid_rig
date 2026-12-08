@@ -1,0 +1,53 @@
+{
+  "id": "ground-plates",
+  "category": "astro",
+  "subcategory": "Ground set-up",
+  "name": "Ground plates for soft sand or soil",
+  "quantity": 3,
+  "priority": "optional",
+  "purpose": "Rigid plates under the tripod pads to stop the legs settling in sand, soil or gravel during the night.",
+  "why_this_one": "Plates of 150-200 mm under the pads already chosen mean no specialist purchase. Makers consider 100-125 mm of bearing diameter the minimum for grass.",
+  "pick": {
+    "make": null,
+    "model": "6 mm aluminium plate, 150 mm round or about 200 x 200 mm",
+    "part_number": null,
+    "price_eur": null,
+    "price_basis": "incl_vat",
+    "price_source": null,
+    "weight_kg": 0.2,
+    "dimensions_mm": null,
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {
+      "weight_range_kg_each": "0.2 (150 mm round) to 0.37 (200 x 200 x 6 mm)",
+      "alt": "Berlebach 98 mm levelling feet if the tripod is a Berlebach"
+    },
+    "eu_availability": "Workshop or plywood offcut"
+  },
+  "location": {
+    "zone": "carried",
+    "notes": "Stacked in the tripod bag."
+  },
+  "install_notes": "On rock or concrete the pads alone suffice. Plan 0.6-1.0 kg for three.",
+  "runner_up": {
+    "make": null,
+    "model": "Three long ground pegs or short stakes",
+    "price_eur": null,
+    "weight_kg": null,
+    "why": "For wet or loose ground, drive them flush and stand the spikes on their heads; also marks the spot for multi-night stays."
+  },
+  "confidence": "estimate",
+  "gaps": [
+    "Weight is a calculation, not a measured product.",
+    "No EU product or price."
+  ],
+  "sources": [
+    "Project Nightflight",
+    "Astroshop glossary"
+  ]
+}

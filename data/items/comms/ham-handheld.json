@@ -1,0 +1,57 @@
+{
+  "id": "ham-handheld",
+  "category": "comms",
+  "subcategory": "Communications",
+  "name": "Dual-band handheld amateur radio (Yaesu FT-5DE)",
+  "quantity": 1,
+  "priority": "optional",
+  "purpose": "A pocket handheld that talks to the truck's ham radio over several kilometres and reaches repeaters, for whoever walks away from camp. It reports its position.",
+  "why_this_one": "It pairs with the FTM-510DE on the same digital mode and weighs 280 g. Unlicensed family members stay on the PMR446 radios.",
+  "pick": {
+    "make": "Yaesu",
+    "model": "FT-5DE",
+    "part_number": null,
+    "price_eur": 449.0,
+    "price_basis": "incl_vat",
+    "price_source": "Wimo (EUR 80 cashback advertised); EUR 440.24 at Moonraker EU",
+    "weight_kg": 0.28,
+    "dimensions_mm": null,
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {
+      "modes": "C4FM / FM",
+      "bands": "144 / 430 MHz",
+      "antenna": "SMA",
+      "bluetooth": true,
+      "gps": "position reporting"
+    },
+    "eu_availability": null
+  },
+  "location": {
+    "zone": "carried",
+    "notes": "Day pack or grab bag."
+  },
+  "install_notes": "Needs an amateur licence to transmit.",
+  "runner_up": {
+    "make": "Yaesu",
+    "model": "FT-70DE",
+    "price_eur": null,
+    "weight_kg": null,
+    "why": "Choose it for a simpler, cheaper handheld on the same digital mode; price and weight not retrieved."
+  },
+  "confidence": "partly_sourced",
+  "gaps": [
+    "FT-70DE price and weight not retrieved.",
+    "Battery life not retrieved.",
+    "Figures read from search results; WiMo blocks direct fetches."
+  ],
+  "sources": [
+    "WiMo",
+    "Moonraker EU"
+  ]
+}

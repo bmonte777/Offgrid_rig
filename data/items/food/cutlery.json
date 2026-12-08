@@ -1,0 +1,51 @@
+{
+  "id": "cutlery",
+  "category": "food",
+  "subcategory": "Kitchen kit",
+  "name": "Cutlery (two 2-person sets)",
+  "quantity": 2,
+  "priority": "recommended",
+  "purpose": "Stainless knife, fork and spoon for two, held together by a magnetic silicone keeper; two sets serve four.",
+  "why_this_one": "A 270 g set that packs to 188 x 43 x 38 mm and matches the Detour dinnerware.",
+  "pick": {
+    "make": "Sea to Summit",
+    "model": "Detour Stainless Steel Cutlery Set, 6 piece",
+    "part_number": null,
+    "price_eur": 59.95,
+    "price_basis": "incl_vat",
+    "price_source": "Sea to Summit EU store",
+    "weight_kg": 0.27,
+    "dimensions_mm": "188 x 43 x 38 (packed)",
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {
+      "contents": "knife, fork, spoon for two with magnetic keeper"
+    },
+    "eu_availability": "Sea to Summit EU store"
+  },
+  "location": {
+    "zone": "carried",
+    "notes": "In a Wolf Pack Pro box with the kitchen kit."
+  },
+  "install_notes": "Quantity of two sets gives four settings.",
+  "runner_up": {
+    "make": null,
+    "model": null,
+    "price_eur": null,
+    "weight_kg": null,
+    "why": null
+  },
+  "confidence": "sourced",
+  "gaps": [
+    "No runner-up named in the notes.",
+    "Price basis assumed to include VAT."
+  ],
+  "sources": [
+    "Sea to Summit EU"
+  ]
+}

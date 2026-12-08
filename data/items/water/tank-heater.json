@@ -1,0 +1,56 @@
+{
+  "id": "tank-heater",
+  "category": "water",
+  "subcategory": "Pumping & plumbing",
+  "name": "Tank freeze-protection heater pad",
+  "quantity": 1,
+  "priority": "recommended",
+  "purpose": "A thermostatic 12 V heating pad under the main tank that protects it from freezing on cold nights.",
+  "why_this_one": "Cheap (about 89 EUR), rated for frost protection down to -40 C and sized for tanks up to 80 L, so it covers the 42 L tank. It only works if the tank is inside the canopy.",
+  "pick": {
+    "make": "Lilie",
+    "model": "Ultraheat 12 V tank heater (up to 80 L)",
+    "price_eur": 88.99,
+    "price_source": "Fritz Berger",
+    "weight_kg": 0.5,
+    "dimensions_mm": null,
+    "power": {
+      "voltage_v": 12,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {
+      "frost_protection_to_c": -40,
+      "tank_size_up_to_l": 80,
+      "weight_note": "0.5 kg is the notes' estimate for pad plus wiring"
+    },
+    "eu_availability": "Fritz Berger",
+    "part_number": null,
+    "price_basis": "incl_vat"
+  },
+  "location": {
+    "zone": "bed_front",
+    "notes": "Under the 42 L tank."
+  },
+  "install_notes": "Also leave 10 % air gap on freezing nights and drain the pump and hoses. Fitting it means a switched 12 V feed from the house battery.",
+  "runner_up": {
+    "make": "Reimo",
+    "model": "Frostwaechter 12 V / 30 W tank heater",
+    "price_eur": 79.0,
+    "weight_kg": null,
+    "why": "Choose it for a cheaper heater with a built-in thermostat that switches on below +5 C (30 W)."
+  },
+  "confidence": "partly_sourced",
+  "gaps": [
+    "Power draw and weight of the Lilie pad were not on the page read; 0.5 kg is an estimate.",
+    "Price-to-size mapping was inferred from page order.",
+    "Runner-up price is from a search summary."
+  ],
+  "sources": [
+    "Fritz Berger",
+    "Reimo",
+    "Camping Wagner"
+  ]
+}

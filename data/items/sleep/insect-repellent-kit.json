@@ -1,0 +1,49 @@
+{
+  "id": "insect-repellent-kit",
+  "category": "sleep",
+  "subcategory": "Insects & humidity",
+  "name": "Insect repellent and permethrin treatment",
+  "quantity": 1,
+  "priority": "optional",
+  "purpose": "Repellent and a fabric treatment for netting and clothing, to back up the awning net.",
+  "why_this_one": "The notes propose a permethrin treatment for the net but sourced no products.",
+  "pick": {
+    "make": null,
+    "model": null,
+    "part_number": null,
+    "price_eur": null,
+    "price_basis": null,
+    "price_source": null,
+    "weight_kg": null,
+    "dimensions_mm": null,
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {},
+    "eu_availability": null
+  },
+  "location": {
+    "zone": "carried",
+    "notes": "Stowed with the first-aid kit."
+  },
+  "install_notes": "Treat the awning net with permethrin; not sourced.",
+  "runner_up": {
+    "make": null,
+    "model": null,
+    "price_eur": null,
+    "weight_kg": null,
+    "why": null
+  },
+  "confidence": "estimate",
+  "gaps": [
+    "No product, price or weight sourced; Thermacell-type devices and icaridin/DEET not checked.",
+    "Runner-up left null."
+  ],
+  "sources": [
+    "Notes gaps list only"
+  ]
+}

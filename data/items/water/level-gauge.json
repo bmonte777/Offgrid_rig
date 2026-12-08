@@ -1,0 +1,52 @@
+{
+  "id": "level-gauge",
+  "category": "water",
+  "subcategory": "Pumping & plumbing",
+  "name": "Tank level gauge (probe and display)",
+  "quantity": 1,
+  "priority": "optional",
+  "purpose": "Shows how much water is left in the main tank without opening it.",
+  "why_this_one": "Standard camper parts from CBE. The cheapest alternative, a sight check on the translucent tank, weighs nothing.",
+  "pick": {
+    "make": "CBE",
+    "model": "Rod probe 33 cm + fresh-water tank indicator S display",
+    "price_eur": 109.9,
+    "price_source": "Reimo (probe 54.95 + display 54.95, summed)",
+    "weight_kg": null,
+    "dimensions_mm": null,
+    "specs": {
+      "probe_length_cm": 33,
+      "tank_height_mm": 345
+    },
+    "eu_availability": "Reimo, immediately available (webshop delivers to Germany only)",
+    "part_number": null,
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "price_basis": "incl_vat"
+  },
+  "location": {
+    "zone": "bed_front",
+    "notes": "Probe in the tank, display on the canopy wall near the outlet."
+  },
+  "install_notes": "The 42 L tank is 345 mm tall, so the 33 cm probe fits numerically. Price is the sum of probe and display.",
+  "runner_up": {
+    "make": "Sight check",
+    "model": "Translucent tank inside the canopy",
+    "price_eur": 0,
+    "weight_kg": 0,
+    "why": "The zero-weight, zero-cost option if the tank is translucent and visible."
+  },
+  "confidence": "partly_sourced",
+  "gaps": [
+    "Probe and display compatibility was not verified.",
+    "Weights not published."
+  ],
+  "sources": [
+    "Reimo"
+  ]
+}

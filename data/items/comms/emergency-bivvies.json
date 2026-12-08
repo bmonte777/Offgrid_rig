@@ -1,0 +1,55 @@
+{
+  "id": "emergency-bivvies",
+  "category": "comms",
+  "subcategory": "Medical",
+  "name": "Emergency bivvies (SOL Escape Lite)",
+  "quantity": 4,
+  "priority": "recommended",
+  "purpose": "A breathable emergency bivvy sack for each person, for hypothermia or an unplanned night out. Together with foil blankets, rehydration sachets, cold packs and warmers it forms the hot and cold module.",
+  "why_this_one": "At about 155 g each, they are light and breathable, unlike a foil blanket. Seller claims say they reflect up to 70% of body heat.",
+  "pick": {
+    "make": "SOL",
+    "model": "Escape Lite Bivvy",
+    "part_number": null,
+    "price_eur": 49.9,
+    "price_basis": "incl_vat",
+    "price_source": "Oliunid EU (EUR 49.90-69.90); read from a search-result summary",
+    "weight_kg": 0.155,
+    "dimensions_mm": null,
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {
+      "module_extras": "foil blankets, oral rehydration sachets, instant cold packs, chemical warmers",
+      "weights_by_model": "Escape Light 133 g (EUR 48.90), Escape Lite 155-156 g, standard Escape 196-283 g"
+    },
+    "eu_availability": null
+  },
+  "location": {
+    "zone": "carried",
+    "notes": "One per person in the day packs; extras in the main kit."
+  },
+  "install_notes": "Add oral rehydration sachets, cold packs and chemical warmers to the main kit box.",
+  "runner_up": {
+    "make": "Lifesystems",
+    "model": "Foil thermal bag",
+    "price_eur": 13.99,
+    "weight_kg": null,
+    "why": "Choose it as the cheap backup; Lifesystems emergency group shelter from EUR 36.78."
+  },
+  "confidence": "partly_sourced",
+  "gaps": [
+    "Weights and prices read from search-result summaries.",
+    "Extras (foil blankets, ORS, cold packs, warmers) not priced."
+  ],
+  "sources": [
+    "heise Preisvergleich SOL",
+    "Hardloop",
+    "Oliunid",
+    "bike-packing.de"
+  ]
+}

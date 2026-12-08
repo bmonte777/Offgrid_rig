@@ -1,0 +1,58 @@
+{
+  "id": "canopy-alarm",
+  "category": "comms",
+  "subcategory": "Safety & security",
+  "name": "Canopy and door alarm (Thitronik WiPro III)",
+  "quantity": 1,
+  "priority": "recommended",
+  "purpose": "A wireless alarm that watches the canopy doors and tailgate with magnetic contacts so the family can sleep inside with it armed. A radio cable loop protects chairs, table and the satellite dish at camp.",
+  "why_this_one": "It does what a separate perimeter alarm would do at about 0.13 W standby, with a 102 dB siren. No trustworthy stand-alone camp perimeter alarm was found.",
+  "pick": {
+    "make": "Thitronik",
+    "model": "WiPro III",
+    "part_number": null,
+    "price_eur": null,
+    "price_basis": null,
+    "price_source": "Price not on the page read",
+    "weight_kg": 0.09,
+    "dimensions_mm": "100 x 26 x 68",
+    "power": {
+      "voltage_v": 12,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": 0.13,
+      "daily_wh": 3
+    },
+    "specs": {
+      "standby_ma": 11,
+      "radio": "868.35 MHz, up to 75 m",
+      "siren_db": 102,
+      "supply_v": "12/24",
+      "daily_wh_basis": "about 3 Wh/day per the notes"
+    },
+    "eu_availability": null
+  },
+  "location": {
+    "zone": "cab_front",
+    "notes": "Control unit in the cab; magnetic contacts on the canopy doors and tailgate."
+  },
+  "install_notes": "Works with or without CAN bus; vehicle-specific versions may be needed (its table lists European vans).",
+  "runner_up": {
+    "make": null,
+    "model": "Portable PIR driveway/perimeter alarm kit",
+    "price_eur": null,
+    "weight_kg": null,
+    "why": "Choose it as an outer tripwire (sensor range about 10 m, claimed link up to about 400 m); expect false alarms from animals and vegetation; seller listings only."
+  },
+  "confidence": "partly_sourced",
+  "gaps": [
+    "Price not found.",
+    "Tundra compatibility not confirmed.",
+    "No reviewed perimeter alarm found."
+  ],
+  "sources": [
+    "Thitronik",
+    "Decathlon UK listing",
+    "Fruugo listing"
+  ]
+}

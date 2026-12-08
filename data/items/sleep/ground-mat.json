@@ -1,0 +1,53 @@
+{
+  "id": "ground-mat",
+  "category": "sleep",
+  "subcategory": "Insects & humidity",
+  "name": "Sand-free ground mat",
+  "quantity": 1,
+  "priority": "optional",
+  "purpose": "A woven mat that lets sand fall through and keeps it out of the tent and bedding. It goes under the ladder and awning entry.",
+  "why_this_one": "A 2.44 m mat keeps the entry clean for about 2.5 kg. The small size is lighter if weight is tight.",
+  "pick": {
+    "make": "CGear",
+    "model": "Sand-Free Multimat, Medium 2.44 x 2.44 m",
+    "part_number": null,
+    "price_eur": 151.64,
+    "price_basis": "incl_vat",
+    "price_source": "Desertcart PT importer (snippet)",
+    "weight_kg": 2.5,
+    "dimensions_mm": "2440 x 2440",
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {
+      "weight_range_kg": "2.28-2.5 (listings conflict)"
+    },
+    "eu_availability": "Importer listings only; no authorised EU retailer found"
+  },
+  "location": {
+    "zone": "carried",
+    "notes": "Under the ladder and awning entry."
+  },
+  "install_notes": "A lighter Sandlite version exists but was not sourced.",
+  "runner_up": {
+    "make": "CGear",
+    "model": "Sand-Free Multimat Small 1.83 x 1.83 m",
+    "price_eur": 147.74,
+    "weight_kg": 1.4,
+    "why": "Choose it to save about 1 kg when weight is tight; weight 1.27-1.4 kg, out of stock on the day."
+  },
+  "confidence": "partly_sourced",
+  "gaps": [
+    "Figures from search snippets with conflicting weights.",
+    "No authorised EU CGear retailer found."
+  ],
+  "sources": [
+    "Desertcart PT",
+    "Desertcart HR",
+    "REI"
+  ]
+}

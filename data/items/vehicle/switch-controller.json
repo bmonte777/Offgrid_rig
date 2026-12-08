@@ -1,0 +1,54 @@
+{
+  "id": "switch-controller",
+  "category": "vehicle",
+  "subcategory": "Lighting",
+  "name": "Switch controller (lighting)",
+  "quantity": 1,
+  "priority": "recommended",
+  "purpose": "A solid-state switch panel that powers and switches every added light and gives each its own circuit and protection.",
+  "why_this_one": "The documented option, with 8 circuits that cover the layout if the ditch pair and scene lights share outputs.",
+  "pick": {
+    "make": "Switch-Pros",
+    "model": "SP9100 switch panel power system (8-circuit)",
+    "part_number": null,
+    "price_eur": 608,
+    "price_basis": "converted_usd",
+    "price_source": "Switch-Pros store $659; shipping/import extra",
+    "weight_kg": null,
+    "dimensions_mm": null,
+    "power": {
+      "voltage_v": 12,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {
+      "net_weight_change_kg": 3,
+      "net_weight_basis": "estimate: harnesses, brackets and switch module for all lighting",
+      "circuits": 8
+    },
+    "eu_availability": "Ships from California; no EU listing found."
+  },
+  "location": {
+    "zone": "cab_front",
+    "notes": "Panel in the cab; module in the canopy or engine bay per harness routing."
+  },
+  "install_notes": "The 3 kg is an allowance for all lighting harnesses, brackets and the module. Nine circuits are needed if every pair is switched separately. Scene lights on dimmable circuits for astrophotography.",
+  "runner_up": {
+    "make": "Switch-Pros",
+    "model": "RCR-Force 12 (12-circuit)",
+    "price_eur": 994,
+    "weight_kg": null,
+    "why": "Choose it if every light group needs its own circuit; about one week lead time."
+  },
+  "confidence": "partly_sourced",
+  "gaps": [
+    "Output amp ratings, weight and features not found.",
+    "sPOD and Garmin PowerSwitch not specified or priced.",
+    "EU availability of all three not confirmed."
+  ],
+  "sources": [
+    "Switch-Pros store"
+  ]
+}

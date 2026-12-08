@@ -1,0 +1,59 @@
+{
+  "id": "backup-stove-petrol",
+  "category": "food",
+  "subcategory": "Stoves",
+  "name": "Backup stove (multi-fuel, runs on petrol)",
+  "quantity": 1,
+  "priority": "recommended",
+  "purpose": "A very light stove that burns petrol, so the truck's own fuel tank becomes a reserve of hundreds of stove-days if gas runs out.",
+  "why_this_one": "At about 0.4 kg it does the job of the Coleman petrol two-burner, which duplicates the main stove's bulk. Petrol can be drawn from the truck, so no extra fuel is carried.",
+  "pick": {
+    "make": "Primus",
+    "model": "OmniFuel II",
+    "part_number": null,
+    "price_eur": 195.96,
+    "price_basis": "incl_vat",
+    "price_source": "Bergfreunde (out of stock at the time)",
+    "weight_kg": 0.375,
+    "dimensions_mm": null,
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {
+      "weight_range_kg": "0.341-0.375",
+      "consumption_g_per_h": "196-215 (fuel not specified)",
+      "with_bottle_kg": "about 0.4-0.6"
+    },
+    "eu_availability": "Bergfreunde (out of stock when checked); Varuste.net"
+  },
+  "location": {
+    "zone": "carried",
+    "notes": "Small kit stowed with the stoves in a Wolf Pack Pro box."
+  },
+  "install_notes": "Draw petrol from the truck into the supplied fuel bottle; cook outdoors only. Unleaded petrol blocks the jet sooner than liquid fuel, so clean it regularly.",
+  "runner_up": {
+    "make": "Coleman",
+    "model": "Unleaded 2-Burner (424-700)",
+    "price_eur": null,
+    "weight_kg": null,
+    "why": "Choose it if you want a full-size two-burner on petrol; it duplicates the Tupike's bulk. 1.2 L tank, 460 x 120 x 290 mm, GBP 239.99 in the UK; weight and EUR price not found."
+  },
+  "confidence": "partly_sourced",
+  "gaps": [
+    "Retailer price basis assumed to include VAT.",
+    "One retailer listing was out of stock.",
+    "Coleman weight and EUR price not found.",
+    "Consumption quoted 196 and 215 g/h without naming the fuel.",
+    "Owner anecdote: 0.55 L of 95-octane petrol lasting up to 10 days of daily use (earlier OmniFuel)."
+  ],
+  "sources": [
+    "Bergfreunde",
+    "Varuste.net",
+    "Galaxus (Coleman)",
+    "Trailspace"
+  ]
+}

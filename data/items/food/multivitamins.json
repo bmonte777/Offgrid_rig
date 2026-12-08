@@ -1,0 +1,53 @@
+{
+  "id": "multivitamins",
+  "category": "food",
+  "subcategory": "Food stock",
+  "name": "Multivitamins with vitamin C (30 days)",
+  "quantity": 4,
+  "priority": "recommended",
+  "purpose": "A daily multivitamin with vitamin C for each person, to cover the lack of fresh fruit and vegetables on a dry-food plan. Use child-specific products for the children.",
+  "why_this_one": "A diet of dry staples and rations has almost no vitamin C, and the NHS flags exactly this pattern as a scurvy risk. A multivitamin is the lightest fix, a few hundred grams in total for 90 days.",
+  "pick": {
+    "make": null,
+    "model": "Multivitamin with vitamin C (child versions for the kids)",
+    "part_number": null,
+    "price_eur": null,
+    "price_basis": null,
+    "price_source": "No product or price sourced",
+    "weight_kg": null,
+    "dimensions_mm": null,
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {
+      "quantity_unit": "one 30-day supply per person",
+      "weight_note": "a few hundred grams in total for 90 days"
+    },
+    "eu_availability": "Any pharmacy"
+  },
+  "location": {
+    "zone": "carried",
+    "notes": "In the kitchen box or first-aid kit."
+  },
+  "install_notes": "Dose and product are not sourced; ask a pharmacist.",
+  "runner_up": {
+    "make": null,
+    "model": null,
+    "price_eur": null,
+    "weight_kg": null,
+    "why": null
+  },
+  "confidence": "estimate",
+  "gaps": [
+    "No sourced product, daily vitamin C requirement or time to deficiency.",
+    "No runner-up named in the notes.",
+    "Weight is the notes' loose range, not a figure."
+  ],
+  "sources": [
+    "NHS scurvy page"
+  ]
+}

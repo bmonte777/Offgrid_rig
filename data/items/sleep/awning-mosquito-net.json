@@ -1,0 +1,53 @@
+{
+  "id": "awning-mosquito-net",
+  "category": "sleep",
+  "subcategory": "Insects & humidity",
+  "name": "Awning mosquito net (box net)",
+  "quantity": 1,
+  "priority": "recommended",
+  "purpose": "A hang-up box net that covers the table and chairs under the awning. It keeps biting insects off in the evening.",
+  "why_this_one": "Alu-Cab sells no insect room for the Shadow awning, and this net weighs only about 2 kg and costs under EUR 100. It hangs from straps, needs no poles and works with any awning brand.",
+  "pick": {
+    "make": "Brettschneider",
+    "model": "Lodge Terrazzo Black 4 x 3 m",
+    "part_number": null,
+    "price_eur": 97.99,
+    "price_basis": "incl_vat",
+    "price_source": "Outdoortrends (Germany)",
+    "weight_kg": 2.16,
+    "dimensions_mm": "2200 H x 3000 W x 4000 L (packed 210 x 360)",
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {
+      "mesh": "240 holes per sq in",
+      "impregnated": false,
+      "sleeps_or_seats": "2-4 people around a table"
+    },
+    "eu_availability": "Outdoortrends (Germany)"
+  },
+  "location": {
+    "zone": "awning_side",
+    "notes": "Hung from the awning rafters."
+  },
+  "install_notes": "Hang with the straps under the awning. A permethrin treatment would add repellency (no product sourced).",
+  "runner_up": {
+    "make": "Reimo",
+    "model": "Mosquito Free Premium 300",
+    "price_eur": 129,
+    "weight_kg": 4.5,
+    "why": "Choose it for a framed net with a sewn-in groundsheet that hooks onto the awning arms (4.5 kg, 300 x 230 cm); the 240 version is EUR 109."
+  },
+  "confidence": "sourced",
+  "gaps": [
+    "Not impregnated; no repellent treatment product sourced."
+  ],
+  "sources": [
+    "Outdoortrends",
+    "Reimo"
+  ]
+}

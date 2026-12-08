@@ -1,0 +1,55 @@
+{
+  "id": "plb-406",
+  "category": "comms",
+  "subcategory": "Safety & security",
+  "name": "Personal locator beacon (Ocean Signal rescueME PLB1)",
+  "quantity": 1,
+  "priority": "essential",
+  "purpose": "A subscription-free 406 MHz emergency beacon that sends a distress alert through the Cospas-Sarsat rescue satellites. It is the last-ditch alert if every other device has failed.",
+  "why_this_one": "Lighter (116 g), cheaper and with a longer battery shelf life (7 years) than the PLB3, whose marine extras are of little use on land. It is an independent network and battery from the inReach units.",
+  "pick": {
+    "make": "Ocean Signal",
+    "model": "rescueME PLB1",
+    "part_number": null,
+    "price_eur": 379.0,
+    "price_basis": "incl_vat",
+    "price_source": "Toplicht.de",
+    "weight_kg": 0.116,
+    "dimensions_mm": "77 x 51 x 32.5",
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {
+      "frequency": "406 MHz Cospas-Sarsat",
+      "battery_storage_life_years": 7,
+      "battery_replacement": "authorised service about USD 100-150 incl. test and seal change"
+    },
+    "eu_availability": "German chandlers (Toplicht, SeaHelp)"
+  },
+  "location": {
+    "zone": "cab_front",
+    "notes": "Marked pouch in the cab grab bag, not in the canopy."
+  },
+  "install_notes": "Keep it in the cab grab bag, not in the canopy.",
+  "runner_up": {
+    "make": "Ocean Signal",
+    "model": "rescueME PLB3",
+    "price_eur": null,
+    "weight_kg": 0.19,
+    "why": "Choose it for the Return Link confirmation that the alert was received (the only PLB3 extra of use inland); 190 g, 5-year battery, GBP 529.95 at Force4 (no EUR price)."
+  },
+  "confidence": "sourced",
+  "gaps": [
+    "PLB3 EUR price not found."
+  ],
+  "sources": [
+    "Toplicht",
+    "SeaHelp",
+    "HikingGuy review",
+    "Force4"
+  ]
+}

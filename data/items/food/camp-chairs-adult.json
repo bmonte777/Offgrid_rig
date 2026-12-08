@@ -1,0 +1,54 @@
+{
+  "id": "camp-chairs-adult",
+  "category": "food",
+  "subcategory": "Camp furniture",
+  "name": "Camp chairs (adult)",
+  "quantity": 2,
+  "priority": "recommended",
+  "purpose": "Light folding chairs for the two adults, stowed in a bag.",
+  "why_this_one": "At about 1.0 kg each with a 145 kg load rating, they are the weight-driven pick; Helinox is quoted at about EUR 123-131.",
+  "pick": {
+    "make": "Helinox",
+    "model": "Chair One (re)",
+    "part_number": null,
+    "price_eur": 123.49,
+    "price_basis": "incl_vat",
+    "price_source": "Galaxus (EUR 123.49-130.53 across EU retailers)",
+    "weight_kg": 1.02,
+    "dimensions_mm": null,
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {
+      "weight_with_case_kg": 1.115,
+      "max_load_kg": 145
+    },
+    "eu_availability": "Galaxus, Nordic Outdoor"
+  },
+  "location": {
+    "zone": "carried",
+    "notes": "Stowed in the cab rear footwell or bed with the camp kit."
+  },
+  "install_notes": "A child of about 8-10 or older needs a full Chair One (re) instead of a Mini.",
+  "runner_up": {
+    "make": null,
+    "model": null,
+    "price_eur": null,
+    "weight_kg": null,
+    "why": null
+  },
+  "confidence": "partly_sourced",
+  "gaps": [
+    "Front Runner, Snow Peak and Nemo furniture not researched.",
+    "Price basis assumed to include VAT.",
+    "No runner-up named in the notes."
+  ],
+  "sources": [
+    "Galaxus",
+    "Nordic Outdoor"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "id": "pressure-cooker",
+  "category": "food",
+  "subcategory": "Kitchen kit",
+  "name": "Pressure cooker (5 L)",
+  "quantity": 1,
+  "priority": "recommended",
+  "purpose": "Cuts gas and cooking time on rice, legumes and stews. It is the one specialised pot worth carrying on a dry-food plan.",
+  "why_this_one": "The 5 L model gives enough usable volume for four, as a cooker is only filled to about two-thirds. It works on gas and induction.",
+  "pick": {
+    "make": "Kuhn Rikon",
+    "model": "Duromatic Inox 5 L / 22 cm",
+    "part_number": null,
+    "price_eur": 179.0,
+    "price_basis": "incl_vat",
+    "price_source": "billiger.de, from EUR 179 with free shipping",
+    "weight_kg": 3.0,
+    "dimensions_mm": null,
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {
+      "hobs": "gas, induction, electric, ceramic, halogen",
+      "marketing_claim": "up to 3x faster, 70% less energy (maker claim)"
+    },
+    "eu_availability": "Via billiger.de listings; UK retailers GBP 159.95-241.95"
+  },
+  "location": {
+    "zone": "carried",
+    "notes": "In a Wolf Pack Pro box with the kitchen kit."
+  },
+  "install_notes": "The 70% energy saving is a marketing claim; plan on a smaller real saving, since boiling water for drinks and washing is unaffected.",
+  "runner_up": {
+    "make": "Kuhn Rikon",
+    "model": "Duromatic Classic Neo 3.5 L / 20 cm",
+    "price_eur": 159.0,
+    "weight_kg": 2.2,
+    "why": "Lighter runner-up (0.8 kg lighter, EUR 20 cheaper) and the pick for a family of three or if weight is tight; its 1.8-2.3 L usable volume is tight for four."
+  },
+  "confidence": "partly_sourced",
+  "gaps": [
+    "Price basis assumed to include VAT.",
+    "No measured fuel or water saving.",
+    "WMF and Hawkins not researched."
+  ],
+  "sources": [
+    "billiger.de Kuhn Rikon Duromatic Inox",
+    "billiger.de Classic Neo",
+    "test.de"
+  ]
+}

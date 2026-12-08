@@ -1,0 +1,134 @@
+{
+  "category": "water",
+  "title": "Water, hygiene & waste",
+  "summary": "Carried water is capped by payload: a 42 L Front Runner tank plus the 18.5 L LifeSaver jerrycan gives 60.5 L as the standard load, with MSR Dromedary bladders to reach about 100 L for dry legs. Months of autonomy come from purifying 15-30 L a day from rivers, springs and taps with the LifeSaver (backed by an MSR Guardian pump, Micropur tablets and an optional 12 V UV stage), not from storage. A small 12 V Shurflo pump with accumulator feeds an exterior outlet; heated showers use the Joolca HOTTAP Go (heavy) or the Nemo Helio LX (light). Toilet, hygiene and waste are waterless and minimal: a Trelino urine-separating dry toilet, soft-goods basins, a rubbish dry bag and an exterior rubbish bag.",
+  "budgets": {
+    "litres_per_person_per_day": {
+      "lean_tank_only_washing_at_source": {
+        "per_person_l": "about 5 (drinking 2.5-3, cooking and dishes 1-1.5, washing 1)",
+        "family_3_l_per_day": 15,
+        "family_4_l_per_day": 20
+      },
+      "sphere_survival_minimum": {
+        "per_person_l": 7.5,
+        "family_3_l_per_day": 22.5,
+        "family_4_l_per_day": 30
+      },
+      "comfortable": {
+        "per_person_l": "about 10 (drinking 3, cooking 2, washing 3-5)",
+        "family_3_l_per_day": 30,
+        "family_4_l_per_day": 40
+      },
+      "sphere_standard_target": {
+        "per_person_l": 15,
+        "family_3_l_per_day": 45,
+        "family_4_l_per_day": 60
+      },
+      "note": "Planning figures anchored on Sphere's 7.5 L and 15 L values; add about 1-2 L per person per day for drinking in hot or dry climates."
+    },
+    "carried_volume_options": {
+      "standard": "60.5 L = 42 L tank + 18.5 L LifeSaver jerrycan; containers about 8.8 kg",
+      "dry_leg_mode": "about 100.5 L = standard + 4 x 10 L MSR Dromedary bladders (about 1.1 kg of bags); the older 40 L footwell tank option would be 4.98 kg",
+      "limit": "More than about 100 L is not compatible with a payload under 680 kg once people, canopy and tent are aboard"
+    },
+    "days_of_autonomy": {
+      "family_4": {
+        "lean_20_l_day": {
+          "60.5_l": 3.0,
+          "100.5_l": 5.0
+        },
+        "survival_30_l_day": {
+          "60.5_l": 2.0,
+          "100.5_l": 3.4
+        },
+        "comfortable_40_l_day": {
+          "60.5_l": 1.5,
+          "100.5_l": 2.5
+        }
+      },
+      "family_3": {
+        "lean_15_l_day": {
+          "60.5_l": 4.0,
+          "100.5_l": 6.7
+        },
+        "survival_22.5_l_day": {
+          "60.5_l": 2.7,
+          "100.5_l": 4.5
+        },
+        "comfortable_30_l_day": {
+          "60.5_l": 2.0,
+          "100.5_l": 3.4
+        },
+        "sphere_45_l_day": {
+          "60.5_l": 1.3,
+          "100.5_l": 2.2
+        }
+      },
+      "note": "Family-of-4 figures are from the notes; the family-of-3 survival, comfortable and Sphere rows are simple divisions (carried litres / litres per day) not printed in the notes."
+    },
+    "refill_and_purify_strategy_1_to_3_months": {
+      "principle": "Storage gives 3-5 days; duration comes from purification. Plan camps around water and refill every 2-3 days from rivers, lakes, springs, wells or taps.",
+      "routine": "Fill the LifeSaver at the source (18.5 L) and pump purified water into the 42 L tank; allow 1-4 L/min, so 10-40 min per 42 L. Pre-settle or cloth-strain silty water first.",
+      "volume_over_90_days": "1,800 L (lean, 4 people) to 3,600 L (comfortable): 9-18 % of one LifeSaver cartridge, 18-36 % of one Guardian cartridge",
+      "redundancy": "MSR Guardian pump as second virus-rated device; optional WM Aquatec UV stage at the tap; Micropur Forte tablets (2 packs, 200 L) for doubtful taps and as final fallback; boiling as last resort",
+      "washing": "Do body washing and laundry at the source with source water so the tank is reserved for drinking and cooking",
+      "winter": "Carry the 100 L configuration, keep cartridges and bladders warm, melt snow only as a fallback",
+      "coastal_gap": "Coastal-only scenarios without fresh water are not covered; Katadyn PowerSurvivor 40E (11.3 kg, about 3,900 CHF) is the optional add-on"
+    },
+    "consumables_30_day_baseline_and_90_day": {
+      "toilet_paper": "30 days about 3-3.5 kg; 90 days about 8-10.5 kg (buy en route)",
+      "toilet_solids_bags": "30 days about 8-10 bags (one pack, count unverified); 90 days about 26-30 bags",
+      "toilet_litter": "30 days about 2-3 coco bricks (650 g each); 90 days about 6-9 bricks (4-6 kg, 24-36 EUR)",
+      "soap": "30 days 1-2 bottles of 250 ml; 90 days 3-4 bottles (0.9-1.2 kg)",
+      "other_hygiene": "90 days about 3 kg in total including soap (toothpaste 4-5 tubes, sunscreen 4-6 bottles in summer, period products, small kit)",
+      "micropur_forte": "2 packs (200 L) for the whole trip",
+      "spares": "1 LifeSaver cartridge (118.90 EUR) and 1 Grayl cartridge (about 35 EUR) as insurance"
+    },
+    "category_weight_kg": {
+      "dry_first_pass": "about 35 (about 22.7 sourced, about 12 estimated; plus or minus 5)",
+      "net_change_from_follow_up": "about +6 to +8 with the Joolca HOTTAP Go; about -2 to -3 with the Nemo Helio LX",
+      "dry_with_follow_up_picks": "about 41-43 with HOTTAP Go; about 32-33 with Helio LX (derived by adding the net change to the first-pass dry weight)",
+      "with_standard_water_full": "about 95-96 (first pass); roughly 101-104 with the HOTTAP Go (derived: dry plus 60.5 kg of water); about 14 % of 680 kg for the first-pass figure",
+      "with_100_l_configuration": "about 140 (first pass, using the 4.98 kg footwell tank); the bladder version is lighter by about 4 kg of containers",
+      "extra_if_3_month_consumables_carried": "+6 to +8 (estimate)"
+    }
+  },
+  "key_findings": [
+    "Carried water is a payload decision: 60.5 L is about 9 % of the 680 kg payload and 100 L about 15 %; range must come from purification, not storage.",
+    "The Front Runner 42 L tank weighs about 0.12 kg per litre against 0.41 kg per litre for the Alu-Cab 50 L kit (20.5 kg installed).",
+    "LifeSaver virus claim resolved with the independent BCS report: use '>99.99 % of viruses (log 4), independently tested'; about log 5 was achieved in clean water, log 4.4-4.7 in cold turbid water. Measured flow was about 1.05 L/min at 4.5 PSI, well below the 3.5-4 L/min claim.",
+    "The Trail King 7 is discontinued or sold out in the EU; the Shurflo Aqua King II Junior 2.0 is the current-production equivalent.",
+    "The Joolca HOTTAP Go is the only heated shower with a maker-run EU shop (joolca.eu) but is 9.5-10.5 kg; the Nemo Helio LX (0.9 kg) is the light alternative, and the Geyser System (3.6 kg) was dropped for lack of an EU retailer.",
+    "All camper plumbing and sanitary parts are German camping-shop items (Reimo, Fritz Berger); Reimo's webshop delivers to Germany only and delivery to Portugal was not checked for most shops.",
+    "Freeze protection only works if the tank, pump, bladders and cartridges stay inside the canopy or cab.",
+    "A urine-separating dry toilet beats Clesana bag-sealing (about 8 packs or 200 EUR a month for four, 1,440 EUR toilet) and heavy composting units (Nature's Head 12.7 kg) for this payload.",
+    "No fixed grey-water tank is carried: a foldable 20 L container or the second basin is enough, and the rubbish goes in an interior dry bag plus an exterior spare-wheel bag.",
+    "Unresolved weight conflicts: Trelino Evo L 4.9 vs 5.75 kg, Trasharoo 0.5 vs 1.31 kg, and the Dromedary 10 L 241-284 g."
+  ],
+  "open_questions": [
+    "Which shower: the Joolca HOTTAP Go (heated, 9.5-10.5 kg, delivery to Portugal and EU canister type unconfirmed) or the Nemo Helio LX (0.9 kg, stove-warmed water)?",
+    "Is the spare wheel externally mounted? The Trasharoo needs one; otherwise a rear carrier or canopy rear frame must hold the rubbish bag.",
+    "Does the canopy have rack slats or an adapter rail for the Front Runner cubicle and tank cradle, and does the 42 L tank fit the bed under the chosen canopy?",
+    "Is the optional UV stage (493 EUR) wanted, given the LifeSaver plus Guardian already give two virus-rated barriers?",
+    "Ages of the children (nappies, wipes, potty seat, menstrual products and water needs are not sized).",
+    "Is the plan for 100 L (four Dromedary bladders) for dry legs accepted, given it takes the loaded category weight to roughly 140 kg?",
+    "Will any trip be coastal with no fresh water, which would justify the 11.3 kg Katadyn PowerSurvivor 40E desalinator?",
+    "Confirm shipping of the German camping-shop parts (Reimo, Fritz Berger) to Portugal."
+  ],
+  "excluded": [
+    "Alu-Cab 50 L water tank kit: 20.5 kg installed for 50 L, built for Alu-Cab shells, no EU price.",
+    "Front Runner Footwell Water Tank 40 L as the 100 L option: replaced by Dromedary bladders (4.98 kg vs about 1.1 kg); kept as the runner-up for the main tank.",
+    "Scepter 20 L military can: grey import at about 100 EUR; the LifeSaver already fills the portable-can role.",
+    "Guzzle H2O Stream: no EU retailer found, 6 kg, needs battery charge and clear water.",
+    "Katadyn PowerSurvivor 40E (11.3 kg, about 3,900 CHF) and Rainman 12 V desalinators (25 kg or more): not in the baseline; the Survivor 35 (3.2 kg, 4.5 L/h) is the lighter manual option.",
+    "Geyser System with heater (3.6 kg): replaced as shower pick because no EU retailer was found.",
+    "Kampa Geyser, Carbest and Camplux gas flow-through heaters (6-8.4 kg, 2.2-5 L/min plus a regulated gas bottle): too thirsty for a 60 L carried volume.",
+    "Joolca Hottap V2: no EU retailer or EUR price found.",
+    "Cheap battery pump showers (Wadeo, Laserbeak, Uwot, 0.65-1.1 kg, 28-40 EUR): workable budget fallback only.",
+    "Clesana C1 bag-sealing toilet: 1,440 EUR, needs 12 V, about 8 liner packs (200 EUR) a month for four.",
+    "Nature's Head and Kildwick composting toilets: 7.5-16.5 kg and bulky.",
+    "Boxio Toilet Max+: worst result in AutoBild with a cross-contamination failure; the Boxio Toilet (3.8 kg) is lightest but tested poorly.",
+    "Sea to Summit Ultra-Sil Kitchen Sink (55 g) and Ortlieb Folding Bowl as primary basins: thinner or heavier than the pick.",
+    "A fixed grey-water tank: costs payload for no benefit with a basin-based system."
+  ]
+}

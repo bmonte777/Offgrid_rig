@@ -1,0 +1,139 @@
+{
+  "category": "vehicle",
+  "title": "Vehicle modifications and weight baseline",
+  "summary": "The truck is a 2022+ TRD Pro i-FORCE MAX CrewMax 5.5 ft, which already has TRD Pro suspension, a locking rear differential and underbody covers. The mod list is built around payload: heavy-load suspension with a standing air helper, LT all-terrain tyres, aluminium skids, a hidden-winch bumper, Lazer lighting on a solid-state switch panel and a small fuel reserve. Steel rock sliders, a swing-out rear bumper and a second full-size spare are left out to save weight. Most parts are US imports; only tyres, jerrycans and holder were found at EU prices.",
+  "budgets": {
+    "truck_baseline": {
+      "curb_weight_kg": 2728,
+      "curb_weight_lb": 6015,
+      "gvwr_kg": 3454,
+      "gvwr_lb": 7615,
+      "gawr_front_kg": 1851,
+      "gawr_rear_kg": 1851,
+      "gawr_note": "4,080 lb each, from an owner of a 2024 hybrid Limited with the same GVWR; no TRD Pro reading found, read the real door label",
+      "payload_brochure_kg": 726,
+      "payload_door_sticker_kg": {
+        "2022_trd_pro_jalopnik": 660,
+        "2023_trd_pro_owner_reports": 615,
+        "hybrid_label_range_kg": "585-635"
+      },
+      "planning_payload_kg": 615,
+      "planning_payload_note": "follow-up lowers planning from 660 to about 615; label deductions of 21-36 kg for dealer accessories possible",
+      "towing_max_kg": 5069,
+      "gcwr_kg": "8060 (column alignment ambiguous)",
+      "fuel_tank_l": 121.9,
+      "fuel_in_curb_weight": true,
+      "consumption_l_per_100km": {
+        "epa_combined": 12.4,
+        "epa_city_hwy": "13.1 / 11.8",
+        "real_world_unloaded": "13.1-14.7",
+        "towing_3_4t": 32.7,
+        "loaded_non_hybrid_with_camper": 19.6
+      },
+      "range_loaded_estimate": {
+        "l_per_100km_road": "16-19",
+        "first_pass_on_road_km": "680-810",
+        "first_pass_off_road_km": "490-610",
+        "with_two_full_cans_km": "about 825 at 19.6 L/100 km"
+      },
+      "scale_tickets_stock_hybrid_crewmax_kg": "2,803-2,835 empty with full tank; one ticket 1,588 front / 1,247 rear",
+      "tyres_factory": "P285/65R18 Falken Wildpeak, load index 116, on 18 in BBS forged wheels; full-size spare under body"
+    },
+    "factory_trd_pro_equipment_kept": [
+      "Electronically controlled locking rear differential and Auto LSD",
+      "Part-time 4WD with 2-speed transfer case, Multi-Terrain Select, Crawl Control, Downhill Assist",
+      "TRD Pro LED grille light bar and marker lights",
+      "Class-IV hitch receiver with 7/4-pin connector",
+      "Xply Armor engine, fuel tank and transfer case undercovers and TRD aluminium front skid plate (aluminium plates added on top)",
+      "Full-size spare under the body (wheel and mounting kept, tyre replaced)",
+      "Factory BBS 18 in forged wheels",
+      "Replaced by the suspension kit: TRD Pro 2.5 in FOX internal bypass front coil-overs, FOX rear remote-reservoir shocks and rear coils"
+    ],
+    "net_weight_added_kg": {
+      "per_item": {
+        "suspension_kit": 8,
+        "rear_helper_springs": 5,
+        "tyres_eu_ko3_285_65": 22,
+        "skid_plates": 18,
+        "front_winch_bumper": 22,
+        "lighting_lamps": 7.5,
+        "lighting_harness_switch_allowance": 3,
+        "front_recovery_hooks": 4,
+        "rear_shackle_block": 2
+      },
+      "permanent_mods_total": 91.5,
+      "permanent_mods_note": "sum of the per-item net figures with EU KO3 285/65 tyres; first pass quoted +105 using +30 for 285/70 tyres (its own table sums to 99.5); about half is estimate",
+      "console_safe_kg": "5-7 (estimate, optional, not in total)",
+      "jerrycans_and_holder_empty_kg": 11.94,
+      "permanent_plus_empty_cans_and_holder_kg": 103.4,
+      "with_full_jerrycans_kg": 133.2,
+      "with_full_jerrycans_note": "91.5 + 2 cans + holder with 40 L petrol (41.74 kg); first pass quoted +143 with 38 kg for cans only",
+      "pct_of_615_kg_planning_payload": {
+        "permanent": 14.9,
+        "with_full_cans": 21.7
+      },
+      "excluded_from_total": "winch and rope (recovery category); rock sliders +77 kg if ever fitted"
+    },
+    "lighting_electrical_load": {
+      "voltage_note": "currents at 14.4 V",
+      "driving_lights_2x_sentinel_9": {
+        "w": 290,
+        "a": 20.2,
+        "low_mode_w": 58,
+        "low_mode_a": 4
+      },
+      "ditch_lights_2x_utility_25": {
+        "w": 50,
+        "a": 3.2
+      },
+      "scene_lights_4x_utility_25": {
+        "w": 100,
+        "a": 6.4
+      },
+      "rear_light_1x_utility_25": {
+        "w": 25,
+        "a": 1.6
+      },
+      "total_all_on": {
+        "w": 465,
+        "a": 31.4
+      },
+      "scene_lights_only_w": 100
+    },
+    "consumables_60_90_day": "not applicable; fuel cans are a standing reserve, not a day-based consumable"
+  },
+  "key_findings": [
+    "Planning payload should be about 615 kg (two 2023 TRD Pro door labels), not the 726 kg brochure figure; GVWR and rear GAWR are reached almost together, so heavy items must sit ahead of the rear axle.",
+    "Springs and air bags change ride height and control only; they do not raise GVWR or GAWR.",
+    "Hybrid gets 1-1.5 in less front lift from the Dobinsons kit; net height change from stock TRD Pro is small, acceptable here.",
+    "No snorkel, long-range tank or aftermarket front locker exists for the 2022+ Tundra; the 121.9 L tank plus jerrycans is the only fuel route.",
+    "Most mods are US/Australian imports: Dobinsons, RCI, Backwoods, Switch-Pros, hooks, breather and safe. EU shelf items: KO3 285/65 R18, Front Runner cans and holder, OME/Icon/King/Bilstein/Eibach via TuningSupply, Lazer via dealers.",
+    "Fuel jerrycan loaded weight is about 1.04 kg per litre carried including can and holder; two cans add about 200 km.",
+    "About half the +91.5 kg net weight rests on estimates; weigh removed stock parts at fitting and weigh the finished truck axle by axle."
+  ],
+  "open_questions": [
+    "Read the real door-jamb label for GVWR, front and rear GAWR and payload on the actual truck.",
+    "Does the TRD Pro already have front recovery hooks, and do they conflict with the suspension kit?",
+    "Confirm with Backwoods that the Scout fits i-FORCE MAX and TRD Pro with radar, camera and light bar.",
+    "Confirm RCI skid plates fit the hybrid; get the price.",
+    "Choose a receiver shackle block product (rating, weight, price).",
+    "Mud flaps and underbody/cavity corrosion treatment for coastal salt: no product was sourced.",
+    "Front diff, transfer case and transmission breathers: no 3rd-gen kit found.",
+    "Is an air compressor wanted for the helper springs, or a fixed pressure?",
+    "Is the in-cab safe worth 5-7 kg?"
+  ],
+  "excluded": [
+    "Steel rock sliders (Backwoods 77 kg a pair): about 12 % of payload and not needed for mountain tracks, sand, mud and snow.",
+    "Full replacement or swing-out rear bumper (Expedition One, Rigid Armor 31.8 kg): weight behind the rear axle; keep stock bumper and under-bed spare.",
+    "Second mounted spare: about 40 kg; carry only an unmounted carcass for remote trips.",
+    "Snorkel: ARB Safari, Dobinsons and others list 2014-2021 Tundras only.",
+    "Long-range replacement fuel tank (Long Range America, Transfer Flow): 2007-2021 only.",
+    "Fuel flat cells (Rotopax): only mounts sold in the EU, small capacity, higher centre of gravity.",
+    "Fuel bladder: saves can weight but harder to secure; no product data.",
+    "Aftermarket front locker: factory rear locker and traction aids suffice; none found for this axle.",
+    "Toyo Open Country A/T III in 285/70R18 (25.9 kg): not on EU shelf in this size, poor wet test results.",
+    "Falken Wildpeak A/T4W 285/70R18: variant found is load range C and 30.8 kg.",
+    "Timbren bump-stop helpers: expert says unloaded ride is rough.",
+    "Eibach, Bilstein, Icon, King, Fox and Westcott kits: no published constant-load rear rating; Icon camper build still needed air bags."
+  ]
+}

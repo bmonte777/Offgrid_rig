@@ -1,0 +1,51 @@
+{
+  "id": "spares-long-trip-wear",
+  "category": "recovery",
+  "subcategory": "Spares and fluids",
+  "name": "Long-trip wear spares",
+  "quantity": 1,
+  "priority": "optional",
+  "purpose": "Brake pads, a CV boot kit and a tie-rod end for very remote trips.",
+  "why_this_one": "Only worthwhile on long remote trips and only if the suspension keeps OEM tie rods.",
+  "pick": {
+    "make": "Toyota",
+    "model": "1 front + 1 rear brake pad set, front CV boot kit, outer tie-rod end",
+    "part_number": null,
+    "price_eur": null,
+    "price_basis": null,
+    "price_source": null,
+    "weight_kg": 3.7,
+    "dimensions_mm": null,
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {},
+    "eu_availability": null
+  },
+  "location": {
+    "zone": "carried",
+    "notes": "Bed floor."
+  },
+  "install_notes": "Weight is brake pads 2.5 kg plus tie-rod 1.2 kg; CV boot kit weight not given. Part numbers from a Toyota dealer by VIN. Front brakes had a Nov 2025 shim-kit service bulletin.",
+  "runner_up": {
+    "make": null,
+    "model": null,
+    "price_eur": null,
+    "weight_kg": null,
+    "why": "The notes name no runner-up."
+  },
+  "confidence": "estimate",
+  "gaps": [
+    "CV boot kit weight not given.",
+    "Depends on the vehicle-mods suspension choice.",
+    "No runner-up named in the notes."
+  ],
+  "sources": [
+    "Researcher's notes (unverified)",
+    "SlashGear"
+  ]
+}

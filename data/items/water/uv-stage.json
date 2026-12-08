@@ -1,0 +1,60 @@
+{
+  "id": "uv-stage",
+  "category": "water",
+  "subcategory": "Purification",
+  "name": "Tap-side UV-C purification stage",
+  "quantity": 1,
+  "priority": "optional",
+  "purpose": "A second barrier on the plumbed tap that disinfects whatever comes out of the tank. It covers recontamination in storage and campsite tap fills that bypass the jerrycan.",
+  "why_this_one": "The EU camper-market equivalent of Acuva: 0.9 kg, 1.2 A only while water flows, and with the 7.6 L/min pump it stays inside its 8 L/min rating. The jerrycan plus Guardian already give two virus-rated barriers, so this is optional.",
+  "pick": {
+    "make": "WM Aquatec",
+    "model": "UV-C LED drinking-water disinfection unit",
+    "price_eur": 493.0,
+    "price_source": "Fritz Berger (list 599; 655 at Reimo)",
+    "weight_kg": 0.9,
+    "dimensions_mm": "113 x 159 x 105",
+    "power": {
+      "voltage_v": 12,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": 14,
+      "daily_wh": null
+    },
+    "specs": {
+      "input_v": "12-18 V DC",
+      "current_a": "1.2 operating, 0.01 standby",
+      "max_power_w": 14,
+      "disinfection": "99.9 % at 8 L/min, 99.99 % at 5 L/min, 99.999 % at 2.25 L/min",
+      "led_life_h": 5000,
+      "connectors": "9/10 mm and 12/13 mm hose connectors included"
+    },
+    "eu_availability": "Fritz Berger, Reimo (webshop delivers to Germany only)",
+    "part_number": null,
+    "price_basis": "incl_vat"
+  },
+  "location": {
+    "zone": "bed_front",
+    "notes": "On the bulkhead plumbing run, after the pump and before the outlet."
+  },
+  "install_notes": "Plumb after the pump and before the tap; throttling the tap towards 2-5 L/min reaches 99.99-99.999 %. Energised only while water flows. Draw shown is the stated maximum.",
+  "runner_up": {
+    "make": "Alb Filter",
+    "model": "Active cartridge in a Travel or Mobil housing",
+    "price_eur": 25.9,
+    "weight_kg": null,
+    "why": "Choose it for taste and chemicals (chlorine, heavy metals) rather than germs; it carries no virus claim and complements rather than replaces UV. Price is for the cartridge only; cartridges are changed every 4-6 months."
+  },
+  "confidence": "partly_sourced",
+  "gaps": [
+    "The page gives one figure for 'disinfection'; whether the percentages apply to viruses specifically is not stated.",
+    "Carbon-filter life not stated.",
+    "A search summary quoted the complete solution at 359 EUR but the page read shows 681.99 EUR (with filter, 3.2 kg).",
+    "Alb Filter housing weights, flows and prices not retrieved."
+  ],
+  "sources": [
+    "Fritz Berger",
+    "Reimo",
+    "Alb Filter"
+  ]
+}

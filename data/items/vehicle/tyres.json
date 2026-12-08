@@ -1,0 +1,63 @@
+{
+  "id": "tyres",
+  "category": "vehicle",
+  "subcategory": "Wheels and tyres",
+  "name": "All-terrain tyres, LT (five incl. full-size spare)",
+  "quantity": 5,
+  "priority": "essential",
+  "purpose": "Replaces the factory P-metric all-terrain tyres with heavier-carcass tyres that resist sidewall cuts and cope with being aired down. The fifth tyre replaces the full-size spare carried under the bed.",
+  "why_this_one": "Stock diameter keeps gearing, range and the under-bed spare fit, it is lighter than the 285/70, and it is on the EU shelf at EUR 339.19, so it can be replaced on the road in Europe. Severe-snow (3PMSF) rated.",
+  "pick": {
+    "make": "BFGoodrich",
+    "model": "All-Terrain T/A KO3 285/65 R18 121/118S (8PR, 3PMSF)",
+    "part_number": null,
+    "price_eur": 339.19,
+    "price_basis": "incl_vat",
+    "price_source": "reifenleader.de (Germany), basis assumed incl. VAT",
+    "weight_kg": null,
+    "dimensions_mm": null,
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {
+      "net_weight_change_kg": 22,
+      "net_weight_basis": "estimate (five tyres; about +4.5 kg each over a 22.7 kg stock tyre)",
+      "load_index": "121/118S",
+      "load_per_tyre_kg": 1450,
+      "eu_label": "E / C / B, 74 dB",
+      "us_le_version": "LT285/65R18 125/122S, 27.2 kg",
+      "keep_wheels": "factory forged BBS 18 in (weight not found)"
+    },
+    "eu_availability": "Reifenleader.de lists it in Germany; Portuguese stock not checked."
+  },
+  "location": {
+    "zone": "underbody",
+    "notes": "Four wheels plus the full-size spare under the body."
+  },
+  "install_notes": "Replaces five factory Falken Wildpeak P285/65R18 (stock weight 19.1-23.3 kg depending on listing; 22.7 kg used). The 285/65 KO3 weight in the EU version was not found; net +22 kg is an estimate. Keep the factory BBS wheels and the under-bed spare. Carry a second spare only as an unmounted carcass for remote trips (about 40 kg with wheel). Tyre capacity is not the limit: the factory load-index-116 tyre already exceeds the 1,851 kg axle rating; the reason to change is puncture resistance.",
+  "runner_up": {
+    "make": "BFGoodrich",
+    "model": "All-Terrain T/A KO3 LT285/70R18 127/124S, load range E (part 05632)",
+    "price_eur": 407,
+    "weight_kg": 28.96,
+    "why": "Choose it for 9 mm more ground clearance, about 2 % taller gearing and a 1,751 kg load per tyre, if a US import is acceptable (net about +30 kg for five). Lighter alternative: Toyo Open Country A/T III LT285/70R18 at 25.9 kg, but it is not on the EU shelf in this size and tested poorly in the wet."
+  },
+  "confidence": "partly_sourced",
+  "gaps": [
+    "EU-market KO3 285/65 R18 weight not found; net weight is an estimate.",
+    "Stock Falken weight conflicts across listings (19.1-23.3 kg).",
+    "EU price basis (VAT) not stated on the page read; Portuguese stock not checked.",
+    "Not confirmed whether a 285/70R18 fits the under-bed spare location.",
+    "Nokian, General, Michelin candidates not specified; KO3 and Toyo tested weak in the wet."
+  ],
+  "sources": [
+    "reifenleader.de",
+    "Summit Racing",
+    "tiresize.com",
+    "Tyre Reviews/ADAC (snippets)"
+  ]
+}

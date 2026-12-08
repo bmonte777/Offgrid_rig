@@ -1,0 +1,52 @@
+{
+  "id": "deflators",
+  "category": "recovery",
+  "subcategory": "Tyres and air",
+  "name": "Tyre deflator and gauge",
+  "quantity": 1,
+  "priority": "essential",
+  "purpose": "Lets the tyres down quickly and accurately before soft ground, and doubles as a pressure gauge.",
+  "why_this_one": "Removes the valve core for fast deflation and gives a precise reading. With the 4-tyre Indeflate on board it is a back-up.",
+  "pick": {
+    "make": "ARB",
+    "model": "E-Z Deflator (PSI/BAR dial)",
+    "part_number": "ARB600A",
+    "price_eur": 105.13,
+    "price_basis": "incl_vat",
+    "price_source": "Euro4x4parts (FR); also EUR 105.69 analogue / 123.46 digital at 4x4 Sint Annaland",
+    "weight_kg": null,
+    "dimensions_mm": null,
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {},
+    "eu_availability": "Euro4x4parts (FR)"
+  },
+  "location": {
+    "zone": "carried",
+    "notes": "In the cab or tyre-repair bag."
+  },
+  "install_notes": "Add 10 spare valve cores, 4 caps, a core tool and 2 bolt-in metal valve stems (about 0.1 kg). ARB tyre air gauge 60 psi / 4 bar is EUR 56.70 if a separate gauge is wanted. Factory TPMS will alarm continuously when aired down; harmless.",
+  "runner_up": {
+    "make": "Unbranded",
+    "model": "Automatic screw-on deflators, set of 4, 0.4-2.05 bar",
+    "price_eur": 30.96,
+    "weight_kg": null,
+    "why": "Choose it for hands-off deflation at about a third of the price (Staun-type); in EU stock."
+  },
+  "confidence": "partly_sourced",
+  "gaps": [
+    "Weight not published.",
+    "Branded Staun and Apex RPV not found in EU.",
+    "No TPMS product researched."
+  ],
+  "sources": [
+    "Euro4x4parts",
+    "4x4 Sint Annaland",
+    "TuningSupply"
+  ]
+}

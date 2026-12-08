@@ -1,0 +1,55 @@
+{
+  "id": "dew-straps",
+  "category": "astro",
+  "subcategory": "Dew control",
+  "name": "Telescope dew heater straps",
+  "quantity": 2,
+  "priority": "essential",
+  "purpose": "Heater bands that wrap the telescope's front end and the guide scope to keep dew and frost off the optics.",
+  "why_this_one": "RCA straps sized to the tube diameter plug straight into the powerbox dew channels and use only 2-14 W each.",
+  "pick": {
+    "make": "TS-Optics",
+    "model": "DH40 (40 cm, 127 mm tube, RCA, 1 m lead)",
+    "part_number": null,
+    "price_eur": 69.0,
+    "price_basis": "incl_vat",
+    "price_source": "Teleskop-Express, pre-order only, expected 1 Mar 2027",
+    "weight_kg": null,
+    "dimensions_mm": null,
+    "power": {
+      "voltage_v": 12,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": 8,
+      "daily_wh": null
+    },
+    "specs": {
+      "watt_by_size": "DH20 2 W, DH30 6 W, DH40 8 W (0.67 A), DH60 12 W, DH70 14 W, DH120 24 W",
+      "note": "DH40 is a sample size; match the strap to the owner's tubes",
+      "duty_assumption": "60-100 % on a humid or frosty night; a 30 cm strap measured 6.4 W"
+    },
+    "eu_availability": "Teleskop-Express; DH40 pre-order"
+  },
+  "location": {
+    "zone": "carried",
+    "notes": "On the scope; spare straps in the powerbox case."
+  },
+  "install_notes": "One strap on the objective or dew shield and one on the guide scope (quantity 2). Roughly 0.1 kg each (weights not published). Size is not fixed because the owner's telescope is unspecified.",
+  "runner_up": {
+    "make": "Astrozap",
+    "model": "AZ-704 dew band (115-121 mm)",
+    "price_eur": 89.0,
+    "weight_kg": null,
+    "why": "Alternative RCA-compatible band if the TS-Optics sizes are unavailable; Lynx Astro silicone straps are a UK option."
+  },
+  "confidence": "partly_sourced",
+  "gaps": [
+    "Strap sizes depend on the owner's telescope.",
+    "No weights for straps.",
+    "Pegasus Astro's own straps not priced."
+  ],
+  "sources": [
+    "Teleskop-Express",
+    "First Light Optics"
+  ]
+}

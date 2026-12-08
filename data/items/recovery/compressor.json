@@ -1,0 +1,60 @@
+{
+  "id": "compressor",
+  "category": "recovery",
+  "subcategory": "Tyres and air",
+  "name": "On-board twin air compressor",
+  "quantity": 1,
+  "priority": "essential",
+  "purpose": "Re-inflates the tyres after driving on soft ground with them deflated.",
+  "why_this_one": "174 L/min free flow, 100% duty cycle and 8.8 kg, enough for 285-section tyres. Four tyres from 1.2 to 2.5 bar take roughly 8-12 minutes (researcher estimate).",
+  "pick": {
+    "make": "ARB",
+    "model": "CKMTA12 twin on-board compressor",
+    "part_number": "CKMTA12",
+    "price_eur": 751.69,
+    "price_basis": "incl_vat",
+    "price_source": "4x4 Sint Annaland (NL); EUR 705.01 at Euro4x4parts (VAT basis not stated)",
+    "weight_kg": 8.8,
+    "dimensions_mm": "102 x 190 x 275",
+    "power": {
+      "voltage_v": 12,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": 605,
+      "daily_wh": null
+    },
+    "specs": {
+      "airflow_l_min_free": "174.4",
+      "airflow_l_min_at_2bar": "131.8",
+      "current_a_at_2bar": 50.4,
+      "current_a_max": 68.6,
+      "duty_cycle": "100%"
+    },
+    "eu_availability": "Euro4x4parts (FR), 4x4 Sint Annaland (NL), in stock"
+  },
+  "location": {
+    "zone": "bed_front",
+    "notes": "Inside the canopy near the auxiliary electrics, with an air chuck at the tailgate."
+  },
+  "install_notes": "Hard-mount. Fused 50-70 A feed (draw 50.4 A at 200 kPa, 68.6 A maximum per US retailers; draw_w is 12 V x 50.4 A); supplied with loom, relay, pressure switch and bracket; 4 L tank optional. Allow about 2 kg for 6-8 m hose, chuck and fittings (estimate, not in the item weight). The engine bay is crowded and the 12 V battery is under the rear seat. Run it in READY mode or from the house battery.",
+  "runner_up": {
+    "make": "ARB",
+    "model": "CKMA12 single compressor",
+    "price_eur": null,
+    "weight_kg": null,
+    "why": "Choose it to save about half the weight (unverified); roughly half the airflow. The cased portable CKMTP12 kit is EUR 1,159 but heavier and bulkier."
+  },
+  "confidence": "sourced",
+  "gaps": [
+    "Single compressor specs not fetched.",
+    "Euro4x4parts price VAT basis unstated.",
+    "Fill time is the researcher's estimate."
+  ],
+  "sources": [
+    "ARB Australia",
+    "4x4 Sint Annaland",
+    "Euro4x4parts",
+    "ARB USA",
+    "GPC Offroad"
+  ]
+}

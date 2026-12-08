@@ -1,0 +1,53 @@
+{
+  "id": "coffee-maker",
+  "category": "food",
+  "subcategory": "Kitchen kit",
+  "name": "Travel coffee press",
+  "quantity": 1,
+  "priority": "optional",
+  "purpose": "A plastic travel coffee press that brews into a mug and packs with its filters.",
+  "why_this_one": "The AeroPress Go weighs 323 g with its mug, lid, chamber, plunger and 20 filters, and needs no power.",
+  "pick": {
+    "make": "AeroPress",
+    "model": "Go",
+    "part_number": null,
+    "price_eur": 38.0,
+    "price_basis": "incl_vat",
+    "price_source": "Bonanza Coffee DE (USD 49.95 at the maker)",
+    "weight_kg": 0.323,
+    "dimensions_mm": null,
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {
+      "weight_conflict": "German retailer lists 460 g"
+    },
+    "eu_availability": "German coffee retailer"
+  },
+  "location": {
+    "zone": "carried",
+    "notes": "In a Wolf Pack Pro box with the kitchen kit."
+  },
+  "install_notes": "Use with the cookset's 1.8 L pot or the kettle.",
+  "runner_up": {
+    "make": null,
+    "model": null,
+    "price_eur": null,
+    "weight_kg": null,
+    "why": null
+  },
+  "confidence": "partly_sourced",
+  "gaps": [
+    "EUR price rests on one listing with a doubtful spec (460 g versus the maker's 323 g).",
+    "No moka pot or other runner-up sourced."
+  ],
+  "sources": [
+    "AeroPress help page",
+    "Bonanza Coffee",
+    "AeroPress US"
+  ]
+}

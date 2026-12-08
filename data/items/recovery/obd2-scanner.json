@@ -1,0 +1,53 @@
+{
+  "id": "obd2-scanner",
+  "category": "recovery",
+  "subcategory": "Tools",
+  "name": "OBD2 scan tool",
+  "quantity": 1,
+  "priority": "essential",
+  "purpose": "Reads and clears fault codes on the trail. Stored codes are likely after any 12 V disconnect on this platform.",
+  "why_this_one": "The only pocket tool with a 3rd-gen hybrid owner report of reading the hybrid battery ECU. Toyota Techstream on a Windows tablet with a J2534 interface is the only certain full-coverage route.",
+  "pick": {
+    "make": "Carista",
+    "model": "EVO adapter + Toyota subscription",
+    "part_number": null,
+    "price_eur": 99.99,
+    "price_basis": "converted_gbp",
+    "price_source": "Carista (GBP 99.99 with 12 months PRO)",
+    "weight_kg": 0.075,
+    "dimensions_mm": null,
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {},
+    "eu_availability": "Carista direct"
+  },
+  "location": {
+    "zone": "cab_front",
+    "notes": "Glovebox."
+  },
+  "install_notes": "Weight is the midpoint of 0.05-0.1 kg. Add a tablet with current Techstream and a J2534 cable for full coverage; an old Techstream build fails on newer trucks. Test whichever tool is bought against the hybrid control, battery, ABS/VSC and transmission ECUs at home before the trip.",
+  "runner_up": {
+    "make": "OBDLink",
+    "model": "MX+ with OBD Fusion",
+    "price_eur": null,
+    "weight_kg": 0.085,
+    "why": "Choose it for wider app support (USD 139.95, 85 g); Toyota enhanced-pack coverage of this truck is unverified."
+  },
+  "confidence": "partly_sourced",
+  "gaps": [
+    "No scan tool confirmed on the Tundra hybrid modules; the Carista claim rests on one owner's value that may be state of charge.",
+    "No EUR street prices (price_eur is the GBP figure, not converted).",
+    "Whether bi-directional functions are restricted to authorised tools is unknown."
+  ],
+  "sources": [
+    "Carista",
+    "tundras.com",
+    "tacoma4g.com",
+    "OBDLink"
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "id": "vacuum-sealer",
+  "category": "food",
+  "subcategory": "Food storage",
+  "name": "Vacuum sealer",
+  "quantity": 1,
+  "priority": "optional",
+  "purpose": "A home vacuum sealer for repacking dry goods before departure, and for resealing opened packs or fish if carried.",
+  "why_this_one": "The Caso VC100 (1.8 kg, EUR 110) is enough because sealing happens at home before departure. The Lava V.100 Premium is the best-gear runner-up at about three times the price.",
+  "pick": {
+    "make": "Caso",
+    "model": "VC100",
+    "part_number": null,
+    "price_eur": 109.99,
+    "price_basis": "incl_vat",
+    "price_source": "Caso Design (EUR 89.99 after cashback)",
+    "weight_kg": 1.8,
+    "dimensions_mm": "385 x 90 x 170",
+    "power": {
+      "voltage_v": 230,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": 120,
+      "daily_wh": null
+    },
+    "specs": {
+      "supply": "220-240 V",
+      "seal": "double seal up to 30 cm",
+      "carried_in_truck": false,
+      "test_grade": "1.5 aggregated (Testberichte.de)"
+    },
+    "eu_availability": "Caso Design (Germany)"
+  },
+  "location": {
+    "zone": "carried",
+    "notes": "Normally left at home; if carried, stow in a Wolf Pack Pro box."
+  },
+  "install_notes": "Its 120 W draw is trivial for the inverter. Vacuum sealing is not a preservation method for moist food.",
+  "runner_up": {
+    "make": "Lava",
+    "model": "V.100 Premium X",
+    "price_eur": 319.0,
+    "weight_kg": null,
+    "why": "Best-gear choice: German-made, grade 1.0 from two tests, 34 cm seal bar, about three times the price; weight not found."
+  },
+  "confidence": "partly_sourced",
+  "gaps": [
+    "Price basis assumed to include VAT.",
+    "Lava weight not found.",
+    "Weight counts toward the truck only if the sealer is carried."
+  ],
+  "sources": [
+    "Caso Design",
+    "Testberichte.de",
+    "Lava"
+  ]
+}

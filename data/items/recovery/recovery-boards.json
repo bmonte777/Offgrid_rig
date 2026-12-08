@@ -1,0 +1,52 @@
+{
+  "id": "recovery-boards",
+  "category": "recovery",
+  "subcategory": "Traction and digging",
+  "name": "Recovery boards, one pair",
+  "quantity": 1,
+  "priority": "essential",
+  "purpose": "Grip boards pushed under the tyres to get out of sand, mud or snow.",
+  "why_this_one": "Hard-anodised alloy teeth stand up to wheelspin under 3.5 t, and the pair is in stock in Portugal. The lighter Lite model is aimed at smaller vehicles.",
+  "pick": {
+    "make": "MAXTRAX",
+    "model": "Xtreme (Stealth Black)",
+    "part_number": "REQU257",
+    "price_eur": 559.0,
+    "price_basis": "incl_vat",
+    "price_source": "Dometic Portugal",
+    "weight_kg": 9.0,
+    "dimensions_mm": "1150 x 330 x 85 (two stacked)",
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {},
+    "eu_availability": "Dometic Portugal, in stock"
+  },
+  "location": {
+    "zone": "canopy_wall_right",
+    "notes": "Outside the canopy on side brackets, or flat on the roof rack beside the tent."
+  },
+  "install_notes": "Weight is per pair (4.5 kg each). Mounting pin set (4 quick-release pins, holds 1-2 pairs): EUR 46.99, 0.4 kg, Dometic DE; not in this file's totals. It does not bolt directly to a Front Runner Slimline II without side brackets. Second pair (nice-to-have, solo sand/mud travel): 9.0 kg, EUR 559.",
+  "runner_up": {
+    "make": "MAXTRAX",
+    "model": "MKII (lighter)",
+    "price_eur": null,
+    "weight_kg": 6.9,
+    "why": "Choose it to save about 2 kg; weight is derived from Dometic's claim that Lite is 48% lighter, not a published spec. The Lite (EUR 199 per pair, 3.59 kg) is not recommended as the only boards on a 3.5 t truck."
+  },
+  "confidence": "sourced",
+  "gaps": [
+    "MKII weight is derived, price not found.",
+    "Durability claim for alloy teeth is unverified.",
+    "TRED Pro, ActionTrax and GoTreads not researched."
+  ],
+  "sources": [
+    "Dometic PT",
+    "Dometic DE",
+    "Sahara4x4"
+  ]
+}

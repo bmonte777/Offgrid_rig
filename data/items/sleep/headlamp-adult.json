@@ -1,0 +1,55 @@
+{
+  "id": "headlamp-adult",
+  "category": "sleep",
+  "subcategory": "Lighting",
+  "name": "Headlamp with red mode (adults)",
+  "quantity": 2,
+  "priority": "recommended",
+  "purpose": "A rechargeable headlamp for each adult with a low red light that keeps night vision.",
+  "why_this_one": "The Actik Core gives 625 lm for tasks and a 2 lm red setting that suits dark adaptation, for 88 g.",
+  "pick": {
+    "make": "Petzl",
+    "model": "Actik Core",
+    "part_number": null,
+    "price_eur": 63.89,
+    "price_basis": "incl_vat",
+    "price_source": "Outdoortrends (Germany)",
+    "weight_kg": 0.088,
+    "dimensions_mm": null,
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {
+      "lumens_max": 625,
+      "red_lm": 2,
+      "red_runtime_h": 60,
+      "battery": "CORE 2 1,250 mAh USB-C or 3 x AAA",
+      "ip": "IPX4"
+    },
+    "eu_availability": "Outdoortrends (Germany)"
+  },
+  "location": {
+    "zone": "carried",
+    "notes": "One per adult, kept in the tent."
+  },
+  "install_notes": "Red strobe also available.",
+  "runner_up": {
+    "make": "Petzl",
+    "model": "Tikka Core",
+    "price_eur": 47.91,
+    "weight_kg": 0.084,
+    "why": "Choose it to save about EUR 16: 450 lm, red 2 lm, same battery system."
+  },
+  "confidence": "sourced",
+  "gaps": [
+    "Black Diamond Spot 400-R and Fenix headlamps only snippet-level."
+  ],
+  "sources": [
+    "Outdoortrends Petzl Actik Core",
+    "Outdoortrends Petzl Tikka Core"
+  ]
+}

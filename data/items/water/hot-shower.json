@@ -1,0 +1,63 @@
+{
+  "id": "hot-shower",
+  "category": "water",
+  "subcategory": "Shower",
+  "name": "Heated camp shower",
+  "quantity": 1,
+  "priority": "recommended",
+  "purpose": "A self-contained hot shower that heats and recirculates a fixed 12 L tank on a small gas canister. It needs no plumbing and can be filled from untreated source water.",
+  "why_this_one": "The only heated option found with a manufacturer-run EU shop. Because it recirculates a fixed 12 L tank, water use is capped at roughly 6 L per shower if two people share a fill (about 24 L for a family of four).",
+  "pick": {
+    "make": "Joolca",
+    "model": "HOTTAP Go",
+    "price_eur": 499.0,
+    "price_source": "Joolca Europe (joolca.eu)",
+    "weight_kg": 10.5,
+    "dimensions_mm": "495 x 350 x 180",
+    "power": {
+      "voltage_v": 12,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {
+      "weight_range_kg": "9.5 (maker, with accessories stored inside) to 10.5 (Field Mag review, no water)",
+      "tank_l": 12,
+      "flow_l_min": "1.5-3.5",
+      "max_temp_c": 60,
+      "heat_up_min": "5-10",
+      "fuel": "1 lb propane canister, about 15 showers per canister",
+      "battery_pack": "external magnetic pack sold separately (165 USD)",
+      "warranty": "2 years, 30-day trial"
+    },
+    "eu_availability": "joolca.eu, tagged 'Now shipping'; delivery to Portugal not confirmed",
+    "part_number": null,
+    "price_basis": "incl_vat"
+  },
+  "location": {
+    "zone": "bed_rear",
+    "notes": "In the canopy near the tailgate, used beside the rack-mount cubicle."
+  },
+  "install_notes": "Runs from a 12 V car connector (included) or the house battery socket. Check the EU canister type and regulator before ordering. The 12 L tank has no watertight lid. The reviewer doubts two full showers per tank.",
+  "runner_up": {
+    "make": "Nemo",
+    "model": "Helio LX Pressure Shower 22 L",
+    "price_eur": 141.75,
+    "weight_kg": 0.905,
+    "why": "The much lighter option (0.9 kg, about 142-189 EUR): fill with stove-warmed water, no gas or power, nothing to freeze once emptied. If payload is tight, reverse the order of the two picks."
+  },
+  "confidence": "partly_sourced",
+  "gaps": [
+    "joolca.eu product and shipping pages returned errors: delivery to Portugal, EU canister type and regulator, and EU price of the battery pack are unconfirmed.",
+    "Weight conflict 9.5 vs 10.5 kg; 10.5 kg used.",
+    "Helio stock was patchy in December 2026 (out of stock at the retailer checked).",
+    "The earlier Geyser System pick (3.6 kg) was dropped: no EU retailer found and not re-checked."
+  ],
+  "sources": [
+    "Joolca Europe",
+    "Field Mag review",
+    "Varuste.net",
+    "Galaxus"
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "category": "comms",
+  "title": "Communications, navigation, safety & medical",
+  "summary": "Layered, redundant communications: a Starlink Mini and a 5G router on the canopy roof for data, a Garmin inReach Messenger Plus and a GPSMAP H1i Plus handheld for satellite messaging and SOS, a subscription-free PLB as the last resort, plus PMR446, CB, ham and mesh radios and two broadcast receivers. A rugged Samsung tablet on a RAM mount is the main navigator with offline apps, backed by the handheld GPS, a paper atlas and a compass. Safety is three extinguishers (AVD for the battery bay, aerosol stick in the cab, ABC powder by the kitchen), a fire blanket, gas, CO and smoke alarms, and a modular medical system built on the Lifesystems Mountain Leader Pro with bleeding-control, splint, burn, dental, diagnostics, paediatric and medication modules. The whole category is a small share of the 680 kg payload; Starlink is the only large power load and should be scheduled off overnight.",
+  "budgets": {
+    "weight_kg": {
+      "sum_of_item_weights_in_this_folder": 38.1,
+      "of_which_optional_items": 11.2,
+      "by_subcategory_kg": {
+        "Communications": 10.0,
+        "Medical": 6.6,
+        "Navigation": 4.6,
+        "Safety & security": 16.8
+      },
+      "notes_estimate_for_whole_category": "about 34 kg (range 30-38 kg), about 5% of the payload; follow-up pass kept this figure",
+      "basis": "item weights, many of them estimates (safe, tablet mount, antennas, medical modules); Starlink cable and mount (about 0.4-0.6 kg), CB foot/bracket/coax (about 1.0 kg) and the second bleeding-control set are only partly counted; steering lock (about 2 kg) not researched and not included",
+      "heaviest_items": "cab safe about 5 kg (estimate), ABC powder extinguisher 3.5 kg, tablet mount 2.5 kg (estimate), AVD unit 1.9 kg (estimate), 7-in-1 antenna 1.7 kg (retailer figure)",
+      "optional_items_note": "the AED (1.1 kg) and satellite phone (0.25 kg) are counted in the optional subtotal"
+    },
+    "power_continuous_and_daily": {
+      "always_on": {
+        "router_w": 4.5,
+        "gas_alarm_w": 1.0,
+        "wipro_alarm_w": 0.13,
+        "total_w": 5.6,
+        "total_wh_per_day": 136,
+        "worst_case_router_wh_per_day": 219
+      },
+      "typical_camp_day_wh": "350-450 (about 30-37 Ah at 12 V): router and gas alarm 24 h, Starlink 4 h, some radio monitoring, device charging",
+      "starlink_4h_wh": "100-160 (up to about 220 on the independent 50-55 W figure)",
+      "starlink_24h_wh": "600-960 (up to about 1,300 on the independent figure)",
+      "worst_case_wh_per_day": "900-1,600 with Starlink on 24 h",
+      "emergency_minimum_wh_per_day": 25,
+      "other_loads": {
+        "ham_mobile_receive_8h_wh": 55,
+        "ham_mobile_transmit": "about 150 W peak (11 A), minutes only; needs a 15 A fused feed",
+        "tablet_dashcam_cb_handheld_charging_wh": "60-120 per driving day (estimate)"
+      }
+    },
+    "consumables_30_60_90_days": {
+      "medication_pouch": "30-day baseline in the item; the notes plan a full 3-month (90-day) supply plus reserve per person, so 60 days is two thirds of it",
+      "wildfire_masks": "20 FFP3 masks for the season; add a pack per month in smoke conditions",
+      "batteries_and_pads": "check expiry dates (AED pads, alarm and PLB batteries) before each trip"
+    },
+    "subscriptions_and_apps": {
+      "satellite_internet": {
+        "starlink_roam_100gb_eur_per_month": 45,
+        "starlink_roam_unlimited_eur_per_month": 95,
+        "starlink_standby_eur_per_month": 10,
+        "note": "Standby doubled from EUR 5 to EUR 10 in mid-June 2026; Roam is required for in-motion use; Mini kit EUR 199"
+      },
+      "garmin_inreach_plans_eur_per_month_germany_oct_2026": {
+        "enabled": 9.99,
+        "essential": 17.99,
+        "standard": 34.99,
+        "premium": 59.99,
+        "activation_fee_eur_per_device": 49.99,
+        "free_sos_suspend": "Suspend costs EUR 0.00 and keeps the SOS button active for up to 12 months; no new activation fee on resume",
+        "plan_strategy": "Messenger Plus on Essential or Standard while travelling, handheld on Enabled or suspended; about EUR 340-540 per year plus 2 x EUR 49.99 activation",
+        "note": "Portuguese pricing assumed to match the German euro prices (unverified)"
+      },
+      "mapping_and_navigation_apps": {
+        "osmand_maps_plus_one_time_eur": 69.99,
+        "osmand_maps_plus_eur_per_year": 14.99,
+        "osmand_pro_eur_per_year": 39.99,
+        "osmand_pro_eur_per_month": 5.99,
+        "gaia_gps_premium_eur": 59.9,
+        "gaia_gps_premium_note": "billing period not stated on the listing (assumed annual)",
+        "wikiloc_premium_eur_per_year": 19.99,
+        "wikiloc_premium_eur_per_quarter": 9.99,
+        "locus_map_silver_eur_per_year_from": 10,
+        "locus_map_gold_eur_per_year_from": 24,
+        "guru_maps_pro_one_time_eur": 54.0,
+        "guru_maps_pro_eur_per_year": 17.99,
+        "guru_maps_pro_eur_per_month": 1.79,
+        "onx_offroad_usd_per_year": 34.99,
+        "onx_note": "US-only coverage; not useful in Europe",
+        "recommended_stack": "OsmAnd Maps+ (one-time) + Gaia GPS Premium + Wikiloc Premium; about EUR 80 per year after the first year; first year about EUR 150",
+        "garmin_tread_2_outdoor_maps_plus": "subscription for extra premium layers if the Tread 2 is chosen; price not found"
+      },
+      "weather_apps": {
+        "windy_premium_in_app_eur": [
+          3.49,
+          22.99,
+          34.99
+        ],
+        "windy_note": "plan names not shown; no documented offline mode",
+        "blitzortung": "free",
+        "ipma": "free (rural fire danger)",
+        "meteoblue": "not researched"
+      },
+      "trackers": "PAJ Power Finder 4G and Invoxia subscription prices not found"
+    }
+  },
+  "key_findings": [
+    "Starlink Mini 2 (announced 10 Nov 2026, 1.6 kg incl. battery) is not available in the EU, has no EUR price and no confirmed EU launch; the original Mini (1.10 kg, EUR 199, 12-48 V DC) stays the pick.",
+    "The Mini draws 25-40 W by the datasheet but an independent test saw about 50-55 W; scheduling it off overnight is the biggest power saving in the category (24 h use costs 600-1,300 Wh/day).",
+    "Always-on loads are only about 5.6 W (router, gas alarm, WiPro alarm), about 136 Wh/day.",
+    "Redundant emergency chain: inReach Messenger Plus (Iridium two-way), GPSMAP H1i Plus (second inReach for the walking party), PLB1 (Cospas-Sarsat, no subscription), each with its own battery.",
+    "The GPSMAP 67i is superseded by the H1i Plus (290 g, about EUR 900); the 67i remains cheaper while stocks last (EUR 589).",
+    "A paused inReach plan keeps SOS active free for up to 12 months in Germany, which suits the second device.",
+    "Lithium fires: the notes found no test standard for extinguishing lithium batteries; AVD is a specialist backup, with powder and the aerosol stick covering the more likely fuel, cooking and electrical fires.",
+    "Particulate masks give no protection against carbon monoxide or smoke gases; adult FFP3 masks will not seal on small children, so distance and leaving early are the real protection.",
+    "A CO alarm in the rooftop tent matters whenever the petrol heater ducts into it; a smoke alarm in a canopy is of limited use and the Ei650's 40 C limit may be exceeded in summer.",
+    "Tracker and perimeter alarm limits: PAJ and Invoxia need mobile networks and a subscription; no reviewed camp perimeter alarm with EU availability was found.",
+    "The cab safe (about 5 kg, estimate) is the heaviest discretionary item.",
+    "Wilderness-medicine opinion on AEDs is split; the item is optional and CPR training matters more.",
+    "Mapping stack on the tablet: OsmAnd one-time as the offline workhorse, Gaia GPS for worldwide layers, Wikiloc for Iberian tracks; the Trans Euro Trail is a motorcycle route and will not fit every section for a full-size truck with a rooftop tent."
+  ],
+  "open_questions": [
+    "Does any adult have cardiac risk factors, which would justify the optional AED (HeartSine 350P about EUR 1,297, 1.1 kg)?",
+    "Is anyone in the family licensed for amateur radio? Without a licence the ham radios, antenna and handheld should be dropped.",
+    "Will CB (27 MHz) really be used? If the truck mostly travels alone, drop the CB radio and antenna.",
+    "Should the optional Iridium satellite phone (about EUR 2,020) be kept at all?",
+    "Which medicines and doses does the family doctor approve for the medication pouch and the physician-directed emergency items (auto-injector, inhaler, antibiotics)?",
+    "Choose the Starlink plan: Roam 100 GB (EUR 45/month), Unlimited (EUR 95/month) or pause to standby (EUR 10/month).",
+    "Where will the 7-in-1 antenna and Starlink be mounted given the canopy roof and rooftop tent layout, and is a steering lock wanted (not researched)?",
+    "Are two broadcast receivers receivers (PL-990x plus MMR-99 DAB, about 1.7 kg) worth the weight, or would only the lighter PL-330 (EUR 98) do?",
+    "How many children and what ages, for the paediatric module, child respirators (age 4+), child headlamps and splint sizes?"
+  ],
+  "excluded": [
+    "Starlink Mini 2: not available in the EU, no EUR price, 1.6 kg (kept as a note in the Starlink item).",
+    "Starlink Standard and Performance Gen 3: 2.9 kg and 5.2 kg, 75-100 W, AC-only (Standard) or much heavier.",
+    "Ocean Signal PLB3 (190 g, GBP 529.95): marine extras are of little use inland; PLB1 is lighter and cheaper.",
+    "Garmin GPSMAP 67i as the pick: superseded by the H1i Plus (kept as runner-up).",
+    "Yaesu and other mesh/ham handhelds beyond the FT-5DE: not researched (Icom ID-52E Plus, Kenwood TH-D75E).",
+    "President McKinley EU CB (SSB, 1.5 kg): only worth the extra 1.2 kg if SSB will be used; kept as runner-up.",
+    "onX Offroad: US-only coverage.",
+    "Mapping apps as physical items: not physical, so they are in the budgets above.",
+    "goTenna: reported discontinued on EU bands (unverified).",
+    "Dedicated lightning detectors: US-market gadgets or expensive imports; use Windy and Blitzortung when connected.",
+    "Steering lock (Disklok class about 4-5 kg, bar type about 1.5-2 kg): not researched in the follow-up, so not included.",
+    "Firexo 2 L, Gloria F 2 GM Kfz and water-mist extinguishers: agent type or weight unresolved, or none found at EU retailers.",
+    "Pyrotechnic flares: replaced by an LED electronic flare with no expiry.",
+    "Perimeter alarm kits: seller listings only, no independent test; a PIR kit is mentioned only as an outer tripwire.",
+    "BlackVue Elite 9: more than twice the Viofo price for the same job."
+  ]
+}

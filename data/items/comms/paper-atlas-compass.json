@@ -1,0 +1,55 @@
+{
+  "id": "paper-atlas-compass",
+  "category": "comms",
+  "subcategory": "Navigation",
+  "name": "Paper atlas and mirror compass (Michelin Spain & Portugal, Suunto MC-2G)",
+  "quantity": 1,
+  "priority": "recommended",
+  "purpose": "A paper road atlas and a sighting compass that work with no power at all. They live in the seat-back pocket.",
+  "why_this_one": "The spiral-bound Michelin atlas at 1:400,000 is the standard Iberian road atlas. The MC-2G's mirror and clinometer justify its price over a plain baseplate.",
+  "pick": {
+    "make": "Michelin / Suunto",
+    "model": "Spain & Portugal Road Atlas 2026 (spiral) + MC-2G mirror compass",
+    "part_number": null,
+    "price_eur": 97.9,
+    "price_basis": "incl_vat",
+    "price_source": "Atlas EUR 19.95 (Michelin shop) + compass from EUR 77.95 (heise Preisvergleich)",
+    "weight_kg": 0.75,
+    "dimensions_mm": null,
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {
+      "atlas": "1:400,000, about 28.8 x 24 cm, about 0.61 kg",
+      "set_weight_note": "about 0.75 kg with the compass, per the notes",
+      "regional_sheets": "1:150,000-1:200,000 regional sheets suggested, not researched"
+    },
+    "eu_availability": null
+  },
+  "location": {
+    "zone": "cab_rear",
+    "notes": "Cab seat-back pocket."
+  },
+  "install_notes": "Add a few regional sheets for the areas actually visited.",
+  "runner_up": {
+    "make": "Silva",
+    "model": "Expedition 4 baseplate compass",
+    "price_eur": 36.0,
+    "weight_kg": null,
+    "why": "Choose it for a simple, cheaper compass without mirror or clinometer."
+  },
+  "confidence": "partly_sourced",
+  "gaps": [
+    "Compass weight not found; the 0.75 kg set weight is from the notes.",
+    "Regional paper maps and prices not researched."
+  ],
+  "sources": [
+    "Michelin boutique",
+    "Cartovia",
+    "heise Preisvergleich Suunto MC-2"
+  ]
+}

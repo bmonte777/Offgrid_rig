@@ -1,0 +1,60 @@
+{
+  "id": "induction-hob",
+  "category": "food",
+  "subcategory": "Stoves",
+  "name": "Portable induction hob (optional second cooker)",
+  "quantity": 1,
+  "priority": "optional",
+  "purpose": "A single-zone electric hob run from the house battery's inverter on sunny days, to save gas. It is a supplement, not the main cooker.",
+  "why_this_one": "Bought locally in Portugal at EUR 49.99 with an EU plug, 2,000 W and 2.33 kg. The notes treat it as a sunny-day supplement only: one cooked meal for four needs roughly 40-50 Ah (estimate).",
+  "pick": {
+    "make": "IKEA",
+    "model": "TILLREDA portable induction hob, 1 zone",
+    "part_number": null,
+    "price_eur": 49.99,
+    "price_basis": "incl_vat",
+    "price_source": "IKEA Portugal, 8 Dec 2026",
+    "weight_kg": 2.33,
+    "dimensions_mm": "270 x 305 x 62",
+    "power": {
+      "voltage_v": 230,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": 2000,
+      "daily_wh": null
+    },
+    "specs": {
+      "zone_mm": 170,
+      "cord_m": 1.4,
+      "supply": "220-240 V, 10 A",
+      "packed_weight_kg": 3.2,
+      "inverter_note": "On a 1,600 W-continuous inverter keep it below the top setting; needs a pure sine wave inverter",
+      "battery_load_at_1500w_a": "about 135-140 A at 12 V (assumed 90% inverter efficiency)"
+    },
+    "eu_availability": "IKEA Portugal"
+  },
+  "location": {
+    "zone": "carried",
+    "notes": "Stowed in a Wolf Pack Pro box; used on the tailgate or camp table."
+  },
+  "install_notes": "Needs an inverter and battery bank that can sustain 125-140 A at 12 V. All the Detour and Kuhn Rikon pots in the kit are induction-capable. Draw is the hob's 2,000 W maximum; no daily Wh is set because use is occasional.",
+  "runner_up": {
+    "make": "Sterling Power",
+    "model": "IHP portable single hob",
+    "price_eur": null,
+    "weight_kg": null,
+    "why": "Better electrical match for a 1,600 W inverter (200-1,500 W in 8 steps, GBP 72.00) but a UK product with a UK plug; weight not stated."
+  },
+  "confidence": "partly_sourced",
+  "gaps": [
+    "TILLREDA power step wattages not published.",
+    "Sterling IHP weight and EUR price missing (GBP price only).",
+    "No independent test of real minimum power on inverters.",
+    "Whether to carry it depends on the inverter size chosen in the power category."
+  ],
+  "sources": [
+    "IKEA Portugal",
+    "Sterling Power",
+    "Victron van induction test (blog 2021)"
+  ]
+}

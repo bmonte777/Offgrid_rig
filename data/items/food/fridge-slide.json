@@ -1,0 +1,58 @@
+{
+  "id": "fridge-slide",
+  "category": "food",
+  "subcategory": "Cooling",
+  "name": "Fridge slide (optional)",
+  "quantity": 1,
+  "priority": "optional",
+  "purpose": "A sliding platform that lets the fridge be pulled out of the canopy to the tailgate. It is only needed if the fridge has to sit deep under the canopy.",
+  "why_this_one": "The Dometic SLD75U is the slide Dometic's Portuguese and German stores list for the CFX5 75DZ. At 24.7 kg it weighs about 90% of the fridge, so leaving it out and placing the fridge at the tailgate end saves about 18-24 kg of payload.",
+  "pick": {
+    "make": "Dometic",
+    "model": "Slide SLD75U",
+    "part_number": "9620012456",
+    "price_eur": 499.0,
+    "price_basis": "incl_vat",
+    "price_source": "Dometic PT and DE stores, 8 Dec 2026",
+    "weight_kg": 24.7,
+    "dimensions_mm": "580 x 920 x 95 (W x D x H)",
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {
+      "load_rating_kg": 113,
+      "includes": "removable bamboo utility board, 4 mounting straps, hardware",
+      "same_as_sku": "FSLI022D (Front Runner-built)",
+      "parcel_weight_kg": 27
+    },
+    "eu_availability": "Dometic PT and DE stores; stock status contradictory (marked out of stock, German page shows 3-5 working days)"
+  },
+  "location": {
+    "zone": "bed_rear",
+    "notes": "Under the fridge at the tailgate end of the bed floor."
+  },
+  "install_notes": "Bolt to the bed floor or tie-down rails through backing plates. Confirm CFX5 75DZ fitment with Dometic before ordering (the SLD75U page names CFX5 75DZ). The slide includes four straps, so the separate fixing kit is not needed if the slide is fitted. The Front Runner Large cargo slide (67.2 kg, 1,800 mm long) is too long and too heavy and is not considered.",
+  "runner_up": {
+    "make": "Dometic",
+    "model": "CFX Series Slide 75DZ (CFX3 SLD75)",
+    "price_eur": null,
+    "weight_kg": 19.23,
+    "why": "The older, lighter slide (SKU 9610000653, 19.23 kg, 100 kg rating, Dometic states it suits the CFX5 75DZ); choose it only if an EU retailer still has stock, since its EU pages have gone and no price was found."
+  },
+  "confidence": "sourced",
+  "gaps": [
+    "Stock status of the SLD75U is contradictory on Dometic's own pages.",
+    "No EU price or stockist found for the older 19.23 kg slide.",
+    "Whether the slide is needed at all depends on where the fridge is placed in the bed."
+  ],
+  "sources": [
+    "Dometic PT SLD75U page",
+    "Dometic DE SLD75U page",
+    "Dometic NZ FSLI022D page",
+    "Dometic global CFX Series Slide 75DZ page"
+  ]
+}

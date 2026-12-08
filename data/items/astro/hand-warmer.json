@@ -1,0 +1,54 @@
+{
+  "id": "hand-warmer",
+  "category": "astro",
+  "subcategory": "Comfort & field",
+  "name": "Rechargeable hand warmer",
+  "quantity": 1,
+  "priority": "optional",
+  "purpose": "A pocket warmer to take the edge off long winter nights.",
+  "why_this_one": "The FireCel warms at 43 C for about 3 h and doubles as a USB charger, but its torch is white (tape over the LED window). This is not a strong pick.",
+  "pick": {
+    "make": "Celestron",
+    "model": "FireCel",
+    "part_number": null,
+    "price_eur": 39.0,
+    "price_basis": "incl_vat",
+    "price_source": "Teleskop-Express, 8 Dec 2026",
+    "weight_kg": null,
+    "dimensions_mm": null,
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {
+      "battery_mah": 2500,
+      "warm_43c_h": 3,
+      "usb_out": "5 V / 500 mA"
+    },
+    "eu_availability": "Teleskop-Express, in stock"
+  },
+  "location": {
+    "zone": "carried",
+    "notes": "In the jacket pocket."
+  },
+  "install_notes": "Runtime covers only part of a winter night. Heated vests, gloves, insoles and flasks are general outdoor items needing no astro sourcing.",
+  "runner_up": {
+    "make": null,
+    "model": null,
+    "price_eur": null,
+    "weight_kg": null,
+    "why": null
+  },
+  "confidence": "partly_sourced",
+  "gaps": [
+    "Weight not listed.",
+    "USB-heated clothing not sourced.",
+    "No runner-up named in the notes."
+  ],
+  "sources": [
+    "Teleskop-Express"
+  ]
+}

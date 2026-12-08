@@ -1,0 +1,49 @@
+{
+  "id": "axe",
+  "category": "recovery",
+  "subcategory": "Camp and bush tools",
+  "name": "Axe",
+  "quantity": 1,
+  "priority": "essential",
+  "purpose": "For firewood, splitting and wedge work.",
+  "why_this_one": "The Gransfors Small Forest Axe weighs 1.0 kg with a leather sheath and is 50 cm long.",
+  "pick": {
+    "make": "Gransfors Bruk",
+    "model": "Small Forest Axe",
+    "part_number": null,
+    "price_eur": 170,
+    "price_basis": "incl_vat",
+    "price_source": "Researcher estimate (about EUR 170; maker page lists no price)",
+    "weight_kg": 1.0,
+    "dimensions_mm": null,
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {},
+    "eu_availability": "Gransfors dealers"
+  },
+  "location": {
+    "zone": "carried",
+    "notes": "Canopy door or tool roll."
+  },
+  "install_notes": "Optional 18 in Tramontina machete (about 0.5 kg, about EUR 20, unverified) for scrub; low priority in Iberian terrain.",
+  "runner_up": {
+    "make": "Fiskars",
+    "model": "X-series camp axe",
+    "price_eur": null,
+    "weight_kg": null,
+    "why": "Choose it for lower cost (about EUR 50-70, 1.0-1.6 kg, sold throughout Portugal)."
+  },
+  "confidence": "partly_sourced",
+  "gaps": [
+    "Price is an estimate.",
+    "Fiskars data unverified."
+  ],
+  "sources": [
+    "Gransfors Bruk"
+  ]
+}

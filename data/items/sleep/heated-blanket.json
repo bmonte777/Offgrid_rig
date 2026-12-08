@@ -1,0 +1,54 @@
+{
+  "id": "heated-blanket",
+  "category": "sleep",
+  "subcategory": "Heating",
+  "name": "12 V heated blanket (backup bed pre-warmer)",
+  "quantity": 1,
+  "priority": "optional",
+  "purpose": "A 12 V electric blanket to pre-warm a bed. It is a backup only, not a substitute for the fuel heater.",
+  "why_this_one": "It costs EUR 55-130 but uses about 200 Wh a night, more electricity than the Webasto uses for far less heat. The notes give no pick, so the cheaper unit is listed first.",
+  "pick": {
+    "make": "Dinyoan",
+    "model": "12 V heated blanket 150 x 100 cm",
+    "part_number": null,
+    "price_eur": 59.99,
+    "price_basis": "incl_vat",
+    "price_source": "promobil roundup",
+    "weight_kg": null,
+    "dimensions_mm": null,
+    "power": {
+      "voltage_v": 12,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": 36,
+      "daily_wh": 180
+    },
+    "specs": {
+      "power_w": 36,
+      "daily_wh_basis": "36 W for 5 h calculated; 36-48 W for 5-8 h is 180-380 Wh",
+      "features": "Auto shut-off, overheat protection"
+    },
+    "eu_availability": null
+  },
+  "location": {
+    "zone": "rooftop_tent",
+    "notes": "On the bed."
+  },
+  "install_notes": "Carry at most one.",
+  "runner_up": {
+    "make": "BougeRV",
+    "model": "12 V heated blanket 180 x 130 cm, 48 W",
+    "price_eur": 129.99,
+    "weight_kg": null,
+    "why": "Choose it for a larger blanket with app control, 5 levels, up to 41 C and a washable cover."
+  },
+  "confidence": "partly_sourced",
+  "gaps": [
+    "The notes name no pick; the Dinyoan is chosen here as the cheaper, lower-power unit.",
+    "Weights not published.",
+    "Retailer and stock not stated."
+  ],
+  "sources": [
+    "promobil roundup"
+  ]
+}

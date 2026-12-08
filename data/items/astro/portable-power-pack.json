@@ -1,0 +1,62 @@
+{
+  "id": "portable-power-pack",
+  "category": "astro",
+  "subcategory": "Power & data",
+  "name": "Portable power pack for the light star-tracker rig",
+  "quantity": 1,
+  "priority": "recommended",
+  "purpose": "A small LiFePO4 power station that runs the star-tracker rig, or the deep-sky rig when set up away from the truck. Its USB-C port can also run a laptop or mini-PC.",
+  "why_this_one": "EcoFlow River 3 holds 245 Wh, covers one tracker night with margin, gives a regulated 12.6 V/10 A socket and 100 W USB-C PD, and works down to -10 C. The house battery is better for the full rig.",
+  "pick": {
+    "make": "EcoFlow",
+    "model": "River 3",
+    "part_number": null,
+    "price_eur": null,
+    "price_basis": "incl_vat",
+    "price_source": "Not retrieved (EU store did not load)",
+    "weight_kg": 3.54,
+    "dimensions_mm": "254 x 211 x 112",
+    "power": {
+      "voltage_v": 12.6,
+      "capacity_wh": 245,
+      "output_w": 126,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {
+      "chemistry": "LiFePO4, about 3000 cycles to 80 %",
+      "dc_socket": "12.6 V / 10 A / 126 W max",
+      "usb_c_pd_w": 100,
+      "ac_w": 300,
+      "discharge_temp_c": "-10 to 45",
+      "charge_temp_c": "0 to 45",
+      "noise_db": "<30",
+      "overhead_note": "stations carry 7-9 W of own overhead per AstroBackyard"
+    },
+    "eu_availability": "EcoFlow EU store"
+  },
+  "location": {
+    "zone": "carried",
+    "notes": "Stowed in the canopy; hang it low between the tripod legs at the scope."
+  },
+  "install_notes": "Mind the DC port's start-current warning when camera cooler, mount and heaters start together. The 126 W DC limit is tight for the full rig. Keep it from sitting on frosty ground. Can be omitted when only the deep-sky rig is carried and the truck is always beside the mount (-3.5 kg).",
+  "runner_up": {
+    "make": "Celestron",
+    "model": "PowerTank Lithium Pro (158.7 Wh)",
+    "price_eur": 339.0,
+    "weight_kg": 2.0,
+    "why": "Lighter (2 kg), IP65 and better sealed against dew, but only a 5 A telescope port and no USB-C PD; covers one tracker night only if the heater is on a controller. EUR 339-369."
+  },
+  "confidence": "partly_sourced",
+  "gaps": [
+    "EUR price for the River 3 not obtained.",
+    "IP rating and low-load auto-shut-off of its DC port not confirmed.",
+    "No ripple data for any power station."
+  ],
+  "sources": [
+    "StorageReview",
+    "EcoFlow EU",
+    "Teleskop-Express",
+    "AstroBackyard"
+  ]
+}

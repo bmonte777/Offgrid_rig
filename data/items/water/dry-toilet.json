@@ -1,0 +1,60 @@
+{
+  "id": "dry-toilet",
+  "category": "water",
+  "subcategory": "Toilet",
+  "name": "Urine-separating dry toilet",
+  "quantity": 1,
+  "priority": "essential",
+  "purpose": "A waterless, power-free toilet that keeps urine and solids apart, so there are no chemicals and little smell. It stows near the tailgate and is used inside the privacy cubicle.",
+  "why_this_one": "The largest containers (10 L + 10 L) in the light class, a full-size seat for adults and children, sealed lids for transport and the best result in AutoBild's comparison.",
+  "pick": {
+    "make": "Trelino",
+    "model": "Evo L",
+    "price_eur": 519.0,
+    "price_source": "Reimo (489-539 EUR bundles at Fritz Berger)",
+    "weight_kg": 4.9,
+    "dimensions_mm": "330 x 390 x 430",
+    "specs": {
+      "urine_container_l": 10,
+      "solids_container_l": 10,
+      "load_rating_kg": 150,
+      "material": "ABS",
+      "weight_alt_kg": "5.75 at Fritz Berger (probably the bundle with litter, cleaner and indicator)",
+      "accessories": "compostable waste bags 5.90, diaphragm seal 15.90, Evo stopper 8.90"
+    },
+    "eu_availability": "Reimo (Germany only), Fritz Berger",
+    "part_number": null,
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "price_basis": "incl_vat"
+  },
+  "location": {
+    "zone": "bed_rear",
+    "notes": "Stowed in the bed or canopy near the tailgate."
+  },
+  "install_notes": "For four people expect the 10 L urine canister to be emptied every 1.5-2 days and the solids bag changed about twice a week (estimate). Cover solids with absorbent paper and keep moisture low. Budget 5.75 kg if being conservative.",
+  "runner_up": {
+    "make": "Trelino",
+    "model": "Evo M",
+    "price_eur": 399.0,
+    "weight_kg": 4.5,
+    "why": "The lighter, cheaper choice (5 L urine / 8 L solids), saving 0.4 kg but halving the urine interval. The Boxio Toilet (3.8 kg, 159.90 EUR) is the lightest and cheapest, but its test results are clearly worse."
+  },
+  "confidence": "partly_sourced",
+  "gaps": [
+    "trelino.com was unreadable: the 4.9 vs 5.75 kg conflict is unresolved (5.75 kg probably includes bundle items).",
+    "No long-term family-of-four report with measured consumption found.",
+    "Dimensions are the Reimo W33 x D39 x H43 cm figure."
+  ],
+  "sources": [
+    "Reimo",
+    "Fritz Berger",
+    "AutoBild",
+    "promobil"
+  ]
+}

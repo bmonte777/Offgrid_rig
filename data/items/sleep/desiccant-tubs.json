@@ -1,0 +1,49 @@
+{
+  "id": "desiccant-tubs",
+  "category": "sleep",
+  "subcategory": "Insects & humidity",
+  "name": "Reusable desiccant tubs",
+  "quantity": 3,
+  "priority": "optional",
+  "purpose": "A few reusable silica tubs kept in the canopy to take up moisture.",
+  "why_this_one": "The notes call for them as a nearly weightless humidity measure, instead of a compressor dehumidifier that is not justified on weight and power. No product was sourced.",
+  "pick": {
+    "make": null,
+    "model": null,
+    "part_number": null,
+    "price_eur": null,
+    "price_basis": null,
+    "price_source": null,
+    "weight_kg": null,
+    "dimensions_mm": null,
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {},
+    "eu_availability": null
+  },
+  "location": {
+    "zone": "bed_rear",
+    "notes": "Inside the canopy."
+  },
+  "install_notes": "The quantity of 3 is an assumption ('a few'). Also run the heater 20-30 minutes before packing and air the tent at midday.",
+  "runner_up": {
+    "make": null,
+    "model": null,
+    "price_eur": null,
+    "weight_kg": null,
+    "why": null
+  },
+  "confidence": "estimate",
+  "gaps": [
+    "No product, price or weight sourced; quantity assumed.",
+    "Runner-up left null."
+  ],
+  "sources": [
+    "Notes inference only"
+  ]
+}

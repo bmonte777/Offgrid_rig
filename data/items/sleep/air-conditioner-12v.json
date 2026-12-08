@@ -1,0 +1,59 @@
+{
+  "id": "air-conditioner-12v",
+  "category": "sleep",
+  "subcategory": "Ventilation",
+  "name": "Portable battery air conditioner (heat-wave contingency)",
+  "quantity": 1,
+  "priority": "optional",
+  "purpose": "A portable air conditioner for rare heat waves or a medical need for cooling. Not for nightly use.",
+  "why_this_one": "The notes keep it only as an occasional option. At about 640 W it would drain a whole 200 Ah bank in one night, so fans, shade and reflective surfaces remain the main answer. If it is carried, the Zero Breeze is 5-6 kg lighter.",
+  "pick": {
+    "make": "EcoFlow",
+    "model": "Wave 3 portable air conditioner",
+    "part_number": null,
+    "price_eur": 899,
+    "price_basis": "incl_vat",
+    "price_source": "EcoFlow EU store (sold out when checked); about EUR 940 at Tradeinn",
+    "weight_kg": 15.6,
+    "dimensions_mm": "519 x 297 x 336",
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": 640,
+      "daily_wh": null
+    },
+    "specs": {
+      "cooling_w": 1800,
+      "heating_w": 2000,
+      "rated_input_w": "690 AC / 640 DC",
+      "weight_with_battery_kg": 25,
+      "battery": "Optional 1,024 Wh LFP pack, same price as the unit (USD 899 RRP)",
+      "energy_per_8h_kwh": "about 5.1 (about 2.5 at 50 % duty)"
+    },
+    "eu_availability": "EcoFlow EU store; Tradeinn"
+  },
+  "location": {
+    "zone": "carried",
+    "notes": "Stowed in the canopy only if carried."
+  },
+  "install_notes": "Not wired into the truck. It would need a large battery or solar system, and a thin-walled roof tent leaks cooling quickly. Treat as not carried by default.",
+  "runner_up": {
+    "make": "Zero Breeze",
+    "model": "Mark 3",
+    "price_eur": null,
+    "weight_kg": 10,
+    "why": "Choose it if AC is insisted upon: about 10 kg unit (battery 6.4 kg extra), 150-500 W, USD 1,299.99-1,399.99. Saves about 5-6 kg over the Wave 3."
+  },
+  "confidence": "partly_sourced",
+  "gaps": [
+    "No EUR price or EU dealer confirmed for the Zero Breeze.",
+    "Voltage and 12 V compatibility of the Wave 3 DC input not stated in the notes."
+  ],
+  "sources": [
+    "EcoFlow EU",
+    "Tradeinn",
+    "Notebookcheck",
+    "Zero Breeze"
+  ]
+}

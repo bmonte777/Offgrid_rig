@@ -1,0 +1,57 @@
+{
+  "id": "power-banks",
+  "category": "comms",
+  "subcategory": "Safety & security",
+  "name": "USB-C power banks (Nitecore NB20000 Gen3)",
+  "quantity": 2,
+  "priority": "recommended",
+  "purpose": "Portable power so phones, inReach units, radios and headlamps can be recharged away from the truck. Two keep a family going for days.",
+  "why_this_one": "At 72 Wh and 291 g, IPX5 with pass-through charging, they fit a day pack. Their 22.5 W output cannot run the Starlink Mini, which is why the notes name the 250 W Anker Prime as the runner-up.",
+  "pick": {
+    "make": "Nitecore",
+    "model": "NB20000 Gen3",
+    "part_number": null,
+    "price_eur": 99.0,
+    "price_basis": "incl_vat",
+    "price_source": "heise Preisvergleich (15 offers)",
+    "weight_kg": 0.291,
+    "dimensions_mm": "118 x 69 x 21.5",
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": 72,
+      "output_w": 22.5,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {
+      "capacity_mah": 20000,
+      "ports": "2 x USB-C PD with pass-through",
+      "max_input_w": 18,
+      "ip_rating": "IPX5",
+      "two_bank_weight_kg": 0.582,
+      "two_bank_wh": 144
+    },
+    "eu_availability": null
+  },
+  "location": {
+    "zone": "carried",
+    "notes": "Day pack and cab grab bag."
+  },
+  "install_notes": "Recharge from the cab USB-C PD feed.",
+  "runner_up": {
+    "make": "Anker",
+    "model": "Prime 27,650 mAh 250 W (A1340012)",
+    "price_eur": 111.0,
+    "weight_kg": null,
+    "why": "Choose one for a laptop or powering the Starlink Mini; 26,250 mAh 300 W from EUR 156.90; weight not sourced."
+  },
+  "confidence": "sourced",
+  "gaps": [
+    "Anker weight not sourced.",
+    "One of each is the most flexible pair per the notes."
+  ],
+  "sources": [
+    "heise Preisvergleich Nitecore NB20000 Gen3",
+    "heise Preisvergleich Anker Prime"
+  ]
+}

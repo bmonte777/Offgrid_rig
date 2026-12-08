@@ -1,0 +1,58 @@
+{
+  "id": "weather-meter",
+  "category": "comms",
+  "subcategory": "Safety & security",
+  "name": "Weather meter (Kestrel 5500)",
+  "quantity": 1,
+  "priority": "recommended",
+  "purpose": "A handheld weather station that reads wind, temperature, humidity, pressure trend and heat stress. Together they warn of storms and wildfire weather when no forecast is reachable.",
+  "why_this_one": "It does fire-weather checks on site and logs overnight on its vane mount. One AA lithium lasts up to 400 h.",
+  "pick": {
+    "make": "Kestrel",
+    "model": "5500 Weather Meter",
+    "part_number": null,
+    "price_eur": 429.21,
+    "price_basis": "incl_vat",
+    "price_source": "heise Preisvergleich Dec 2026 (one offer); EUR 508.03 with LiNK and vane mount",
+    "weight_kg": 0.121,
+    "dimensions_mm": "127 x 45 x 28",
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {
+      "ip_rating": "IP67 / NEMA-6",
+      "battery": "1 x AA lithium, up to 400 h",
+      "wind": "0.6-40 m/s",
+      "temperature_c": "-29 to 70",
+      "pressure_hpa": "700-1100",
+      "with_link_vane_weight_kg": 0.295,
+      "tripod": "USD 99 collapsible",
+      "link_range_m": 30
+    },
+    "eu_availability": null
+  },
+  "location": {
+    "zone": "carried",
+    "notes": "Cab door pocket or grab bag."
+  },
+  "install_notes": "Use pressure trend as an offline storm warning.",
+  "runner_up": {
+    "make": "Kestrel",
+    "model": "5500FW Fire Weather Meter Pro",
+    "price_eur": 445.51,
+    "weight_kg": null,
+    "why": "Choose it if fire-weather indices are the priority; weight not given."
+  },
+  "confidence": "partly_sourced",
+  "gaps": [
+    "Single EU offer for the base price; Portuguese stockist not checked."
+  ],
+  "sources": [
+    "Kestrel Instruments",
+    "heise Preisvergleich Kestrel 5500"
+  ]
+}

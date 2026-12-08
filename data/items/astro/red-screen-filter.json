@@ -1,0 +1,52 @@
+{
+  "id": "red-screen-filter",
+  "category": "astro",
+  "subcategory": "Red lighting",
+  "name": "Red screen filter (laptop, tablet)",
+  "quantity": 1,
+  "priority": "recommended",
+  "purpose": "A red acrylic pane that fixes over the laptop screen so it does not blind you or others, and doubles as a dew barrier.",
+  "why_this_one": "The TS-Optics 360 x 270 mm pane covers any 15.6 or 16 inch laptop with margin and removes with Velcro.",
+  "pick": {
+    "make": "TS-Optics",
+    "model": "Red acrylic glass pane 360 x 270 mm (TSNV25)",
+    "part_number": null,
+    "price_eur": 26.95,
+    "price_basis": "incl_vat",
+    "price_source": "Teleskop-Express, 8 Dec 2026",
+    "weight_kg": null,
+    "dimensions_mm": null,
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {
+      "small_pane_215x140_eur": 16.4
+    },
+    "eu_availability": "Teleskop-Express, in stock"
+  },
+  "location": {
+    "zone": "carried",
+    "notes": "In the laptop hood or astro case."
+  },
+  "install_notes": "Fasten with Velcro dots on the bezel; peel the protective film from both sides. The 215 x 140 mm pane suits only 8-9 inch tablets; for larger tablets cut the big pane or use gel. Phones: gel plus the phone's own red filter mode.",
+  "runner_up": {
+    "make": "LEE Filters",
+    "model": "027 Medium Red gel sheet",
+    "price_eur": null,
+    "weight_kg": null,
+    "why": "Cheap gel sheet cut with scissors; sold by Thomann at USD 5.90 (EUR price not shown)."
+  },
+  "confidence": "partly_sourced",
+  "gaps": [
+    "Thickness, weight and light transmission not published.",
+    "NINA/Windows red or dark themes not sourced."
+  ],
+  "sources": [
+    "Teleskop-Express",
+    "Thomann"
+  ]
+}

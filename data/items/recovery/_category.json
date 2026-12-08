@@ -1,0 +1,80 @@
+{
+  "category": "recovery",
+  "title": "Recovery, tools and spares",
+  "summary": "A 12,000 lb synthetic-rope winch (Warn ZEON XD 12-S) is the core, powered through a dedicated 1/0 AWG cable run to the 12 V battery under the rear seat because the hybrid has no battery under the bonnet. Soft recovery gear (MAXTRAX ropes, Core and Fuse shackles, ring, Hitch 50) is all stocked in the EU, with boards, a jack and a hard-mounted twin compressor completing self-recovery. The hand-tool kit is built around textile rolls to save weight, with a cordless impact wrench, a jump starter and a hybrid-capable scan tool. Spares are mostly fluids and consumables: almost none of the Tundra's known faults can be fixed with carried parts, so the best spare is a truck with all recalls and updates done before departure.",
+  "budgets": {
+    "weight_note": "Researcher tallies; the follow-up used the 32 kg winch weight. Winch mount/bumper, spare wheel, board pins and the Fuse shackle are not in item weights. About half the weight rests on estimates.",
+    "weight_essential_tier_kg": "about 132 (first-pass tally about 138 with the 38.1 kg winch; minus 6 kg for the official 32 kg figure; hand-tool kit 14.4 kg in place of 16)",
+    "weight_nice_to_have_tier_kg": "about 60: Deadman anchor 5.0, second board pair 9.0, snow chains about 10, tyre levers/bead tools 4.0, battery chainsaw 5.5, Tirfor T-516 with 20 m wire rope about 25.5 (excluded from items), machete 0.6",
+    "weight_everything_kg": "about 192 (first pass about 198), roughly 28% of a 680 kg payload",
+    "weight_where_to_cut": "Winch plus hybrid cabling is about 38 kg, mostly ahead of the front axle. Spares and hand tools (about 36 kg) are the softest numbers and easiest to trim by 8-10 kg. Seasonal gear (chains, anchor, second boards, chainsaw) is loaded per trip.",
+    "eur_known_note": "No full total attempted; many prices are missing. Sourced EUR (incl. VAT unless stated): winch 2,717; boards 559 plus pins 46.99; Deadman 349.95; ARB Jack 1,379.06 (1,046.19 ex VAT elsewhere); jack base 92.59; compressor 751.69; Indeflate 4 363; deflator 105.13; Speedy Seal II 112.99; snow chains about 297; premium soft-recovery kit about 1,200-1,350 at about 10-11 kg; hybrid power kit about USD 1,000.",
+    "consumables_30_day_baseline_kg": {
+      "engine_oil_top_up_2L": 1.8,
+      "oil_filter_and_gaskets": 0.5,
+      "coolant_2L": 2.3,
+      "ATF_WS_2L": 1.9,
+      "gear_oil_75W85_1_5L": 1.5,
+      "brake_fluid_0_5L": 0.6,
+      "filters_belts_fuses": 1.4,
+      "wheel_hardware": 0.8,
+      "repair_materials_and_sundries": 6.7
+    },
+    "consumables_60_90_day": "Spares are a fixed kit, not consumed by the day. For 60-90 days plan one oil service inside the trip (dusty-road interval 8,000 km): carry 8 L of 0W-20 (about 7.2 kg) and a filter, adding about 5.4 kg over the top-up baseline, or buy 8 L locally. Optional long-trip wear spares add about 3.7 kg.",
+    "toyota_fluids": {
+      "engine_oil": "0W-20 ILSAC GF-6A, 7.3 L with filter (7.7 US qt per owners); US-market prescription, wider range allowed elsewhere. Conflict: the first pass quoted 6.3 L (RWD) / 7.1 L (AWD) and 7.3 L; the follow-up's 7.3 L hybrid figure was adopted.",
+      "coolant_l": "12.4 engine + 4.4 intercooler + 2.1 inverter = 18.9 L (type assumed Toyota Super Long Life, not sourced)",
+      "atf": "Toyota ATF WS: 10-speed 11.7-12.1 L; transfer case 2.05 L (corrects the first pass, which said gear oil)",
+      "gear_oil": "75W-85 GL-5: front diff 1.29 L; rear diff 5.73 L (5.51 L with locker)",
+      "fuel": "122 L tank, RON 91 minimum",
+      "service_intervals_miles": "Oil 10,000 (5,000 on dirt/dust); air filter 30,000; cabin filter 15,000; plugs 40,000; coolant 100,000; ATF 60,000 and diffs 15,000-30,000 under towing/heavy load",
+      "lug_torque_nm": "131 N m aluminium wheels, 209 N m steel wheels (Toyota campaign 24TD01). Conflict: first pass also had 113 N m (21 mm socket), which has no Toyota backing. Lug thread M14 x 1.5.",
+      "part_numbers": "Oil filter 90915-10010 (owners) versus 90915-YZZN3 (Toyota parts page) conflict; drain gasket 90430-12031; air filter 17801-F4010; cabin filter 87139-0C010; belts and plugs not confirmed. Order by VIN.",
+      "diff_torques": "Front diff plugs 39 N m, rear 49 N m, transfer 24 N m, transmission drain 41 N m (member-compiled, some flagged unconfirmed)"
+    },
+    "winch_power": {
+      "battery_location": "12 V battery is under the rear seat; SDHQ instructions confirm.",
+      "recommended": "Fused 1/0 AWG (53 mm2) pair, about 3.2 m per leg, 500 A fuse at the battery (SDHQ-53-3041-XK70, about USD 1,000; install 2-3 hours).",
+      "rejected": "Fuse-box lug (rated about 150 A; centre terminal 350 A) and jump post: owners call them unsafe against about 420-466 A winch draw.",
+      "voltage_drop": "About 1.1 V at 466 A over about 7.6 m of 1/0 (researcher arithmetic); 20 ft of 2 AWG about 1.5 V.",
+      "added_weight_kg": "about 5.5-6.5 (estimate); first pass used 6"
+    },
+    "jump_starting": {
+      "procedure": "Positive to the + terminal under the bonnet in the fuse box, negative to unpainted metal, power switch with brake applied until READY. Never touch orange cables; the hybrid cannot be push-started.",
+      "toyota_bulletin": "T-SB-0033-22: aux battery at least 12.6 V; disconnect negative for storage over 30 days, or run hybrid ON in P for 30 minutes every 2 months."
+    }
+  },
+  "key_findings": [
+    "The hybrid's 12 V battery is under the rear seat, so the winch needs a long fused heavy-cable run (about 7.6 m of 1/0 conductor) or the SDHQ power kit; do not use the fuse-box lug or jump post.",
+    "Warn's catalogue weight for the ZEON XD 12-S is 32 kg, not the 38 kg retailer figure.",
+    "Only SDHQ states hybrid fitment with a ZEON 10/12-S; Rough Country's mount is ruled out and no hidden mount has an EU dealer (plan a US import).",
+    "At 3.7 t the 12-S is marginally under the 1.5x rule; a snatch ring to double the line is the safety margin.",
+    "Kinetic rope sizing rules disagree (MAXTRAX 2-3x vs Factor 55 4:1-6:1); a 24 mm / 12-13 t rope sits between them.",
+    "The jack needs solid lift points, which the vehicle-mods category must supply (sliders, steel bumper or a wheel-lift strap).",
+    "The factory direct TPMS will alarm continuously when aired down.",
+    "Known 3rd-gen faults (main-bearing recall on petrol-only engines, axle-shaft studs on early 2022 builds, fuel-line chafing, neutral creep, reverse lamps) are not fixable with carried parts: confirm by VIN that all recalls and updates are done. The i-FORCE MAX is not in the engine recall.",
+    "Expect stored fault codes after any 12 V disconnect on this platform; Toyota Techstream with a J2534 interface is the only certain full-coverage scan route.",
+    "Snow chains: Konig XG-12 Pro 274 fits 285/65-18; 285/70 R18 has no listed fit, an argument for staying at 285/65 R18."
+  ],
+  "open_questions": [
+    "Which tyre size will be fitted (285/65 R18 stock or 285/70 R18)? It decides the chain choice.",
+    "Will the vehicle-mods category fit sliders or bumpers with jacking points for the ARB Jack?",
+    "Is the spare steel or alloy (torque 209 versus 131 N m; wrench range)?",
+    "Is a US import of the SDHQ kit and hidden mount acceptable, or should the cable run be built locally?",
+    "Is the receiver 2 in (Hitch 50 and HitchLink fit)?",
+    "Is a Tirfor or battery chainsaw wanted for remote trips, given payload cost?",
+    "Is a direct US order for the DMOS shovel acceptable?"
+  ],
+  "excluded": [
+    "Warn Drill Winch: 340 kg pull, cannot move a 3.5 t truck.",
+    "Tirfor T-516 hand winch: about 25 kg all-in and EUR 1,100+ (EUR 920 ex VAT for the machine); carry only for long solo trips.",
+    "Pro Eagle floor jacks: 24-31 kg and no EU dealer.",
+    "Steel Hi-Lift jack: 13-14 kg and kick-back risk.",
+    "Rough Country hidden winch mount 72003: own-brand winch only, 41.7 kg, hybrid exclusions at some retailers.",
+    "Nakatanenga Black Mamba rope: 5.1 kg and polyester (less stretch) for 12.5 t.",
+    "MAXTRAX Lite boards as the only boards: aimed at lighter vehicles.",
+    "Knipex five-Cobra roll: three sizes duplicate for vehicle work.",
+    "Safe Jack kit: US-only.",
+    "Front-mounted winch battery: 15-25 kg ahead of the axle and still needs a rear charge feed."
+  ]
+}

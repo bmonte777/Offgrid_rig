@@ -1,0 +1,54 @@
+{
+  "id": "red-area-light",
+  "category": "astro",
+  "subcategory": "Red lighting",
+  "name": "Red/white dimmable area light for canopy and tailgate",
+  "quantity": 2,
+  "priority": "recommended",
+  "purpose": "A dim red 12 V light for the canopy and tailgate area so you can work without white light spilling into the dark.",
+  "why_this_one": "Marine warm-white/red lamps are the product class built for night-vision use on 12 V and dim by PWM. This is a lead to verify, not a fully sourced pick.",
+  "pick": {
+    "make": "Hella Marine",
+    "model": "EuroLED 75 Dual Colour (warm white / red, 12 V)",
+    "part_number": null,
+    "price_eur": null,
+    "price_basis": "incl_vat",
+    "price_source": "No price found; out of stock at awn.de",
+    "weight_kg": null,
+    "dimensions_mm": null,
+    "power": {
+      "voltage_v": 12,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {
+      "power_note": "under 3 W",
+      "dimming": "PWM or voltage"
+    },
+    "eu_availability": "awn.de (out of stock)"
+  },
+  "location": {
+    "zone": "bed_rear",
+    "notes": "One inside the canopy and one at the tailgate."
+  },
+  "install_notes": "Specify to the electrical designer: red channel on a separate switch from white, PWM dimmer down to a few percent, no on-with-door trigger. Own switch and dimmer.",
+  "runner_up": {
+    "make": null,
+    "model": "Plain red 12 V LED strip on a PWM dimmer along the awning arm",
+    "price_eur": null,
+    "weight_kg": null,
+    "why": "Cheaper option; no IP67 dimmable red strip with an EU price was found. Hella red ambient light at EUR 28.99 is another lead."
+  },
+  "confidence": "estimate",
+  "gaps": [
+    "No price, weight or specs from an opened product page.",
+    "Hella EuroLED 75 price missing."
+  ],
+  "sources": [
+    "awn.de (search summary)",
+    "Reimo",
+    "NauticExpo"
+  ]
+}

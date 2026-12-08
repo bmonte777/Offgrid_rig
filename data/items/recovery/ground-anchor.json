@@ -1,0 +1,50 @@
+{
+  "id": "ground-anchor",
+  "category": "recovery",
+  "subcategory": "Traction and digging",
+  "name": "Ground anchor (deadman)",
+  "quantity": 1,
+  "priority": "recommended",
+  "purpose": "A folding plate buried in sand or wrapped around a rock to give the winch something to pull against where there are no trees.",
+  "why_this_one": "At 5 kg it is the only ground anchor light enough for a payload-limited truck; breaking strength is 15-30 t depending on how it is set up.",
+  "pick": {
+    "make": "Deadman",
+    "model": "Earth Anchor V2",
+    "part_number": null,
+    "price_eur": 349.95,
+    "price_basis": "incl_vat",
+    "price_source": "4x4 Sint Annaland (NL)",
+    "weight_kg": 5.0,
+    "dimensions_mm": "500 x 200 x 100 (packed)",
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {},
+    "eu_availability": "4x4 Sint Annaland (NL), in stock"
+  },
+  "location": {
+    "zone": "carried",
+    "notes": "In the bed; load for sand or desert trips."
+  },
+  "install_notes": "Packed 50 x 20 x 10 cm. MBS 33,200-66,400 lb (15.1-30.1 t) by configuration; another listing quotes from 16,600 lb for the single-leg setup. In sand bury it about 0.6-1 m deep in basket configuration (depth unverified). Zero-weight fallback: bury the spare wheel as a deadman with the tree protector. First add-on for solo sand or desert trips.",
+  "runner_up": {
+    "make": "Pull-Pal",
+    "model": "Folding steel plough anchor",
+    "price_eur": null,
+    "weight_kg": null,
+    "why": "Choose it only if a big anchor is wanted; believed 15-20 kg, so poor for payload, and no EU source found."
+  },
+  "confidence": "partly_sourced",
+  "gaps": [
+    "Burial depth unverified (Expedition Portal page returned 403).",
+    "Pull-Pal weight, rating and EU availability not retrieved."
+  ],
+  "sources": [
+    "4x4 Sint Annaland",
+    "Offroad Alliance"
+  ]
+}

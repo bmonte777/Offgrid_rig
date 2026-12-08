@@ -1,0 +1,63 @@
+{
+  "id": "water-pump",
+  "category": "water",
+  "subcategory": "Pumping & plumbing",
+  "name": "12 V water pump",
+  "quantity": 1,
+  "priority": "essential",
+  "purpose": "Pushes water from the tank to the tap and shower outlet. A small, low-flow diaphragm pump suits a rig where every litre counts.",
+  "why_this_one": "The current-production equivalent of the discontinued Trail King 7: 7.6 L/min, safe to run dry, and the 2.0 bar version leaves headroom for a UV unit, a carbon filter or a gas heater.",
+  "pick": {
+    "make": "Shurflo (Pentair)",
+    "model": "Aqua King II Junior 2.0, 2.0 bar version (4128-110-E04 / A04)",
+    "part_number": "4128-110-E04",
+    "price_eur": 124.95,
+    "price_source": "Toplicht (search summary); 156.97 at Nautimarket",
+    "weight_kg": null,
+    "dimensions_mm": "208 x 124 x 104",
+    "power": {
+      "voltage_v": 12,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {
+      "flow_l_min": 7.6,
+      "shutoff_bar": "2.0 (1.4 bar versions also exist)",
+      "current_a": "3 max (Pentair Europe table), 3.5 max (Pentair US page)",
+      "run_dry": "can run dry without damage",
+      "weight_assumed_max_kg": 1.9
+    },
+    "eu_availability": "Toplicht (Hamburg), Nautimarket; marine stockists",
+    "price_basis": "incl_vat"
+  },
+  "location": {
+    "zone": "bed_front",
+    "notes": "On the canopy bulkhead beside the 42 L tank, on rubber feet."
+  },
+  "install_notes": "Fit the Shurflo screw-on inlet strainer (11.50 EUR) on the inlet and a 12 V switch at the tailgate (the Reich outlet has a built-in pump switch). Hose connectors are 2.90 EUR each. Drain the pump and hoses on freezing nights. Weight is not published; up to 1.9 kg can be assumed from the same-housing Standard model.",
+  "runner_up": {
+    "make": "Shurflo (Pentair)",
+    "model": "Trail King 10 / Lilie 'Shurflo Classic'",
+    "price_eur": 115.0,
+    "weight_kg": null,
+    "why": "Choose it for the in-stock camping-shop option (10.6 L/min, 2.1 bar, 6.5 A, 115-129 EUR); or buy any remaining Trail King 7 (LS204, 59.99 EUR) stock, which is identical in role."
+  },
+  "confidence": "partly_sourced",
+  "gaps": [
+    "Weight of the Junior is not published (up to 1.9 kg assumed from the Standard model); weight_kg left null.",
+    "Toplicht price comes from a search summary (page gave 404).",
+    "Trail King 7 availability conflict (Reimo discontinued, Fritz Berger sold out); no successor statement found.",
+    "Whale, Jabsco and Seaflo pumps not researched.",
+    "Shipping to Portugal not checked."
+  ],
+  "sources": [
+    "Pentair Europe",
+    "Pentair US",
+    "Toplicht",
+    "Nautimarket",
+    "Fritz Berger",
+    "Reimo"
+  ]
+}

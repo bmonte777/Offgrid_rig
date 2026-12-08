@@ -1,0 +1,60 @@
+{
+  "id": "main-stove",
+  "category": "food",
+  "subcategory": "Stoves",
+  "name": "Main stove (two-burner LPG)",
+  "quantity": 1,
+  "priority": "essential",
+  "purpose": "The daily cooker, set up on the tailgate. It runs from screw cartridges or an LPG cylinder, with piezo ignition and windshields for simmering in wind.",
+  "why_this_one": "EU-made stainless two-burner that takes both cartridges and cylinders, and ships with the DIN adapter for cylinders. The US Partner Steel has no EU retailer in the results.",
+  "pick": {
+    "make": "Primus",
+    "model": "Tupike Stove II DE",
+    "part_number": null,
+    "price_eur": 233.66,
+    "price_basis": "incl_vat",
+    "price_source": "Bergfreunde (list EUR 284.95)",
+    "weight_kg": 4.3,
+    "dimensions_mm": "475 x 295 x 82 (packed)",
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {
+      "listed_capacity_w": 3000,
+      "gas_consumption_g_per_h": "180 (Bergfreunde) / 215 (other retailers)",
+      "fuel": "butane/propane via cylinder or screw cartridge",
+      "ignition": "piezo",
+      "includes": "DIN combi adapter, windshields, drip tray"
+    },
+    "eu_availability": "Bergfreunde (EUR 233.66), Snowleader (EUR 279.90 list); made in Europe"
+  },
+  "location": {
+    "zone": "tailgate",
+    "notes": "Cooks on the lowered tailgate; stows in a Wolf Pack Pro box."
+  },
+  "install_notes": "Regulator pressure (30/37/50 mbar) and the hose/regulator for Portuguese and Alugas bottles are unconfirmed; check before travel. At 180-215 g/h, the 200 g/day plan is about one hour of full-power use per day.",
+  "runner_up": {
+    "make": "Partner Steel",
+    "model": "18 in two-burner",
+    "price_eur": null,
+    "weight_kg": 5.0,
+    "why": "Heavier (about 5 kg, 10,000 BTU per burner) and found only at North American retailers, so not buyable in the EU on this evidence. Lighter alternative: Gemini II (889 g, 4.6 kW) from a UK retailer, but it is a lightweight single-style stove, not a family cooker."
+  },
+  "confidence": "sourced",
+  "gaps": [
+    "Whether the 3,000 W is per burner or total is unclear across retailers.",
+    "Regulator pressure variant for Portuguese and Alugas bottles not confirmed.",
+    "Partner Steel price not given in the notes."
+  ],
+  "sources": [
+    "Bergfreunde",
+    "Snowleader",
+    "Liberty Mountain",
+    "Cascade River Gear",
+    "Ultralight Outdoor Gear (Gemini II)"
+  ]
+}

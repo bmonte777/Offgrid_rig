@@ -1,0 +1,70 @@
+{
+  "id": "medication-pouch",
+  "category": "comms",
+  "subcategory": "Medical",
+  "name": "Medication pouch (categories, 30-day baseline)",
+  "quantity": 1,
+  "priority": "essential",
+  "purpose": "A bagged and labelled set of everyday and physician-directed medicine categories for the family, with instructions kept with each category. This catalogue lists categories only, with no doses; the owner and a doctor decide the specific medicines.",
+  "why_this_one": "NOLS and the Wilderness Medical Society both advise bagging each condition's medicines together, avoiding liquids and including instructions. The three-month plan covers each person's regular medicines plus a reserve.",
+  "pick": {
+    "make": null,
+    "model": "Assembled categories (no single product)",
+    "part_number": null,
+    "price_eur": null,
+    "price_basis": null,
+    "price_source": null,
+    "weight_kg": 0.5,
+    "dimensions_mm": null,
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {
+      "categories": [
+        "pain and fever relief, adult and child forms",
+        "anti-inflammatory",
+        "antihistamine, oral and topical",
+        "anti-diarrhoeal and oral rehydration salts",
+        "anti-nausea / motion sickness",
+        "antacid / acid reducer",
+        "mild laxative",
+        "decongestant, cough and throat",
+        "antiseptic, antimicrobial ointment, antifungal, hydrocortisone, burn gel, sun/after-sun",
+        "eye wash and eye/ear preparations",
+        "each person's regular medicines with a full 3-month supply plus reserve",
+        "physician-directed emergency items (severe-allergy auto-injector, inhaler, anti-nausea tablets, short list of antibiotics by problem type)"
+      ],
+      "planned_supply": "3 months (the 30-day baseline is a third of it)",
+      "combined_weight_with_paediatric_module_kg_estimate": 1.0
+    },
+    "eu_availability": null
+  },
+  "location": {
+    "zone": "cab_front",
+    "notes": "Cab footwell box or insulated drawer, not the canopy roof space."
+  },
+  "install_notes": "Check expiry dates before each trip. Physician-directed items need a prescription from the family's doctor.",
+  "runner_up": {
+    "make": null,
+    "model": null,
+    "price_eur": null,
+    "weight_kg": null,
+    "why": ""
+  },
+  "confidence": "estimate",
+  "gaps": [
+    "Categories only; no doses or products, by design.",
+    "Weight is a 1.0 kg estimate combined with the paediatric module.",
+    "American Red Cross and Cruz Vermelha lists not retrieved.",
+    "Weight 0.5 kg is half of the notes' 1.0 kg combined estimate with the paediatric module."
+  ],
+  "sources": [
+    "CDC Yellow Book",
+    "NOLS",
+    "Wilderness Medical Society"
+  ]
+}

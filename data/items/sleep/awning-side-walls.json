@@ -1,0 +1,54 @@
+{
+  "id": "awning-side-walls",
+  "category": "sleep",
+  "subcategory": "Awning",
+  "name": "Awning side wall kit",
+  "quantity": 1,
+  "priority": "recommended",
+  "purpose": "Zip-on walls with three windows and a door that turn the awning into an enclosed room. It doubles as a wet-weather kitchen and living space.",
+  "why_this_one": "A walled 270 awning replaces a separate family ground tent for a similar weight and is the maker's own kit for the chosen awning. It gives rain and wind shelter, but not insect protection on its own.",
+  "pick": {
+    "make": "Alu-Cab",
+    "model": "270 Shadow side wall kit",
+    "part_number": null,
+    "price_eur": 1464.22,
+    "price_basis": "incl_vat",
+    "price_source": "Sahara4x4 (Spain, 21 % VAT)",
+    "weight_kg": 15.2,
+    "dimensions_mm": null,
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {
+      "contents": "3 windows, 1 entrance door, 2 extra awning legs",
+      "fabric": "190 gsm Ripblock with PVC ground flap"
+    },
+    "eu_availability": "Sahara4x4 (Spain)"
+  },
+  "location": {
+    "zone": "awning_side",
+    "notes": "Hangs from the awning arms along the open sides."
+  },
+  "install_notes": "Alu-Cab's page also shows 0.66 kg, apparently an error; 15.2 kg is the confirmed figure. Not stated whether windows and door have insect mesh.",
+  "runner_up": {
+    "make": "Thule",
+    "model": "Awning walls (for Approach 2 L tent only)",
+    "price_eur": 499.95,
+    "weight_kg": null,
+    "why": "Only relevant with the Thule tent, whose awning walls attach to the tent itself; not usable with the Alu-Cab awning."
+  },
+  "confidence": "sourced",
+  "gaps": [
+    "Not stated whether windows/door have insect mesh.",
+    "Runner-up weight not given."
+  ],
+  "sources": [
+    "Alu-Cab side wall kit page",
+    "Sahara4x4",
+    "Krave Automotive"
+  ]
+}

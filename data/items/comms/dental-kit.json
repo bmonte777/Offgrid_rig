@@ -1,0 +1,55 @@
+{
+  "id": "dental-kit",
+  "category": "comms",
+  "subcategory": "Medical",
+  "name": "Emergency dental kit (Dentanurse)",
+  "quantity": 1,
+  "priority": "recommended",
+  "purpose": "Temporary cement and tools to refit a lost crown or filling or dress a broken tooth until a dentist is reached.",
+  "why_this_one": "A slim kit with mirror, cement and instructions, recommended by the CDC and BLM lists. Add floss, wax and clove oil.",
+  "pick": {
+    "make": "Dentanurse",
+    "model": "First Aid Kit for Teeth",
+    "part_number": null,
+    "price_eur": null,
+    "price_basis": null,
+    "price_source": "GBP 13.26 direct with free worldwide postage; UK chandlers GBP 14.95-26.90 (no EUR price)",
+    "weight_kg": 0.2,
+    "dimensions_mm": null,
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {
+      "format": "slim flat pack or crush-resistant tube",
+      "weight_note": "one retailer's figure, possibly packed weight"
+    },
+    "eu_availability": null
+  },
+  "location": {
+    "zone": "canopy_wall_right",
+    "notes": "In the main kit box."
+  },
+  "install_notes": "Add floss, dental wax and clove oil per the BLM list.",
+  "runner_up": {
+    "make": null,
+    "model": null,
+    "price_eur": null,
+    "weight_kg": null,
+    "why": ""
+  },
+  "confidence": "partly_sourced",
+  "gaps": [
+    "No runner-up; no Lifesystems dental kit found.",
+    "No EUR price.",
+    "Weight is one retailer's figure."
+  ],
+  "sources": [
+    "Dentanurse",
+    "Seasafe",
+    "BLM"
+  ]
+}

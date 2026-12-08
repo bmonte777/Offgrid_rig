@@ -1,0 +1,57 @@
+{
+  "id": "searchlight",
+  "category": "comms",
+  "subcategory": "Safety & security",
+  "name": "Rechargeable searchlight (Fenix LR40R V2.0)",
+  "quantity": 1,
+  "priority": "optional",
+  "purpose": "A long-throw handheld searchlight for recovery work, checking surroundings and search. It replaces a roof-mounted spotlight.",
+  "why_this_one": "15,000 lm and a 900 m beam in an 843 g USB-C rechargeable body. It is heavy but replaces fixed lights.",
+  "pick": {
+    "make": "Fenix",
+    "model": "LR40R V2.0",
+    "part_number": null,
+    "price_eur": 245.99,
+    "price_basis": "incl_vat",
+    "price_source": "heise Preisvergleich (12 offers)",
+    "weight_kg": 0.843,
+    "dimensions_mm": "175 long, 82 head",
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {
+      "lumens": "15,000 max, 10 min",
+      "beam_m": 900,
+      "levels": 7,
+      "ip_rating": "IPX8",
+      "runtime_h_min": "177 at minimum",
+      "charging": "USB-C"
+    },
+    "eu_availability": null
+  },
+  "location": {
+    "zone": "cab_front",
+    "notes": "Driver's door pocket or seat-back holster."
+  },
+  "install_notes": "Charge via USB-C lead. The price site lists a CR123 cell, which is clearly wrong for this lamp.",
+  "runner_up": {
+    "make": "Ledlenser",
+    "model": "P18R",
+    "price_eur": 178.69,
+    "weight_kg": null,
+    "why": "Choose it for a cheaper searchlight from EUR 178.69; lumens and weight not shown."
+  },
+  "confidence": "partly_sourced",
+  "gaps": [
+    "Power source not confirmed; the price site's single CR123 is wrong.",
+    "Ledlenser lumens and weight not shown."
+  ],
+  "sources": [
+    "heise Preisvergleich Fenix LR40R V2.0",
+    "heise Preisvergleich Ledlenser P18R"
+  ]
+}

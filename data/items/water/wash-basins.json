@@ -1,0 +1,53 @@
+{
+  "id": "wash-basins",
+  "category": "water",
+  "subcategory": "Hygiene",
+  "name": "Collapsible wash basins, 10 L",
+  "quantity": 2,
+  "priority": "essential",
+  "purpose": "Two folding basins, one for washing up and one for body and laundry, so no fixed sink or grey tank is needed.",
+  "why_this_one": "132 g each and 24.25 EUR, with a steel-wire rim that holds its shape and a pack size of 13.5 x 4 cm.",
+  "pick": {
+    "make": "Sea to Summit",
+    "model": "Kitchen Sink 10 L",
+    "price_eur": 24.25,
+    "price_source": "Outdoortrends (RRP 29.89)",
+    "weight_kg": 0.132,
+    "dimensions_mm": "380 diameter x 140 (packs to 135 x 40)",
+    "specs": {
+      "material": "70D nylon, steel-wire rim",
+      "capacity_l": 10
+    },
+    "eu_availability": "Outdoortrends, in stock",
+    "part_number": null,
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "price_basis": "incl_vat"
+  },
+  "location": {
+    "zone": "carried",
+    "notes": "Packed flat in a drawer."
+  },
+  "install_notes": "The weight is retailer-weighed. The Ultra-Sil version (55 g, 34.95 EUR at the maker's EU shop) is lightest but thinner.",
+  "runner_up": {
+    "make": "Ortlieb",
+    "model": "Folding Bowl 10 L",
+    "price_eur": 26.54,
+    "weight_kg": 0.26,
+    "why": "Choose it for a stiffer, more puncture-resistant bowl (260 g, about 27-30 EUR); the 55 g Sea to Summit Ultra-Sil is the lighter option."
+  },
+  "confidence": "partly_sourced",
+  "gaps": [
+    "Ultra-Sil and Ortlieb figures come from search summaries."
+  ],
+  "sources": [
+    "Outdoortrends",
+    "Bergfreunde",
+    "Sea to Summit EU"
+  ]
+}

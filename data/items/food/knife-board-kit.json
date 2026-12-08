@@ -1,0 +1,55 @@
+{
+  "id": "knife-board-kit",
+  "category": "food",
+  "subcategory": "Kitchen kit",
+  "name": "Folding knives, peeler and board",
+  "quantity": 1,
+  "priority": "recommended",
+  "purpose": "A small kit of folding kitchen knives, a peeler and a cutting board, wrapped in a microfibre cloth.",
+  "why_this_one": "Keeps the knife block out of the truck: three folding Opinel tools and a board in one pack of about 0.5 kg.",
+  "pick": {
+    "make": "Opinel",
+    "model": "Nomad Cooking Kit",
+    "part_number": null,
+    "price_eur": 69.9,
+    "price_basis": "incl_vat",
+    "price_source": "Snowleader list price (EUR 55.90 on promotion)",
+    "weight_kg": 0.5,
+    "dimensions_mm": null,
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {
+      "contents": "No.12 serrated folding knife, No.10 folding knife with corkscrew/opener, No.06 peeler, 20 x 13 cm board, microfibre cloth",
+      "weight_quoted_kg": "about 0.4 / 0.57 / 0.6 by different sellers"
+    },
+    "eu_availability": "Snowleader and other EU shops"
+  },
+  "location": {
+    "zone": "carried",
+    "notes": "In a Wolf Pack Pro box with the kitchen kit."
+  },
+  "install_notes": "Weight used is the notes' roll-up figure of about 0.5 kg.",
+  "runner_up": {
+    "make": "Sea to Summit",
+    "model": "Detour Stainless Steel Kitchen Knife (fixed blade)",
+    "price_eur": 39.95,
+    "weight_kg": 0.148,
+    "why": "Choose it for a full-size fixed-blade chef's knife (148 g, 25.5 cm long); it is a good addition to the Opinel kit."
+  },
+  "confidence": "partly_sourced",
+  "gaps": [
+    "Weight conflicts between sellers.",
+    "Price basis assumed to include VAT."
+  ],
+  "sources": [
+    "Overland Expo",
+    "Snowleader",
+    "REI",
+    "Sea to Summit EU"
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "fishing-kit",
+  "category": "food",
+  "subcategory": "Food stock",
+  "name": "Compact fishing kit",
+  "quantity": 1,
+  "priority": "optional",
+  "purpose": "A telescopic travel rod and reel with a small tackle box for coastal or lake stays. It is an uncounted bonus protein source.",
+  "why_this_one": "A rod and reel combo weighs roughly 0.3-0.55 kg, so a kit with tackle is about 0.6 kg for a possible meal. Its yield is unpredictable and stays out of the calorie budget.",
+  "pick": {
+    "make": null,
+    "model": "Telescopic travel rod and reel with small tackle box",
+    "part_number": null,
+    "price_eur": null,
+    "price_basis": null,
+    "price_source": "No product or EUR price verified",
+    "weight_kg": 0.6,
+    "dimensions_mm": null,
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {
+      "rod_weights_g": "96 (1.8 m) to about 190-194; combo about 267"
+    },
+    "eu_availability": "Decathlon IE/UK listings (search summaries)"
+  },
+  "location": {
+    "zone": "carried",
+    "notes": "Stowed with the camp kit."
+  },
+  "install_notes": "Fishing rules were not researched and are outside this catalogue's scope.",
+  "runner_up": {
+    "make": null,
+    "model": null,
+    "price_eur": null,
+    "weight_kg": null,
+    "why": null
+  },
+  "confidence": "estimate",
+  "gaps": [
+    "No product, price or packed length verified.",
+    "Weights are from search summaries.",
+    "No runner-up named in the notes."
+  ],
+  "sources": [
+    "Decathlon IE",
+    "Decathlon UK"
+  ]
+}

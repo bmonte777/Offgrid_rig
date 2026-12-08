@@ -1,0 +1,64 @@
+{
+  "id": "awning",
+  "category": "sleep",
+  "subcategory": "Awning",
+  "name": "Side awning, 270 degree (2.6 m)",
+  "quantity": 1,
+  "priority": "recommended",
+  "purpose": "A freestanding quarter-circle awning that gives 10 square metres of shade and a wet-weather living and kitchen area beside the truck. One person can set it up.",
+  "why_this_one": "It is the lightest of the strong 270 awnings (24 kg), has a silver sun-reflective coating that helps in hot weather, and is available from an Iberian dealer in EUR. Alu-Cab brackets fit the canopy load bars.",
+  "pick": {
+    "make": "Alu-Cab",
+    "model": "270 Shadow Awning 2.6 m (AWN-LHS / AWN-RHS)",
+    "part_number": null,
+    "price_eur": 1707.0,
+    "price_basis": "incl_vat",
+    "price_source": "Sahara4x4 (Spain, 21 % VAT); EUR 1,410.74 ex VAT",
+    "weight_kg": 24,
+    "dimensions_mm": null,
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {
+      "shade_m2": 10,
+      "closed_length_mm": 2600,
+      "fabric": "315 gsm polyester, acrylic resin, silver reflective, mould resistant",
+      "setup": "one person",
+      "versions": "left-hand and right-hand",
+      "storm_kit_eur": 96.8,
+      "gutter_kit_eur": 138.0,
+      "lighter_2m_version": "2.0 m Shadow: 18.5 kg, 6.1 m2 shade, closed length 2000 mm"
+    },
+    "eu_availability": "Sahara4x4 (Spain)"
+  },
+  "location": {
+    "zone": "awning_side",
+    "notes": "Along one side of the canopy and tent, bracketed to the load bars or the canopy side; the 2.6 m length overhangs the 5.5 ft canopy."
+  },
+  "install_notes": "Bracket to the load bars or tent; put the awning on the side opposite other heavy side-mounted items. Pole and guy it in wind even though it is freestanding; no wind rating is published for the Shadow. Add the storm kit.",
+  "runner_up": {
+    "make": "Darche",
+    "model": "Eclipse 270 Freestanding LED G3",
+    "price_eur": null,
+    "weight_kg": 26,
+    "why": "Choose it for a published freestanding wind rating (30 km/h) and integrated LED lighting. For less weight, take Alu-Cab's own 2 m Shadow (18.5 kg, 6.1 m2) and give up 3.9 m2 of shade. The Bush Company 270 XT MAX is strongest but 33.5 kg."
+  },
+  "confidence": "partly_sourced",
+  "gaps": [
+    "Weight of mounting brackets not found.",
+    "No wind rating published for the Shadow.",
+    "No EU price for the Darche runner-up.",
+    "Overhang beyond the 5.5 ft canopy needs checking on the real truck."
+  ],
+  "sources": [
+    "Alu-Cab 270 Shadow page",
+    "Sahara4x4",
+    "Darche",
+    "BCF",
+    "4X4 Australia"
+  ]
+}

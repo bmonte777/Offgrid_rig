@@ -1,0 +1,51 @@
+{
+  "id": "fridge-fixing-kit",
+  "category": "food",
+  "subcategory": "Cooling",
+  "name": "Fridge tie-down (fixing kit)",
+  "quantity": 1,
+  "priority": "recommended",
+  "purpose": "Four heavy-duty straps and anchor points that hold the fridge in place on rough tracks. It is the light way to secure the fridge when no slide is fitted.",
+  "why_this_one": "Weighs 0.8 kg against 24.7 kg for the slide, and Dometic states it suits all CFX fridges.",
+  "pick": {
+    "make": "Dometic",
+    "model": "CFX Fixing Kit",
+    "part_number": "9108300002",
+    "price_eur": null,
+    "price_basis": null,
+    "price_source": "Only placeholder prices on Dometic global page",
+    "weight_kg": 0.8,
+    "dimensions_mm": null,
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {
+      "contents": "4 x 1.5 m straps with buckles, 4 low-profile anchor points, hardware"
+    },
+    "eu_availability": "Not confirmed; the German store page returned 404"
+  },
+  "location": {
+    "zone": "bed_rear",
+    "notes": "Anchor points on the bed floor or tie-down rails around the fridge."
+  },
+  "install_notes": "Fit the anchor points into the bed floor or the airline rails with backing plates. Not needed if the slide (which includes straps) is fitted.",
+  "runner_up": {
+    "make": null,
+    "model": null,
+    "price_eur": null,
+    "weight_kg": null,
+    "why": null
+  },
+  "confidence": "partly_sourced",
+  "gaps": [
+    "No usable EUR price or EU stockist.",
+    "No runner-up named in the notes (a generic ratchet-strap set would be the fallback)."
+  ],
+  "sources": [
+    "Dometic global CFX Fixing Kit page"
+  ]
+}

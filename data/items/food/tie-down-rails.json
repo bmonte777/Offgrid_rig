@@ -1,0 +1,55 @@
+{
+  "id": "tie-down-rails",
+  "category": "food",
+  "subcategory": "Bed storage",
+  "name": "Airline tie-down rails",
+  "quantity": 2,
+  "priority": "recommended",
+  "purpose": "Aluminium rails bolted to the bed floor or canopy frame, so boxes and the fridge can be strapped down anywhere along them.",
+  "why_this_one": "Two 1 m rails add under 1.1 kg, against 55 kg for the Front Runner Pro Bed frame, and let strapped boxes replace a heavy drawer deck.",
+  "pick": {
+    "make": "Kaiserkraft",
+    "model": "Airline rail 2042, 1000 mm",
+    "part_number": null,
+    "price_eur": 24.45,
+    "price_basis": "ex_vat",
+    "price_source": "Kaiserkraft export, EUR 48.90 per pack of two ex VAT (EUR 500 minimum order)",
+    "weight_kg": 0.56,
+    "dimensions_mm": "1000 x 42 x 9.5",
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {
+      "profile": "semi-circular, 20 mm holes at 25 mm pitch",
+      "finish": "anodised aluminium",
+      "weight_basis": "0.56 kg given for the item; unclear whether per rail or per pack of two"
+    },
+    "eu_availability": "Kaiserkraft export shop; EUR 500 minimum order; no retail source found"
+  },
+  "location": {
+    "zone": "bed_front",
+    "notes": "Along the bed floor or canopy frame, each box stack strapped to at least two rails."
+  },
+  "install_notes": "Bolt through the bed floor or canopy frame with backing plates. No load rating was found, so treat capacity as unverified. Single-stud or double-stud fittings are not sourced.",
+  "runner_up": {
+    "make": null,
+    "model": null,
+    "price_eur": null,
+    "weight_kg": null,
+    "why": null
+  },
+  "confidence": "partly_sourced",
+  "gaps": [
+    "No load rating, fittings or retail EUR source.",
+    "Weight may be per pack of two rather than per rail.",
+    "No runner-up named in the notes."
+  ],
+  "sources": [
+    "Kaiserkraft export airline rail 2042",
+    "US Cargo Control (L-track rating note)"
+  ]
+}

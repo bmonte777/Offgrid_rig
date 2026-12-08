@@ -1,0 +1,54 @@
+{
+  "id": "plumbing-fittings",
+  "category": "water",
+  "subcategory": "Pumping & plumbing",
+  "name": "Hoses, strainer and fittings kit",
+  "quantity": 1,
+  "priority": "essential",
+  "purpose": "The pipework that joins tank, pump, accumulator, UV unit and outlets: hose, inlet strainer, T-pieces and connectors.",
+  "why_this_one": "Standard camping-shop parts; no single product was sourced, so this line holds the first-pass weight allowance.",
+  "pick": {
+    "make": null,
+    "model": "Hose, T-pieces, connectors and Shurflo inlet strainer (generic)",
+    "price_eur": null,
+    "price_source": null,
+    "weight_kg": 3.0,
+    "dimensions_mm": null,
+    "specs": {
+      "strainer_eur": 11.5,
+      "straight_or_angled_pump_connector_eur": 2.9,
+      "weight_note": "3.0 kg is the first-pass lump allowance for hoses, strainer, tap, fittings, fill hose and adapters"
+    },
+    "eu_availability": "Reimo and other German camping shops",
+    "part_number": null,
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "price_basis": "incl_vat"
+  },
+  "location": {
+    "zone": "bed_front",
+    "notes": "Along the canopy bulkhead between tank, pump and outlets."
+  },
+  "install_notes": "Layout: tank outlet (1/2 inch BSP) to inline strainer, pump, T-piece to the exterior outlet and the shower feed. Quick-connects: GEKA on the fill side, Reich plug coupling on the outlet side.",
+  "runner_up": {
+    "make": null,
+    "model": null,
+    "price_eur": null,
+    "weight_kg": null,
+    "why": null
+  },
+  "confidence": "estimate",
+  "gaps": [
+    "3.0 kg is an estimate and also covers the exterior tap and fill hose, which now have their own lines, so this overlaps them.",
+    "No price total sourced beyond the strainer and connectors.",
+    "No runner-up named in the notes."
+  ],
+  "sources": [
+    "Reimo pump category"
+  ]
+}

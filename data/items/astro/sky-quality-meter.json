@@ -1,0 +1,55 @@
+{
+  "id": "sky-quality-meter",
+  "category": "astro",
+  "subcategory": "Alignment & site",
+  "name": "Sky-quality meter",
+  "quantity": 1,
+  "priority": "optional",
+  "purpose": "A small hand-held meter that measures how dark the sky is, to log and compare sites.",
+  "why_this_one": "The Unihedron SQM-L is the standard hand-held meter with its own display and a 20 degree cone. It gives the measured value on the night, unlike a modelled estimate.",
+  "pick": {
+    "make": "Unihedron",
+    "model": "SQM-L (with lens)",
+    "part_number": null,
+    "price_eur": 199.0,
+    "price_basis": "incl_vat",
+    "price_source": "Teleskop-Express, 8 Dec 2026 (RRP 249; Skypoint EUR 185)",
+    "weight_kg": 0.105,
+    "dimensions_mm": "95 x 60 x 40",
+    "power": {
+      "voltage_v": 9,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {
+      "battery": "one 9 V",
+      "reading_time_s": 8,
+      "astroshop_weight_kg": 0.14
+    },
+    "eu_availability": "Teleskop-Express, Astronome.fr, Skypoint, Telescopiomania"
+  },
+  "location": {
+    "zone": "cab_front",
+    "notes": "Cab door pocket."
+  },
+  "install_notes": "Take readings away from the truck and its lights.",
+  "runner_up": {
+    "make": "Unihedron",
+    "model": "SQM-LU (USB)",
+    "price_eur": null,
+    "weight_kg": null,
+    "why": "Loggable from the mini-PC. EUR price not retrieved."
+  },
+  "confidence": "sourced",
+  "gaps": [
+    "SQM-LU EUR price not retrieved.",
+    "A USB GPS for the mini-PC is low priority; syncing time from the phone also works."
+  ],
+  "sources": [
+    "Teleskop-Express",
+    "Astronome.fr",
+    "Skypoint"
+  ]
+}

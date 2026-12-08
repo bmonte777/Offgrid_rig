@@ -1,0 +1,56 @@
+{
+  "id": "ditch-lights",
+  "category": "vehicle",
+  "subcategory": "Lighting",
+  "name": "Ditch lights (pair)",
+  "quantity": 2,
+  "priority": "recommended",
+  "purpose": "Two small floodlights at the A-pillars or bonnet hinges that light the edges of the track and the corners ahead at low speed.",
+  "why_this_one": "Same small, light, sealed pod used for all the work lights, so one spare covers every position. 3,016 lm for 25 W each.",
+  "pick": {
+    "make": "Lazer Lamps",
+    "model": "Utility-25",
+    "part_number": "00U25-U-B",
+    "price_eur": 129,
+    "price_basis": "converted_gbp",
+    "price_source": "Lazer UK store GBP 108 each; EU dealer price may differ",
+    "weight_kg": 0.36,
+    "dimensions_mm": "80 x 56 x 80",
+    "power": {
+      "voltage_v": 12,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": 25,
+      "daily_wh": null
+    },
+    "specs": {
+      "net_weight_change_kg": 0.72,
+      "net_weight_basis": "sourced lamp weights (all lamps in this line)",
+      "lumens": 3016,
+      "current_a_at_14_4v": 1.6,
+      "beam": "78 x 78 degrees",
+      "ip": "IP68/IP69K"
+    },
+    "eu_availability": "Sold through Lazer's European dealers; not checked."
+  },
+  "location": {
+    "zone": "roofline_front",
+    "notes": "A-pillars or bonnet hinges."
+  },
+  "install_notes": "Pair draws 50 W, 3.2 A. Vehicle-specific ditch-light brackets for the 3rd-gen Tundra were not found; fabricate or source brackets. Wire through the switch controller.",
+  "runner_up": {
+    "make": "Lazer Lamps",
+    "model": "Utility-45 (00U45)",
+    "price_eur": 187,
+    "weight_kg": 1.26,
+    "why": "Choose it for a wider, brighter flood: 4,560 lm, 45 W, 3.1 A, 1.26 kg each."
+  },
+  "confidence": "partly_sourced",
+  "gaps": [
+    "Tundra-specific bracket part numbers not found.",
+    "Baja Designs and others not compared."
+  ],
+  "sources": [
+    "Lazer Utility-25"
+  ]
+}

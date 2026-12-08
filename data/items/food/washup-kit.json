@@ -1,0 +1,53 @@
+{
+  "id": "washup-kit",
+  "category": "food",
+  "subcategory": "Kitchen kit",
+  "name": "Wash-up kit",
+  "quantity": 1,
+  "priority": "essential",
+  "purpose": "A 10 L collapsible sink with scrubber, scraper, cloths, towel and a bottle of biodegradable wash.",
+  "why_this_one": "All the washing kit in one 267 g pack. Scraping plates first and using a two-basin routine is the usual low-water method.",
+  "pick": {
+    "make": "Sea to Summit",
+    "model": "Camp Kitchen Clean Up Kit",
+    "part_number": null,
+    "price_eur": 49.95,
+    "price_basis": "incl_vat",
+    "price_source": "Sea to Summit EU store",
+    "weight_kg": 0.267,
+    "dimensions_mm": "131 x 136 x 60 (packed)",
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {
+      "unpacked_weight_kg": 0.215,
+      "sink_l": 10
+    },
+    "eu_availability": "Sea to Summit EU store, in stock"
+  },
+  "location": {
+    "zone": "carried",
+    "notes": "In a Wolf Pack Pro box with the kitchen kit."
+  },
+  "install_notes": "Pair with the 20 L rinse sink for a two-basin wash.",
+  "runner_up": {
+    "make": "Ortlieb",
+    "model": "Folding Bowl 5 L",
+    "price_eur": 28.0,
+    "weight_kg": 0.2,
+    "why": "Choose it for a sturdier single bowl (200 g, 5-year warranty); Ortlieb says it must not be used to store or transport food or drinking water."
+  },
+  "confidence": "sourced",
+  "gaps": [
+    "Water used per wash-up is not measured.",
+    "Price basis assumed to include VAT."
+  ],
+  "sources": [
+    "Sea to Summit EU",
+    "Ortlieb"
+  ]
+}

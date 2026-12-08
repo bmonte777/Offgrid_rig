@@ -1,0 +1,49 @@
+{
+  "id": "soft-bags",
+  "category": "astro",
+  "subcategory": "Transport",
+  "name": "Padded soft bags for scope, mount and tripod",
+  "quantity": 1,
+  "priority": "recommended",
+  "purpose": "Padded bags for the telescope, tripod and tracker, carried in the sealed canopy drawers.",
+  "why_this_one": "Oklop bags weigh a fraction of a hard case and are enough when the canopy itself is dust-sealed. Using them instead of a second hard case saves about 4-5 kg.",
+  "pick": {
+    "make": "Oklop",
+    "model": "Padded bags (mount, refractor, tracker)",
+    "part_number": null,
+    "price_eur": null,
+    "price_basis": "converted_gbp",
+    "price_source": "First Light Optics: tracker GBP 39; CEM40/CGX GBP 45; 40 l backpack GBP 89; 125/975 refractor GBP 59; 150/750 Newtonian GBP 82",
+    "weight_kg": null,
+    "dimensions_mm": null,
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {},
+    "eu_availability": "UK shop; import VAT applies"
+  },
+  "location": {
+    "zone": "bed_rear",
+    "notes": "In canopy drawers."
+  },
+  "install_notes": "Optics and cameras ride in foam, heaviest end down, on a closed-cell foam layer away from the tailgate. Notes estimate 6-8 kg for a second hard case or bags.",
+  "runner_up": {
+    "make": null,
+    "model": null,
+    "price_eur": null,
+    "weight_kg": null,
+    "why": null
+  },
+  "confidence": "estimate",
+  "gaps": [
+    "No runner-up named in the notes.",
+    "Weight, EUR price and the owner's gear sizes unknown."
+  ],
+  "sources": [
+    "First Light Optics"
+  ]
+}

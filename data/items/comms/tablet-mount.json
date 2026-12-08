@@ -1,0 +1,55 @@
+{
+  "id": "tablet-mount",
+  "category": "comms",
+  "subcategory": "Navigation",
+  "name": "Tablet mount (RAM base and powered dock)",
+  "quantity": 1,
+  "priority": "recommended",
+  "purpose": "A bolt-on mount that holds the tablet securely and charges it. It bolts to the passenger-seat rail without drilling.",
+  "why_this_one": "RAM's no-drill base is made for the 2022+ Tundra. A powered dock keeps the tablet charged and locked in on rough tracks.",
+  "pick": {
+    "make": "RAM Mounts",
+    "model": "RAM-VB-148 base + RAM-101-225B2-SAM52CP-V7CU powered dock bundle",
+    "part_number": null,
+    "price_eur": null,
+    "price_basis": null,
+    "price_source": "USD 52.99 base + USD 196.49 bundle (no EUR price found)",
+    "weight_kg": 2.5,
+    "dimensions_mm": null,
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {
+      "weight_note": "estimate: midpoint of 2-3 kg for base, pole, arm and dock; RAM's pages were not readable",
+      "alternative_dock": "RAM-HOL-SAM52CP-1AU EZ-Roll'r (light-duty, landscape only)"
+    },
+    "eu_availability": null
+  },
+  "location": {
+    "zone": "cab_front",
+    "notes": "Passenger seat rail bolts, pole and swing arm."
+  },
+  "install_notes": "Fit the Pro-specific powered dock, fed by USB-C from the house battery.",
+  "runner_up": {
+    "make": "RAM Mounts",
+    "model": "RAM-101B2-TC-SAM54C-V3FCU Tough-Case bundle",
+    "price_eur": null,
+    "weight_kg": null,
+    "why": "Choose it if the tablet stays in the truck permanently; USD 432.49."
+  },
+  "confidence": "estimate",
+  "gaps": [
+    "Weight of 2.5 kg is an estimate.",
+    "No EUR prices or EU stockists.",
+    "Which pole and arm suit the Tundra cab not confirmed."
+  ],
+  "sources": [
+    "RAM Mounts",
+    "RAM Mounts UK",
+    "PB Tech"
+  ]
+}

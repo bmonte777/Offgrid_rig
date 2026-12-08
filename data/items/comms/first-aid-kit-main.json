@@ -1,0 +1,60 @@
+{
+  "id": "first-aid-kit-main",
+  "category": "comms",
+  "subcategory": "Medical",
+  "name": "Main first-aid kit (Lifesystems Mountain Leader Pro)",
+  "quantity": 1,
+  "priority": "essential",
+  "purpose": "The large base first-aid kit for the whole family, with 87 items in a quick-find layout. Everything else in the medical set is a labelled module added to it.",
+  "why_this_one": "Designed for groups of 1-16 on expeditions at 1.13 kg. Wilderness-medicine bodies advise buying a pre-made kit and adding modules rather than building from scratch.",
+  "pick": {
+    "make": "Lifesystems",
+    "model": "Mountain Leader Pro",
+    "part_number": null,
+    "price_eur": null,
+    "price_basis": null,
+    "price_source": "GBP 73.94 (RRP GBP 86.99) at NHBS; sold in the EU by Outnorth, EUR price not retrieved",
+    "weight_kg": 1.13,
+    "dimensions_mm": "290 x 190 x 110",
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {
+      "items": 87,
+      "contents_note": "CE-approved contents; EU kit has 9 wound-closure strips",
+      "nols_checklist": "27-item NOLS list as the benchmark"
+    },
+    "eu_availability": null
+  },
+  "location": {
+    "zone": "canopy_wall_right",
+    "notes": "Red waterproof box at the canopy's nearest side door, reachable without unloading."
+  },
+  "install_notes": "Restock and check expiry dates before each trip. Keep a notepad and pencil with the kit. Label all containers.",
+  "runner_up": {
+    "make": null,
+    "model": null,
+    "price_eur": null,
+    "weight_kg": null,
+    "why": ""
+  },
+  "confidence": "partly_sourced",
+  "gaps": [
+    "EUR price at an EU shop not retrieved (Outnorth 403, Lifesystems 429).",
+    "Full contents list not read.",
+    "No runner-up named in the notes.",
+    "No Portuguese medical-supply retailers identified."
+  ],
+  "sources": [
+    "NHBS",
+    "Mountain Warehouse",
+    "Outnorth",
+    "NOLS",
+    "WMS",
+    "CDC Yellow Book"
+  ]
+}

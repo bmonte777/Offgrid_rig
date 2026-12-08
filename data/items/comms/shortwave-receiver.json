@@ -1,0 +1,56 @@
+{
+  "id": "shortwave-receiver",
+  "category": "comms",
+  "subcategory": "Communications",
+  "name": "Shortwave and SSB radio receiver (Tecsun PL-990x)",
+  "quantity": 1,
+  "priority": "recommended",
+  "purpose": "A portable receiver for long-range news on long, medium and shortwave plus FM, and for listening to amateur and marine SSB traffic. It works when local networks are down.",
+  "why_this_one": "Shortwave with SSB is the only broadcast technology that reaches Iberia from other continents with no local infrastructure. At 611 g and about EUR 330 it is the most capable portable in the notes.",
+  "pick": {
+    "make": "Tecsun",
+    "model": "PL-990x",
+    "part_number": null,
+    "price_eur": 329.95,
+    "price_basis": "incl_vat",
+    "price_source": "K-PO (NL); EUR 295.99-346.37 on German marketplaces, EUR 343 at an Italian ham shop",
+    "weight_kg": 0.611,
+    "dimensions_mm": "198 x 120 x 38",
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {
+      "bands": "LW 100-519 kHz, MW 520-1720 kHz, SW to 29,999 kHz, FM 64-108 MHz",
+      "battery": "18650 lithium-ion (page lists two 2,600 mAh cells)",
+      "supplied": "earbuds, 16 GB microSD, case, USB cable, AN-03L wire antenna"
+    },
+    "eu_availability": null
+  },
+  "location": {
+    "zone": "cab_front",
+    "notes": "In the cab door pocket or glovebox with the roll-up wire antenna."
+  },
+  "install_notes": "Recharge from any USB outlet. Static crashes on AM/SW can act as a crude storm indicator (unverified).",
+  "runner_up": {
+    "make": "Sangean",
+    "model": "ATS-909X2",
+    "price_eur": 249.0,
+    "weight_kg": 0.375,
+    "why": "Choose it for a lighter set (listed 375 g, which looks low) at about EUR 249. A cheaper, ultralight option is the Tecsun PL-330 at EUR 98 (LW/MW/SW with SSB)."
+  },
+  "confidence": "sourced",
+  "gaps": [
+    "Battery life not found; unclear whether it ships with one or two 18650 cells.",
+    "ATS-909X2 SSB/air-band not confirmed by the listing.",
+    "Eton Elite not checked."
+  ],
+  "sources": [
+    "K-PO",
+    "hamradioshop.it",
+    "heise Preisvergleich ATS-909X2 and Tecsun"
+  ]
+}

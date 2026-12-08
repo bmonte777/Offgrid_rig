@@ -1,0 +1,54 @@
+{
+  "id": "trash-dry-bag",
+  "category": "water",
+  "subcategory": "Waste",
+  "name": "Odour-proof interior rubbish bag",
+  "quantity": 1,
+  "priority": "recommended",
+  "purpose": "Roll-top bag that holds food scraps, wet waste and sealed toilet-solids bags inside the canopy without smell or leaks. Lines with ordinary bin bags.",
+  "why_this_one": "Welded seams and a roll-top closure keep odours in, and it weighs only 109 g.",
+  "pick": {
+    "make": "Sea to Summit",
+    "model": "Trash Dry Bag 10 L",
+    "price_eur": 30.96,
+    "price_source": "Outdoortrends (RRP 39.89; 39.95 at Fritz Berger)",
+    "weight_kg": 0.109,
+    "dimensions_mm": "285 x 130 x 280 (closed)",
+    "specs": {
+      "material": "70D nylon, PU coated, welded seams",
+      "liner": "standard 27 L bin liner"
+    },
+    "eu_availability": "Outdoortrends, in stock",
+    "part_number": null,
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "price_basis": "incl_vat"
+  },
+  "location": {
+    "zone": "bed_rear",
+    "notes": "Inside the canopy near the tailgate."
+  },
+  "install_notes": "Carry two if the exterior Trasharoo cannot be mounted. Keep one roll of heavy 100-120 L bin bags too (unsourced practice). Bulk dry rubbish goes in the exterior bag.",
+  "runner_up": {
+    "make": "Loksak",
+    "model": "Opsak odour-proof barrier bags",
+    "price_eur": 14.99,
+    "weight_kg": null,
+    "why": "Choose them as inner liners for the smelliest items; reviews say the closure is the weak point."
+  },
+  "confidence": "partly_sourced",
+  "gaps": [
+    "Opsak price from a search summary; maker page returned an error.",
+    "No compactor product was researched."
+  ],
+  "sources": [
+    "Outdoortrends",
+    "Fritz Berger",
+    "Varusteleka"
+  ]
+}

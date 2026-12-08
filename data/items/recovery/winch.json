@@ -1,0 +1,64 @@
+{
+  "id": "winch",
+  "category": "recovery",
+  "subcategory": "Winch",
+  "name": "Front winch, 12,000 lb synthetic rope",
+  "quantity": 1,
+  "priority": "essential",
+  "purpose": "Self-recovery from the front when the truck is stuck with nobody to pull it out. A 5.4 t winch is the right class for a 3.4-3.7 t loaded truck.",
+  "why_this_one": "The best-sealed (IP68/IP69K) 12,000 lb winch found and sold through EU dealers. The official Warn catalogue weight is 32 kg, 6 kg less than the retailer figure first quoted.",
+  "pick": {
+    "make": "Warn",
+    "model": "ZEON XD 12-S",
+    "part_number": "110012",
+    "price_eur": 2717.0,
+    "price_basis": "incl_vat",
+    "price_source": "GPC Offroad (Germany)",
+    "weight_kg": 32,
+    "dimensions_mm": null,
+    "power": {
+      "voltage_v": 12,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {
+      "rated_pull_kg": 5443,
+      "rope": "9.5 mm x 24.4 m Spydura Pro synthetic",
+      "current_a": "67 A no load, 466 A at rated load",
+      "line_speed_m_min": "9.4 no load, 0.91 at rated load",
+      "gear_ratio": "176:1",
+      "ip_rating": "IP68 / IP69K",
+      "us_list_price_usd": 1779.99
+    },
+    "eu_availability": "GPC Offroad (DE), Taubenreuther (DE) distribute ZEON line"
+  },
+  "location": {
+    "zone": "front_bumper",
+    "notes": "Behind the hidden-winch mount in the front bumper; the mount and bumper are covered by the vehicle-mods category."
+  },
+  "install_notes": "Standard 254.0 x 114.3 mm bolt pattern; supplied with 24.4 m (80 ft) of 9.5 mm Spydura Pro synthetic rope, hawse fairlead, corded remote (3.7 m lead) and HUB wireless receiver. Warn recommends a 650 CCA minimum battery. Confirm the XD control-pack position with the mount maker. Needs the hybrid power kit (see winch-power-kit); the mount is excluded here. Keep the truck in READY while winching. Only SDHQ states hybrid plus ZEON 10/12-S fitment; owners also report C4, CBI (Covert) and RCI bumpers working with 12k winches on hybrids. Rough Country's mount is ruled out (own-brand winch only, 41.7 kg, hybrid exclusions). No EU dealer for the Tundra hidden mounts: plan a US import.",
+  "runner_up": {
+    "make": "Warn",
+    "model": "ZEON XD 10-S (110010)",
+    "price_eur": null,
+    "weight_kg": 32,
+    "why": "Same family, 4,536 kg, 3/8 in x 100 ft rope; choose only if its mount fits better, as it is under 1.5x the loaded weight. An in-stock EU alternative is the rope-less ZEON XC 12 (1-110312) at EUR 2,332.85 incl. VAT and 29.48 kg at Taubenreuther."
+  },
+  "confidence": "partly_sourced",
+  "gaps": [
+    "No price or EU stockist found for the ZEON XD 10-S.",
+    "Retailers list 84-85 lb (38 kg) including box; the 32 kg catalogue figure is used.",
+    "No owner report of a ZEON XD specifically inside a hidden mount on a hybrid TRD Pro; intercooler and radar clearance unconfirmed.",
+    "Rating rule (winch >= 1.5x loaded weight) is background knowledge, not sourced; at 3.7 t the 12-S is marginally under 1.5x."
+  ],
+  "sources": [
+    "Warn Full Line Catalog 2025 p.16-17",
+    "Warn ZEON XD brochure",
+    "GPC Offroad",
+    "Taubenreuther",
+    "tundras.com hybrid mod reference",
+    "SDHQ hidden winch mount"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "astro-power-box",
+  "category": "astro",
+  "subcategory": "Power & data",
+  "name": "Power and USB distribution box at the scope",
+  "quantity": 1,
+  "priority": "essential",
+  "purpose": "One box on the telescope that takes a single 12 V feed and splits it into switched, metered outputs for the mount, cooled camera, dew heaters and focuser, plus a USB hub for the cameras. Only two cables then leave the moving scope.",
+  "why_this_one": "Pegasus Astro's Ultimate Powerbox v3 carries 20 A with per-port metering, three automatic dew channels and 8 USB ports at 400 g. Its XT60 input matches the high-current lead from the truck.",
+  "pick": {
+    "make": "Pegasus Astro",
+    "model": "Ultimate Powerbox v3 (UPBv3)",
+    "part_number": null,
+    "price_eur": 672.0,
+    "price_basis": "incl_vat",
+    "price_source": "Astronome.fr, 8 Dec 2026 (Skypoint EUR 683)",
+    "weight_kg": 0.4,
+    "dimensions_mm": "127.3 x 116 x 30",
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": 240,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {
+      "input_v": "12-14 DC, reverse-polarity protected, XT60",
+      "max_current_a": 20,
+      "switched_12v_outputs": "6 x up to 6 A, per-port metering",
+      "always_on_12v_outputs": "2 x up to 8 A",
+      "adjustable_outputs": "3-12 V/3 A and 12-24 V/4 A",
+      "dew_channels": "3 PWM, 3 A each, RCA, AutoDew",
+      "usb_ports": "6 x USB 3.1 + 2 x USB 2",
+      "wifi": "2.4 GHz or USB control",
+      "includes": "4 DC leads (2 x 1 m, 2 x 0.5 m), 1.8 m USB 3 cable"
+    },
+    "eu_availability": "Astronome.fr (1-2 weeks), Skypoint (in stock)"
+  },
+  "location": {
+    "zone": "carried",
+    "notes": "Mounted on the telescope dovetail at the scope; stowed in the Peli case in the canopy."
+  },
+  "install_notes": "Fit to the telescope or dovetail (VESA-compatible case) with connectors on the underside. Feed from the truck lead via XT60. Use its current and voltage logging over two real nights to replace the energy-budget estimates. Its input window is only 12-14 V, so keep charging sources off or fit the isolated converter.",
+  "runner_up": {
+    "make": "Pegasus Astro",
+    "model": "Pocket Powerbox Advance Gen2",
+    "price_eur": 319.0,
+    "weight_kg": 0.25,
+    "why": "Cheaper and lighter (12 A, 2 dew channels, 2.1 mm jack input, 8 V port that suits a Sony dummy battery); choose it for a smaller rig. A Gen3 may be arriving, so check the generation."
+  },
+  "confidence": "sourced",
+  "gaps": [
+    "EUR street price varies EUR 672-689 between listings.",
+    "UPBv3 own idle draw not published."
+  ],
+  "sources": [
+    "Pegasus Astro",
+    "Astronome.fr",
+    "Skypoint"
+  ]
+}

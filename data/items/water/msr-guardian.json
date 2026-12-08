@@ -1,0 +1,59 @@
+{
+  "id": "msr-guardian",
+  "category": "water",
+  "subcategory": "Purification",
+  "name": "Backup pump purifier",
+  "quantity": 1,
+  "priority": "recommended",
+  "purpose": "A second, independent virus-rated purifier for under half a kilo. It is the fallback if the jerrycan cartridge is damaged, frozen or being used elsewhere.",
+  "why_this_one": "Self-cleaning on every stroke, stated to withstand sub-zero temperatures, 10,000 L cartridge and about 255 EUR, so the family has two independent barriers.",
+  "pick": {
+    "make": "MSR",
+    "model": "Guardian Purifier (pump)",
+    "price_eur": 254.99,
+    "price_source": "Kaufland (254.90 varuste.net, 269.95 eBay.de)",
+    "weight_kg": 0.49,
+    "dimensions_mm": null,
+    "specs": {
+      "flow_l_min": "2.5 claimed; about 2 measured (OutdoorGearLab)",
+      "filter_life_l": 10000,
+      "kit_weight_with_bag_kg": 0.581,
+      "carbon_stage": "none (no taste or chemical removal)",
+      "virus_claim": "meets US military test standards for viruses, bacteria, protozoa"
+    },
+    "eu_availability": "Kaufland, varuste.net, Bergzeit, eBay.de",
+    "part_number": null,
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "price_basis": "incl_vat"
+  },
+  "location": {
+    "zone": "carried",
+    "notes": "In the cab or a door pocket, kept from freezing."
+  },
+  "install_notes": "One reviewer broke a piston nut in testing (replaced under warranty). No spare cartridge needed on capacity grounds: 1,800-3,600 L over 90 days is 18-36 % of its life.",
+  "runner_up": {
+    "make": "MSR",
+    "model": "Guardian Gravity Purifier",
+    "price_eur": 349.89,
+    "weight_kg": 0.527,
+    "why": "Choose it for hands-free filtering with a carbon stage, but it is slower (0.5 L/min; 3,000 L cartridge, roughly one 3-month trip for four, so it would need a spare cartridge)."
+  },
+  "confidence": "partly_sourced",
+  "gaps": [
+    "EU prices come mostly from search summaries.",
+    "No independent head-to-head lab comparison with the LifeSaver was found."
+  ],
+  "sources": [
+    "Bergzeit",
+    "OutdoorGearLab",
+    "Kaufland",
+    "varuste.net",
+    "Outdoortrends"
+  ]
+}

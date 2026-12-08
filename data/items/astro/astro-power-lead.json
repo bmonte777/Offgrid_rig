@@ -1,0 +1,58 @@
+{
+  "id": "astro-power-lead",
+  "category": "astro",
+  "subcategory": "Power & data",
+  "name": "Fused astro power lead and outlet from the truck",
+  "quantity": 1,
+  "priority": "essential",
+  "purpose": "A dedicated, always-live 12 V outlet at the rear of the canopy with a heavy fused lead out to the mount. It supplies the whole astro rig from the house battery.",
+  "why_this_one": "Cable of 6 mm2 flexible twin-core in 5-6 m drops only about 0.29 V at 10 A, and silicone or rubber sheath stays supple when frozen. A high-current connector avoids cigarette-lighter plugs, which loosen and are limited to about 10 A.",
+  "pick": {
+    "make": null,
+    "model": "6 mm2 flexible twin-core, 5-6 m, SB50/Powerpole/XT90-class outlet, XT60 at the powerbox, inline fuse 25-30 A",
+    "part_number": null,
+    "price_eur": null,
+    "price_basis": "incl_vat",
+    "price_source": null,
+    "weight_kg": 1.7,
+    "dimensions_mm": null,
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {
+      "cable_mm2": 6,
+      "length_m": "5-6",
+      "fuse_a": "25-30 at battery end",
+      "voltage_drop_v_5m_10a": 0.29,
+      "peak_current_a": "12-15",
+      "weight_note": "1.7 kg is the notes' estimate for the 6 m lead with connectors, fuse holder and short DC/GX12/RCA leads together"
+    },
+    "eu_availability": "Generic parts; no dealer prices retrieved"
+  },
+  "location": {
+    "zone": "tailgate",
+    "notes": "Outlet at the rear of the canopy on the tailgate side or rear corner nearest the set-up spot."
+  },
+  "install_notes": "Feed from the house battery in 6-10 mm2, fused 25-30 A at the battery end (also sits above the powerbox's 20 A limit). Outlet permanently live, nominal 12-13.8 V. Drip loop and connectors off the ground. Charging sources (solar, alternator DC-DC) should be off during imaging unless the isolated converter is fitted. Design the outlet with the truck's electrical designer. Also add one USB-C PD outlet of 100 W or more in the cab or canopy if the laptop is charged from DC.",
+  "runner_up": {
+    "make": null,
+    "model": null,
+    "price_eur": null,
+    "weight_kg": null,
+    "why": null
+  },
+  "confidence": "estimate",
+  "gaps": [
+    "No dealer prices for 6 mm2 cable, connectors or fuse holder.",
+    "Weight is an estimate and includes the short leads listed in astro-cables-connectors.",
+    "Pick has no make or model; it is a specification.",
+    "No runner-up in the notes except the direct-lead variant under the converter."
+  ],
+  "sources": [
+    "Notes: power section (voltage-drop calculation)"
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "aluminium-storage-boxes",
+  "category": "food",
+  "subcategory": "Bed storage",
+  "name": "Aluminium storage boxes, 60 L",
+  "quantity": 6,
+  "priority": "essential",
+  "purpose": "Stackable gasketed aluminium boxes for dry food and bulk supplies, strapped to the bed floor or canopy rails. Metal walls and lids keep out damp and rodents.",
+  "why_this_one": "Stacked boxes hold about 360 L for 27-30 kg, against 91-100 kg for a drawer deck, saving 50-70 kg of payload. The Zarges K470 60 L (5 kg) is the premium pick; the Alutec Comfort 60 L is the value alternative at half the price.",
+  "pick": {
+    "make": "Zarges",
+    "model": "K470 60 L (art. 40678)",
+    "part_number": "40678",
+    "price_eur": 326.0,
+    "price_basis": "ex_vat",
+    "price_source": "Hoffmann Group, net plus shipping (about EUR 388 with 19% German VAT, calculated)",
+    "weight_kg": 5.0,
+    "dimensions_mm": "600 x 400 x 340 (outside)",
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {
+      "volume_l": 60,
+      "inside_mm": "550 x 350 x 310",
+      "litres_per_kg": 12.0
+    },
+    "eu_availability": "Hoffmann Group (Germany); B2B-style net pricing; no Portuguese stockist checked"
+  },
+  "location": {
+    "zone": "bed_front",
+    "notes": "Stacked on the bed floor, forward of the fridge; food boxes first. Whether two fit side by side between the wheel arches is untested."
+  },
+  "install_notes": "Strap each stack to at least two airline rails or the canopy tie-down points. The 60 L boxes are for food in Mylar pouches (see the food repack kit). Quantity of six is from the notes' 90-day layout (about 330 L); two boxes (110 L) cover 30 days for four.",
+  "runner_up": {
+    "make": "Alutec",
+    "model": "Comfort 60 L aluminium box",
+    "price_eur": 162.95,
+    "weight_kg": 4.5,
+    "why": "Value choice: same 60 L class and about 4.5 kg at less than half the price (EUR 162.95 at Koffer und Schaum). Alubox 60 L (5 kg, EUR 340) is a dearer equivalent. For drawers instead, a special-ordered DECKED Tundra deck weighs 91-100 kg and costs about EUR 2,400."
+  },
+  "confidence": "partly_sourced",
+  "gaps": [
+    "Zarges price is net of VAT from a B2B-style shop; no retail price.",
+    "Zarges K470 IP rating not shown on the pages read; rodent-proofing is reasoning, not tested.",
+    "Bed width between the wheel arches was not sourced, so the layout is untested.",
+    "Notes' first pass named Alutec/Alubox as the top pick; the follow-up names Zarges as the premium pick and Alutec as the value runner-up."
+  ],
+  "sources": [
+    "Hoffmann Group Zarges K470",
+    "Koffer und Schaum (Alutec)",
+    "Offroad Projects (Alubox)",
+    "Kaiserkraft"
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "pillow",
+  "category": "sleep",
+  "subcategory": "Bedding",
+  "name": "Pillow",
+  "quantity": 4,
+  "priority": "recommended",
+  "purpose": "A small, packable pillow for each person.",
+  "why_this_one": "At about 80 g and packing to 7 x 11 cm, four of them barely take any room inside the closed tent.",
+  "pick": {
+    "make": "Sea to Summit",
+    "model": "Aeros Down Travel Pillow",
+    "part_number": null,
+    "price_eur": 51.3,
+    "price_basis": "incl_vat",
+    "price_source": "Outdoortrends (Germany)",
+    "weight_kg": 0.08,
+    "dimensions_mm": "350 x 270 x 130 (packs to 70 x 110)",
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {},
+    "eu_availability": "Outdoortrends (Germany)"
+  },
+  "location": {
+    "zone": "rooftop_tent",
+    "notes": "Stays in the tent."
+  },
+  "install_notes": "Bedding set for four (2 adult bags, 2 liners, 2 kids' bags, 4 pillows) is about 6.1 kg and about EUR 1,533 (calculated).",
+  "runner_up": {
+    "make": "Exped",
+    "model": "DeepSleep Pillow",
+    "price_eur": 34.89,
+    "weight_kg": null,
+    "why": "Choose it for a cheaper pillow; weight not checked. Sea to Summit Aeros Ultralight from EUR 31.39 also seen."
+  },
+  "confidence": "sourced",
+  "gaps": [
+    "Runner-up weight not checked.",
+    "Therm-a-Rest Compressible Pillow and Nemo Fillo not found."
+  ],
+  "sources": [
+    "Outdoortrends"
+  ]
+}

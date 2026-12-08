@@ -1,0 +1,52 @@
+{
+  "id": "hygiene-consumables",
+  "category": "water",
+  "subcategory": "Hygiene",
+  "name": "Toothpaste, sunscreen and personal-care kit (30-day supply)",
+  "quantity": 1,
+  "priority": "essential",
+  "purpose": "Toothpaste, sunscreen, sanitiser, deodorant, razors, a nail kit and period products, sized for a month. Quantities depend on season and the children's ages.",
+  "why_this_one": "Planning allowance only; nothing here is brand-specific, so buy what the family already uses.",
+  "pick": {
+    "make": null,
+    "model": "Generic personal-care consumables",
+    "price_eur": null,
+    "price_source": null,
+    "weight_kg": 1.0,
+    "dimensions_mm": null,
+    "specs": {
+      "ninety_day_estimate": "toothpaste 4-5 tubes (about 0.5 kg), sunscreen 4-6 bottles in summer or 1-2 in winter (0.25-1.4 kg), period products 0.02-0.6 kg, small kit about 0.5 kg; about 3 kg for 3 months including soap"
+    },
+    "eu_availability": "Any supermarket or pharmacy",
+    "part_number": null,
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "price_basis": "incl_vat"
+  },
+  "location": {
+    "zone": "carried",
+    "notes": "In the hygiene bag."
+  },
+  "install_notes": "Weight is the notes' 3 kg for 3 months divided by 3; that 3 kg already includes soap, so the soap line slightly double counts.",
+  "runner_up": {
+    "make": null,
+    "model": null,
+    "price_eur": null,
+    "weight_kg": null,
+    "why": null
+  },
+  "confidence": "estimate",
+  "gaps": [
+    "All quantities are unsourced planning estimates.",
+    "Children's ages unknown, so nappies, wipes and a potty seat are not sized.",
+    "No runner-up applicable."
+  ],
+  "sources": [
+    "Planning estimate in the follow-up notes"
+  ]
+}

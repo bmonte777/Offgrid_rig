@@ -1,0 +1,54 @@
+{
+  "id": "exterior-tap",
+  "category": "water",
+  "subcategory": "Pumping & plumbing",
+  "name": "Exterior water outlet with hand shower",
+  "quantity": 1,
+  "priority": "essential",
+  "purpose": "A flush-mounted outlet on the canopy with a 2 m hose and shower head. It works as the galley sprayer and a cold rinse shower, and the built-in switch means the pump only runs when someone is at the tap.",
+  "why_this_one": "Complete set with a pump switch, free shipping within Germany and a plug-in hose, at 58 EUR.",
+  "pick": {
+    "make": "Reich",
+    "model": "Water outlet set with Charisma adjustable shower head and pump switch",
+    "price_eur": 57.99,
+    "price_source": "Fritz Berger (was 59.99)",
+    "weight_kg": null,
+    "dimensions_mm": "face about 90 x 96, cut-out 62 diameter, depth about 60",
+    "specs": {
+      "hose": "detachable 2 m",
+      "connection": "hose barb",
+      "cover": "flap with integrated water socket"
+    },
+    "eu_availability": "Fritz Berger, 1-3 working days",
+    "part_number": null,
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "price_basis": "incl_vat"
+  },
+  "location": {
+    "zone": "canopy_wall_right",
+    "notes": "On the canopy rear or side wall, near the tailgate."
+  },
+  "install_notes": "Needs a 62 mm cut-out in the wall. The plug-in hose lets the same outlet serve as sprayer and rinse shower. The Reich plug coupling covers the outlet side; GEKA couplings in the fill-hose set cover the fill side.",
+  "runner_up": {
+    "make": "Reimo",
+    "model": "Water socket plus hand-shower set with 2 m hose",
+    "price_eur": 84.9,
+    "weight_kg": null,
+    "why": "Choose it if you prefer the Reimo-stocked parts; it costs about 27 EUR more."
+  },
+  "confidence": "partly_sourced",
+  "gaps": [
+    "Weight not published.",
+    "Shipping to Portugal not checked."
+  ],
+  "sources": [
+    "Fritz Berger",
+    "Reimo"
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "id": "dashcam",
+  "category": "comms",
+  "subcategory": "Navigation",
+  "name": "Dashcam, front and rear (Viofo A329S 2CH)",
+  "quantity": 1,
+  "priority": "optional",
+  "purpose": "Records the road ahead and behind in 4K for insurance and incidents, and has a parking mode.",
+  "why_this_one": "Named best all-round dashcam of 2026 by one review site, with a Sony Starvis 2 sensor, GPS, Wi-Fi 6 and external SSD support, at less than half the price of the BlackVue.",
+  "pick": {
+    "make": "Viofo",
+    "model": "A329S 2CH",
+    "part_number": null,
+    "price_eur": 359.99,
+    "price_basis": "incl_vat",
+    "price_source": "heise Preisvergleich (Viofo via Amazon); Galaxus EUR 410.43",
+    "weight_kg": 0.4,
+    "dimensions_mm": null,
+    "power": {
+      "voltage_v": 12,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": 8,
+      "daily_wh": null
+    },
+    "specs": {
+      "front": "3840 x 2160 at 60 fps",
+      "rear": "2560 x 1440 at 30 fps",
+      "sensor": "Sony Starvis 2 IMX678",
+      "extras": "GPS, Wi-Fi 6, 2.4 inch screen, USB-C, parking mode, microSD plus SSD",
+      "draw_note": "5-8 W while driving (unverified, typical 2-3 channel 4K unit); upper value used",
+      "three_channel": "from EUR 419.00"
+    },
+    "eu_availability": null
+  },
+  "location": {
+    "zone": "cab_front",
+    "notes": "Windscreen behind the mirror; rear camera in the canopy window or tailgate."
+  },
+  "install_notes": "Hard-wire to a fused switched feed.",
+  "runner_up": {
+    "make": "BlackVue",
+    "model": "Elite 9 2CH",
+    "price_eur": 759.0,
+    "weight_kg": null,
+    "why": "Choose it only for built-in cloud connectivity; more than twice the price."
+  },
+  "confidence": "partly_sourced",
+  "gaps": [
+    "Weight and driving/parking power draw not found; draw is an estimate.",
+    "BlackVue weight not found.",
+    "Weight 0.4 kg is the first-pass estimate for a 3-channel dashcam with wiring (not this model)."
+  ],
+  "sources": [
+    "heise Preisvergleich Viofo A329S",
+    "heise Preisvergleich BlackVue",
+    "Vortex Radar",
+    "Tom's Guide"
+  ]
+}

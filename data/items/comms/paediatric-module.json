@@ -1,0 +1,57 @@
+{
+  "id": "paediatric-module",
+  "category": "comms",
+  "subcategory": "Medical",
+  "name": "Paediatric first-aid module",
+  "quantity": 1,
+  "priority": "recommended",
+  "purpose": "Child-specific supplies for a family with young children: child-size plasters, oral syringes, rehydration salts, a child CPR mask and a card with each child's weight, allergies and regular medicines.",
+  "why_this_one": "Assembled from CDC, NOLS and children's-hospital guidance, since no published paediatric wilderness kit list with quantities exists. Children lose heat and dehydrate faster and need age-appropriate doses.",
+  "pick": {
+    "make": null,
+    "model": "Assembled module (no single product)",
+    "part_number": null,
+    "price_eur": null,
+    "price_basis": null,
+    "price_source": null,
+    "weight_kg": 0.5,
+    "dimensions_mm": null,
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {
+      "contents": "child formulations of fever/pain relief and antihistamine with oral syringe or cup; oral rehydration salts; child-size plasters and small dressings; child-capable thermometer; small-finger pulse oximeter if young; child sunscreen, hats, sunglasses, repellent, head nets; SAM Junior splint; child-size CPR mask (unverified)",
+      "combined_weight_with_medication_pouch_kg_estimate": 1.0,
+      "red_flags": "fever 39 C or higher or over a day; blood in diarrhoea; vomiting after head injury; tenderness near a joint"
+    },
+    "eu_availability": null
+  },
+  "location": {
+    "zone": "cab_front",
+    "notes": "Cab footwell box or insulated drawer, with the medication pouch."
+  },
+  "install_notes": "Keep medicines out of heat and sun. Include a written card with each child's weight, allergies and regular medicines.",
+  "runner_up": {
+    "make": null,
+    "model": null,
+    "price_eur": null,
+    "weight_kg": null,
+    "why": ""
+  },
+  "confidence": "estimate",
+  "gaps": [
+    "No product or price; assembled from general sources.",
+    "Weight is part of a 1.0 kg combined estimate with the medication pouch.",
+    "Child-size CPR mask unverified.",
+    "Weight 0.5 kg is half of the notes' 1.0 kg combined estimate with the medication pouch."
+  ],
+  "sources": [
+    "CDC Yellow Book",
+    "NOLS Kids on Outdoor Trips",
+    "Cincinnati Children's"
+  ]
+}

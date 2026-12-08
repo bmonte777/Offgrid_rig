@@ -1,0 +1,55 @@
+{
+  "id": "trauma-bleeding-kit",
+  "category": "comms",
+  "subcategory": "Medical",
+  "name": "Bleeding-control kit (tourniquet, haemostatic gauze, bandage)",
+  "quantity": 2,
+  "priority": "essential",
+  "purpose": "Stops severe bleeding. One set rides in the cab and one in the walking pack, each with a tourniquet, an Israeli bandage, haemostatic gauze, gloves and shears.",
+  "why_this_one": "The Reecoil Deploy kit is ready-made with a C-A-T Gen 7 tourniquet and Celox Rapid or QuikClot gauze. Buying parts separately is cheaper but takes more effort.",
+  "pick": {
+    "make": "Reecoil",
+    "model": "Deploy Trauma Kit",
+    "part_number": null,
+    "price_eur": 263.04,
+    "price_basis": "incl_vat",
+    "price_source": "Skyman.cz, Dec 2026 (3 in stock in Brno)",
+    "weight_kg": 0.4,
+    "dimensions_mm": null,
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {
+      "contents": "C-A-T Gen 7 (orange), 4-inch emergency bandage, wound-packing gauze (Celox Rapid or QuikClot Combat Gauze), nitrile gloves",
+      "weight_basis": "estimate 0.35-0.45 kg per set (notes); not listed by the retailer",
+      "child_note": "a C-A-T may not tighten on a small child's limb; carry extra pressure bandages and haemostatic gauze"
+    },
+    "eu_availability": null
+  },
+  "location": {
+    "zone": "cab_front",
+    "notes": "One set in the cab, one in the day pack."
+  },
+  "install_notes": "Carry only what you are trained to use.",
+  "runner_up": {
+    "make": "varuste.net",
+    "model": "Build-your-own set: C-A-T Gen 7 EUR 57.98, Celox Rapid EUR 69.81, Responder bandage EUR 9.90-12.90",
+    "price_eur": null,
+    "weight_kg": null,
+    "why": "Choose it to save money: component cost about EUR 140-150 per set against EUR 263 ready-made; weight about 0.35-0.45 kg per set."
+  },
+  "confidence": "partly_sourced",
+  "gaps": [
+    "Weight of the Reecoil kit not listed; 0.35-0.45 kg is an estimate.",
+    "Child-size bleeding control is unverified.",
+    "Weight 0.4 kg per set is the midpoint of the notes' 0.35-0.45 kg estimate."
+  ],
+  "sources": [
+    "Skyman.cz",
+    "varuste.net"
+  ]
+}

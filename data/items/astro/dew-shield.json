@@ -1,0 +1,52 @@
+{
+  "id": "dew-shield",
+  "category": "astro",
+  "subcategory": "Dew control",
+  "name": "Flexible dew shield",
+  "quantity": 1,
+  "priority": "recommended",
+  "purpose": "A roll-up shield that extends the front of the telescope tube to slow dew forming and cut stray light.",
+  "why_this_one": "A flexible shield stores flat against the canopy wall and costs far less than an aluminium one. Refractors use their own sliding shield.",
+  "pick": {
+    "make": "Celestron",
+    "model": "Flexible dew shield (6/8 inch SCT)",
+    "part_number": null,
+    "price_eur": 39.0,
+    "price_basis": "incl_vat",
+    "price_source": "Teleskop-Express, 8 Dec 2026",
+    "weight_kg": null,
+    "dimensions_mm": null,
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {
+      "price_9_25_11_inch_eur": 55.9
+    },
+    "eu_availability": "Teleskop-Express"
+  },
+  "location": {
+    "zone": "canopy_wall_left",
+    "notes": "Stored flat against the canopy wall."
+  },
+  "install_notes": "Buy the size that matches the owner's tube.",
+  "runner_up": {
+    "make": "Astro Essentials",
+    "model": "Flexible dew shield 6 inch / 8 inch",
+    "price_eur": null,
+    "weight_kg": null,
+    "why": "UK option at GBP 25 / 27 (import VAT applies)."
+  },
+  "confidence": "partly_sourced",
+  "gaps": [
+    "Weight not published.",
+    "Not needed for a refractor with a built-in shield."
+  ],
+  "sources": [
+    "Teleskop-Express",
+    "First Light Optics"
+  ]
+}

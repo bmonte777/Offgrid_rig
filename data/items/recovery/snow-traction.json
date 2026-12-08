@@ -1,0 +1,53 @@
+{
+  "id": "snow-traction",
+  "category": "recovery",
+  "subcategory": "Traction and digging",
+  "name": "Snow chains for 285/65 R18",
+  "quantity": 1,
+  "priority": "optional",
+  "purpose": "Steel chains for winter mountain trips. They are not carried the rest of the year.",
+  "why_this_one": "The only chain that explicitly lists the TRD Pro's factory 285/65-18 size. Buy only after the tyre size is fixed, since 285/70 R18 has no listed fit.",
+  "pick": {
+    "make": "Konig",
+    "model": "XG-12 Pro (size group 274)",
+    "part_number": null,
+    "price_eur": 296.61,
+    "price_basis": "incl_vat",
+    "price_source": "Amazon via Bigshopper (single seller); another retailer from EUR 287",
+    "weight_kg": 10.0,
+    "dimensions_mm": null,
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {},
+    "eu_availability": "Amazon / EU chain retailers"
+  },
+  "location": {
+    "zone": "carried",
+    "notes": "Load only for winter trips."
+  },
+  "install_notes": "Weight is a planning figure from a generic 4x4 chain of similar width (10.1 kg per pair); the maker does not publish it. Certified Oe-Norm V5117 and EN 16662-1, 12 mm links, 5-year warranty. For 285/70 R18 no Konig group or AutoSock lists a fit; group 279 may physically fit but is not maker-approved.",
+  "runner_up": {
+    "make": "AutoSock",
+    "model": "AS870 textile snow socks",
+    "price_eur": null,
+    "weight_kg": 1.0,
+    "why": "Choose it as an emergency-only item that costs almost no payload (under 1 kg per pair by a retailer's general claim); short life on bare tarmac. Fits 285/65-18 only."
+  },
+  "confidence": "estimate",
+  "gaps": [
+    "Chain weight not published (10 kg is an estimate).",
+    "AutoSock AS870 price and exact weight not retrieved.",
+    "pewag and RUD fitment tables not checked.",
+    "Arch/suspension clearance for 12 mm chains on the TRD Pro front axle not confirmed."
+  ],
+  "sources": [
+    "Konig XG-12 Pro",
+    "Bigshopper",
+    "Roofbox AutoSock size guide"
+  ]
+}

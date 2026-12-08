@@ -1,0 +1,64 @@
+{
+  "id": "starlink-mini",
+  "category": "comms",
+  "subcategory": "Communications",
+  "name": "Satellite internet terminal (Starlink Mini)",
+  "quantity": 1,
+  "priority": "recommended",
+  "purpose": "Broadband internet anywhere with a view of the sky, for weather, maps, video calls and emergency contact when mobile networks are down. It has built-in Wi-Fi and runs straight from the 12 V house battery.",
+  "why_this_one": "At 1.10 kg with a native 12-48 V DC input and built-in Wi-Fi, it is the lightest option that needs no inverter. The Standard dish is 2.9 kg, AC-only and draws about three times the power.",
+  "pick": {
+    "make": "Starlink",
+    "model": "Mini (original)",
+    "part_number": null,
+    "price_eur": 199,
+    "price_basis": "incl_vat",
+    "price_source": "Starlink PT Roam ordering flow via drohnen.de, checked 1 Dec 2026",
+    "weight_kg": 1.1,
+    "dimensions_mm": "298.5 x 259 x 38.5",
+    "power": {
+      "voltage_v": 12,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": 40,
+      "daily_wh": 160
+    },
+    "specs": {
+      "input_v": "12-48 DC, 60 W",
+      "avg_draw_w": "25-40 (datasheet); 20-40 (help centre); independent test 40-75, about 50-55 average",
+      "idle_w": 15,
+      "wifi": "Wi-Fi 5, about 112 m2",
+      "ip_rating": "IP67 with cables fitted",
+      "in_motion": "supported on Roam plans",
+      "kit": "terminal, power supply, 15 m cable, mount",
+      "daily_wh_basis": "4 h/day at 40 W; 24 h/day would be about 600-960 Wh (up to about 1,300 Wh on the independent figure)"
+    },
+    "eu_availability": "Starlink Portugal; also a kit listing at PcComponentes Portugal. The Mini 2 is not available in the EU."
+  },
+  "location": {
+    "zone": "canopy_roof",
+    "notes": "Fixed flat mount on the canopy roof or rack beside the rooftop tent, on a quick-release so the dish can sit on its 15 m cable away from trees."
+  },
+  "install_notes": "Feed from a fused 12 V house-battery circuit; the dish takes 12-48 V directly, so no inverter is needed. On a long 12 V run use a 12 V to 24/30 V step-up or a 100 W USB-C PD outlet with a PD-to-barrel cable near the dish to avoid voltage drop (unverified). Schedule it off overnight: that is the biggest single power saving in this category. A Roam plan is needed for in-motion use and can be paused to the standby tier. Cable and mount allowance about 0.4-0.6 kg (estimate, not in the 1.10 kg).",
+  "runner_up": {
+    "make": "Starlink",
+    "model": "Standard (Gen 3)",
+    "price_eur": null,
+    "weight_kg": 2.9,
+    "why": "Choose it only if you accept AC power (inverter) and 75-100 W draw for a bigger dish; Performance Gen 3 (5.2 kg) only for constant in-motion use. The Mini 2 (1.6 kg with battery, USD 999 US invitation only) has no EUR price or EU launch."
+  },
+  "confidence": "partly_sourced",
+  "gaps": [
+    "Starlink Mini 2 (announced 10 Nov 2026; 1.6 kg incl. 71 Wh battery; Wi-Fi 6) is not available in the EU, with no EUR price or confirmed EU launch, so the original Mini stays the pick; revisit if it launches in Portugal.",
+    "Real-world draw conflicts: 25-40 W datasheet vs about 50-55 W independent test vs 18 W app reading; draw_w and daily_wh use the datasheet upper bound.",
+    "price_basis incl_vat is assumed for the Portuguese consumer price; the price comes from a secondary site that uses referral links.",
+    "Standard dish EUR price not found.",
+    "Specific flat or magnetic mount and step-up cable, with weights and prices, not researched; cable and mount weight is an estimate."
+  ],
+  "sources": [
+    "drohnen.de Starlink hardware comparison (27 Oct 2026)",
+    "drohnen.de Mini X test PT",
+    "ECO sapo.pt 21 May 2026",
+    "drohnen.de Mini 2 article 11 Nov 2026"
+  ]
+}

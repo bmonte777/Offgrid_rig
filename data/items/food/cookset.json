@@ -1,0 +1,58 @@
+{
+  "id": "cookset",
+  "category": "food",
+  "subcategory": "Kitchen kit",
+  "name": "Nesting cookware set",
+  "quantity": 1,
+  "priority": "essential",
+  "purpose": "Two stainless pots with lids that double as colanders, plus a frying pan, all nesting into one pack.",
+  "why_this_one": "The set weighs 1.65 kg for pots of 3.0 L and 1.8 L plus a pan, is induction-capable, and has handles that fold away.",
+  "pick": {
+    "make": "Primus",
+    "model": "CampFire Cookset Stainless Steel Large",
+    "part_number": null,
+    "price_eur": 83.86,
+    "price_basis": "incl_vat",
+    "price_source": "Varuste.net (normal EUR 84.90)",
+    "weight_kg": 1.65,
+    "dimensions_mm": "200 x 250 x 250 (packed)",
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {
+      "pots_l": "3.0 and 1.8",
+      "material": "18/8 stainless",
+      "sales_pack_weight_kg": 1.8
+    },
+    "eu_availability": "Varuste.net; Berger Camping EUR 109.99; Outnorth EUR 109.95; Bergfreunde from EUR 80.71"
+  },
+  "location": {
+    "zone": "carried",
+    "notes": "In a Wolf Pack Pro box with the kitchen kit."
+  },
+  "install_notes": "The 1.8 L pot can boil water, so a separate kettle is optional. The pan diameter was not found.",
+  "runner_up": {
+    "make": null,
+    "model": null,
+    "price_eur": null,
+    "weight_kg": null,
+    "why": null
+  },
+  "confidence": "partly_sourced",
+  "gaps": [
+    "No sourced runner-up cookset.",
+    "Pan diameter not found.",
+    "Price basis assumed to include VAT.",
+    "Bike24 piece weights do not add up to the set weight."
+  ],
+  "sources": [
+    "Varuste.net",
+    "Berger Camping",
+    "Outnorth",
+    "Bergfreunde"
+  ]
+}

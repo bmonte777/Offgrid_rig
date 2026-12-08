@@ -1,0 +1,55 @@
+{
+  "id": "diagnostics-set",
+  "category": "comms",
+  "subcategory": "Medical",
+  "name": "Diagnostics set (ear thermometer, pulse oximeter, BP monitor)",
+  "quantity": 1,
+  "priority": "recommended",
+  "purpose": "A family thermometer, a fingertip pulse oximeter and an upper-arm blood-pressure monitor for assessing illness a long way from help.",
+  "why_this_one": "The ThermoScan 7+ has age settings suited to a family, and the Beurer and Omron units are the sourced EU models. The CDC expedition list includes all three types.",
+  "pick": {
+    "make": "Braun / Beurer / Omron",
+    "model": "ThermoScan 7+ (IRT 6525) + PO 60 oximeter + M3 Comfort AFib",
+    "part_number": null,
+    "price_eur": 148.1,
+    "price_basis": "incl_vat",
+    "price_source": "heise Preisvergleich: EUR 49.99 + 45.97 + 52.14",
+    "weight_kg": 0.6,
+    "dimensions_mm": null,
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {
+      "thermometer": "Braun ThermoScan 7+ from EUR 49.99 (ThermoScan 7 from EUR 38.99)",
+      "oximeter": "Beurer PO 60 from EUR 45.97 (PO 30 EUR 18.93; Pulox PO-230 children EUR 26.90)",
+      "bp": "Omron M3 Comfort AFib EUR 52.14-59.95",
+      "weight_basis": "estimate about 0.6 kg for the three"
+    },
+    "eu_availability": null
+  },
+  "location": {
+    "zone": "canopy_wall_right",
+    "notes": "In the main kit box."
+  },
+  "install_notes": "Check batteries before each trip. Add a notebook and pencil for observations.",
+  "runner_up": {
+    "make": "Braun / Beurer",
+    "model": "ThermoScan 7 + PO 30 oximeter",
+    "price_eur": null,
+    "weight_kg": null,
+    "why": "Choose them to save about EUR 25; ThermoScan 7 from EUR 38.99 and PO 30 from EUR 18.93 (BP monitor unchanged)."
+  },
+  "confidence": "partly_sourced",
+  "gaps": [
+    "Weights not found; 0.6 kg is an estimate.",
+    "Plain Omron M3 Comfort has no offers.",
+    "Weight 0.6 kg is the notes' estimate for the three devices."
+  ],
+  "sources": [
+    "heise Preisvergleich Braun, Beurer, Omron"
+  ]
+}

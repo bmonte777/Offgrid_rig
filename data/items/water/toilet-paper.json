@@ -1,0 +1,54 @@
+{
+  "id": "toilet-paper",
+  "category": "water",
+  "subcategory": "Toilet",
+  "name": "Toilet paper (30-day supply)",
+  "quantity": 1,
+  "priority": "essential",
+  "purpose": "A month's supply of toilet paper for four. It is the heaviest and bulkiest consumable, so carry one month and restock at supermarkets.",
+  "why_this_one": "No product choice matters here; the quantity is what counts.",
+  "pick": {
+    "make": null,
+    "model": "Generic toilet paper, about 30-38 rolls",
+    "price_eur": null,
+    "price_source": null,
+    "weight_kg": 3.5,
+    "dimensions_mm": null,
+    "specs": {
+      "statistic": "about 10.55 kg per person per year (Germany, Statista 2025)",
+      "ninety_day_need_kg": "8-10.5",
+      "roll_weight_g": "about 90 (assumption)"
+    },
+    "eu_availability": "Any supermarket",
+    "part_number": null,
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "price_basis": "incl_vat"
+  },
+  "location": {
+    "zone": "bed_rear",
+    "notes": "Bulky: in a drawer or soft bag; keep dry."
+  },
+  "install_notes": "Weight is derived: 10.5 kg per 90 days divided by 3, about 3.5 kg (3-3.5 kg in the notes).",
+  "runner_up": {
+    "make": null,
+    "model": null,
+    "price_eur": null,
+    "weight_kg": null,
+    "why": null
+  },
+  "confidence": "estimate",
+  "gaps": [
+    "Weight is derived from a German household statistic seen only in a search summary.",
+    "No product, price or runner-up in the notes.",
+    "Children's ages are unknown."
+  ],
+  "sources": [
+    "Statista (via search summary)"
+  ]
+}

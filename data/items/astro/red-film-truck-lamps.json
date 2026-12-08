@@ -1,0 +1,50 @@
+{
+  "id": "red-film-truck-lamps",
+  "category": "astro",
+  "subcategory": "Red lighting",
+  "name": "Red film for truck lamps and indicator LEDs",
+  "quantity": 1,
+  "priority": "recommended",
+  "purpose": "A sheet of red gel cut to cover the dome and map lamps, switch backlights and charge-indicator LEDs in the truck so nothing white shows during a session.",
+  "why_this_one": "One cheap, reversible LEE 027 sheet does the whole truck and weighs next to nothing. This is an application of the product; the source documents laptop use only.",
+  "pick": {
+    "make": "LEE Filters",
+    "model": "027 Medium Red (25 x 122 cm sheet)",
+    "part_number": null,
+    "price_eur": null,
+    "price_basis": "converted_usd",
+    "price_source": "Thomann USD 5.90; EUR not shown",
+    "weight_kg": null,
+    "dimensions_mm": null,
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {},
+    "eu_availability": "Thomann"
+  },
+  "location": {
+    "zone": "cab_front",
+    "notes": "On cab lamps and indicators; also fridge, inverter and USB socket LEDs in the canopy."
+  },
+  "install_notes": "Cut to size and tape over dome and map lenses, switch back-lights, USB socket LEDs, and fridge, inverter and solar controller displays. Black tape for anything that need not be seen. Rubylith masking film was not found in the EU.",
+  "runner_up": {
+    "make": null,
+    "model": "Black electrical tape",
+    "price_eur": null,
+    "weight_kg": null,
+    "why": "Cheaper and fully opaque; use on indicators that need no red glow."
+  },
+  "confidence": "estimate",
+  "gaps": [
+    "Weight not published.",
+    "Light transmission not published.",
+    "Rubylith not found at any EU shop."
+  ],
+  "sources": [
+    "Thomann"
+  ]
+}

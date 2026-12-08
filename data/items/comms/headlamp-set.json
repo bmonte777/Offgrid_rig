@@ -1,0 +1,59 @@
+{
+  "id": "headlamp-set",
+  "category": "comms",
+  "subcategory": "Safety & security",
+  "name": "Headlamps (Petzl Actik Core, adults and children)",
+  "quantity": 1,
+  "priority": "essential",
+  "purpose": "Rechargeable headlamps with a red mode so no one flashes white light at camp or at the astrophotography gear. Two Petzl Actik Core for the adults and one or two child lamps.",
+  "why_this_one": "The Actik Core weighs about 88 g, gives 625 lm, has a red mode and runs on a Core pack or 3 AAA batteries for resilience on multi-month trips.",
+  "pick": {
+    "make": "Petzl",
+    "model": "Actik Core (2 adults) + child lamps (Tikkid class)",
+    "part_number": null,
+    "price_eur": null,
+    "price_basis": null,
+    "price_source": null,
+    "weight_kg": 0.5,
+    "dimensions_mm": null,
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {
+      "actik_core_weight_kg": 0.088,
+      "lumens": 625,
+      "ip_rating": "IPX4",
+      "power_source": "Core Li-ion pack or 3 x AAA",
+      "child_lamp": "Petzl Tikkid suggested, not researched",
+      "set_weight_basis": "estimate for the set per the notes"
+    },
+    "eu_availability": null
+  },
+  "location": {
+    "zone": "cab_front",
+    "notes": "In the cab door pockets and one per person."
+  },
+  "install_notes": "Dedicated red-only lamp (Orion RedBeam class) for astrophotography belongs with the astro category.",
+  "runner_up": {
+    "make": "Fenix",
+    "model": "HM70R",
+    "price_eur": null,
+    "weight_kg": 0.2,
+    "why": "Choose it for adults wanting power: 1,600 lm white and a 5 lm red mode for up to 400 h; 200 g with strap."
+  },
+  "confidence": "estimate",
+  "gaps": [
+    "No EUR prices or stockists for any headlamp.",
+    "Weights of child lamps, Nitecore NU25 and Fenix HM65R not found.",
+    "Child-lamp model not researched."
+  ],
+  "sources": [
+    "GearJunkie",
+    "Space.com",
+    "BBC Sky at Night Magazine"
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "id": "jerrycans",
+  "category": "vehicle",
+  "subcategory": "Fuel",
+  "name": "Fuel jerrycans, 20 L steel (pair)",
+  "quantity": 2,
+  "priority": "recommended",
+  "purpose": "Two steel cans carrying 40 L of petrol that add roughly 200 km of range. Carried full only for long dry stages and emptied into the tank as soon as there is room.",
+  "why_this_one": "The lightest steel can found at 3.82 kg and EUR 55 in the EU, with a petrol-resistant lining.",
+  "pick": {
+    "make": "Front Runner (Dometic)",
+    "model": "20 L steel fuel jerry can, black",
+    "part_number": "JCFU001",
+    "price_eur": 55,
+    "price_basis": "incl_vat",
+    "price_source": "Dometic EU, incl. 19 % VAT",
+    "weight_kg": 3.82,
+    "dimensions_mm": "350 x 165 x 460",
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {
+      "capacity_l": 20,
+      "steel_mm": 0.8,
+      "full_weight_each_kg_estimate": 18.7,
+      "pair_full_weight_kg_estimate": 37.4,
+      "spout": "JCFU006 EUR 31.99 (optional)",
+      "not_for_water": true
+    },
+    "eu_availability": "Dometic EU web shop (Germany); not checked for Portugal."
+  },
+  "location": {
+    "zone": "bed_front",
+    "notes": "Ahead of the rear axle, in the holder at the front of the bed inside the canopy, ventilated."
+  },
+  "install_notes": "Mount low and as far forward as possible, never on a rear swing-out or the roof. Petrol is about 0.745 kg/L, so a full can is about 18.7 kg. 0.8 mm steel instead of the 0.9 mm of a Wavian. Optional spout JCFU006 EUR 31.99.",
+  "runner_up": {
+    "make": "Wavian / Valpro",
+    "model": "20 L NATO can, 0.9 mm steel",
+    "price_eur": 111,
+    "weight_kg": 5.0,
+    "why": "Choose it for the NATO-pattern original with 0.9 mm steel, at about 1.2 kg more per can; EUR 111 is the US price, EU price not found."
+  },
+  "confidence": "partly_sourced",
+  "gaps": [
+    "Wavian/Valpro EU price and maker weight not found.",
+    "Petrol weight per can is a calculation."
+  ],
+  "sources": [
+    "Dometic Front Runner JCFU001",
+    "Camping World Wavian"
+  ]
+}

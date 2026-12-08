@@ -1,0 +1,58 @@
+{
+  "id": "nav-tablet",
+  "category": "comms",
+  "subcategory": "Navigation",
+  "name": "Rugged navigation tablet (Samsung Galaxy Tab Active5 Pro)",
+  "quantity": 1,
+  "priority": "essential",
+  "purpose": "The main navigator, running offline maps and GPX tracks and acting as the typing screen for the inReach, Starlink, router and Meshtastic. It mounts on the passenger side.",
+  "why_this_one": "One 680 g tablet with a replaceable battery and 8 years of updates does more per kilogram than a single-purpose 627 g navigator. The Garmin Tread 2 has sunlight-readable hardware and needs no setup.",
+  "pick": {
+    "make": "Samsung",
+    "model": "Galaxy Tab Active5 Pro",
+    "part_number": null,
+    "price_eur": 800,
+    "price_basis": "incl_vat",
+    "price_source": "Notebookcheck list price about EUR 800; GSMArena about EUR 900",
+    "weight_kg": 0.68,
+    "dimensions_mm": "10.2 thick",
+    "power": {
+      "voltage_v": 5,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": 15,
+      "daily_wh": null
+    },
+    "specs": {
+      "battery": "replaceable",
+      "updates": "8 years",
+      "draw_note": "10-15 W while navigating (estimate); upper value used",
+      "charging": "USB-C PD from the house battery"
+    },
+    "eu_availability": null
+  },
+  "location": {
+    "zone": "cab_front",
+    "notes": "Passenger-side seat-rail mount, clear of airbags and the factory 14-inch screen."
+  },
+  "install_notes": "Fed by USB-C PD from the house battery. See the tablet mount item.",
+  "runner_up": {
+    "make": "Garmin",
+    "model": "Tread 2 Overland Edition (8 inch)",
+    "price_eur": 819.66,
+    "weight_kg": 0.627,
+    "why": "Choose it for a dedicated sunlight-readable navigator with built-in road and topo routing; EUR 819.66 is ex VAT (about EUR 1,000 incl. VAT); extra premium layers need an Outdoor Maps+ subscription."
+  },
+  "confidence": "partly_sourced",
+  "gaps": [
+    "Price is a range EUR 800-900 and the pick uses EUR 800.",
+    "Battery life, charging draw and 5G bands not retrieved; draw_w is an estimate.",
+    "Tread 2 price is ex VAT from an Italian retailer."
+  ],
+  "sources": [
+    "GSMArena",
+    "Notebookcheck",
+    "Garmin newsroom",
+    "Motostorm"
+  ]
+}

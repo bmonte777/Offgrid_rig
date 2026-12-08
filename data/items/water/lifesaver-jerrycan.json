@@ -1,0 +1,63 @@
+{
+  "id": "lifesaver-jerrycan",
+  "category": "water",
+  "subcategory": "Purification",
+  "name": "Primary water purifier and 18.5 L raw-water jerrycan",
+  "quantity": 1,
+  "priority": "essential",
+  "purpose": "Filters river, lake or tap water to a virus-safe standard with no power or chemicals, and doubles as the 18.5 L can you carry to the water source. Purified water is pumped straight into the main tank.",
+  "why_this_one": "Independently tested to remove more than 99.99 % of viruses (log 4), the fastest EU-available option, and one 20,000 L cartridge is many times the 1,800-3,600 L a family uses in three months.",
+  "pick": {
+    "make": "LifeSaver (Icon)",
+    "model": "Jerrycan 20000UF",
+    "price_eur": 314.42,
+    "price_source": "Alpinstore (list 369.90); range 277.52 Outnorth to 379.99 Decathlon.de",
+    "weight_kg": 3.9,
+    "dimensions_mm": null,
+    "specs": {
+      "capacity_l": 18.5,
+      "filter_life_l": 20000,
+      "flow_l_min": "about 4.0 claimed; about 1.05 measured at 4.5 PSI in the BCS lab test",
+      "virus_claim": ">99.99 % (log 4), independently tested (BCS Laboratories 2016 report: 99.996-99.9998 % MS2)",
+      "weight_alt_kg": "4.35 at Decathlon/ANWB (possibly with packaging)",
+      "replacement_cartridge_eur": 118.9
+    },
+    "eu_availability": "Decathlon.de, Alpinstore, Outnorth, ANWB, Kaufland",
+    "part_number": null,
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "price_basis": "incl_vat"
+  },
+  "location": {
+    "zone": "bed_rear",
+    "notes": "In the bed by the tailgate so it can be grabbed and carried to a stream."
+  },
+  "install_notes": "Prime before first use and never let the cartridge dry out. Pre-settle or cloth-strain silty water first. Plan refills on 1-4 L/min (10-40 min per 42 L), not the headline figure. Carry one spare UF cartridge (118.90 EUR) only as breakage and freeze insurance. Keep the wet cartridge from freezing (hollow-fibre membranes are generally freeze-sensitive; confirm in the manual).",
+  "runner_up": {
+    "make": "MSR",
+    "model": "Guardian Purifier (pump)",
+    "price_eur": 254.99,
+    "weight_kg": 0.49,
+    "why": "Lighter (0.49 kg) and freeze-tolerant, but slower (about 2 L/min measured) and a hand pump; carry it as a backup rather than instead (it is listed as its own item)."
+  },
+  "confidence": "partly_sourced",
+  "gaps": [
+    "Manufacturer datasheet not read directly; carbon-filter life and the freeze warning for a wet cartridge are unconfirmed.",
+    "Lab report covers older JCP10k units, not the 20000UF cartridge; the 2018 P248 report was not retrieved.",
+    "Retailer weights differ (3.9 vs 4.35 kg).",
+    "Price range is wide (277.52-379.99 EUR); 314.42 EUR used."
+  ],
+  "sources": [
+    "BCS Laboratories report 2016",
+    "Icon LifeSaver",
+    "Engineering for Change",
+    "Alpinstore",
+    "Decathlon.de",
+    "Outnorth"
+  ]
+}

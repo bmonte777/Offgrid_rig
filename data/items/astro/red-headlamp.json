@@ -1,0 +1,52 @@
+{
+  "id": "red-headlamp",
+  "category": "astro",
+  "subcategory": "Red lighting",
+  "name": "Red-only headlamp",
+  "quantity": 2,
+  "priority": "recommended",
+  "purpose": "A hands-free red lamp for set-up and cable work at the scope.",
+  "why_this_one": "A red-only astronomy headlamp cannot be switched to white by a wrong press; every dual-colour lamp can. Confirm the Celestron's red-only behaviour on the product page before buying.",
+  "pick": {
+    "make": "Celestron",
+    "model": "Night Vision Red Headlamp",
+    "part_number": null,
+    "price_eur": null,
+    "price_basis": "incl_vat",
+    "price_source": "GBP 19 at First Light Optics; no EUR price found",
+    "weight_kg": null,
+    "dimensions_mm": null,
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {},
+    "eu_availability": "Not confirmed"
+  },
+  "location": {
+    "zone": "carried",
+    "notes": "One per adult at the scope."
+  },
+  "install_notes": "If a dual-colour lamp is used, keep it locked on red at the scope.",
+  "runner_up": {
+    "make": "Fenix",
+    "model": "HM61R V3.0",
+    "price_eur": 89.95,
+    "weight_kg": 0.17,
+    "why": "For anyone who also wants white for camp chores: the V2.0 double-click from off gives lowest red without any white (V3.0 scheme not confirmed). Lighter alternative: Nitecore NU25 MCT UL UHE at EUR 44.95, about a third of the weight (red behaviour not verified)."
+  },
+  "confidence": "partly_sourced",
+  "gaps": [
+    "No EUR price or weight for the Celestron headlamp.",
+    "Red-only claim from a buying guide, not the product page.",
+    "V3.0 red activation unconfirmed."
+  ],
+  "sources": [
+    "Sentinel Mission guide",
+    "First Light Optics",
+    "Knives and Tools"
+  ]
+}

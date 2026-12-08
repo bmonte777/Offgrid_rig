@@ -1,0 +1,54 @@
+{
+  "id": "dew-controller",
+  "category": "astro",
+  "subcategory": "Dew control",
+  "name": "Dew heater controller",
+  "quantity": 1,
+  "priority": "essential",
+  "purpose": "Drives the dew heater straps automatically from a temperature and humidity sensor so average heater power stays low.",
+  "why_this_one": "The powerbox already has three sensor-controlled PWM dew channels, so no extra box or weight is needed.",
+  "pick": {
+    "make": "Pegasus Astro",
+    "model": "Built into Ultimate Powerbox v3 (AutoDew, 3 channels at 3 A)",
+    "part_number": null,
+    "price_eur": 0,
+    "price_basis": "incl_vat",
+    "price_source": "Included in the astro-power-box price",
+    "weight_kg": 0,
+    "dimensions_mm": null,
+    "power": {
+      "voltage_v": 12,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {
+      "channels": 3,
+      "max_a_per_channel": 3,
+      "connector": "RCA"
+    },
+    "eu_availability": "With the UPBv3"
+  },
+  "location": {
+    "zone": "carried",
+    "notes": "On the scope inside the powerbox."
+  },
+  "install_notes": "Use the powerbox sensor; nothing extra to fit. Keep connectors underneath. Log actual consumption from the powerbox.",
+  "runner_up": {
+    "make": "Pegasus Astro",
+    "model": "DewMaster 2 (5 channels)",
+    "price_eur": null,
+    "weight_kg": null,
+    "why": "For a rig without the UPBv3 (5 channels, 11.0-14.5 V input, real-time current display). EUR price not sourced; other controllers: TS720 4-channel EUR 99, Hitecastro Mini EUR 110."
+  },
+  "confidence": "sourced",
+  "gaps": [
+    "DewMaster 2 EUR price not retrieved."
+  ],
+  "sources": [
+    "Pegasus Astro",
+    "Astronome.fr",
+    "Teleskop-Express"
+  ]
+}

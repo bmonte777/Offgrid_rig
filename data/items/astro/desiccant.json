@@ -1,0 +1,48 @@
+{
+  "id": "desiccant",
+  "category": "astro",
+  "subcategory": "Transport",
+  "name": "Desiccant for cases",
+  "quantity": 1,
+  "priority": "recommended",
+  "purpose": "Silica gel to keep cases and optics dry on humid or dewy nights.",
+  "why_this_one": "Rechargeable canisters can be dried on the dash in the sun, so there is nothing to throw away.",
+  "pick": {
+    "make": null,
+    "model": "Silica gel sachets or rechargeable canisters",
+    "part_number": null,
+    "price_eur": null,
+    "price_basis": "incl_vat",
+    "price_source": "Sachets GBP 4.50 for 10 (First Light Optics)",
+    "weight_kg": 0.5,
+    "dimensions_mm": null,
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {},
+    "eu_availability": "Rechargeable canisters not sourced"
+  },
+  "location": {
+    "zone": "carried",
+    "notes": "One in every optics case."
+  },
+  "install_notes": "After a wet night do not seal damp gear in cases; leave lids open in the canopy by day, then close with fresh desiccant. Weight is the notes' estimate for the canisters.",
+  "runner_up": {
+    "make": null,
+    "model": "10-sachet pack",
+    "price_eur": null,
+    "weight_kg": null,
+    "why": "Cheaper, single use (GBP 4.50)."
+  },
+  "confidence": "estimate",
+  "gaps": [
+    "No rechargeable canister product sourced."
+  ],
+  "sources": [
+    "First Light Optics"
+  ]
+}

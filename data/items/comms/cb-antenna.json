@@ -1,0 +1,56 @@
+{
+  "id": "cb-antenna",
+  "category": "comms",
+  "subcategory": "Communications",
+  "name": "CB antenna and mount (Sirio Turbo 2000 PL)",
+  "quantity": 1,
+  "priority": "optional",
+  "purpose": "The 144 cm whip antenna that gives the CB radio its range, mounted at the front corner of the canopy rack or the bonnet edge. The whip tilts down under trees and in car parks.",
+  "why_this_one": "It is the usual compromise between range and height, tilts 90 degrees and detaches for car washes, and costs about EUR 55. The 95 cm Omega 27 is the short choice if height under the rooftop tent is critical.",
+  "pick": {
+    "make": "Sirio",
+    "model": "Turbo 2000 PL",
+    "part_number": null,
+    "price_eur": 54.5,
+    "price_basis": "incl_vat",
+    "price_source": "Bensons Funktechnik (plus oversize shipping); from EUR 52.90 on heise",
+    "weight_kg": 0.54,
+    "dimensions_mm": "1435 long, without base",
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {
+      "frequency_mhz": "27-28.5",
+      "power_rating_w": 200,
+      "connection": "PL",
+      "base_foot": "Moonraker RFS-S2 heavy duty EUR 13.90, Sirio long DV foot EUR 12.00 or Albrecht DV angle foot EUR 9.50"
+    },
+    "eu_availability": null
+  },
+  "location": {
+    "zone": "canopy_roof",
+    "notes": "Driver-side front corner of the canopy rack or bonnet/wing edge, below the rooftop-tent line."
+  },
+  "install_notes": "Fit on a PL foot bolted to a stainless bracket and bond to the body for a ground plane. Foot, bracket and 4-5 m of coax add about 1.0 kg (estimate, not in the 0.54 kg). No purpose-made bonnet-lip bracket for the Tundra was found.",
+  "runner_up": {
+    "make": "Sirio",
+    "model": "Omega 27 (95 cm)",
+    "price_eur": 48.99,
+    "weight_kg": null,
+    "why": "Choose it if overall height with the rooftop tent matters; shorter whip, less range."
+  },
+  "confidence": "partly_sourced",
+  "gaps": [
+    "Foot, bracket and coax weight is an estimate.",
+    "No Tundra-specific bracket found.",
+    "Omega 27 weight not found."
+  ],
+  "sources": [
+    "Bensons Funktechnik",
+    "heise Preisvergleich Sirio"
+  ]
+}

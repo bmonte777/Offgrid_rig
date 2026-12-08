@@ -1,0 +1,49 @@
+{
+  "id": "wheel-chocks",
+  "category": "recovery",
+  "subcategory": "Lifting",
+  "name": "Wheel chocks",
+  "quantity": 2,
+  "priority": "essential",
+  "purpose": "Stop the truck rolling while a wheel is off or the jack is in use. The removed wheel slid under the chassis rail serves as a stand substitute.",
+  "why_this_one": "Two light chocks do the job; dedicated jack stands are not worth the payload.",
+  "pick": {
+    "make": "Generic",
+    "model": "Folding or solid rubber wheel chocks",
+    "part_number": null,
+    "price_eur": null,
+    "price_basis": null,
+    "price_source": null,
+    "weight_kg": 0.5,
+    "dimensions_mm": null,
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {},
+    "eu_availability": null
+  },
+  "location": {
+    "zone": "carried",
+    "notes": "Bed floor or behind the rear seat."
+  },
+  "install_notes": "Weight (about 0.5 kg each) is an unverified estimate.",
+  "runner_up": {
+    "make": null,
+    "model": null,
+    "price_eur": null,
+    "weight_kg": null,
+    "why": "The notes name no runner-up."
+  },
+  "confidence": "estimate",
+  "gaps": [
+    "Make, price and weight are unsourced.",
+    "No runner-up named in the notes."
+  ],
+  "sources": [
+    "Researcher's notes (unverified)"
+  ]
+}

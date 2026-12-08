@@ -1,0 +1,56 @@
+{
+  "id": "sony-dummy-battery",
+  "category": "astro",
+  "subcategory": "Power & data",
+  "name": "USB-C dummy battery for the Sony camera",
+  "quantity": 1,
+  "priority": "recommended",
+  "purpose": "Powers the Sony body from the power pack through a battery-shaped adapter, so the camera runs all night without a battery change and stays out of the cold-battery problem.",
+  "why_this_one": "A regulated USB-C PD to NP-FZ100 coupler (ZILR or SmallRig 6539 class) gives a steady 8 V from the pack's USB-C port. A Sony body draws only about 3.3-4.3 W.",
+  "pick": {
+    "make": "ZILR",
+    "model": "USB-C PD to NP-FZ100 dummy battery coupler",
+    "part_number": null,
+    "price_eur": null,
+    "price_basis": "incl_vat",
+    "price_source": null,
+    "weight_kg": null,
+    "dimensions_mm": null,
+    "power": {
+      "voltage_v": 8,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {
+      "input": "USB-C PD 18 W",
+      "output": "regulated 8-8.4 V, 3.5 A max",
+      "sony_a7s3_stills_w": "3.3-4.3",
+      "equivalents": "SmallRig 6539, Tilta cable, Neewer TC-FZ100 (8.2 V); LanParte does not regulate"
+    },
+    "eu_availability": "Not retrieved (US/AU listings only)"
+  },
+  "location": {
+    "zone": "carried",
+    "notes": "In the tracker kit."
+  },
+  "install_notes": "With the deep-sky rig, the UPBv3 3-12 V adjustable port can feed a plain coupler; check its rated input first. Sony specifies 0-40 C, so winter nights are outside the body's stated range.",
+  "runner_up": {
+    "make": "Sony",
+    "model": "DC-C1 DC coupler",
+    "price_eur": null,
+    "weight_kg": null,
+    "why": "Sony's own coupler; choose it if a regulated dummy battery is not available. EUR price not retrieved."
+  },
+  "confidence": "estimate",
+  "gaps": [
+    "No EU price or listing.",
+    "Exact camera body is not specified."
+  ],
+  "sources": [
+    "Adorama (ZILR, Tilta)",
+    "B&H (Sony DC-C1)",
+    "Sony a7S III manual"
+  ]
+}

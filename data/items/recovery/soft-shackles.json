@@ -1,0 +1,49 @@
+{
+  "id": "soft-shackles",
+  "category": "recovery",
+  "subcategory": "Ropes and straps",
+  "name": "Soft shackles (Core x2, plus one Fuse)",
+  "quantity": 2,
+  "priority": "essential",
+  "purpose": "Light rope loops that join ropes, rings and recovery points without the danger of a flying steel shackle.",
+  "why_this_one": "The Core shackle is rated 14 t; the Fuse shackle (7 t) is a deliberate weak link at about 1.9 times the truck's loaded weight. Together they weigh under 0.5 kg.",
+  "pick": {
+    "make": "MAXTRAX",
+    "model": "Core Shackle (14 t)",
+    "part_number": null,
+    "price_eur": 47.0,
+    "price_basis": "incl_vat",
+    "price_source": "4x4 Sint Annaland (NL)",
+    "weight_kg": 0.18,
+    "dimensions_mm": null,
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {},
+    "eu_availability": "4x4 Sint Annaland (NL), in stock"
+  },
+  "location": {
+    "zone": "cab_rear",
+    "notes": "In the recovery bag."
+  },
+  "install_notes": "Quantity 2 covers the Core shackles. Add one MAXTRAX Fuse Shackle (7,000 kg, 120 g, EUR 39.00, same shop) as the third; its weight and price are not in this file's totals. 550 mm long. The shop's attribute table says 0.5 kg for the Core.",
+  "runner_up": {
+    "make": "Nakatanenga",
+    "model": "Soft shackle 10 mm, 12 t",
+    "price_eur": 19.0,
+    "weight_kg": 0.2,
+    "why": "Choose it for about half the price per shackle; 0.2 kg each."
+  },
+  "confidence": "sourced",
+  "gaps": [
+    "Core weight is 180 g in the description but 0.5 kg in the shop's attribute table."
+  ],
+  "sources": [
+    "4x4 Sint Annaland",
+    "Nakatanenga"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "scene-lights",
+  "category": "vehicle",
+  "subcategory": "Lighting",
+  "name": "Camp scene lights (canopy)",
+  "quantity": 4,
+  "priority": "recommended",
+  "purpose": "Four floodlights on the canopy that light the camp for cooking and setting up. They are on their own circuits so the camp can be kept dark.",
+  "why_this_one": "The same compact sealed pod as the ditch and rear lights; 100 W in total for all four, low enough to run from the house battery for camp set-up.",
+  "pick": {
+    "make": "Lazer Lamps",
+    "model": "Utility-25",
+    "part_number": "00U25-U-B",
+    "price_eur": 129,
+    "price_basis": "converted_gbp",
+    "price_source": "Lazer UK store GBP 108 each; EU dealer price may differ",
+    "weight_kg": 0.36,
+    "dimensions_mm": "80 x 56 x 80",
+    "power": {
+      "voltage_v": 12,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": 25,
+      "daily_wh": null
+    },
+    "specs": {
+      "net_weight_change_kg": 1.44,
+      "net_weight_basis": "sourced lamp weights (all lamps in this line)",
+      "lumens": 3016,
+      "current_a_at_14_4v": 1.6,
+      "beam": "78 x 78 degrees",
+      "ip": "IP68/IP69K"
+    },
+    "eu_availability": "Sold through Lazer's European dealers; not checked."
+  },
+  "location": {
+    "zone": "canopy_wall_left",
+    "notes": "Two per side, or one per side plus two at the rear, outside the canopy."
+  },
+  "install_notes": "Four draw 100 W, 6.4 A. For astrophotography, switch these on separate, ideally dimmable, circuits (a design note, not a sourced fact). Power source (truck 12 V or house battery) to be decided with the power category.",
+  "runner_up": {
+    "make": "Lazer Lamps",
+    "model": "Utility-45 (00U45)",
+    "price_eur": 187,
+    "weight_kg": 1.26,
+    "why": "Choose it for a bigger camp wash: 4,560 lm, 45 W, 3.1 A, 1.26 kg each."
+  },
+  "confidence": "partly_sourced",
+  "gaps": [
+    "Dimming and power source (house vs truck) not decided.",
+    "EU dealer price not verified."
+  ],
+  "sources": [
+    "Lazer Utility-25"
+  ]
+}

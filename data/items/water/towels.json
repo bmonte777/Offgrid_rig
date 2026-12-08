@@ -1,0 +1,53 @@
+{
+  "id": "towels",
+  "category": "water",
+  "subcategory": "Hygiene",
+  "name": "Quick-dry microfibre towel sets",
+  "quantity": 4,
+  "priority": "essential",
+  "purpose": "A body towel and a hand towel per person that pack small and dry fast. Quantity is one set (body plus hand) per person.",
+  "why_this_one": "Light (180 g body, 80 g hand) so four sets weigh only about 1.04 kg.",
+  "pick": {
+    "make": "PackTowl",
+    "model": "Personal, Body (180 g) + Hand (80 g) set",
+    "price_eur": null,
+    "price_source": "Bergfreunde (from 11.44 EUR for the smallest size)",
+    "weight_kg": 0.26,
+    "dimensions_mm": "Body 640 x 1370; Hand 420 x 920",
+    "specs": {
+      "body_g": 180,
+      "hand_g": 80,
+      "price_from_eur": 11.44
+    },
+    "eu_availability": "Bergfreunde, delivery 2-4 working days",
+    "part_number": null,
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "price_basis": "incl_vat"
+  },
+  "location": {
+    "zone": "carried",
+    "notes": "In the hygiene bag or drawer."
+  },
+  "install_notes": "Weight is per set. Price for the Body and Hand sizes was not given, only 'from 11.44 EUR'.",
+  "runner_up": {
+    "make": "PackTowl",
+    "model": "Personal, Beach size (280 g)",
+    "price_eur": null,
+    "weight_kg": 0.28,
+    "why": "Choose it for adults who want a full wrap; it is heavier. Nordisk and Sea to Summit towels were not sourced."
+  },
+  "confidence": "partly_sourced",
+  "gaps": [
+    "Price for Body and Hand sizes not stated, only a 'from' price.",
+    "Alternative brands not sourced."
+  ],
+  "sources": [
+    "Bergfreunde"
+  ]
+}

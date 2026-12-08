@@ -1,0 +1,53 @@
+{
+  "id": "diff-breather-kit",
+  "category": "vehicle",
+  "subcategory": "Protection",
+  "name": "Rear differential breather relocation kit",
+  "quantity": 1,
+  "priority": "recommended",
+  "purpose": "Moves the rear differential's breather from the top of the axle to behind the driver's-side tail light so water crossings cannot draw water in.",
+  "why_this_one": "The only 3rd-gen kit found; it fits hybrid and non-hybrid 2022-2024 CrewMax trucks and costs about EUR 55.",
+  "pick": {
+    "make": "Iron Truss Fabrication",
+    "model": "2022+ Tundra rear differential breather relocation kit",
+    "part_number": null,
+    "price_eur": 55,
+    "price_basis": "converted_usd",
+    "price_source": "US $60; shipping/import extra",
+    "weight_kg": null,
+    "dimensions_mm": null,
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {
+      "net_weight_change_kg": null,
+      "estimated_weight_kg": "under 0.5 (estimate)"
+    },
+    "eu_availability": "US import; marketplace page no longer reachable."
+  },
+  "location": {
+    "zone": "underbody",
+    "notes": "Rear axle, hose to behind the driver's-side tail light."
+  },
+  "install_notes": "Covers the rear axle only; front diff, transfer case and transmission breathers have no 3rd-gen kit found. Equivalent: fuel-rated hose, barbed fitting and filter cap.",
+  "runner_up": {
+    "make": null,
+    "model": null,
+    "price_eur": null,
+    "weight_kg": null,
+    "why": null
+  },
+  "confidence": "partly_sourced",
+  "gaps": [
+    "No part number or current availability.",
+    "Front diff, transfer case and transmission breathers unsourced.",
+    "No runner-up named."
+  ],
+  "sources": [
+    "Iron Truss Fabrication listing (snippet)"
+  ]
+}

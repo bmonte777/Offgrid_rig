@@ -1,0 +1,58 @@
+{
+  "id": "ham-mobile-radio",
+  "category": "comms",
+  "subcategory": "Communications",
+  "name": "Dual-band amateur radio (Yaesu FTM-510DE)",
+  "quantity": 1,
+  "priority": "optional",
+  "purpose": "A 50 W VHF/UHF mobile radio for long-range voice, digital C4FM and position reporting, reaching repeaters and other vehicles well beyond walkie-talkie range. It needs an amateur licence to transmit.",
+  "why_this_one": "A well-known digital/analogue dual-band mobile at 1.4 kg that pairs with the FT-5DE handheld on the same digital mode. Simplex range of 20-50 km from high ground is far beyond PMR446 or CB.",
+  "pick": {
+    "make": "Yaesu",
+    "model": "FTM-510DE ASP",
+    "part_number": null,
+    "price_eur": 599.0,
+    "price_basis": "incl_vat",
+    "price_source": "Wimo",
+    "weight_kg": 1.4,
+    "dimensions_mm": "Controller 156 x 64 x 59",
+    "power": {
+      "voltage_v": 13.8,
+      "capacity_wh": null,
+      "output_w": 50,
+      "draw_w": 7,
+      "daily_wh": 55
+    },
+    "specs": {
+      "modes": "C4FM digital / FM",
+      "bands": "144 / 430 MHz",
+      "tx_power_w": "55 VHF / 50 UHF",
+      "receive_current_a": 0.5,
+      "transmit_current_a": "about 11 (12 max, DR variant)",
+      "daily_wh_basis": "about 6-7 W receive, 8 h monitoring; transmit needs a 15 A fused feed"
+    },
+    "eu_availability": null
+  },
+  "location": {
+    "zone": "cab_rear",
+    "notes": "Body under the rear seat (not below the hybrid battery) or console, detachable head on the dash."
+  },
+  "install_notes": "Needs the antenna item and a 15 A fused feed. Range figures of 20-50 km are unverified background knowledge. A licence is needed to transmit.",
+  "runner_up": {
+    "make": null,
+    "model": null,
+    "price_eur": null,
+    "weight_kg": null,
+    "why": ""
+  },
+  "confidence": "partly_sourced",
+  "gaps": [
+    "No runner-up in the notes.",
+    "Range expectations are unverified."
+  ],
+  "sources": [
+    "Wimo",
+    "RigReference",
+    "DX Engineering"
+  ]
+}

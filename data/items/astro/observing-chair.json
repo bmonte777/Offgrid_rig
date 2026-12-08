@@ -1,0 +1,53 @@
+{
+  "id": "observing-chair",
+  "category": "astro",
+  "subcategory": "Comfort & field",
+  "name": "Observing chair",
+  "quantity": 1,
+  "priority": "optional",
+  "purpose": "A light, height-adjustable wooden chair for set-up and visual observing.",
+  "why_this_one": "The Geoptik Nadira is 4.9 kg, EU-made and adjusts from 23 to 78 cm. It can be dropped for imaging-only trips to save about 5 kg, since the truck's camp chairs suffice then.",
+  "pick": {
+    "make": "Geoptik",
+    "model": "Nadira",
+    "part_number": null,
+    "price_eur": 179.0,
+    "price_basis": "incl_vat",
+    "price_source": "Teleskop-Express (now shown with a delivery time)",
+    "weight_kg": 4.9,
+    "dimensions_mm": null,
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {
+      "seat_height_cm": "23-78",
+      "load_kg": 130,
+      "material": "all wood"
+    },
+    "eu_availability": "Teleskop-Express, delivery time applies; order early"
+  },
+  "location": {
+    "zone": "carried",
+    "notes": "In the canopy."
+  },
+  "install_notes": "Folded dimensions not retrieved.",
+  "runner_up": {
+    "make": "Berlebach",
+    "model": "Charon",
+    "price_eur": 259.0,
+    "weight_kg": 5.8,
+    "why": "Wider range (10-93 cm), weatherproof varnish, 120 kg; Berlebach direct EUR 221-239. For a compact low seat a B.I.G. Walkstool Basic 60 (EUR 59) suits polar alignment and cable work."
+  },
+  "confidence": "sourced",
+  "gaps": [
+    "Folded dimensions not retrieved."
+  ],
+  "sources": [
+    "Teleskop-Express",
+    "Berlebach"
+  ]
+}

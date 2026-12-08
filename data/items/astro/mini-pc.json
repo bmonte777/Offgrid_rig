@@ -1,0 +1,64 @@
+{
+  "id": "mini-pc",
+  "category": "astro",
+  "subcategory": "Computing",
+  "name": "Mini-PC at the mount",
+  "quantity": 1,
+  "priority": "recommended",
+  "purpose": "A small fanless computer on the telescope that runs the imaging and guiding software. You control it from the cab or tent, so the laptop can stay warm and dry.",
+  "why_this_one": "A fanless N100 mini-PC draws about 6-11 W against 30-60 W for a laptop, saving roughly 250-450 Wh per winter night and cutting USB runs to 0.5 m. A laptop at the scope still works as the alternative or spare controller, but takes the full rig to about 650-990 Wh per night.",
+  "pick": {
+    "make": "Mele",
+    "model": "Quieter 4C (Intel N100, 16 GB / 512 GB)",
+    "part_number": null,
+    "price_eur": 529.0,
+    "price_basis": "incl_vat",
+    "price_source": "heise Preisvergleich (Amazon Marketplace), 8 Dec 2026",
+    "weight_kg": 0.203,
+    "dimensions_mm": "131 x 81 x 18.3",
+    "power": {
+      "voltage_v": 12,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {
+      "input": "12 V / 2 A USB-C (USB PD 3.0)",
+      "idle_w": 6.1,
+      "video_w": 11.2,
+      "stress_w": 18.0,
+      "sleep_w": 1.1,
+      "night_wh_10h": "60-110",
+      "cooling": "fanless",
+      "ports": "Wi-Fi 5, Gigabit Ethernet, M.2 2280 NVMe",
+      "launch_price_usd": "182-252"
+    },
+    "eu_availability": "Amazon EU marketplace; price now more than double launch"
+  },
+  "location": {
+    "zone": "carried",
+    "notes": "Velcroed or bolted beside the powerbox on the scope."
+  },
+  "install_notes": "Feed from a powerbox 12 V port through a 12 V to USB-C lead (Pegasus 2.1 mm male to USB-C, GBP 11); confirm PD negotiation first. NINA and PHD2 run locally so a dropped Wi-Fi link does not stop the sequence. Windows Remote Desktop host needs a Pro edition (background knowledge).",
+  "runner_up": {
+    "make": "PrimaLuceLab",
+    "model": "EAGLE6",
+    "price_eur": 1143.44,
+    "weight_kg": 1.1,
+    "why": "Merges computer, power hub, dew control, GPS and sky-quality sensors into one box and would replace both the Mele and the powerbox; about twice the price of the pair, 1.1 kg, 16 A input, 8 GB RAM. Generic N100/16 GB mini-PCs start at EUR 359 and newer fanless units may be cheaper."
+  },
+  "confidence": "partly_sourced",
+  "gaps": [
+    "EU price rose well above launch; cause not researched; check for a successor.",
+    "Laptop draw while running NINA + PHD2 never measured (30-45 W is an assumption).",
+    "EAGLE6 power draw in watts not published."
+  ],
+  "sources": [
+    "CNX Software",
+    "FaceOfIT",
+    "heise Preisvergleich",
+    "PrimaLuceLab",
+    "N.I.N.A. docs"
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "id": "winch-power-kit",
+  "category": "recovery",
+  "subcategory": "Winch",
+  "name": "Winch power wiring for the hybrid (1/0 AWG to rear battery)",
+  "quantity": 1,
+  "priority": "essential",
+  "purpose": "Carries the winch's heavy current from the 12 V battery, which sits under the rear seat on the hybrid, to the engine bay. It includes a 500 A fuse at the battery.",
+  "why_this_one": "It is the only route owners report trouble-free for a 12,000 lb winch on the i-FORCE MAX. Tapping the under-bonnet fuse box (rated about 150 A) or the jump post is judged unsafe, while the winch can draw about 466 A.",
+  "pick": {
+    "make": "SDHQ",
+    "model": "2022+ Tundra Hybrid Complete Under-Hood Power Solution Kit",
+    "part_number": "SDHQ-53-3041-XK70",
+    "price_eur": null,
+    "price_basis": "converted_usd",
+    "price_source": "Forum quote about USD 1,000 (no EUR price found)",
+    "weight_kg": 6.0,
+    "dimensions_mm": null,
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {
+      "cable_gauge": "1/0 AWG (53 mm2)",
+      "fuse_a": 500,
+      "run_m_per_leg": "about 3.2",
+      "install_hours": "2-3 plus wiring"
+    },
+    "eu_availability": "US import (SDHQ)"
+  },
+  "location": {
+    "zone": "engine_bay",
+    "notes": "Cables run along the driver-side cab edge from the rear-seat battery to the engine bay power mount at the ABS module."
+  },
+  "install_notes": "Kit: one 3.20 m red and one 3.15 m black 1/0 cable plus 0.58 m and 0.67 m short leads, 500 A Z-case fuse on the positive terminal at the battery, billet terminals, sealed copper-core bulkhead bushings and PG21 glands. Holes: 1-1/4 in in the floor pan, 1-1/8 in in the core support. Power mount bolts to three ABS-module studs; it has positions for Switch-Pros RCR-12 / 9100 and Garmin PowerSwitch. Stated install 2-3 hours plus extra wiring; fender liner, sill plates, kick panel and lower B-pillar trim come off. Voltage drop is about 1.1 V at 466 A over about 7.6 m of conductor (researcher arithmetic). Use oxygen-free copper, not copper-clad aluminium (one owner's ground cable went brittle). Keep the truck in READY and avoid long stall pulls. Weight (6.0 kg) is an estimate for cable plus mount, terminals and fuse. Also gives an engine-bay 12 V take-off point the hybrid otherwise lacks. Do not feed the winch from the fuse-box lug or the jump post. Warn's reported advice against runs over 78 in or 1/0 wire is second-hand.",
+  "runner_up": {
+    "make": "DIY copy",
+    "model": "Two ~3.2 m runs of 1/0 AWG oxygen-free copper, 500 A fuse at the battery, sealed pass-throughs",
+    "price_eur": null,
+    "weight_kg": null,
+    "why": "Choose it to avoid the import cost of the kit; same layout, the owner supplies and sources every part. A 20 ft run of 2 AWG with a solenoid interrupt was used by a Tacoma owner but drops about 1.5 V at 466 A."
+  },
+  "confidence": "partly_sourced",
+  "gaps": [
+    "No EUR price or EU stockist for the SDHQ kit; USD 1,000 is a forum figure.",
+    "Kit weight not published; 6.0 kg is an estimate (about 4 kg of cable).",
+    "Kit is named for 2022-2023; fit on later years not stated.",
+    "A dedicated front winch battery was not found in use; judged 15-25 kg ahead of the front axle (no source)."
+  ],
+  "sources": [
+    "SDHQ install instructions PDF",
+    "tundras.com hybrid mod reference",
+    "tundras.com SDHQ hybrid power kit thread",
+    "tundras.com winch wiring 25 hybrid",
+    "tacoma4g.com hybrid and a winch"
+  ]
+}

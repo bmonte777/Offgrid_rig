@@ -1,0 +1,50 @@
+{
+  "id": "windbreak-shelter",
+  "category": "astro",
+  "subcategory": "Protection",
+  "name": "Windbreak and light screen (pop-up shelter)",
+  "quantity": 1,
+  "priority": "optional",
+  "purpose": "A pop-up tent used as a three-sided windbreak and stray-light screen around the mount.",
+  "why_this_one": "A ready-made pop-up observatory tent is the sourced option. The truck parked upwind is the zero-weight first line.",
+  "pick": {
+    "make": "Omegon",
+    "model": "Tent Observatory",
+    "part_number": null,
+    "price_eur": 158.0,
+    "price_basis": "incl_vat",
+    "price_source": "Teleskop-Express (RRP 189)",
+    "weight_kg": null,
+    "dimensions_mm": null,
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {},
+    "eu_availability": "Teleskop-Express, 1 in stock"
+  },
+  "location": {
+    "zone": "carried",
+    "notes": "Packed flat in the canopy."
+  },
+  "install_notes": "Pop-up tents of this size typically weigh several kilograms (estimate); check against payload.",
+  "runner_up": {
+    "make": "Explore Scientific",
+    "model": "Mobile Pop-Up Observatory Tent",
+    "price_eur": 269.0,
+    "weight_kg": null,
+    "why": "Larger option; has a strongly negative review at another EU retailer."
+  },
+  "confidence": "partly_sourced",
+  "gaps": [
+    "Weight and packed size not retrieved.",
+    "Provisional pick."
+  ],
+  "sources": [
+    "Teleskop-Express",
+    "Astroshop"
+  ]
+}

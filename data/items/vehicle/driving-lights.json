@@ -1,0 +1,61 @@
+{
+  "id": "driving-lights",
+  "category": "vehicle",
+  "subcategory": "Lighting",
+  "name": "Long-range driving lights (pair)",
+  "quantity": 2,
+  "priority": "recommended",
+  "purpose": "Two big long-range lamps on the front bumper for night driving on unlit tracks. Built in the UK, IP68, five-year warranty.",
+  "why_this_one": "The best-documented long-range lamp found: 15,232 lm and a 742 m reach for 145 W each, with a low-output mode at 29 W when less is needed.",
+  "pick": {
+    "make": "Lazer Lamps",
+    "model": "Sentinel 9 in Elite",
+    "part_number": "0S9-ELITE-PL2-SM",
+    "price_eur": 589,
+    "price_basis": "converted_gbp",
+    "price_source": "Lazer UK store GBP 492 each; EU dealer price may differ",
+    "weight_kg": 2.5,
+    "dimensions_mm": "225 x 86 x 230",
+    "power": {
+      "voltage_v": 12,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": 145,
+      "daily_wh": null
+    },
+    "specs": {
+      "net_weight_change_kg": 5.0,
+      "net_weight_basis": "sourced lamp weights",
+      "lumens": 15232,
+      "reach_m_1lux": 742,
+      "current_a_at_14_4v": 10.1,
+      "peak_current_a": 15.1,
+      "low_mode": "3,046 lm / 29 W / 2 A",
+      "ip": "IP68",
+      "warranty_years": 5
+    },
+    "eu_availability": "Sold through Lazer's European dealers; EU price and stock not checked."
+  },
+  "location": {
+    "zone": "front_bumper",
+    "notes": "Mounted on the winch bumper."
+  },
+  "install_notes": "Pair draws 290 W, 20.2 A at 14.4 V when on. Switch from the switch controller on a relay-protected circuit. Allow brackets and harness weight (see switch-controller). Check clearance with the Scout bumper and the factory grille light bar.",
+  "runner_up": {
+    "make": "Lazer Lamps",
+    "model": "Triple-R 750 Elite (00R4-G2-EL-BLK-PCB)",
+    "price_eur": 388,
+    "weight_kg": 1.0,
+    "why": "Lighter, cheaper alternative: 5,068 lm, 517 m, 56 W, 3.8 A, 1.0 kg each, but much shorter reach."
+  },
+  "confidence": "sourced",
+  "gaps": [
+    "Baja Designs, Rigid, KC, Hella and Osram not compared (pages blocked); Lazer is best documented, not proven best.",
+    "Bumper bracket part numbers not found.",
+    "EU dealer price not verified."
+  ],
+  "sources": [
+    "Lazer Lamps Sentinel 9 Elite",
+    "Lazer Triple-R 750 Elite"
+  ]
+}

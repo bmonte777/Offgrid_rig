@@ -1,0 +1,53 @@
+{
+  "id": "front-recovery-hooks",
+  "category": "vehicle",
+  "subcategory": "Recovery points",
+  "name": "Front recovery points",
+  "quantity": 1,
+  "priority": "recommended",
+  "purpose": "Toyota's own TRD front recovery hooks give a rated front point for snatch and winch recovery.",
+  "why_this_one": "Factory part, fitment confirmed for 2022-2025 Tundra including hybrid, and the lightest complete solution.",
+  "pick": {
+    "make": "Toyota (OEM TRD)",
+    "model": "TRD front recovery hooks",
+    "part_number": "PT974-34240",
+    "price_eur": 469,
+    "price_basis": "converted_usd",
+    "price_source": "US Toyota dealer $508.50; shipping/import extra",
+    "weight_kg": null,
+    "dimensions_mm": null,
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {
+      "net_weight_change_kg": 4,
+      "net_weight_basis": "estimate"
+    },
+    "eu_availability": "US dealer part; EU Toyota dealers not checked."
+  },
+  "location": {
+    "zone": "front_bumper",
+    "notes": "Under the front bumper, frame-mounted."
+  },
+  "install_notes": "Reported not compatible with the TRD 3 in lift kit: the hook carries its own stabiliser-bar bracket that conflicts with the lift's bar spacer. Check against the Dobinsons kit before ordering. Confirm whether the TRD Pro already has hooks and their rated capacity.",
+  "runner_up": {
+    "make": null,
+    "model": null,
+    "price_eur": null,
+    "weight_kg": null,
+    "why": null
+  },
+  "confidence": "partly_sourced",
+  "gaps": [
+    "Whether the TRD Pro ships with front hooks not confirmed.",
+    "Rated capacity and weight of hooks not found.",
+    "No alternative front point sourced; net weight is an estimate."
+  ],
+  "sources": [
+    "tundras.com thread"
+  ]
+}

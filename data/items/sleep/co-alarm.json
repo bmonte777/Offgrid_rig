@@ -1,0 +1,49 @@
+{
+  "id": "co-alarm",
+  "category": "sleep",
+  "subcategory": "Heating",
+  "name": "Carbon monoxide alarm",
+  "quantity": 2,
+  "priority": "essential",
+  "purpose": "A battery CO alarm in the tent and one in the canopy whenever the petrol heater runs.",
+  "why_this_one": "Any combustion heater needs one; the notes call it a must-carry item. No specific product was sourced.",
+  "pick": {
+    "make": null,
+    "model": null,
+    "part_number": null,
+    "price_eur": null,
+    "price_basis": null,
+    "price_source": null,
+    "weight_kg": null,
+    "dimensions_mm": null,
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {},
+    "eu_availability": null
+  },
+  "location": {
+    "zone": "rooftop_tent",
+    "notes": "One in the tent, one in the canopy."
+  },
+  "install_notes": "Pick a unit with a long-life battery and test it before each trip. Place away from the heater's warm-air outlet.",
+  "runner_up": {
+    "make": null,
+    "model": null,
+    "price_eur": null,
+    "weight_kg": null,
+    "why": null
+  },
+  "confidence": "estimate",
+  "gaps": [
+    "No product, price or weight sourced; recommended in the notes but not researched.",
+    "Runner-up left null."
+  ],
+  "sources": [
+    "Overland Europe article (recommendation only)"
+  ]
+}

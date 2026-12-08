@@ -1,0 +1,52 @@
+{
+  "id": "kinetic-rope",
+  "category": "recovery",
+  "subcategory": "Ropes and straps",
+  "name": "Kinetic recovery rope, 24 mm",
+  "quantity": 1,
+  "priority": "essential",
+  "purpose": "A stretchy rope that uses stored energy to snatch a stuck vehicle free. The rope must suit the lighter of the two vehicles.",
+  "why_this_one": "About 12 t breaking strength, 3.2 times the truck's loaded weight, sits between the two published sizing rules. MAXTRAX is the lightest sourced system, but 5 m is short for a kinetic pull.",
+  "pick": {
+    "make": "MAXTRAX",
+    "model": "Kinetic Rope 24 mm x 5 m",
+    "part_number": "MTXKR5",
+    "price_eur": null,
+    "price_basis": "incl_vat",
+    "price_source": "4x4 Sint Annaland shows EUR 100-208 across lengths; per-length price not shown",
+    "weight_kg": 2.5,
+    "dimensions_mm": null,
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {},
+    "eu_availability": "4x4 Sint Annaland (NL)"
+  },
+  "location": {
+    "zone": "cab_rear",
+    "notes": "In the recovery bag."
+  },
+  "install_notes": "MBS 12,000 kg for every length; 2 m 1.4 kg, 3 m 1.8 kg, 10 m 4.3 kg. Connect with Core or Fuse soft shackles to rated points only. Sizing rules: MAXTRAX 2-3 x vehicle mass gives 7.4-11.1 t at 3.7 t; Factor 55 4:1 to 6:1 gives 14.8-22.2 t (a 25 mm / 15.2 t rope would meet 4:1).",
+  "runner_up": {
+    "make": "Bear Rope",
+    "model": "KINTO kinetic rope 24 mm x 8 m",
+    "price_eur": 90.0,
+    "weight_kg": 3.5,
+    "why": "Choose it for the price (under half) and 8 m length in one piece; it is rated for vehicles up to 4 t, 13 t breaking strength."
+  },
+  "confidence": "partly_sourced",
+  "gaps": [
+    "Per-length price of the 5 m MAXTRAX rope not retrieved.",
+    "Guidance from a recovery-training body not found; only maker guidance."
+  ],
+  "sources": [
+    "MAXTRAX",
+    "Factor 55 kinetic rope guide",
+    "4x4 Sint Annaland",
+    "Nakatanenga KINTO"
+  ]
+}

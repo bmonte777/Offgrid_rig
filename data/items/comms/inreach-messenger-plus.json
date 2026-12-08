@@ -1,0 +1,59 @@
+{
+  "id": "inreach-messenger-plus",
+  "category": "comms",
+  "subcategory": "Communications",
+  "name": "Satellite messenger (Garmin inReach Messenger Plus)",
+  "quantity": 1,
+  "priority": "essential",
+  "purpose": "Two-way text, photo and voice messages plus an SOS button over the Iridium satellite network, working anywhere without mobile signal. It also tracks the truck and can top up a phone.",
+  "why_this_one": "Light at 117 g with a long battery life and photo and voice messaging, and OutdoorGearLab prefers it to the Mini 3 Plus. It is the primary messenger that stays in the cab, independent of Starlink and the mobile network.",
+  "pick": {
+    "make": "Garmin",
+    "model": "inReach Messenger Plus",
+    "part_number": "010-02887-00",
+    "price_eur": 392.8,
+    "price_basis": "incl_vat",
+    "price_source": "varuste.net sale price (regular EUR 418.99); street prices EUR 299.99-400 on German comparison sites",
+    "weight_kg": 0.1172,
+    "dimensions_mm": "78 x 64 x 23",
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {
+      "ip_rating": "IPX7",
+      "battery": "up to 600 h at 10-min tracking in low-power mode; 120 h at 2-min; 70 h high-power; up to 1 year powered off",
+      "media": "up to 250 media messages per charge",
+      "sos": "24/7 Garmin Response centre",
+      "phone_charging": "can give backup charge to a phone",
+      "plan_required": "yes, per device (see _category.json)"
+    },
+    "eu_availability": "Garmin dealers across the EU; varuste.net (Finland)"
+  },
+  "location": {
+    "zone": "cab_front",
+    "notes": "Dash or A-pillar with clear sky view (Iridium needs sky), on USB power; paired to the navigation tablet for typing."
+  },
+  "install_notes": "Pair with the tablet for easy typing. Each inReach device needs its own plan; plan prices are in _category.json under subscriptions_and_apps. Keep it charged from the cab USB or a power bank.",
+  "runner_up": {
+    "make": "Garmin",
+    "model": "inReach Mini 3 Plus",
+    "price_eur": 499,
+    "weight_kg": 0.125,
+    "why": "Choose it for a 1.9-inch colour touchscreen in a 125 g body; it has less battery (up to 350 h) and OutdoorGearLab prefers the Messenger Plus. The EUR 499 is a Garmin forum figure."
+  },
+  "confidence": "sourced",
+  "gaps": [
+    "Mini 3 Plus price is a forum figure (USD/EUR 499; GBP 439.99 in listings).",
+    "Message allowances per plan not retrieved."
+  ],
+  "sources": [
+    "varuste.net",
+    "heise Preisvergleich",
+    "Garmin UK blog",
+    "OutdoorGearLab"
+  ]
+}

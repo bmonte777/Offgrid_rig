@@ -1,0 +1,53 @@
+{
+  "id": "laptop-hood",
+  "category": "astro",
+  "subcategory": "Comfort & field",
+  "name": "Laptop hood",
+  "quantity": 1,
+  "priority": "optional",
+  "purpose": "A fabric hood that shields screen light from the night and keeps dew off the laptop when it must sit outside.",
+  "why_this_one": "The Geoptik 30A091 is EU-made, folds flat into the laptop sleeve and is stated to prevent condensation. With the mini-PC workflow the laptop mostly stays in the cab.",
+  "pick": {
+    "make": "Geoptik",
+    "model": "Privacy and glare protection 30A091 (15-15.6 inch)",
+    "part_number": null,
+    "price_eur": 79.0,
+    "price_basis": "incl_vat",
+    "price_source": "Teleskop-Express, 8 Dec 2026 (2 left)",
+    "weight_kg": null,
+    "dimensions_mm": null,
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {
+      "window_cm": "33 x 26",
+      "material": "nylon with reinforced back",
+      "model_17_inch": "30A090, EUR 79"
+    },
+    "eu_availability": "Teleskop-Express, 2 left"
+  },
+  "location": {
+    "zone": "carried",
+    "notes": "In the laptop sleeve or astro case."
+  },
+  "install_notes": "Use 30A090 for a 17 inch laptop. A rigid plastic crate on its side that also carries the cables does the same job at zero added weight.",
+  "runner_up": {
+    "make": "Walimex",
+    "model": "Pop-up laptop tent 50 x 50 x 50 cm",
+    "price_eur": 31.2,
+    "weight_kg": null,
+    "why": "Encloses the whole laptop including the keyboard, so it protects better against dew, at the cost of bulk. Price from eBay.de."
+  },
+  "confidence": "partly_sourced",
+  "gaps": [
+    "Weights of hood and tent not retrieved (hood estimated well under 0.5 kg)."
+  ],
+  "sources": [
+    "Teleskop-Express",
+    "eBay.de"
+  ]
+}

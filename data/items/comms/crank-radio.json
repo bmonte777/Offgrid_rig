@@ -1,0 +1,56 @@
+{
+  "id": "crank-radio",
+  "category": "comms",
+  "subcategory": "Communications",
+  "name": "Crank and solar emergency radio (Sangean MMR-99 DAB)",
+  "quantity": 1,
+  "priority": "recommended",
+  "purpose": "A DAB+/FM radio that charges by crank, solar panel or USB and has a torch. It gives local emergency information with no dependence on the house battery.",
+  "why_this_one": "It needs no power from the truck and covers local FM and DAB+. No radio found combines DAB+ and SSB shortwave, which is why it sits alongside the PL-990x.",
+  "pick": {
+    "make": "Sangean",
+    "model": "MMR-99 DAB",
+    "part_number": null,
+    "price_eur": 139.0,
+    "price_basis": "incl_vat",
+    "price_source": "heise Preisvergleich Dec 2026 (14 offers)",
+    "weight_kg": 1.11,
+    "dimensions_mm": "208 x 98 x 140",
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {
+      "bands": "DAB, DAB+, FM, MW",
+      "battery": "2,600 mAh lithium-ion; USB, crank or solar",
+      "presets": 40,
+      "ip_rating": "IP55 (one vendor)",
+      "extras": "torch, Bluetooth 5.0"
+    },
+    "eu_availability": null
+  },
+  "location": {
+    "zone": "cab_front",
+    "notes": "Cab grab bag next to the PLB."
+  },
+  "install_notes": "Listed weight of 1.11 kg may be packed weight; DAB+ coverage in Portugal is unverified.",
+  "runner_up": {
+    "make": "Sangean",
+    "model": "MMR-99 (FM/AM)",
+    "price_eur": 141.83,
+    "weight_kg": null,
+    "why": "Choose it if DAB+ is not needed; same set without DAB."
+  },
+  "confidence": "partly_sourced",
+  "gaps": [
+    "Listed weight 1.11 kg looks high and is provisional.",
+    "Crank-to-play ratio and battery life not found.",
+    "DAB+ coverage in Portugal and Spain not researched."
+  ],
+  "sources": [
+    "heise Preisvergleich MMR-99 DAB"
+  ]
+}

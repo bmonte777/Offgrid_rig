@@ -1,0 +1,58 @@
+{
+  "id": "smoke-co-alarms",
+  "category": "comms",
+  "subcategory": "Safety & security",
+  "name": "Battery smoke and CO alarms (Ei650 and Ei208D)",
+  "quantity": 1,
+  "priority": "recommended",
+  "purpose": "A sealed 10-year smoke alarm for the canopy and a carbon monoxide alarm that moves into the rooftop tent at night. The CO alarm is the one that matters whenever the petrol heater ducts into the tent.",
+  "why_this_one": "Both have sealed batteries and cost under EUR 40 each. The Ei650 was rated good (1.9) by Stiftung Warentest, and the Ei208D has a display with alarm memory.",
+  "pick": {
+    "make": "Ei Electronics",
+    "model": "Ei650 smoke alarm + Ei208D CO alarm",
+    "part_number": null,
+    "price_eur": 55.95,
+    "price_basis": "incl_vat",
+    "price_source": "heise Preisvergleich: Ei650 EUR 19.99 + Ei208D EUR 35.96",
+    "weight_kg": 0.385,
+    "dimensions_mm": null,
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {
+      "ei650_weight_kg": 0.185,
+      "ei208d_weight_kg_estimate": 0.2,
+      "ei650_operating_c": "-10 to +40, IP20, 85 dB at 3 m, EN 14604",
+      "battery": "sealed 10 years",
+      "set_weight_basis": "0.185 kg sourced + 0.2 kg estimate"
+    },
+    "eu_availability": null
+  },
+  "location": {
+    "zone": "canopy_roof",
+    "notes": "Ei650 on the canopy ceiling toward the electrical bay and away from the cooking hatch; Ei208D inside the rooftop tent at head height at night, in the canopy by day."
+  },
+  "install_notes": "Test the smoke alarm monthly; a closed aluminium canopy in an Iberian summer will exceed 40 C, so treat it as a consumable. A smoke alarm is of little use in a fabric rooftop tent.",
+  "runner_up": {
+    "make": "Ei Electronics",
+    "model": "Ei208 (no display)",
+    "price_eur": 32.01,
+    "weight_kg": null,
+    "why": "Choose it for a cheaper CO alarm without display or alarm memory."
+  },
+  "confidence": "partly_sourced",
+  "gaps": [
+    "Ei208D weight is an estimate.",
+    "No source addresses alarms in rooftop tents.",
+    "Mounting the Ei650 in a canopy is an inference."
+  ],
+  "sources": [
+    "home&smart Ei650 review",
+    "test.de",
+    "heise Preisvergleich Ei650 and Ei208D"
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "id": "pt-exchange-bottle",
+  "category": "food",
+  "subcategory": "Fuel",
+  "name": "Portuguese exchange LPG bottle (fallback)",
+  "quantity": 1,
+  "priority": "recommended",
+  "purpose": "A local Repsol or Cepsa bottle that can be swapped at any reseller. It is the dependable gas supply if pumps refuse to fill the refillable cylinder.",
+  "why_this_one": "Pump-side refills of portable cylinders are unreliable in Iberia, while exchange bottles are sold and swapped everywhere for about EUR 15-20.",
+  "pick": {
+    "make": "Repsol / Cepsa / Tuti Gas",
+    "model": "11 kg exchange bottle with clip-on regulator",
+    "part_number": null,
+    "price_eur": 50.0,
+    "price_basis": "incl_vat",
+    "price_source": "Camperstyle Portugal (new bottle about EUR 50; exchange EUR 15-20)",
+    "weight_kg": null,
+    "dimensions_mm": null,
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {
+      "sizes_kg": "6 and 11 (Repsol/Cepsa); 3, 3.5, 11, 13 (Tuti Gas)",
+      "clip_on_adapter_eur": "about 10 (often with 30 mbar regulator)",
+      "butane_note": "butane stops gassing below 0 C"
+    },
+    "eu_availability": "Portuguese resellers; adapters hard to find once in Portugal, so buy before travel"
+  },
+  "location": {
+    "zone": "carried",
+    "notes": "Carried only when needed; upright, ventilated."
+  },
+  "install_notes": "Needs a clip-on regulator for Repsol/Cepsa bottles. Weight of Portuguese bottles was not sourced and is not in the totals.",
+  "runner_up": {
+    "make": null,
+    "model": null,
+    "price_eur": null,
+    "weight_kg": null,
+    "why": null
+  },
+  "confidence": "partly_sourced",
+  "gaps": [
+    "Weights and dimensions of Portuguese bottles not sourced.",
+    "Price basis assumed to include VAT.",
+    "Regulator pressure for the Tupike not confirmed.",
+    "No runner-up named in the notes."
+  ],
+  "sources": [
+    "Camperstyle Portugal",
+    "Camperstyle Spain",
+    "Repsol PT"
+  ]
+}

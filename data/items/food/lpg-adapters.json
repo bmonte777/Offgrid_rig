@@ -1,0 +1,58 @@
+{
+  "id": "lpg-adapters",
+  "category": "food",
+  "subcategory": "Fuel",
+  "name": "LPG filling adapters and regulator",
+  "quantity": 1,
+  "priority": "recommended",
+  "purpose": "The fittings that let the cylinder be filled at autogas pumps in Portugal, Spain and France, plus a clip-on regulator for Portuguese bottles.",
+  "why_this_one": "The Euroconnector covers Portugal and most of Spain, a bayonet adapter covers older Spanish pumps and a dish adapter covers France and Italy. Three adapters weigh under 0.5 kg.",
+  "pick": {
+    "make": null,
+    "model": "Euroconnector, bayonet and dish filling adapters (stainless, 67R-01 marked)",
+    "part_number": null,
+    "price_eur": null,
+    "price_basis": null,
+    "price_source": "About EUR 7.60-10.40 each in the notes (about EUR 25-30 for three)",
+    "weight_kg": 0.5,
+    "dimensions_mm": null,
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {
+      "adapters_to_carry": "Euroconnector, bayonet, dish",
+      "approx_set_price_eur": "25-30",
+      "weight_basis": "under 0.5 kg for all three"
+    },
+    "eu_availability": "Repsol sells the Euroconnector at most of its Portuguese autogas stations; ProPlus Spain/Portugal adapter sold by an EU retailer"
+  },
+  "location": {
+    "zone": "carried",
+    "notes": "Small items kept with the cylinder."
+  },
+  "install_notes": "Do not stack adapters: each extra joint adds a leak and cold-burn risk. Buy stainless, not brass, and add an inline filter abroad. Weight shown is the notes' upper bound.",
+  "runner_up": {
+    "make": "ProPlus",
+    "model": "LPG tank adapter Spain/Portugal",
+    "price_eur": null,
+    "weight_kg": null,
+    "why": "Ready-made single adapter sold by an EU retailer if a full set is not wanted; price not captured."
+  },
+  "confidence": "estimate",
+  "gaps": [
+    "Price and weight are the notes' ranges, not a single sourced product.",
+    "Portugal connector conflict: myLPG.eu and Repsol say Euroconnector only, Pincamp says dish.",
+    "Regulator pressure needed for the Tupike on Portuguese bottles not confirmed."
+  ],
+  "sources": [
+    "myLPG.eu adapters",
+    "Repsol PT",
+    "Pincamp (ADAC)",
+    "Galaxus (ProPlus)",
+    "Carbonzorro"
+  ]
+}

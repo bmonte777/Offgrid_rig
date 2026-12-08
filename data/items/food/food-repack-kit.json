@@ -1,0 +1,55 @@
+{
+  "id": "food-repack-kit",
+  "category": "food",
+  "subcategory": "Food storage",
+  "name": "Mylar pouches and oxygen absorbers",
+  "quantity": 1,
+  "priority": "recommended",
+  "purpose": "Foil pouches and oxygen absorbers used at home to repack staples before the trip, so the food is shielded from air and damp.",
+  "why_this_one": "Mylar gives the oxygen and moisture barrier, and the aluminium boxes give the rodent barrier that pouches alone lack.",
+  "pick": {
+    "make": null,
+    "model": "Mylar pouches with oxygen absorbers",
+    "part_number": null,
+    "price_eur": null,
+    "price_basis": null,
+    "price_source": "No EU supplier or price researched",
+    "weight_kg": null,
+    "dimensions_mm": null,
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {
+      "moisture_rule": "seal foods at or below about 10% moisture (vendor guidance, not independent)",
+      "packaging_allowance": "10% of food weight is included in the packed weights"
+    },
+    "eu_availability": "Not researched"
+  },
+  "location": {
+    "zone": "carried",
+    "notes": "Used at home before departure."
+  },
+  "install_notes": "Heat-seal, label and pack inside the aluminium boxes. Food must be fully cool and dry before packing. Packaging weight is already in the 10% allowance of the food weights.",
+  "runner_up": {
+    "make": null,
+    "model": null,
+    "price_eur": null,
+    "weight_kg": null,
+    "why": null
+  },
+  "confidence": "estimate",
+  "gaps": [
+    "No supplier, price or absorber sizing sourced.",
+    "The 10% moisture rule is vendor guidance only.",
+    "No rodent-proofing test of aluminium boxes."
+  ],
+  "sources": [
+    "USU Extension food storage packaging",
+    "Wallaby Goods",
+    "Primal Survivor"
+  ]
+}

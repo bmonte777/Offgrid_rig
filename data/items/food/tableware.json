@@ -1,0 +1,53 @@
+{
+  "id": "tableware",
+  "category": "food",
+  "subcategory": "Kitchen kit",
+  "name": "Collapsible tableware (two 2-person sets)",
+  "quantity": 2,
+  "priority": "recommended",
+  "purpose": "Stainless plates with collapsible bowls and mugs that fold flat, giving four place settings from two sets.",
+  "why_this_one": "Two sets weigh 1.55 kg and pack into about 3.8 L, but the weight case is small against melamine; the real gains are packed volume and stainless durability.",
+  "pick": {
+    "make": "Sea to Summit",
+    "model": "Detour Stainless Steel Collapsible Dinnerware Set, 6 piece",
+    "part_number": null,
+    "price_eur": 169.95,
+    "price_basis": "incl_vat",
+    "price_source": "Sea to Summit EU store",
+    "weight_kg": 0.775,
+    "dimensions_mm": "175 x 175 x 62 (packed)",
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {
+      "pieces": "2 plates, 2 collapsible bowls, 2 collapsible mugs (a two-person set)",
+      "material": "81% 304 stainless, 19% silicone"
+    },
+    "eu_availability": "Sea to Summit EU store, in stock"
+  },
+  "location": {
+    "zone": "carried",
+    "notes": "In a Wolf Pack Pro box with the kitchen kit."
+  },
+  "install_notes": "Quantity of two sets gives four place settings.",
+  "runner_up": {
+    "make": "Reimo",
+    "model": "Melamine tableware set Lucca, 16 pieces for four",
+    "price_eur": 39.99,
+    "weight_kg": 1.9,
+    "why": "Sensible budget alternative: 1.9 kg and EUR 39.99 for four, but it packs bigger and is less durable."
+  },
+  "confidence": "sourced",
+  "gaps": [
+    "Individual Detour piece weights not retrieved.",
+    "Price basis assumed to include VAT."
+  ],
+  "sources": [
+    "Sea to Summit EU",
+    "Reimo"
+  ]
+}

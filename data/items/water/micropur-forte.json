@@ -1,0 +1,56 @@
+{
+  "id": "micropur-forte",
+  "category": "water",
+  "subcategory": "Purification",
+  "name": "Chemical purification tablets (last resort)",
+  "quantity": 2,
+  "priority": "recommended",
+  "purpose": "Treats doubtful tap or tank water and keeps stored water stable in the heat. It is the final fallback if both filters fail. Quantity is packs of 100 tablets.",
+  "why_this_one": "Light, cheap, and a different method from the filters. One tablet treats one litre, so 2 packs cover 200 L.",
+  "pick": {
+    "make": "Katadyn",
+    "model": "Micropur Forte MF 1T (100 tablets)",
+    "price_eur": 29.99,
+    "price_source": "medizinfuchs, Bike24, Bergzeit; range 17.63-29.99, upper figure used",
+    "weight_kg": 0.05,
+    "dimensions_mm": null,
+    "specs": {
+      "dose": "1 tablet per litre",
+      "contact_time": "30 min for viruses and bacteria, 120 min for Giardia and amoebae, 2 h in very cold water",
+      "shelf_life_treated_water": "germ-free up to 6 months"
+    },
+    "eu_availability": "Pharmacy price comparison sites, Bike24, Bergzeit",
+    "part_number": null,
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "price_basis": "incl_vat"
+  },
+  "location": {
+    "zone": "carried",
+    "notes": "Cab glovebox or first-aid kit."
+  },
+  "install_notes": "Weight is the notes' estimate (2 packs, 0.1 kg). Boiling is the method of last resort and costs stove fuel.",
+  "runner_up": {
+    "make": null,
+    "model": null,
+    "price_eur": null,
+    "weight_kg": null,
+    "why": null
+  },
+  "confidence": "partly_sourced",
+  "gaps": [
+    "Pack weight is an estimate (0.1 kg for 2 packs).",
+    "No runner-up named in the notes.",
+    "Prices are from search summaries."
+  ],
+  "sources": [
+    "medizinfuchs",
+    "Bike24",
+    "Bergzeit"
+  ]
+}

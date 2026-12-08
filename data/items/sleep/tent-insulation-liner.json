@@ -1,0 +1,56 @@
+{
+  "id": "tent-insulation-liner",
+  "category": "sleep",
+  "subcategory": "Tent",
+  "name": "Tent insulation liner (inner winter tent)",
+  "quantity": 1,
+  "priority": "recommended",
+  "purpose": "A quilted inner tent that keeps the tent's inner wall warmer and cuts condensation in cold weather. It can stay fitted when the tent is folded.",
+  "why_this_one": "It is the maker's own liner for the chosen tent family, so it fits and is sold in EUR. iKamper claims it can raise the inside temperature by up to 10 C.",
+  "pick": {
+    "make": "iKamper",
+    "model": "Insulation Tent (Innenzelt Skycamp und X-Cover)",
+    "part_number": null,
+    "price_eur": 299,
+    "price_basis": "incl_vat",
+    "price_source": "iKamper DE",
+    "weight_kg": null,
+    "dimensions_mm": null,
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {
+      "material": "Quilted polycotton",
+      "claimed_temperature_gain_c": 10,
+      "availability_note": "Skycamp 3.0 and 4.0 Duo/Trio/Quad variants listed but marked unavailable on the day"
+    },
+    "eu_availability": "iKamper DE shop; stock for the Quad variant unavailable on the day"
+  },
+  "location": {
+    "zone": "rooftop_tent",
+    "notes": "Fitted inside the tent shell; stays on when folded."
+  },
+  "install_notes": "Order the variant for the 4.0 Quad once it is in stock. Part of the condensation package with vented dry heat, anti-condensation mat and cracked vents.",
+  "runner_up": {
+    "make": "James Baroud",
+    "model": "Thermal Insulation kit",
+    "price_eur": 350,
+    "weight_kg": null,
+    "why": "Choose it only if a James Baroud tent is chosen instead; it fits JB hard-shell sizes S to XL and Vision 150/180, not iKamper."
+  },
+  "confidence": "partly_sourced",
+  "gaps": [
+    "Weight not published.",
+    "Stock for the Quad variant unavailable on the day.",
+    "Temperature gain is the maker's claim."
+  ],
+  "sources": [
+    "iKamper DE Innenzelt",
+    "James Baroud accessories",
+    "Sahara4x4 (liners EUR 180-200, compatibility not stated)"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "skid-plates",
+  "category": "vehicle",
+  "subcategory": "Armour",
+  "name": "Aluminium skid plates (engine and transmission/transfer case)",
+  "quantity": 1,
+  "priority": "recommended",
+  "purpose": "Two-piece 6.35 mm aluminium plates under the engine and the transmission/transfer case, added to the factory undercovers. They protect against rocks and ruts on mountain tracks at the lowest possible weight.",
+  "why_this_one": "The aluminium set weighs 21.8 kg against 34.5 kg in steel, does not rust in humid coastal use, and avoids the 77 kg cost of steel sliders. The TRD Pro already has factory composite covers over the tank and transfer case.",
+  "pick": {
+    "make": "RCI Off Road",
+    "model": "Skid plate package, Tundra 2022+, 1/4 in 5052 aluminium (engine plate + transmission/transfer-case plate)",
+    "part_number": null,
+    "price_eur": null,
+    "price_basis": "converted_usd",
+    "price_source": "Price not found (retailer pages blocked)",
+    "weight_kg": 21.8,
+    "dimensions_mm": null,
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {
+      "net_weight_change_kg": 18,
+      "net_weight_basis": "estimate (21.8 kg gross minus about 4 kg of removed factory parts)",
+      "engine_plate_kg": 11.8,
+      "trans_transfer_plate_kg": 11.8,
+      "steel_package_kg": 34.5,
+      "note_weights": "two plates sum to 23.6 kg; package listed at 21.8 kg, one listing is rounded"
+    },
+    "eu_availability": "US import; no EU stockist found (Asfir lists a Tundra collection, unverified)."
+  },
+  "location": {
+    "zone": "underbody",
+    "notes": "Under engine and under transmission/transfer case."
+  },
+  "install_notes": "Replaces parts of the factory engine/body undercovers; removed weight is an estimate of about 4 kg. Order by 'i-FORCE MAX / hybrid' fitment: at least one Tundra skid assembly is listed as excluding hybrid, and RCI's own hybrid and TRD Pro fitment statement was not read. Aluminium gouges more easily on rock than steel.",
+  "runner_up": {
+    "make": "Rival 4x4",
+    "model": "Aluminium engine skid plate RLL2333.9566.2.6 (1/4 in, engine only)",
+    "price_eur": 322,
+    "weight_kg": null,
+    "why": "Choose it for a bolt-on engine plate only, no cutting or welding, at US MAP $349; the same plate fits the Land Cruiser 300, which Rival Europe lists, so an EU route is plausible but unconfirmed."
+  },
+  "confidence": "partly_sourced",
+  "gaps": [
+    "RCI price and explicit hybrid/TRD Pro fitment statement not found.",
+    "Weights of the factory TRD aluminium front skid and Xply covers unknown; net +18 kg is an estimate.",
+    "Whether any aftermarket fuel-tank skid exists for the 122 L tank not known."
+  ],
+  "sources": [
+    "Truck Brigade",
+    "Crossed Edge Fab",
+    "Tundra Lifestyle",
+    "Battle Born Offroad",
+    "Toyota 2025 sourcebook"
+  ]
+}

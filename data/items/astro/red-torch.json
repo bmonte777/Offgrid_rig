@@ -1,0 +1,51 @@
+{
+  "id": "red-torch",
+  "category": "astro",
+  "subcategory": "Red lighting",
+  "name": "Red-only handheld torch",
+  "quantity": 2,
+  "priority": "essential",
+  "purpose": "A red-only torch for reading charts, cables and controls without ruining night vision. One lives in the cab door pocket and one in the astro case.",
+  "why_this_one": "The Celestron 93588 has two red LEDs and no white at all, dims with a thumbwheel and works with gloves, so accidental white light is impossible.",
+  "pick": {
+    "make": "Celestron",
+    "model": "93588 Night Vision LED Flashlight",
+    "part_number": null,
+    "price_eur": 23.0,
+    "price_basis": "incl_vat",
+    "price_source": "Teleskop-Express, 8 Dec 2026 (2 left)",
+    "weight_kg": 0.08,
+    "dimensions_mm": "116 x 34 x 25",
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {
+      "battery": "9 V block included",
+      "dimming": "continuous thumbwheel"
+    },
+    "eu_availability": "Teleskop-Express, 2 left"
+  },
+  "location": {
+    "zone": "cab_front",
+    "notes": "One in the cab door pocket; one in the astro electronics case."
+  },
+  "install_notes": "Do not run at full brightness; a red beam that is too bright still costs night vision.",
+  "runner_up": {
+    "make": "TS-Optics",
+    "model": "Dimmable red light LED lamp (TSLEDR)",
+    "price_eur": 17.9,
+    "weight_kg": null,
+    "why": "Cheaper red-only lamp with a rotary dimmer on a 9 V battery; one reviewer found the build flimsy."
+  },
+  "confidence": "sourced",
+  "gaps": [
+    "Stock thin at Teleskop-Express."
+  ],
+  "sources": [
+    "Teleskop-Express"
+  ]
+}

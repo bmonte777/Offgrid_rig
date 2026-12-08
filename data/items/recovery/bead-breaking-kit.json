@@ -1,0 +1,50 @@
+{
+  "id": "bead-breaking-kit",
+  "category": "recovery",
+  "subcategory": "Tyres and air",
+  "name": "Tyre levers and bead tools",
+  "quantity": 1,
+  "priority": "optional",
+  "purpose": "Two tyre levers and bead lube for breaking a bead and refitting a tyre on a remote trip.",
+  "why_this_one": "The jack or a bottle jack under a chassis rail breaks the bead without a dedicated tool, so this only adds levers and lube.",
+  "pick": {
+    "make": "Generic",
+    "model": "2 x 500-600 mm tyre levers and bead lube",
+    "part_number": null,
+    "price_eur": null,
+    "price_basis": null,
+    "price_source": null,
+    "weight_kg": 3.0,
+    "dimensions_mm": null,
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {},
+    "eu_availability": null
+  },
+  "location": {
+    "zone": "carried",
+    "notes": "In the bed on long trips."
+  },
+  "install_notes": "Weight is the first pass's rough figure (about 3 kg). Long remote trips only. A full-size matching spare is assumed.",
+  "runner_up": {
+    "make": "Tyrepliers",
+    "model": "BB100 manual bead breaker",
+    "price_eur": null,
+    "weight_kg": null,
+    "why": "Choose it if a dedicated tool is wanted; AUD 185.90 in Australia, weight and EU distributor not found. Fits 18 inch rims."
+  },
+  "confidence": "estimate",
+  "gaps": [
+    "Make, price and weight are unsourced estimates.",
+    "Tyrepliers has no EU distributor found."
+  ],
+  "sources": [
+    "Tyrepliers",
+    "Researcher's notes (unverified)"
+  ]
+}

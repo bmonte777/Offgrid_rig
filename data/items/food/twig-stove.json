@@ -1,0 +1,58 @@
+{
+  "id": "twig-stove",
+  "category": "food",
+  "subcategory": "Stoves",
+  "name": "Wood-burning stove (zero-fuel backup)",
+  "quantity": 1,
+  "priority": "optional",
+  "purpose": "A small double-wall stove that burns sticks and twigs, for long stays where gas and petrol are not a concern. It is a third-tier backup.",
+  "why_this_one": "At about 1.0 kg the family-size Campfire is 5.5 kg lighter than the 6.5 kg rocket stove in the earlier notes, and is rated for four or more people.",
+  "pick": {
+    "make": "Solo Stove",
+    "model": "Campfire",
+    "part_number": null,
+    "price_eur": 99.99,
+    "price_basis": "incl_vat",
+    "price_source": "Solo Stove EU store list price (sale EUR 54.99 on 8 Dec 2026)",
+    "weight_kg": 1.0,
+    "dimensions_mm": "178 dia x 235 high",
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {
+      "material": "stainless",
+      "suits": "4 or more people",
+      "matching_pot_ml": 4000
+    },
+    "eu_availability": "Solo Stove EU store"
+  },
+  "location": {
+    "zone": "carried",
+    "notes": "Stowed with the stoves."
+  },
+  "install_notes": "Weight comes from the maker's page in pounds (2.2 lb). Use only on bare ground well away from vegetation.",
+  "runner_up": {
+    "make": "Solo Stove",
+    "model": "Titan",
+    "price_eur": 109.8,
+    "weight_kg": 0.47,
+    "why": "Lighter alternative at 0.47 kg if only kettle or one-pot use is expected (EUR 109.80 at Varuste, out of stock; EUR 71.99 sale on the maker's site). The Petromax Hobo bk1 (0.59 kg, EUR 49.90) is the cheapest but small for family pots."
+  },
+  "confidence": "partly_sourced",
+  "gaps": [
+    "No measured boil times or wood consumption.",
+    "No Portuguese retailer price checked.",
+    "Weight from a pounds-only maker page.",
+    "Third-tier option given the petrol backup."
+  ],
+  "sources": [
+    "Solo Stove EU",
+    "Varuste.net (Titan)",
+    "Overland Europe field test",
+    "Petromax"
+  ]
+}

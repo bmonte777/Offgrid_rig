@@ -1,0 +1,57 @@
+{
+  "id": "handheld-gps-inreach",
+  "category": "comms",
+  "subcategory": "Navigation",
+  "name": "Handheld GPS with satellite messaging (Garmin GPSMAP H1i Plus)",
+  "quantity": 1,
+  "priority": "recommended",
+  "purpose": "A rugged handheld GPS with its own satellite messenger and SOS that leaves the truck with whoever walks away from it. It doubles as the backup navigator if the tablet fails.",
+  "why_this_one": "It is Garmin's current replacement for the GPSMAP 67i, with a 3.5-inch touchscreen and photo and voice messaging in 290 g. It gives the family two independent inReach devices and the walking party an SOS of its own.",
+  "pick": {
+    "make": "Garmin",
+    "model": "GPSMAP H1i Plus",
+    "part_number": "010-02921-01",
+    "price_eur": 899.94,
+    "price_basis": "incl_vat",
+    "price_source": "heise Preisvergleich 8 Dec 2026 (bikevienna.at); EUR 900.80-901.29 elsewhere",
+    "weight_kg": 0.29,
+    "dimensions_mm": "179 x 67 x 33",
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {
+      "display": "3.5 inch 282 x 470 hybrid touchscreen",
+      "battery_h": 145,
+      "ip_rating": "IP67",
+      "gnss": "GPS, Galileo, QZSS, BeiDou, NavIC",
+      "plan_required": "yes, own inReach plan"
+    },
+    "eu_availability": "German and Austrian retailers; Portugal not checked"
+  },
+  "location": {
+    "zone": "carried",
+    "notes": "In the cab grab bag or day pack; goes with whoever leaves the truck."
+  },
+  "install_notes": "Needs its own inReach plan (the Enabled tier, or Suspend with free SOS, is the cheap option). Charge from a power bank.",
+  "runner_up": {
+    "make": "Garmin",
+    "model": "GPSMAP 67i",
+    "price_eur": 589,
+    "weight_kg": 0.23,
+    "why": "Lighter alternative (230 g, 180 h standard / 425 h expedition battery) and EUR 310 cheaper as a clearance price while stocks last; superseded, with a smaller screen and no photo or voice messaging."
+  },
+  "confidence": "sourced",
+  "gaps": [
+    "Portuguese retail price and stock not checked.",
+    "Garmin also lists the Montana 710i/760i (5 inch) as its overlanding handheld; not priced in the notes."
+  ],
+  "sources": [
+    "heise Preisvergleich GPSMAP H1i Plus",
+    "Garmin UK blog",
+    "mhzoutdoor (67i)"
+  ]
+}

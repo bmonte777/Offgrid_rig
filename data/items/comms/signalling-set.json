@@ -1,0 +1,55 @@
+{
+  "id": "signalling-set",
+  "category": "comms",
+  "subcategory": "Safety & security",
+  "name": "Signalling set (whistles, LED flare, signal mirror, hi-vis vests)",
+  "quantity": 1,
+  "priority": "recommended",
+  "purpose": "Ways to be seen and heard in an emergency: a whistle per person, an electronic LED distress flare, a signal mirror and high-visibility vests.",
+  "why_this_one": "An electronic flare has no expiry and is safe in wildfire season, unlike pyrotechnics. Fox 40 whistles have no pea to jam.",
+  "pick": {
+    "make": "Fox 40 / Odeo",
+    "model": "Fox 40 Classic x4 + Odeo LED Electronic Flare + signal mirror + 4 vests",
+    "part_number": null,
+    "price_eur": 146.8,
+    "price_basis": "incl_vat",
+    "price_source": "heise Preisvergleich: whistles 4 x EUR 6.95, Odeo EUR 119.00 (mirror and vests unpriced)",
+    "weight_kg": 0.9,
+    "dimensions_mm": null,
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {
+      "odeo_mk3": "EUR 172.90 with neoprene pouch",
+      "whistle_models": "Classic EUR 6.95-9.00, Sonik Blast EUR 10.12, Mini EUR 7.65",
+      "vests": "EN ISO 20471 for each occupant incl. child sizes",
+      "weight_basis": "estimate; the notes' figure for whistles, mirror, flare and vests is about 0.9 kg"
+    },
+    "eu_availability": null
+  },
+  "location": {
+    "zone": "cab_front",
+    "notes": "Flare and vests in the door pockets; a whistle on each person's lanyard."
+  },
+  "install_notes": "Fox 40 per person on a lanyard in jackets and day packs.",
+  "runner_up": {
+    "make": "Ocean Signal",
+    "model": "EDF1 electronic flare",
+    "price_eur": null,
+    "weight_kg": null,
+    "why": "Choose it as an alternative electronic distress flare; not listed or priced."
+  },
+  "confidence": "estimate",
+  "gaps": [
+    "Mirror, vests and tick tool unpriced.",
+    "Odeo weight, battery and run time not shown.",
+    "Ocean Signal EDF1 not listed."
+  ],
+  "sources": [
+    "heise Preisvergleich Fox 40 and Odeo"
+  ]
+}

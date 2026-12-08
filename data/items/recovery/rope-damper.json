@@ -1,0 +1,49 @@
+{
+  "id": "rope-damper",
+  "category": "recovery",
+  "subcategory": "Winch accessories",
+  "name": "Winch line damper",
+  "quantity": 1,
+  "priority": "essential",
+  "purpose": "A weighted blanket draped over a winch or recovery line so that, if the line breaks, it drops to the ground instead of whipping back.",
+  "why_this_one": "A standard safety item for a synthetic or kinetic line pulling a 3.5 t truck. Both EU-stocked options cost about the same.",
+  "pick": {
+    "make": "ARB",
+    "model": "Recovery Damper",
+    "part_number": null,
+    "price_eur": 71.05,
+    "price_basis": "incl_vat",
+    "price_source": "4x4 Sint Annaland (NL)",
+    "weight_kg": 0.5,
+    "dimensions_mm": null,
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {},
+    "eu_availability": "4x4 Sint Annaland (NL)"
+  },
+  "location": {
+    "zone": "cab_rear",
+    "notes": "In the recovery bag."
+  },
+  "install_notes": "Weight is an estimate. Leather winch gloves (unspecified, unpriced) also go in the bag; keep gloves on any time the line is under load.",
+  "runner_up": {
+    "make": "MAXTRAX",
+    "model": "Rope Dampener",
+    "price_eur": 72.6,
+    "weight_kg": null,
+    "why": "Choose it if the rest of the recovery kit is MAXTRAX; no weight published."
+  },
+  "confidence": "partly_sourced",
+  "gaps": [
+    "Weight not published (0.5 kg is an estimate).",
+    "Gloves are unspecified and unpriced."
+  ],
+  "sources": [
+    "4x4 Sint Annaland"
+  ]
+}

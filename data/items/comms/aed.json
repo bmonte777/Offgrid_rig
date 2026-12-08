@@ -1,0 +1,57 @@
+{
+  "id": "aed",
+  "category": "comms",
+  "subcategory": "Medical",
+  "name": "Portable AED (defibrillator)",
+  "quantity": 1,
+  "priority": "optional",
+  "purpose": "A compact automatic defibrillator for cardiac arrest, far from help. It is optional: worthwhile if any adult has cardiac risk factors.",
+  "why_this_one": "Wilderness-medicine opinion is split. The HeartSine samaritan PAD 350P is the lightest conventional unit at 1.1 kg, IP56, with a child Pediatric-Pak for ages 1-8; first-aid and CPR training matters more than the device.",
+  "pick": {
+    "make": "HeartSine",
+    "model": "samaritan PAD 350P",
+    "part_number": null,
+    "price_eur": 1297.1,
+    "price_basis": "incl_vat",
+    "price_source": "heise Preisvergleich (one German offer)",
+    "weight_kg": 1.1,
+    "dimensions_mm": "200 x 184 x 48",
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {
+      "ip_rating": "IP56",
+      "child_pads": "Pediatric-Pak, ages 1-8",
+      "lighter_alternative": "CellAED about 300 g, 196 x 93 x 17 mm, UK reseller GBP 275 ex VAT undated"
+    },
+    "eu_availability": null
+  },
+  "location": {
+    "zone": "cab_rear",
+    "notes": "Cab, reachable without unloading."
+  },
+  "install_notes": "Pads and battery have expiry dates; the unit self-tests.",
+  "runner_up": {
+    "make": "Philips",
+    "model": "HeartStart HS1 with slim case",
+    "price_eur": 1099.99,
+    "weight_kg": null,
+    "why": "Choose it for a lower price with child pads for under 25 kg; weight not sourced (commonly about 1.5 kg bare, 2.4 kg in case). The 300 g CellAED is the lighter alternative but its EU price, supply and child capability are unverified."
+  },
+  "confidence": "partly_sourced",
+  "gaps": [
+    "CellAED EU price, shelf life and child mode unverified.",
+    "Stryker page gives both 1.1 kg and 2.14 lb.",
+    "Philips HS1 weight not sourced."
+  ],
+  "sources": [
+    "heise Preisvergleich HeartSine and Philips",
+    "Stryker",
+    "Philips",
+    "MedicalExpo"
+  ]
+}

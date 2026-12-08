@@ -1,0 +1,49 @@
+{
+  "id": "static-rope",
+  "category": "recovery",
+  "subcategory": "Ropes and straps",
+  "name": "Static rope, 5 m (winch extension and bridle)",
+  "quantity": 1,
+  "priority": "essential",
+  "purpose": "A non-stretch rope that extends the winch line or acts as a bridle. Never use it for snatch-style kinetic pulls.",
+  "why_this_one": "Lightest sourced option at 1.8 kg for 28.9 t breaking strength, and it pairs with the 5 m kinetic rope for about 10 m of working distance.",
+  "pick": {
+    "make": "MAXTRAX",
+    "model": "Static Rope 5 m",
+    "part_number": "MTXSR5",
+    "price_eur": null,
+    "price_basis": "incl_vat",
+    "price_source": "4x4 Sint Annaland shows only EUR 130-200 across lengths; per-length price not shown",
+    "weight_kg": 1.8,
+    "dimensions_mm": null,
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {},
+    "eu_availability": "4x4 Sint Annaland (NL)"
+  },
+  "location": {
+    "zone": "cab_rear",
+    "notes": "In the recovery bag."
+  },
+  "install_notes": "MBS 28,900 kg. A 3 m rope is 1.34 kg. Connect with Core or Fuse soft shackles.",
+  "runner_up": {
+    "make": "MAXTRAX",
+    "model": "Static Rope Extension 10 m",
+    "price_eur": 135.0,
+    "weight_kg": null,
+    "why": "Choose it for a longer winch extension; weight not published."
+  },
+  "confidence": "partly_sourced",
+  "gaps": [
+    "Per-length price of the 5 m rope not retrieved (range EUR 130-200)."
+  ],
+  "sources": [
+    "Nomadic Supply",
+    "4x4 Sint Annaland"
+  ]
+}

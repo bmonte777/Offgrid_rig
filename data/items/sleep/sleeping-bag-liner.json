@@ -1,0 +1,53 @@
+{
+  "id": "sleeping-bag-liner",
+  "category": "sleep",
+  "subcategory": "Bedding",
+  "name": "Sleeping bag liner (adults)",
+  "quantity": 2,
+  "priority": "recommended",
+  "purpose": "A fleece liner that adds warmth in cold weather and works as a sheet bag on hot nights.",
+  "why_this_one": "It lets the adult bag cover a wider temperature range and keeps the bag clean. The maker claims up to 8 C of added warmth.",
+  "pick": {
+    "make": "Sea to Summit",
+    "model": "Reactor Fleeceweight liner, Regular",
+    "part_number": null,
+    "price_eur": 60.76,
+    "price_basis": "incl_vat",
+    "price_source": "Outdoortrends (Germany); list EUR 79.89",
+    "weight_kg": 0.4,
+    "dimensions_mm": "Packed about 150 x 250",
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {
+      "claimed_added_warmth_c": 8,
+      "material": "Thermolite hollow-core grid fleece, mummy shape with hood",
+      "other_sizes_g": "365 Short, 430 Long"
+    },
+    "eu_availability": "Outdoortrends (Germany)"
+  },
+  "location": {
+    "zone": "rooftop_tent",
+    "notes": "Packed with the bag."
+  },
+  "install_notes": "Kids' liners are not specified in the notes (adds about 0.8 kg to the bedding total if bought).",
+  "runner_up": {
+    "make": "Sea to Summit",
+    "model": "Reactor Midweight liner",
+    "price_eur": 52.68,
+    "weight_kg": null,
+    "why": "Choose it (or the Lightweight at EUR 46.45) for a cooler, lighter liner; weight not checked."
+  },
+  "confidence": "sourced",
+  "gaps": [
+    "The +8 C figure is the maker's claim.",
+    "Runner-up weight not found."
+  ],
+  "sources": [
+    "Outdoortrends Reactor Fleeceweight"
+  ]
+}

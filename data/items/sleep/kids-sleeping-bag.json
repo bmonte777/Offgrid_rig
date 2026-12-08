@@ -1,0 +1,56 @@
+{
+  "id": "kids-sleeping-bag",
+  "category": "sleep",
+  "subcategory": "Bedding",
+  "name": "Children's sleeping bag (grow-with-child)",
+  "quantity": 2,
+  "priority": "essential",
+  "purpose": "A bag for each child that lengthens by zip as they grow, from 130 to 170 cm body height.",
+  "why_this_one": "Light, compact down with a grow system means one bag lasts several years and packs small inside the tent. The synthetic version is cheaper and more damp-tolerant.",
+  "pick": {
+    "make": "Deuter",
+    "model": "Starlight Down",
+    "part_number": null,
+    "price_eur": 183.29,
+    "price_basis": "incl_vat",
+    "price_source": "Outdoortrends (Germany); EUR 250 at Deuter",
+    "weight_kg": 1.045,
+    "dimensions_mm": "Packed 230 x 330-380",
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {
+      "fill": "About 500 g, 600+ cuin grey duck down, RDS",
+      "length_cm": "160 to 190 by zip (body height 130-170 cm)",
+      "weight_note": "1,000 g + 45 g stuff sack per Deuter; shop-weighed about 1,075 g",
+      "temperature_rating": "None (not permitted for children's bags)"
+    },
+    "eu_availability": "Deuter, Outdoortrends"
+  },
+  "location": {
+    "zone": "rooftop_tent",
+    "notes": "Stays packed inside the closed tent."
+  },
+  "install_notes": "Add a liner if the heater is not running. Kids' comfort at -10 C is unverified.",
+  "runner_up": {
+    "make": "Deuter",
+    "model": "Starlight Pro (synthetic)",
+    "price_eur": 102.98,
+    "weight_kg": 1.155,
+    "why": "Choose it for lower cost and damp tolerance: about 750 g Thermo ProLoft fill, EUR 130 at Deuter, same 130-170 cm grow system."
+  },
+  "confidence": "sourced",
+  "gaps": [
+    "No standard temperature rating for children's bags; a retailer snippet quoted a +4 C limit for the Starlight Pro (not opened).",
+    "Real comfort at -10 C depends on heater and liner; no test."
+  ],
+  "sources": [
+    "Deuter AT",
+    "Deuter DE",
+    "Outdoortrends"
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "fire-safety-stick",
+  "category": "comms",
+  "subcategory": "Safety & security",
+  "name": "Aerosol fire extinguisher stick (Fire Safety Stick FSS100)",
+  "quantity": 1,
+  "priority": "recommended",
+  "purpose": "A lightweight 100-second aerosol extinguisher within the driver's reach for an engine-bay or electrical fire. It has no pressure vessel and leaves no residue.",
+  "why_this_one": "At 365 g it gives a quick first response with a long discharge. It suppresses flame but does not cool, which is why the AVD unit is carried too.",
+  "pick": {
+    "make": "Fire Safety Stick",
+    "model": "FSS100",
+    "part_number": null,
+    "price_eur": null,
+    "price_basis": null,
+    "price_source": "GBP 89.00 ex VAT / GBP 106.80 inc VAT at Woodway Engineering (no EUR price found)",
+    "weight_kg": 0.365,
+    "dimensions_mm": "330 x 40",
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {
+      "discharge_s": "100 minimum"
+    },
+    "eu_availability": null
+  },
+  "location": {
+    "zone": "cab_front",
+    "notes": "Clipped at the driver's seat base."
+  },
+  "install_notes": "Mount where it can be reached from the seat.",
+  "runner_up": {
+    "make": "Element",
+    "model": "E100",
+    "price_eur": null,
+    "weight_kg": 0.36,
+    "why": "Choose it for the same technology (33 cm x 3.2 cm, 100 s discharge) at about USD 119.95; sold in Germany via eBay.de."
+  },
+  "confidence": "partly_sourced",
+  "gaps": [
+    "No EUR price for either; GBP/USD only.",
+    "No independent test evidence for aerosol sticks."
+  ],
+  "sources": [
+    "Woodway Engineering",
+    "BimmerWorld",
+    "Tractor Supply"
+  ]
+}

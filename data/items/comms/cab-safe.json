@@ -1,0 +1,54 @@
+{
+  "id": "cab-safe",
+  "category": "comms",
+  "subcategory": "Safety & security",
+  "name": "Cab safe (Mobil-Safe size 3)",
+  "quantity": 1,
+  "priority": "optional",
+  "purpose": "A bolt-down steel safe for passports, cash, drives and spare keys. It is one of the heavier items in this category.",
+  "why_this_one": "A German camper safe that bolts through the cab floor or console. No Tundra-specific console vault was found at EU retailers.",
+  "pick": {
+    "make": "Mobil-Safe",
+    "model": "Size 3",
+    "part_number": null,
+    "price_eur": 166.0,
+    "price_basis": "incl_vat",
+    "price_source": "Reimo",
+    "weight_kg": 5.0,
+    "dimensions_mm": "250 x 130 x 220",
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {
+      "weight_basis": "estimate: midpoint of 4-6 kg, not published",
+      "larger_sizes": "size 3A EUR 266 (300 x 160 x 400); size 5 EUR 319.70 (500 x 360 x 180, takes a 17-inch notebook)"
+    },
+    "eu_availability": null
+  },
+  "location": {
+    "zone": "cab_rear",
+    "notes": "Bolted through the cab floor under the rear seat or inside the centre console (not below the hybrid battery)."
+  },
+  "install_notes": "Check the hybrid battery location before drilling.",
+  "runner_up": {
+    "make": "Carbest",
+    "model": "Mobilsafe Safety",
+    "price_eur": 27.2,
+    "weight_kg": 1.5,
+    "why": "Choose it for a 1.5 kg key-locked portable safe (220 x 160 x 70 mm) that slides into a screw-down bracket; out of stock with a 6-7 month lead time and shipped within Germany only."
+  },
+  "confidence": "estimate",
+  "gaps": [
+    "Weight is an estimate (4-6 kg).",
+    "Whether Reimo ships to Portugal not confirmed.",
+    "Lock type unknown."
+  ],
+  "sources": [
+    "Reimo",
+    "Dometic/Front Runner"
+  ]
+}
