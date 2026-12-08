@@ -5,6 +5,7 @@
   "name": "Pillow",
   "quantity": 4,
   "priority": "recommended",
+  "carry": "trailer",
   "purpose": "A small, packable pillow for each person.",
   "why_this_one": "At about 80 g and packing to 7 x 11 cm, four of them barely take any room inside the closed tent.",
   "pick": {

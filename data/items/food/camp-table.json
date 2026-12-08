@@ -5,6 +5,7 @@
   "name": "Camp table",
   "quantity": 1,
   "priority": "optional",
+  "carry": "trailer",
   "purpose": "A light folding lounge table for eating in low chairs. It is not a cooking surface; cooking is done on the tailgate.",
   "why_this_one": "About 1.6 kg and a 76 x 57 cm top for roughly EUR 156.",
   "pick": {

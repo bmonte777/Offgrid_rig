@@ -5,6 +5,7 @@
   "name": "12 V gimbal fan",
   "quantity": 2,
   "priority": "recommended",
+  "carry": "trailer",
   "purpose": "A quiet, low-power fan: one hard-wired in the canopy and one on a plug-in lead clipped inside the tent. Moving air is the cheapest cooling and also reduces condensation.",
   "why_this_one": "It draws only 0.12-0.35 A and weighs 1.25 kg, against hundreds of watts for air conditioning. A roof vent fan is impractical with the tent sitting on the canopy roof.",
   "pick": {

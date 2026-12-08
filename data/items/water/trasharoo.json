@@ -5,6 +5,7 @@
   "name": "Exterior spare-wheel rubbish bag",
   "quantity": 1,
   "priority": "recommended",
+  "carry": "trailer",
   "purpose": "A bag that straps around a spare wheel and carries bulk rubbish outside the cab and canopy, keeping smell and leaks out. Dry-toilet solids bags go in here too.",
   "why_this_one": "Holds about 113 L (a standard 30 US gallon bin bag) and up to 22.7 kg for about 64 EUR.",
   "pick": {

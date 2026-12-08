@@ -5,6 +5,7 @@
   "name": "Fuel jerrycans, 20 L steel (pair)",
   "quantity": 2,
   "priority": "recommended",
+  "carry": "trailer",
   "purpose": "Two steel cans carrying 40 L of petrol that add roughly 200 km of range. Carried full only for long dry stages and emptied into the tank as soon as there is room.",
   "why_this_one": "The lightest steel can found at 3.82 kg and EUR 55 in the EU, with a petrol-resistant lining.",
   "pick": {

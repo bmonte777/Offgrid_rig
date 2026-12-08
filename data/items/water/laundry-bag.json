@@ -5,6 +5,7 @@
   "name": "Wash bag for laundry",
   "quantity": 2,
   "priority": "recommended",
+  "carry": "trailer",
   "purpose": "A washboard in a dry bag that gives a real hand wash using only 3-6 L of water per load. Two bags suit a family; it doubles as a dry bag.",
   "why_this_one": "About 150 g and 52 EUR for a proper wash plus rinse with very little water.",
   "pick": {

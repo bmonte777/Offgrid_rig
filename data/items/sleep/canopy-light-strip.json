@@ -5,6 +5,7 @@
   "name": "12 V white/red strip light",
   "quantity": 5,
   "priority": "recommended",
+  "carry": "trailer",
   "purpose": "Fixed lights with a switch that picks white or red. Red can be selected before any white comes on, so night vision and astrophotography are not spoiled.",
   "why_this_one": "It is the only true 12 V white plus red fixture from an EU-available brand; popular tri-colour strips are white/orange with no red. At 75 g and under 3 W each, five weigh about 0.4 kg and draw under 1.2 A.",
   "pick": {

@@ -5,6 +5,7 @@
   "name": "Repair materials, fixings and workshop sundries",
   "quantity": 1,
   "priority": "essential",
+  "carry": "trailer",
   "purpose": "Hose, adhesives, tapes, wire, fasteners, gloves and rags to patch a leak or loose part and keep working clean.",
   "why_this_one": "Cheap and light for what they can rescue. The known Tundra faults (fuel line chafing, reverse-lamp moisture) are helped by hose repair and butyl tape.",
   "pick": {

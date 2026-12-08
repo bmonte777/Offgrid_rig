@@ -5,6 +5,7 @@
   "name": "Canopy load bars, 1450 mm",
   "quantity": 3,
   "priority": "essential",
+  "carry": "trailer",
   "purpose": "Three cross bars on the canopy roof that spread the rooftop tent and awning load across the roof. They also give the awning something to bolt to.",
   "why_this_one": "Alu-Cab's own 1450 mm bar is the length it recommends for the Contour canopy, and three bars share the load so each stays well inside its rating. A 5.5 ft canopy roof is short, so spreading the weight matters.",
   "pick": {

@@ -5,6 +5,7 @@
   "name": "Foldable grey-water container, 20 L",
   "quantity": 1,
   "priority": "recommended",
+  "carry": "trailer",
   "purpose": "A fold-flat 20 L container with a shut-off tap that catches waste water from the outlet or basin so it can be carried away and poured on soil, well away from watercourses.",
   "why_this_one": "No fixed grey-water tank is needed in this build; a 15 EUR foldable container saves payload.",
   "pick": {

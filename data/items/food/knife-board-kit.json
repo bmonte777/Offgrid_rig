@@ -5,6 +5,7 @@
   "name": "Folding knives, peeler and board",
   "quantity": 1,
   "priority": "recommended",
+  "carry": "trailer",
   "purpose": "A small kit of folding kitchen knives, a peeler and a cutting board, wrapped in a microfibre cloth.",
   "why_this_one": "Keeps the knife block out of the truck: three folding Opinel tools and a board in one pack of about 0.5 kg.",
   "pick": {

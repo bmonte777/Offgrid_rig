@@ -5,6 +5,7 @@
   "name": "Exterior water outlet with hand shower",
   "quantity": 1,
   "priority": "essential",
+  "carry": "trailer",
   "purpose": "A flush-mounted outlet on the canopy with a 2 m hose and shower head. It works as the galley sprayer and a cold rinse shower, and the built-in switch means the pump only runs when someone is at the tap.",
   "why_this_one": "Complete set with a pump switch, free shipping within Germany and a plug-in hose, at 58 EUR.",
   "pick": {

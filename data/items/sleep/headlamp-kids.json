@@ -5,6 +5,7 @@
   "name": "Headlamp with red mode (children)",
   "quantity": 2,
   "priority": "recommended",
+  "carry": "trailer",
   "purpose": "A light, rechargeable headlamp for each child with a red light option.",
   "why_this_one": "At 28 g and under EUR 18 it is cheap and light enough for children. The Petzl Tikkid has no red light, so it was ruled out.",
   "pick": {

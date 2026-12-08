@@ -5,6 +5,7 @@
   "name": "Main fresh-water tank, 42 L",
   "quantity": 1,
   "priority": "essential",
+  "carry": "trailer",
   "purpose": "The main drinking and cooking water store, feeding the pump and tap. It sits inside the canopy so it stays out of the worst of the cold.",
   "why_this_one": "The lightest sourced tank per litre (about 0.12 kg per litre against 0.41 kg for the Alu-Cab 50 L kit), in stock at Dometic Portugal, with a 1/2 inch BSP outlet that can be plumbed straight to a pump.",
   "pick": {

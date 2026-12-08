@@ -1,0 +1,57 @@
+{
+  "id": "camper-trailer",
+  "category": "vehicle",
+  "subcategory": "Trailer",
+  "name": "Off-road camper trailer",
+  "quantity": 1,
+  "priority": "essential",
+  "carry": "trailer",
+  "purpose": "Carries the camp (sleeping, kitchen, food, water, power, fuel and spares) behind the truck, so only its tongue weight counts against the Tundra's payload.",
+  "why_this_one": "Placeholder: no trailer has been researched or picked. The user chose the camper-trailer layout on 2026-12-08 because the full catalogue is far over the truck payload.",
+  "pick": {
+    "make": null,
+    "model": null,
+    "part_number": null,
+    "price_eur": null,
+    "price_basis": null,
+    "price_source": null,
+    "weight_kg": null,
+    "dimensions_mm": null,
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {
+      "max_tare_kg_planning": 360,
+      "max_gross_kg_planning": 1000,
+      "max_tongue_kg_planning": 102,
+      "requirements_note": "From tools/budget.py with every item kept, 14 days of food, 230 kg of occupants and 10 % tongue weight. Rerun budget.py after any change."
+    },
+    "eu_availability": null
+  },
+  "location": {
+    "zone": "rear_hitch",
+    "notes": "Towed from the factory Class-IV receiver. The receiver also holds the hitch recovery point and shackle block, so rear recovery needs the trailer unhitched."
+  },
+  "install_notes": "Needs a trailer light connector and an Anderson feed from the truck 12 V system to the trailer's DC-DC charger (the house battery and power system ride on the trailer).",
+  "runner_up": {
+    "make": null,
+    "model": null,
+    "price_eur": null,
+    "weight_kg": null,
+    "why": null
+  },
+  "confidence": "estimate",
+  "gaps": [
+    "No trailer researched: make, model, tare, payload, price and EU availability are all unknown.",
+    "Tare must be about 360 kg or less while carrying about 640 kg of cargo, which is light for an off-road trailer. Confirm it is achievable or trim the load-out.",
+    "The 10 % tongue figure is a planning assumption.",
+    "Mounting for the rooftop tent, awning and solar on the trailer, and whether the aluminium bed canopy is still wanted, are open."
+  ],
+  "sources": [
+    "tools/budget.py payload section, 2026-12-08"
+  ]
+}

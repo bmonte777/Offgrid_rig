@@ -5,6 +5,7 @@
   "name": "Long-trip wear spares",
   "quantity": 1,
   "priority": "optional",
+  "carry": "trailer",
   "purpose": "Brake pads, a CV boot kit and a tie-rod end for very remote trips.",
   "why_this_one": "Only worthwhile on long remote trips and only if the suspension keeps OEM tie rods.",
   "pick": {

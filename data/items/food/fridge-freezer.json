@@ -5,6 +5,7 @@
   "name": "Fridge/freezer (75 L dual zone)",
   "quantity": 1,
   "priority": "essential",
+  "carry": "trailer",
   "purpose": "A 12 V compressor fridge with a separate freezer zone, so meat, fish and bread can be carried frozen on leisure trips and the first weeks of a long stint. It also runs from 230 V at campsites.",
   "why_this_one": "The lightest and cheapest of the EU-stocked 69-75 L dual-zone units found, and the only one with a published 12 V consumption figure (2.45 Ah/h at 32 C). The ARB Zero 69 L is 4 kg heavier and about EUR 550 dearer; a 40-55 L single-zone box such as the Engel MT45F-V (about 24 kg) saves only about 3 kg for half the volume.",
   "pick": {

@@ -5,6 +5,7 @@
   "name": "Heated camp shower",
   "quantity": 1,
   "priority": "recommended",
+  "carry": "trailer",
   "purpose": "A self-contained hot shower that heats and recirculates a fixed 12 L tank on a small gas canister. It needs no plumbing and can be filled from untreated source water.",
   "why_this_one": "The only heated option found with a manufacturer-run EU shop. Because it recirculates a fixed 12 L tank, water use is capped at roughly 6 L per shower if two people share a fill (about 24 L for a family of four).",
   "pick": {

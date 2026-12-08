@@ -5,6 +5,7 @@
   "name": "Multi-purpose biodegradable soap (30-day supply)",
   "quantity": 2,
   "priority": "essential",
+  "carry": "trailer",
   "purpose": "One concentrated biodegradable soap for body, hair, dishes and laundry. Quantity is 250 ml bottles.",
   "why_this_one": "One product for everything, so less to carry: 295 g per bottle and about 6 EUR.",
   "pick": {

@@ -5,6 +5,7 @@
   "name": "Tank freeze-protection heater pad",
   "quantity": 1,
   "priority": "recommended",
+  "carry": "trailer",
   "purpose": "A thermostatic 12 V heating pad under the main tank that protects it from freezing on cold nights.",
   "why_this_one": "Cheap (about 89 EUR), rated for frost protection down to -40 C and sized for tanks up to 80 L, so it covers the 42 L tank. It only works if the tank is inside the canopy.",
   "pick": {

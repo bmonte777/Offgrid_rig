@@ -5,6 +5,7 @@
   "name": "Collapsible water bladders, 10 L (surge capacity)",
   "quantity": 4,
   "priority": "optional",
+  "carry": "trailer",
   "purpose": "Rolls up to almost nothing when empty and adds up to 40 L of temporary water for dry stretches. Several small bags can be laid low and forward instead of one heavy lump.",
   "why_this_one": "The most abrasion-resistant bladder in the group, with lash points for strapping down, and 40 L costs about 1.1 kg of containers against 4.98 kg for the footwell tank.",
   "pick": {

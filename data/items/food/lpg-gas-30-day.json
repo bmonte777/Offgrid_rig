@@ -5,6 +5,7 @@
   "name": "LPG gas (30-day supply)",
   "quantity": 6,
   "priority": "essential",
+  "carry": "trailer",
   "purpose": "Cooking gas for 30 days for a family of four at about 200 g a day, quantity in kilograms.",
   "why_this_one": "Based on boiling about 8 L a day and simmering dry staples with lids, a windshield and a pressure cooker (150-200 g/day), with 200 g/day as the plan.",
   "pick": {

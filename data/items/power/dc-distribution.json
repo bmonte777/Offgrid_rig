@@ -5,6 +5,7 @@
   "name": "Main DC distribution and battery switch",
   "quantity": 1,
   "priority": "essential",
+  "carry": "trailer",
   "purpose": "The fused main busbar, battery isolator switch and main fuse that connect the battery to every charger and load. It is the safe heart of the power wall.",
   "why_this_one": "The Lynx Distributor puts four fused positions in one tidy 2.3 kg block that matches the rest of the Victron stack, with a 275 A isolator and a main fuse at the battery.",
   "pick": {

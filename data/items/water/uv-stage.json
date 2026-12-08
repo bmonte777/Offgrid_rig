@@ -5,6 +5,7 @@
   "name": "Tap-side UV-C purification stage",
   "quantity": 1,
   "priority": "optional",
+  "carry": "trailer",
   "purpose": "A second barrier on the plumbed tap that disinfects whatever comes out of the tank. It covers recontamination in storage and campsite tap fills that bypass the jerrycan.",
   "why_this_one": "The EU camper-market equivalent of Acuva: 0.9 kg, 1.2 A only while water flows, and with the 7.6 L/min pump it stays inside its 8 L/min rating. The jerrycan plus Guardian already give two virus-rated barriers, so this is optional.",
   "pick": {

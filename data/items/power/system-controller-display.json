@@ -5,6 +5,7 @@
   "name": "System controller and display",
   "quantity": 1,
   "priority": "recommended",
+  "carry": "trailer",
   "purpose": "A small hub and touch screen that shows the whole power system on one screen, logs data, raises alarms and reports remotely. It earns its place on a 1-3 month autonomous trip.",
   "why_this_one": "Gives one screen, logging, alarms and remote inverter on/off plus remote monitoring over Starlink for about 0.7 kg. Without it the shunt and phone app still work.",
   "pick": {

@@ -5,6 +5,7 @@
   "name": "Air and cabin filters, belts, fuses and bulbs",
   "quantity": 1,
   "priority": "essential",
+  "carry": "trailer",
   "purpose": "Dust filters, a spare belt set, a full fuse and relay assortment and any non-LED bulbs.",
   "why_this_one": "Dusty tracks clog filters first. Belt part numbers for the hybrid must come from a Toyota dealer by VIN.",
   "pick": {

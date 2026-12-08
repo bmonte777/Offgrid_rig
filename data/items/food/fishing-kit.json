@@ -5,6 +5,7 @@
   "name": "Compact fishing kit",
   "quantity": 1,
   "priority": "optional",
+  "carry": "trailer",
   "purpose": "A telescopic travel rod and reel with a small tackle box for coastal or lake stays. It is an uncounted bonus protein source.",
   "why_this_one": "A rod and reel combo weighs roughly 0.3-0.55 kg, so a kit with tackle is about 0.6 kg for a possible meal. Its yield is unpredictable and stays out of the calorie budget.",
   "pick": {

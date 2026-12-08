@@ -20,6 +20,10 @@ ENUMS = {
     "priority": {"essential", "recommended", "optional"},
     "confidence": {"sourced", "partly_sourced", "estimate"},
 }
+OPTIONAL_ENUMS = {
+    "status": {"candidate", "locked", "cut"},
+    "carry": {"truck", "trailer"},
+}
 PRICE_BASIS = {"incl_vat", "ex_vat", "converted_usd", "converted_gbp", None}
 POWER_KEYS = {"voltage_v", "capacity_wh", "output_w", "draw_w", "daily_wh"}
 
@@ -34,6 +38,9 @@ def check(path):
         if k not in d:
             errs.append(f"missing '{k}'")
     for k, allowed in ENUMS.items():
+        if k in d and d[k] not in allowed:
+            errs.append(f"{k}={d[k]!r} not in {sorted(allowed)}")
+    for k, allowed in OPTIONAL_ENUMS.items():
         if k in d and d[k] not in allowed:
             errs.append(f"{k}={d[k]!r} not in {sorted(allowed)}")
     if d.get("id") != path.stem:
@@ -83,7 +90,8 @@ def main(cats):
                 no_w.append(d["id"])
             if pe is None:
                 no_p.append(d["id"])
-            print(f"  {d.get('priority','?')[:3]:3} {d.get('confidence','?')[:6]:6} "
+            flag = ("CUT " if d.get("status") == "cut" else "") + ("T " if d.get("carry") == "trailer" else "")
+            print(f"  {flag}{d.get('priority','?')[:3]:3} {d.get('confidence','?')[:6]:6} "
                   f"{q:>3}x {str(wk):>7} kg  {str(pe):>9} EUR  {d['id']}")
         print(f"  -- weight {w:.1f} kg (known only), cost {p:,.0f} EUR (known only)")
         if no_w:

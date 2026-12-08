@@ -5,6 +5,7 @@
   "name": "Switch panel",
   "quantity": 1,
   "priority": "recommended",
+  "carry": "trailer",
   "purpose": "A small panel with switches for lights, pump, fans and other 12 V loads, wired to a hidden control box so the keypad stays slim and waterproof.",
   "why_this_one": "Each of the six ports has a resettable electronic fuse (10 A), the keypad is IP67 and buttons can be latching or momentary. It is stocked in Germany.",
   "pick": {

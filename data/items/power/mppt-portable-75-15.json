@@ -5,6 +5,7 @@
   "name": "Solar controller for folding panel (MPPT)",
   "quantity": 1,
   "priority": "recommended",
+  "carry": "trailer",
   "purpose": "A second solar controller dedicated to the folding panel, so shade and angle on the portable panel never affect the roof array.",
   "why_this_one": "A separate tracker is better than sharing the roof controller because orientation and shading differ. The 75/15 handles about 216 W at 14.4 V and the Offgridtec's 39.4 V open-circuit voltage clears its start-up needs with ease.",
   "pick": {

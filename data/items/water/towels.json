@@ -5,6 +5,7 @@
   "name": "Quick-dry microfibre towel sets",
   "quantity": 4,
   "priority": "essential",
+  "carry": "trailer",
   "purpose": "A body towel and a hand towel per person that pack small and dry fast. Quantity is one set (body plus hand) per person.",
   "why_this_one": "Light (180 g body, 80 g hand) so four sets weigh only about 1.04 kg.",
   "pick": {

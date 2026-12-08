@@ -5,6 +5,7 @@
   "name": "Wheel studs, nuts and valve parts",
   "quantity": 1,
   "priority": "essential",
+  "carry": "trailer",
   "purpose": "Spare wheel studs and nuts, valve stems and cores to recover from a damaged stud or valve.",
   "why_this_one": "M14 x 1.5 nuts must have the right seat for the wheels fitted (mag-seat with washer on OEM alloys; conical on many aftermarket).",
   "pick": {

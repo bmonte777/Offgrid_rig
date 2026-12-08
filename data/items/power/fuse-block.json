@@ -5,6 +5,7 @@
   "name": "12-way fuse block",
   "quantity": 1,
   "priority": "essential",
+  "carry": "trailer",
   "purpose": "A labelled blade-fuse block that feeds the fridge, lights, outlets and tent from the main busbar. Each circuit is protected separately.",
   "why_this_one": "A 12-circuit block with a negative bus covers every branch circuit in one place at the kitchen side.",
   "pick": {

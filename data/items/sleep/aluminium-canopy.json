@@ -5,6 +5,7 @@
   "name": "Aluminium canopy (Tundra 5.5 ft bed)",
   "quantity": 1,
   "priority": "essential",
+  "carry": "trailer",
   "purpose": "A lockable aluminium hard canopy over the 5.5 ft bed. It keeps the load dry and dust-free and carries the rooftop tent, awning and load bars on its roof.",
   "why_this_one": "The only aluminium canopy confirmed for the 2022+ Tundra 5.5 ft bed, and 30-50 kg lighter than the stainless RSI alternative for an equal or higher roof rating. That weight saving matters with a payload under 680 kg.",
   "pick": {

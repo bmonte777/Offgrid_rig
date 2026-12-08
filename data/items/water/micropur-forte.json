@@ -5,6 +5,7 @@
   "name": "Chemical purification tablets (last resort)",
   "quantity": 2,
   "priority": "recommended",
+  "carry": "trailer",
   "purpose": "Treats doubtful tap or tank water and keeps stored water stable in the heat. It is the final fallback if both filters fail. Quantity is packs of 100 tablets.",
   "why_this_one": "Light, cheap, and a different method from the filters. One tablet treats one litre, so 2 packs cover 200 L.",
   "pick": {

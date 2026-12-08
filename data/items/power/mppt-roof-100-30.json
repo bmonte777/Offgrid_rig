@@ -5,6 +5,7 @@
   "name": "Solar controller for roof panels (MPPT)",
   "quantity": 1,
   "priority": "essential",
+  "carry": "trailer",
   "purpose": "The solar controller that turns the roof panels' output into safe charging for the battery. It reports to the display and phone app and adjusts for battery temperature.",
   "why_this_one": "Fits the 380 W roof array well (30 A at 14.2 V is about 430 W), has a 100 V input limit for two panels in series, and networks with the shunt for temperature-aware charging.",
   "pick": {

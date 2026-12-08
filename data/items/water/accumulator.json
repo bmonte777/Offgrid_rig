@@ -5,6 +5,7 @@
   "name": "Accumulator (pressure vessel)",
   "quantity": 1,
   "priority": "optional",
+  "carry": "trailer",
   "purpose": "A small pressure vessel that smooths the pump's pulsing and stops it cycling when you draw only a trickle, which matters when water is rationed.",
   "why_this_one": "At 0.3 kg and about 50 EUR it is light enough to justify, and it is a standard camping-shop item.",
   "pick": {

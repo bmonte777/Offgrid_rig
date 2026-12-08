@@ -5,6 +5,7 @@
   "name": "Hoses, strainer and fittings kit",
   "quantity": 1,
   "priority": "essential",
+  "carry": "trailer",
   "purpose": "The pipework that joins tank, pump, accumulator, UV unit and outlets: hose, inlet strainer, T-pieces and connectors.",
   "why_this_one": "Standard camping-shop parts; no single product was sourced, so this line holds the first-pass weight allowance.",
   "pick": {

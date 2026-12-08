@@ -5,6 +5,7 @@
   "name": "Portable battery air conditioner (heat-wave contingency)",
   "quantity": 1,
   "priority": "optional",
+  "carry": "trailer",
   "purpose": "A portable air conditioner for rare heat waves or a medical need for cooling. Not for nightly use.",
   "why_this_one": "The notes keep it only as an occasional option. At about 640 W it would drain a whole 200 Ah bank in one night, so fans, shade and reflective surfaces remain the main answer. If it is carried, the Zero Breeze is 5-6 kg lighter.",
   "pick": {

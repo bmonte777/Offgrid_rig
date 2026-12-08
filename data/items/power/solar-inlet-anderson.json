@@ -5,6 +5,7 @@
   "name": "Portable-solar inlet",
   "quantity": 1,
   "priority": "recommended",
+  "carry": "trailer",
   "purpose": "A weatherproof Anderson connector on the canopy where the folding panel's lead plugs in, so the panel can sit in the sun while the truck sits in shade.",
   "why_this_one": "A sealed 50 A Anderson inlet matches the Offgridtec panel's Anderson plug and is rated for 600 W at 12 V.",
   "pick": {

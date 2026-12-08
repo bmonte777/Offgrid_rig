@@ -5,6 +5,7 @@
   "name": "Engine oil, filter and drain washers",
   "quantity": 1,
   "priority": "essential",
+  "carry": "trailer",
   "purpose": "Covers a top-up or one oil service on a long trip. On dusty roads Toyota's interval is 8,000 km.",
   "why_this_one": "Capacity is 7.3 L with filter, so 8 L covers a full change (about 7 kg of oil). 2 L covers a top-up.",
   "pick": {

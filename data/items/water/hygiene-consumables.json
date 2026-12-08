@@ -5,6 +5,7 @@
   "name": "Toothpaste, sunscreen and personal-care kit (30-day supply)",
   "quantity": 1,
   "priority": "essential",
+  "carry": "trailer",
   "purpose": "Toothpaste, sunscreen, sanitiser, deodorant, razors, a nail kit and period products, sized for a month. Quantities depend on season and the children's ages.",
   "why_this_one": "Planning allowance only; nothing here is brand-specific, so buy what the family already uses.",
   "pick": {

@@ -5,6 +5,7 @@
   "name": "12 V heated blanket (backup bed pre-warmer)",
   "quantity": 1,
   "priority": "optional",
+  "carry": "trailer",
   "purpose": "A 12 V electric blanket to pre-warm a bed. It is a backup only, not a substitute for the fuel heater.",
   "why_this_one": "It costs EUR 55-130 but uses about 200 Wh a night, more electricity than the Webasto uses for far less heat. The notes give no pick, so the cheaper unit is listed first.",
   "pick": {

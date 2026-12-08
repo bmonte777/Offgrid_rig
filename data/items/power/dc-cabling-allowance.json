@@ -5,6 +5,7 @@
   "name": "Cabling, lugs and conduit allowance",
   "quantity": 1,
   "priority": "essential",
+  "carry": "trailer",
   "purpose": "All the heavy DC cable, lugs and conduit between the truck, the battery, the chargers and the loads. It needs to be sized and fused properly because the currents are large.",
   "why_this_one": "This allowance keeps the heavy cable runs short and correctly sized so voltage drop stays near 3 %.",
   "pick": {

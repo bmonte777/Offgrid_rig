@@ -5,6 +5,7 @@
   "name": "USB-C power outlets (interior)",
   "quantity": 3,
   "priority": "recommended",
+  "carry": "trailer",
   "purpose": "100 W USB-C sockets for the laptop, tablets and phones. Most marine USB-C sockets only deliver 36 W per port on 12 V, so this one boosts the voltage to reach 100 W.",
   "why_this_one": "A buck-boost design delivers the full 20 V/5 A that a laptop needs from a 12 V bus, where ordinary '60 W' sockets cap at 36 W. About 0.1 kg each and stocked in Germany.",
   "pick": {

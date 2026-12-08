@@ -5,6 +5,7 @@
   "name": "Coco-fibre litter bricks (30-day supply)",
   "quantity": 3,
   "priority": "essential",
+  "carry": "trailer",
   "purpose": "Compressed coconut-fibre bricks crumbled over each use to absorb moisture and control smell in the solids container. Quantity is bricks.",
   "why_this_one": "The most compact dry form of litter, widely available at garden centres and pet shops so it can be restocked en route.",
   "pick": {

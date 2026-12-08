@@ -5,6 +5,7 @@
   "name": "Fridge slide (optional)",
   "quantity": 1,
   "priority": "optional",
+  "carry": "trailer",
   "purpose": "A sliding platform that lets the fridge be pulled out of the canopy to the tailgate. It is only needed if the fridge has to sit deep under the canopy.",
   "why_this_one": "The Dometic SLD75U is the slide Dometic's Portuguese and German stores list for the CFX5 75DZ. At 24.7 kg it weighs about 90% of the fridge, so leaving it out and placing the fridge at the tailgate end saves about 18-24 kg of payload.",
   "pick": {

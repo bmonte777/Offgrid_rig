@@ -60,7 +60,9 @@ Each category folder also holds `_category.json`, described at the end of this f
 - **Unknown values:** use `null`, never a guess. If an estimate is needed, put it in the field and set `confidence` to `"estimate"`, or say which fields are estimates in `gaps`.
 - **`priority`:** `"essential"`, `"recommended"` or `"optional"`. This drives payload trade-offs.
 - **`price_basis`:** `"incl_vat"`, `"ex_vat"`, or `"converted_usd"` / `"converted_gbp"` (shipping and import not included). Price is per unit.
-- **`weight_kg`:** per unit. Totals are `weight_kg * quantity`. For items that replace a stock part (vehicle mods), add `"specs": {"net_weight_change_kg": ...}`.
+- **`weight_kg`:** per unit. Totals are `weight_kg * quantity`. For items that replace a stock part (vehicle mods), add `"specs": {"net_weight_change_kg": ...}`. This is the net change for the whole line, with quantity already applied (e.g. 2 lamps of 2.5 kg = 5.0), and the budgets use it in place of `weight_kg * quantity`.
+- **`status`** (optional, default `"candidate"`): `"candidate"`, `"locked"` or `"cut"`. `"locked"` means the user has confirmed this item for a load-out. `"cut"` items are left out of the budgets. On 2026-12-08 the user decided the catalogue is an option set: no item is cut, and all stay `"candidate"` (the field is omitted).
+- **`carry`** (optional, default `"truck"`): `"truck"` or `"trailer"`. Says which vehicle carries the item in the camper-trailer layout (user decision, 2026-12-08). Food, water, sleep, power, jerrycans and spares go on the trailer. Truck-carried weight counts against the truck payload; trailer-carried weight counts toward the trailer gross, and only the tongue share of that lands on the truck. `location.zone` still gives the item's position in truck terms.
 - **`power`:** keep every key and set the ones that don't apply to `null`.
   - `draw_w`: typical draw while running.
   - `daily_wh`: the item's line in the energy budget.
@@ -71,6 +73,10 @@ Each category folder also holds `_category.json`, described at the end of this f
   - `"partly_sourced"`: some key figures are from search snippets or are missing.
   - `"estimate"`: mostly background knowledge or calculation.
 - **`location.zone`:** use one of the zones below; put detail in `notes`. This becomes the truck locator on the page.
+
+## Trip plan: `data/plan.json`
+
+Holds the load-out assumptions that are not item data: occupants, food days, carried water and fuel, and the trailer limits. `tools/budget.py` uses it as its defaults; command-line flags override it. Food and LPG scale linearly from the 30 days held in the food items.
 
 ## Location zones
 

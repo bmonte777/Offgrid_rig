@@ -5,6 +5,7 @@
   "name": "Plastic stacking boxes (Wolf Pack Pro)",
   "quantity": 3,
   "priority": "recommended",
+  "carry": "trailer",
   "purpose": "Stackable boxes for kitchen kit and daily-use food that is reached every day. They nest into the lid of the box below so a stack stays in place.",
   "why_this_one": "At 3.65 kg for 30 L they are light, cheap and stack in the lid below. The notes use three of them for kitchen kit and daily food, with the aluminium boxes for bulk food.",
   "pick": {

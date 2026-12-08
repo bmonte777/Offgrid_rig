@@ -5,6 +5,7 @@
   "name": "Shower / toilet privacy cubicle",
   "quantity": 1,
   "priority": "recommended",
+  "carry": "trailer",
   "purpose": "A pop-up cubicle that gives privacy for the shower and the toilet. The frame slides into two brackets on the canopy rack and the curtain packs into a bag.",
   "why_this_one": "At 2.9 kg and 259 EUR it is far lighter than the Alu-Cab Shower Cube (9 kg) and deploys quickly.",
   "pick": {

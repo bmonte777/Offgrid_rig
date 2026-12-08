@@ -5,6 +5,7 @@
   "name": "USB-C power outlet (weatherproof)",
   "quantity": 1,
   "priority": "optional",
+  "carry": "trailer",
   "purpose": "A waterproof 100 W USB-C socket for the outside of the canopy or the tent entrance, where interior sockets would be exposed to rain and dust.",
   "why_this_one": "The only sealed (IP68/IP69K front) socket in the notes that reaches 100 W from a 12 V system.",
   "pick": {

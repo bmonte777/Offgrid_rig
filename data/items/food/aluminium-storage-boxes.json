@@ -5,6 +5,7 @@
   "name": "Aluminium storage boxes, 60 L",
   "quantity": 6,
   "priority": "essential",
+  "carry": "trailer",
   "purpose": "Stackable gasketed aluminium boxes for dry food and bulk supplies, strapped to the bed floor or canopy rails. Metal walls and lids keep out damp and rodents.",
   "why_this_one": "Stacked boxes hold about 360 L for 27-30 kg, against 91-100 kg for a drawer deck, saving 50-70 kg of payload. The Zarges K470 60 L (5 kg) is the premium pick; the Alutec Comfort 60 L is the value alternative at half the price.",
   "pick": {

@@ -5,6 +5,7 @@
   "name": "Tent insulation liner (inner winter tent)",
   "quantity": 1,
   "priority": "recommended",
+  "carry": "trailer",
   "purpose": "A quilted inner tent that keeps the tent's inner wall warmer and cuts condensation in cold weather. It can stay fitted when the tent is folded.",
   "why_this_one": "It is the maker's own liner for the chosen tent family, so it fits and is sold in EUR. iKamper claims it can raise the inside temperature by up to 10 C.",
   "pick": {

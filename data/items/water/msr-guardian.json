@@ -5,6 +5,7 @@
   "name": "Backup pump purifier",
   "quantity": 1,
   "priority": "recommended",
+  "carry": "trailer",
   "purpose": "A second, independent virus-rated purifier for under half a kilo. It is the fallback if the jerrycan cartridge is damaged, frozen or being used elsewhere.",
   "why_this_one": "Self-cleaning on every stroke, stated to withstand sub-zero temperatures, 10,000 L cartridge and about 255 EUR, so the family has two independent barriers.",
   "pick": {

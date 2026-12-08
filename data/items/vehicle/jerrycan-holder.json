@@ -5,6 +5,7 @@
   "name": "Jerrycan holder (double)",
   "quantity": 1,
   "priority": "recommended",
+  "carry": "trailer",
   "purpose": "A steel cradle that holds both cans upright and strapped down so they cannot move in the bed.",
   "why_this_one": "Fully documented and EU-stocked, and it matches the Front Runner cans.",
   "pick": {

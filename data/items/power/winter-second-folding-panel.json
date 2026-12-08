@@ -5,6 +5,7 @@
   "name": "Second folding panel (winter)",
   "quantity": 1,
   "priority": "optional",
+  "carry": "trailer",
   "purpose": "A second folding panel carried only on winter trips. At 60 degrees it adds about 0.7 kWh/day in December and closes the winter energy gap without a generator.",
   "why_this_one": "The first and cheapest winter fix: about 7 kg and EUR 340 of free energy, ahead of the fuel cell or generator.",
   "pick": {

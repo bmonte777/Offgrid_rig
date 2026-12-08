@@ -5,6 +5,7 @@
   "name": "Multivitamins with vitamin C (30 days)",
   "quantity": 4,
   "priority": "recommended",
+  "carry": "trailer",
   "purpose": "A daily multivitamin with vitamin C for each person, to cover the lack of fresh fruit and vegetables on a dry-food plan. Use child-specific products for the children.",
   "why_this_one": "A diet of dry staples and rations has almost no vitamin C, and the NHS flags exactly this pattern as a scurvy risk. A multivitamin is the lightest fix, a few hundred grams in total for 90 days.",
   "pick": {

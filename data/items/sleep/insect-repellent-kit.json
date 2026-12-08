@@ -5,6 +5,7 @@
   "name": "Insect repellent and permethrin treatment",
   "quantity": 1,
   "priority": "optional",
+  "carry": "trailer",
   "purpose": "Repellent and a fabric treatment for netting and clothing, to back up the awning net.",
   "why_this_one": "The notes propose a permethrin treatment for the net but sourced no products.",
   "pick": {

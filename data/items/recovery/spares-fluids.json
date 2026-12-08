@@ -5,6 +5,7 @@
   "name": "Coolant, ATF, gear oil and brake fluid",
   "quantity": 1,
   "priority": "essential",
+  "carry": "trailer",
   "purpose": "Top-up fluids and sealing washers for the cooling circuits, transmission, transfer case, differentials and brakes.",
   "why_this_one": "The hybrid has three coolant circuits (18.9 L total), and ATF WS covers both transmission and transfer case. Only 1.5 L of 75W-85 is carried for one front-diff refill.",
   "pick": {

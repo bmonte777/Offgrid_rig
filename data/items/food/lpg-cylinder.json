@@ -5,6 +5,7 @@
   "name": "Refillable LPG cylinder (11 kg)",
   "quantity": 1,
   "priority": "essential",
+  "carry": "trailer",
   "purpose": "A refillable aluminium propane cylinder that feeds the main stove, filled at autogas pumps where the station allows it. An automatic stop prevents overfilling.",
   "why_this_one": "Alugas's 80% auto-stop valve makes pump filling straightforward, and autogas costs about EUR 1.04/L in Portugal. One cylinder covers about 57 days at the planned 200 g/day.",
   "pick": {

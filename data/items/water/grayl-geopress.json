@@ -5,6 +5,7 @@
   "name": "Personal purifier bottle",
   "quantity": 1,
   "priority": "optional",
+  "carry": "trailer",
   "purpose": "A one-person bottle that purifies water on day hikes away from the truck, including viruses, with a carbon stage for chemicals.",
   "why_this_one": "Virus-rated (unlike the 72 g Katadyn BeFree) at 0.45 kg and about 120 EUR, with 5 L/min flow.",
   "pick": {

@@ -5,6 +5,7 @@
   "name": "Folding solar panel",
   "quantity": 1,
   "priority": "recommended",
+  "carry": "trailer",
   "purpose": "A 195 W folding panel you set up beside the truck on a long lead, so the truck can stay in the shade while the panel sits in the sun. Propped at about 60 degrees it roughly doubles winter yield per watt.",
   "why_this_one": "Its 33.5 V working voltage suits the Victron 75/15 controller and a 10 m extension lead far better than a power-station panel, and it already carries an Anderson plug. About 7 kg for 195 W, in line with the 8.5 kg allowance.",
   "pick": {

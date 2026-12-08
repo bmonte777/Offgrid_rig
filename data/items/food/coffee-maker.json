@@ -5,6 +5,7 @@
   "name": "Travel coffee press",
   "quantity": 1,
   "priority": "optional",
+  "carry": "trailer",
   "purpose": "A plastic travel coffee press that brews into a mug and packs with its filters.",
   "why_this_one": "The AeroPress Go weighs 323 g with its mug, lid, chamber, plunger and 20 filters, and needs no power.",
   "pick": {
