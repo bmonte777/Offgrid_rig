@@ -1,0 +1,55 @@
+{
+  "id": "mppt-portable-75-15",
+  "category": "power",
+  "subcategory": "Solar",
+  "name": "Solar controller for folding panel (MPPT)",
+  "quantity": 1,
+  "priority": "recommended",
+  "purpose": "A second solar controller dedicated to the folding panel, so shade and angle on the portable panel never affect the roof array.",
+  "why_this_one": "A separate tracker is better than sharing the roof controller because orientation and shading differ. The 75/15 handles about 216 W at 14.4 V and the Offgridtec's 39.4 V open-circuit voltage clears its start-up needs with ease.",
+  "pick": {
+    "make": "Victron",
+    "model": "SmartSolar MPPT 75/15",
+    "part_number": null,
+    "price_eur": 74.26,
+    "price_basis": "ex_vat",
+    "price_source": "Victron list EUR CT 2026-Q4",
+    "weight_kg": 0.5,
+    "dimensions_mm": "100 x 113 x 40",
+    "power": {
+      "voltage_v": 12,
+      "capacity_wh": null,
+      "output_w": 216,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {
+      "max_pv_voc_v": 75,
+      "max_pv_isc_a": 15,
+      "start_requirement": "PV voltage above battery voltage + 5 V to start, then above battery + 1 V",
+      "self_consumption_ma": 10
+    },
+    "eu_availability": "Victron dealers; Mauser lists the BlueSolar 75/15 at EUR 44.00 (SmartSolar not seen there)"
+  },
+  "location": {
+    "zone": "bed_front",
+    "notes": "Next to the roof MPPT on the canopy wall near the battery."
+  },
+  "install_notes": "Fed from the Anderson inlet on the canopy rear. Networks over VE.Direct/VE.Smart with the shunt.",
+  "runner_up": {
+    "make": "Victron",
+    "model": "BlueSolar MPPT 75/15",
+    "price_eur": 44.0,
+    "weight_kg": null,
+    "why": "Cheaper Mauser listing (VAT basis unclear); differences from the SmartSolar (Bluetooth, networking) were not checked in the notes."
+  },
+  "confidence": "sourced",
+  "gaps": [
+    "Mauser BlueSolar 75/15 weight and feature differences not captured."
+  ],
+  "sources": [
+    "Victron list EUR CT 2026-Q4",
+    "Victron SmartSolar 75/15 datasheet",
+    "Mauser Victron Energy"
+  ]
+}

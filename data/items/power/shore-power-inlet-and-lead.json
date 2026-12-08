@@ -1,0 +1,54 @@
+{
+  "id": "shore-power-inlet-and-lead",
+  "category": "power",
+  "subcategory": "230 V",
+  "name": "Shore-power inlet and lead",
+  "quantity": 1,
+  "priority": "recommended",
+  "purpose": "A weatherproof mains inlet on the canopy wall with a 15 m cable and adapters, so the rig can plug into campsite hook-up.",
+  "why_this_one": "A matched Victron inlet and cord set keeps the 16 A shore connection simple and works with the MultiPlus transfer switch. Adapters cover Schuko and CEE campsite sockets.",
+  "pick": {
+    "make": "Victron",
+    "model": "Power Inlet 16 A (polyamide, with cover) + Shore Power Cord 15 m 16 A + CEE/Schuko adapter 16 A",
+    "part_number": null,
+    "price_eur": 298.12,
+    "price_basis": "ex_vat",
+    "price_source": "Victron list EUR CT 2026-Q4 (EUR 76.44 + 195.47 + 26.21, summed here)",
+    "weight_kg": 4.0,
+    "dimensions_mm": null,
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {
+      "inlet_a": 16,
+      "cord_length_m": 15,
+      "weight_basis": "estimate: inlet about 0.3 kg, cord about 3 kg, RCD/MCB box and adapters included in 4.0 kg"
+    },
+    "eu_availability": "Victron dealers and EU web shops; not checked shop by shop"
+  },
+  "location": {
+    "zone": "canopy_wall_left",
+    "notes": "On the canopy side wall, driver or passenger side to suit campsite bollards."
+  },
+  "install_notes": "Feeds a small RCD/MCB enclosure ahead of the MultiPlus. Matching 16 A plug EUR 87.36, Schuko-to-CEE adapter EUR 27.30 (ex VAT) are available. A Victron Galvanic Isolator VDI-16 (1.0 kg, EUR 127.76 ex VAT) is an optional extra.",
+  "runner_up": {
+    "make": "Victron",
+    "model": "Power Inlet 16 A stainless-steel with cover",
+    "price_eur": 110.29,
+    "weight_kg": null,
+    "why": "Choose it for a more robust inlet instead of the polyamide one (EUR 76.44); a 25 m cord is EUR 264.26 if longer reach is needed."
+  },
+  "confidence": "partly_sourced",
+  "gaps": [
+    "Weight is an estimate (inlet about 0.3 kg, cord about 3 kg).",
+    "No sourced pick for the RCD/MCB enclosure or 230 V outlets.",
+    "Price is a sum of three list items, ex VAT, not a single quoted price."
+  ],
+  "sources": [
+    "Victron list EUR CT 2026-Q4"
+  ]
+}

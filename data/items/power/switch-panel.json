@@ -1,0 +1,55 @@
+{
+  "id": "switch-panel",
+  "category": "power",
+  "subcategory": "Distribution",
+  "name": "Switch panel",
+  "quantity": 1,
+  "priority": "recommended",
+  "purpose": "A small panel with switches for lights, pump, fans and other 12 V loads, wired to a hidden control box so the keypad stays slim and waterproof.",
+  "why_this_one": "Each of the six ports has a resettable electronic fuse (10 A), the keypad is IP67 and buttons can be latching or momentary. It is stocked in Germany.",
+  "pick": {
+    "make": "texdev (Tigerexped)",
+    "model": "Remote-control switch panel 12/24 V, 6 ports",
+    "part_number": null,
+    "price_eur": 134.95,
+    "price_basis": "incl_vat",
+    "price_source": "Tigerexped (19 % German VAT)",
+    "weight_kg": 0.3,
+    "dimensions_mm": null,
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {
+      "ports": 6,
+      "per_port_a": 10,
+      "input_v": "11-30",
+      "keypad_ip": "IP67",
+      "ten_port_bluetooth_price_eur": 159.95
+    },
+    "eu_availability": "Tigerexped, Germany; ships abroad"
+  },
+  "location": {
+    "zone": "bed_rear",
+    "notes": "Keypad at the kitchen side; control box nearby (1 m USB cable supplied, up to 5 m)."
+  },
+  "install_notes": "Do not use it for diaphragm pressure pumps (maker warns of back-EMF spikes); wire the pump through an ordinary fused rocker switch or relay.",
+  "runner_up": {
+    "make": "Blue Sea Systems",
+    "model": "Contura 3-circuit circuit-breaker panel",
+    "price_eur": 168.99,
+    "weight_kg": null,
+    "why": "Choose it for conventional breaker switches; fewer circuits and higher cost. Stocked at Waveinn (Spain). The 10-port Bluetooth texdev version is EUR 159.95."
+  },
+  "confidence": "sourced",
+  "gaps": [
+    "Weight of the Blue Sea panel not sourced."
+  ],
+  "sources": [
+    "Tigerexped switch panel",
+    "Waveinn Blue Sea Systems"
+  ]
+}

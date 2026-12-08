@@ -1,0 +1,257 @@
+{
+  "category": "power",
+  "title": "Power & electrical",
+  "summary": "A single heated 12 V 300 Ah lithium battery (3.84 kWh) is charged by 380 W of fixed solar, a 195 W folding panel and a 50 A DC-DC charger from the truck, with a 2 kVA inverter/charger for induction cooking and campsite hook-up. Everything is a Victron stack so it shares one data bus and a phone app, with a Cerbo and touch screen as the optional hub. The winter shortfall is closed first by a second tilted folding panel, then by driving, with a methanol fuel cell or a small Honda generator as optional gap-fillers. The whole system weighs about 94 kg as specified, or about 73 kg with the lighter alternatives, which is 11-14 % of a 680 kg payload. A portable power station and a petrol generator as core items were rejected.",
+  "budgets": {
+    "energy_budget_wh_per_day": {
+      "note": "Wh/day at the battery; 'assumed' rows are planning assumptions, not sourced measurements.",
+      "rows": [
+        {
+          "consumer": "55 L compressor fridge/freezer",
+          "summer": 420,
+          "winter": 150,
+          "basis": "Dometic CFX3 55IM 1.0-1.1 Ah/h at 32 C = 320-340 Wh; +25 % hot canopy in summer; about 40 % at 5-10 C (assumed)"
+        },
+        {
+          "consumer": "Starlink Mini",
+          "summer": 150,
+          "winter": 150,
+          "basis": "25 W x 6 h (sourced 20-40 W average)"
+        },
+        {
+          "consumer": "LED camp and tent lighting",
+          "summer": 60,
+          "winter": 120,
+          "basis": "20 W x 3 h summer, 6 h winter (assumed)"
+        },
+        {
+          "consumer": "Water pump",
+          "summer": 10,
+          "winter": 10,
+          "basis": "about 60 W x 10 min (assumed)"
+        },
+        {
+          "consumer": "Petrol air heater (fan, pump, glow)",
+          "summer": 0,
+          "winter": 270,
+          "basis": "about 25 W x 10 h plus start cycles (assumed, unverified)"
+        },
+        {
+          "consumer": "Fans (tent/canopy)",
+          "summer": 100,
+          "winter": 0,
+          "basis": "2 x 5 W x 10 h (assumed)"
+        },
+        {
+          "consumer": "Phones x4, tablets x2, camera batteries",
+          "summer": 160,
+          "winter": 160,
+          "basis": "about 160 Wh incl. conversion losses (assumed)"
+        },
+        {
+          "consumer": "Laptop (general use)",
+          "summer": 120,
+          "winter": 120,
+          "basis": "about 1.5-2 charges of a 60-70 Wh pack (assumed)"
+        },
+        {
+          "consumer": "Monitoring/standby (Cerbo, display, MPPTs, shunt, DC-DC idle)",
+          "summer": 120,
+          "winter": 120,
+          "basis": "about 5 W continuous (assumed)"
+        }
+      ],
+      "base_total": {
+        "summer": 1140,
+        "winter": 1100
+      },
+      "astro_night": {
+        "summer": 800,
+        "winter": 1100,
+        "basis": "100 W design figure (sourced rigs 45-70 W with mini PC; laptop adds 30-65 W); 8 h summer, 11 h winter"
+      },
+      "astro_day_total": {
+        "summer": 1940,
+        "winter": 2200
+      },
+      "optional_induction_cooking": {
+        "summer": 700,
+        "winter": 700,
+        "basis": "about 1.2 kW x 30 min/day incl. inverter loss and standby"
+      },
+      "inverter_left_on_24h_avoid": {
+        "summer": 240,
+        "winter": 240,
+        "basis": "10 W zero-load"
+      }
+    },
+    "solar_yield_pvgis_lisbon_kwh_per_kwp_per_day": {
+      "source": "PVGIS 5.3 (SARAH3, 2005-2023), 38.72 N, 14 % system loss",
+      "flat_horizontal": {
+        "Jan": 1.81,
+        "Feb": 2.56,
+        "Mar": 3.5,
+        "Apr": 4.43,
+        "May": 5.28,
+        "Jun": 5.67,
+        "Jul": 5.89,
+        "Aug": 5.33,
+        "Sep": 4.23,
+        "Oct": 2.84,
+        "Nov": 1.91,
+        "Dec": 1.58,
+        "annual_kwh_per_kwp": 1372
+      },
+      "tilt_60_south": {
+        "Jan": 3.51,
+        "Feb": 3.96,
+        "Mar": 4.12,
+        "Apr": 4.08,
+        "May": 4.01,
+        "Jun": 3.89,
+        "Jul": 4.19,
+        "Aug": 4.57,
+        "Sep": 4.65,
+        "Oct": 3.94,
+        "Nov": 3.39,
+        "Dec": 3.29,
+        "annual_kwh_per_kwp": 1448
+      },
+      "rig_estimates_kwh_per_day": {
+        "380 W flat roof": {
+          "Jul": 2.24,
+          "Jan": 0.72,
+          "Dec": 0.6
+        },
+        "220 W portable at 60 degrees": {
+          "Jul": 0.92,
+          "Dec": 0.72
+        },
+        "second folding panel (440 W tilted)": {
+          "Dec": 1.45
+        },
+        "summer total with portable out": 3.1,
+        "december total (380 W flat + 220 W portable)": 1.3
+      },
+      "derate": "20-30 % for dirt, partial shading and parking orientation; northern Portugal and mountains in winter will be worse."
+    },
+    "supply_vs_demand": {
+      "summer": "Base load 1.14 kWh/day is covered about twice; astro days covered; daily induction affordable on sunny days. Battery cycles about 30-50 % per day.",
+      "winter": "About 1.3 kWh/day solar vs 1.1 kWh base: break-even on an average day. Astro nights (+1.1 kWh) and overcast spells come from the 3.45 kWh usable reserve and from driving (0.69 kWh per hour at 50 A). With a 20-30 % derate the winter deficit is about 0.1-0.4 kWh/day unless a second portable panel is carried."
+    },
+    "battery_capacity": {
+      "nominal_kwh": 3.84,
+      "usable_kwh_90pct_dod": 3.45,
+      "autonomy": "about 3 days of base load, or one astro night plus a base day"
+    },
+    "dc_dc_energy": {
+      "per_hour_ready_at_50_a_kwh": 0.69,
+      "per_hour_ready_at_30_a_kwh": 0.41
+    },
+    "winter_gap_fillers": {
+      "efoy_150": "up to 1.8 kWh/day; M10 cartridge 11.1 kWh for 8.4 kg and EUR 71; 2.4-4.1 cartridges (20-34 kg, EUR 170-290) for 90 days; about 16 kg carried for a one-month trip",
+      "honda_eu10i": "900 W into the MultiPlus is about 55-60 A, about 0.75 kWh per hour into the battery; a 0.4 kWh/day deficit needs about 30-35 minutes; about 1 L petrol per kWh into the battery; about 16-18 kg carried",
+      "truck_idling": "about 3-4 L petrol per kWh (secondhand Tacoma figures); 27-45 kWh winter shortfall would be about 80-180 L: not viable"
+    },
+    "system_weight_kg": {
+      "top_pick_total": 94,
+      "lighter_variant_total": 73,
+      "estimated_share_kg": 26,
+      "rows": {
+        "house_battery": [
+          26.3,
+          26.3
+        ],
+        "dc_dc_charger": [
+          0.33,
+          0.33
+        ],
+        "mppt_100_30_plus_75_15": [
+          1.8,
+          1.8
+        ],
+        "fixed_solar": [
+          22.0,
+          9
+        ],
+        "panel_mounts_and_roof_cabling": [
+          2.5,
+          1.0
+        ],
+        "portable_folding_panel_plus_10m_lead": [
+          8.5,
+          8.5
+        ],
+        "inverter_charger": [
+          15.5,
+          10.0
+        ],
+        "distribution_switch_main_fuse_fuse_block": [
+          4.0,
+          4.0
+        ],
+        "shunt_cerbo_touch": [
+          1.0,
+          0.3
+        ],
+        "shore_inlet_rcd_cord_adapters": [
+          4.0,
+          4.0
+        ],
+        "dc_cabling": [
+          7.0,
+          6.0
+        ],
+        "outlets_switch_panel_wiring": [
+          1.5,
+          1.5
+        ]
+      },
+      "columns": [
+        "top_pick",
+        "lighter_variant"
+      ],
+      "note": "The portable panel line uses the 8.5 kg allowance; the Offgridtec panel is 7.12 kg plus the extension lead. The second winter folding panel and the fuel cell are not in this total."
+    },
+    "indicative_cost_eur": "About EUR 3,070 ex VAT for the Victron/Epoch top-pick stack (battery EUR 1,167 incl. VAT plus Victron list items ex VAT), roughly EUR 4,250-4,950 all-in before portable panel, cable, fuses, outlets and labour, depending on how far street prices sit below list plus 23 % VAT. Victron prices are ex VAT list; German shop prices include 19 % VAT (expect about +3 % for Portuguese 23 % VAT)."
+  },
+  "key_findings": [
+    "The hybrid has no alternator: the 12 V system is fed by a DC-DC converter from the 288 V traction battery. Toyota publishes no rating for it, and no measured converter output exists for any i-FORCE MAX vehicle.",
+    "Recommended current limit: start the Orion XS input limit at about 30 A (matches the only published advice, 30 A continuous accessory draw), log the truck 12 V bus for 20-30 minutes, then step to 40 A and 50 A; back off one step if the bus sags below about 13.2 V. 40-50 A is the probable ceiling for sustained use. At 50 A the charger delivers about 0.69 kWh per hour of READY time, at 30 A about 0.41 kWh.",
+    "Indirect evidence on the converter: owners report a 120 A or 150 A fuse on its circuit (conflicting, not a continuous rating); one 2025 Tundra Hybrid owner reports a professionally installed Orion XS 12/12-50A 'works great'; one 4Runner owner reports a Victron charger dropping from 50 A to 10 A with no cause given. The only documented older install is a 20 A Orion 12/24-20A.",
+    "Engine detection: the Orion XS manual prefers its voltage-based engine detection and advises against the ignition switch as the forcing signal. The hybrid's 12 V bus is held near 14 V when READY, so use voltage detection first and add a READY-state signal only if the charger cycles on and off. Keep the input low-voltage lock-out at 12.5 V.",
+    "Connect the DC-DC input at the truck 12 V battery under the rear seat, not the under-hood jump post, and never tap the 288 V traction battery. The house battery cannot go under the rear seat.",
+    "Victron Lithium NG has no heater and charges only between +5 and +50 C, so it is a poor fit for an unheated canopy; the Epoch self-heating battery is the pick, and the Victron SuperPack NG (heated, 130 W per 200 Ah) is the heated Victron option.",
+    "Tilt doubles December yield per watt (3.29 vs 1.58 kWh/kWp/day), so portable tiltable watts are worth twice flat roof watts in winter.",
+    "Standby of the 2 kVA inverter is 10 W (240 Wh/day, over 20 % of base load): keep it off or in search mode (3 W).",
+    "Most marine '60 W' USB-C sockets deliver only 36 W per port on 12 V; only buck-boost sockets reach 100 W, drawing about 9-11 A each on a dedicated 15 A circuit.",
+    "Induction cooking is feasible only as a summer or shore-power convenience; keep a fuel stove as the primary cooker. Dropping induction lets the inverter downsize to the 10 kg or 8.2 kg MultiPlus.",
+    "Victron MPPTs and the SmartShunt are stocked in Portugal (Mauser, at or below list); Orion XS, MultiPlus, Cerbo and Lynx are not confirmed in Portuguese stock, so order through a dealer such as CCBS Energia (Lisbon, by quotation) or a German shop (Tigerexped, Offgridtec)."
+  ],
+  "open_questions": [
+    "Does the chosen roof tent lid carry panels (load rating, crossbar spacing, surface for bonded panels), or should one panel go on a cab rack?",
+    "Is induction cooking wanted? If not, downsize the inverter to the 12/1600/70-16 (saves about 5.5 kg) or 12/1200.",
+    "Fixed panels: glass (22 kg, durable) or Solbian SP 60 (5.2 kg, saves about 17 kg, 5-year warranty, price unconfirmed)?",
+    "Is the optional winter gap-filler wanted (second folding panel first, then the EFOY at about EUR 5,200 or the Honda EU10i at about EUR 880-970)?",
+    "Is the Cerbo and touch screen worth EUR 546 and 0.7 kg, or is the shunt and phone app enough?",
+    "How many winter nights will be on trips, and does the unheated canopy need an insulated battery box?",
+    "Can a dealer or Techstream subscription confirm the i-FORCE MAX 12 V DC-DC converter rating, or should the 30/40/50 A commissioning test be done on the truck?",
+    "Which petrol air heater is chosen? Its electrical draw (assumed 25 W) is unverified and sets the winter budget.",
+    "The actual lighting, pump, fan and device-charging products, and the user's astro equipment draw (100 W design figure), are assumptions pending selection.",
+    "Where will the order be placed for the items not confirmed in Portugal, and are German prices (19 % VAT) acceptable against Portuguese 23 % VAT?"
+  ],
+  "excluded": [
+    "Portable power station: duplicates the house battery at 2-3x the weight per kWh with extra inverter losses; a 15-20 m 12 V extension lead does the carry-away job for under 2 kg. Specs and prices could not be verified.",
+    "Petrol inverter generator as a core item: about 20 kg all-in with fuel and fume-isolated stowage, noisy; kept only as the optional Honda EU10i runner-up for a planned long winter stay.",
+    "Truck idling as a generator: about 3-4 L petrol per kWh, 80-180 L for a 90-day winter shortfall; not viable.",
+    "Factory bed outlet: 0.4 kW and 120 V/60 Hz on a US-market truck, weaker than the 700 W DC-DC path and unusable for 230 V appliances.",
+    "Victron Lithium NG batteries: no heater and +5 C charge floor, unsuitable for an unheated canopy.",
+    "Tapping the 288 V traction battery or the under-hood jump post: no off-the-shelf product, and an owner reported a shop install on the jump post leaving the truck dead.",
+    "Orion XS 12/12-70A and parallel Orion units: 70 A version is IP20 and exceeds the plausible safe limit on an unrated converter.",
+    "Epoch 460Ah and Victron 12.8V/300Ah NG: about 12 kg and EUR 330 extra for 2 more days (460Ah); Victron 300Ah NG needs the external Lynx BMS and costs about 2.5x the Epoch.",
+    "Liontron Arctic 300Ah (33.1 kg, EUR 2,573-2,986), Super B Nomia 340Ah (33 kg, EUR 3,170-3,250) and Super B Epsilon pair (EUR 3,330): 2-3x the Epoch price and 5-7 kg heavier.",
+    "REDARC Manager30 / Manager Alpha50 as the integrated system: Manager30 is limited to 30 A, has no inverter and costs about EUR 1,980; Alpha50 shows a EUR 9,999 placeholder price.",
+    "3 kVA MultiPlus-II (19 kg): draws up to about 260 A, beyond a single 300 Ah battery's BMS.",
+    "Cheap EU self-heating 300 Ah batteries (Vatrer, Renogy at EUR 473-614): not researched beyond price."
+  ]
+}

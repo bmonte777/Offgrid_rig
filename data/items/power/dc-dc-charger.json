@@ -1,0 +1,69 @@
+{
+  "id": "dc-dc-charger",
+  "category": "power",
+  "subcategory": "Charging",
+  "name": "DC-DC charger (truck to house battery)",
+  "quantity": 1,
+  "priority": "essential",
+  "purpose": "Charges the house battery from the truck's 12 V system while you drive or when the truck is ready to go. It is adjustable so the load on the hybrid's own 12 V converter can be limited.",
+  "why_this_one": "A third of the weight and about a quarter of the price of the REDARC alternative, IP65, 98.5 % efficient, and its input current can be capped anywhere from 1 to 50 A. That cap is what makes it safe to try on a hybrid whose 12 V converter has no published rating.",
+  "pick": {
+    "make": "Victron",
+    "model": "Orion XS 12/12-50A",
+    "part_number": null,
+    "price_eur": 362.54,
+    "price_basis": "ex_vat",
+    "price_source": "Victron list EUR CT 2026-Q4 (street EUR 353.63 incl. VAT at Galaxus)",
+    "weight_kg": 0.33,
+    "dimensions_mm": "137.3 x 123.1 x 40",
+    "power": {
+      "voltage_v": 12,
+      "capacity_wh": null,
+      "output_w": 700,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {
+      "input_v": "9-17",
+      "output_v": "10-17 adjustable",
+      "current_limit_a": "1-50 adjustable in 0.1 A steps (input and output)",
+      "efficiency_pct": 98.5,
+      "ip_rating": "IP65",
+      "operating_temp_c": "-20 to +60 (derate 1.5 %/C above 40 C)",
+      "terminals": "up to 4 AWG (21 mm2)",
+      "recommended_start_input_limit_a": 30,
+      "probable_sustained_ceiling_a": "40-50",
+      "energy_per_hour_ready_kwh": "0.69 at 50 A, 0.41 at 30 A"
+    },
+    "eu_availability": "Galaxus, Tigerexped (Germany); Portuguese Victron dealers on order (not confirmed in stock at Mauser)"
+  },
+  "location": {
+    "zone": "bed_front",
+    "notes": "On the canopy front bulkhead 'power wall' with the battery, close to the Lynx. The input cable runs about 4.5-5 m to the truck's 12 V battery under the rear seat."
+  },
+  "install_notes": "Connect at the truck 12 V battery itself, not the under-hood jump post (an owner reported faults after a shop install on the jump post). Input cable 25 mm2 (about 0.35 V round-trip drop at 50 A over 5 m), fused 60-80 A within 20 cm of the truck battery and again at the house busbar; output about 1 m of 16-25 mm2 with 60 A. Use the Orion's standard voltage-based engine detection (the hybrid's 12 V bus is held near 14 V when READY) and add a READY-state signal only if the charger cycles on and off. Keep the input low-voltage lock-out at the 12.5 V default (restart 12.8 V). Commissioning: set the input limit to 30 A, log the truck 12 V bus and charger input voltage for 20-30 minutes with normal loads on, then step to 40 A and 50 A; back off one step if the bus sags below about 13.2 V or any warning appears. Do not fit the 70 A unit or parallel units. Never tap the 288 V traction battery. Note accessory mode times out after about an hour.",
+  "runner_up": {
+    "make": "REDARC",
+    "model": "BCDC Alpha50 R (BCDC12050R)",
+    "price_eur": 1362.73,
+    "weight_kg": 0.96,
+    "why": "Choose it only if the whole system goes REDARC/RedVision: it states an input current limit for hybrids and EVs and includes an MPPT input, but is not for engine-bay fitting."
+  },
+  "confidence": "partly_sourced",
+  "gaps": [
+    "No Toyota-published continuous rating for the i-FORCE MAX 12 V DC-DC converter; the 30 A start value is a precaution, not a limit from Toyota.",
+    "Only qualitative evidence of 50 A-class installs on a Tundra Hybrid (one owner says it 'works great'); one 4Runner owner reports a Victron charger falling from 50 A to 10 A, cause unknown.",
+    "The converter fuse is reported as 150 A in one thread and 120 A in another; neither is tied to a wiring diagram.",
+    "Victron list price is ex VAT; street price including VAT is roughly equal to the list price ex VAT.",
+    "Victron's manual does not mention hybrid vehicles."
+  ],
+  "sources": [
+    "Victron Orion XS datasheet and manual",
+    "Victron price list EUR CT 2026-Q4",
+    "Galaxus",
+    "REDARC EU BCDC Alpha50 R",
+    "tundras.com Hybrid DC to DC",
+    "Victron Community thread (2025 Tundra Hybrid)",
+    "4runner6g.com thread"
+  ]
+}

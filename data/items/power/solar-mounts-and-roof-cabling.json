@@ -1,0 +1,51 @@
+{
+  "id": "solar-mounts-and-roof-cabling",
+  "category": "power",
+  "subcategory": "Solar",
+  "name": "Panel mounts and roof cabling",
+  "quantity": 1,
+  "priority": "essential",
+  "purpose": "Brackets or a carrier plate for the roof panels, plus the cable from the roof down into the canopy.",
+  "why_this_one": "Mounts are needed whichever panel type is chosen. Weight shown is the glass-panel case.",
+  "pick": {
+    "make": null,
+    "model": "Allowance for brackets/crossbar fixings and roof cabling (est.)",
+    "part_number": null,
+    "price_eur": null,
+    "price_basis": null,
+    "price_source": null,
+    "weight_kg": 2.5,
+    "dimensions_mm": null,
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {
+      "weight_basis": "estimate",
+      "lighter_variant_kg": 1.0
+    },
+    "eu_availability": null
+  },
+  "location": {
+    "zone": "canopy_roof",
+    "notes": "On the roof-tent lid crossbars or a cab-roof rack."
+  },
+  "install_notes": "For Solbian panels: bond to the lid skin or to a thin aluminium/composite carrier plate bolted to the lid crossbars so they can be removed with the plate.",
+  "runner_up": {
+    "make": "Generic",
+    "model": "Lighter mounts for semi-flexible panels",
+    "price_eur": null,
+    "weight_kg": 1.0,
+    "why": "Choose it with the Solbian panels (about 1.0 kg)."
+  },
+  "confidence": "estimate",
+  "gaps": [
+    "Estimate only; depends on the tent lid selected in the shelter workstream."
+  ],
+  "sources": [
+    "power_electrical.md weight table"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "id": "solar-inlet-anderson",
+  "category": "power",
+  "subcategory": "Solar",
+  "name": "Portable-solar inlet",
+  "quantity": 1,
+  "priority": "recommended",
+  "purpose": "A weatherproof Anderson connector on the canopy where the folding panel's lead plugs in, so the panel can sit in the sun while the truck sits in shade.",
+  "why_this_one": "A sealed 50 A Anderson inlet matches the Offgridtec panel's Anderson plug and is rated for 600 W at 12 V.",
+  "pick": {
+    "make": "Scanstrut",
+    "model": "Ventura Anderson 50 A solar connection (SC-V-S1)",
+    "part_number": "SC-V-S1",
+    "price_eur": 39.95,
+    "price_basis": "incl_vat",
+    "price_source": "Tigerexped (19 % German VAT)",
+    "weight_kg": 0.2,
+    "dimensions_mm": "60.3 x 68 x 55",
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {
+      "weight_basis": "estimate",
+      "rating": "50 A, 6 AWG/16 mm2; 600 W at 12 V",
+      "ip_rating": "IP68/IP69K front, lid closed",
+      "warranty_years": 3
+    },
+    "eu_availability": "Tigerexped, in stock"
+  },
+  "location": {
+    "zone": "tailgate",
+    "notes": "At the rear of the canopy, labelled."
+  },
+  "install_notes": "Use a 10 m extension lead from the inlet to the panel. SB50 crimps are available for 16, 10 and 4-6 mm2.",
+  "runner_up": {
+    "make": "Scanstrut",
+    "model": "Ventura XT60 solar connection (SC-V-S3)",
+    "price_eur": null,
+    "weight_kg": null,
+    "why": "Choose it if the folding panel is changed to one with XT60 connectors (the EcoFlow panel is MC4/XT60)."
+  },
+  "confidence": "partly_sourced",
+  "gaps": [
+    "Weight is an estimate.",
+    "Price of the XT60 version not found."
+  ],
+  "sources": [
+    "Scanstrut SC-V-S1",
+    "Tigerexped plugs and sockets"
+  ]
+}

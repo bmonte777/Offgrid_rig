@@ -1,0 +1,52 @@
+{
+  "id": "12v-sockets",
+  "category": "power",
+  "subcategory": "Outlets",
+  "name": "12 V sockets",
+  "quantity": 4,
+  "priority": "essential",
+  "purpose": "Waterproof 12 V sockets at the kitchen, fridge slide, roof-tent entry and rear seat for the fridge, lights, pump and astro gear.",
+  "why_this_one": "A flip-lid socket is simple, waterproof and cheap. Most loads in this rig run directly on 12 V.",
+  "pick": {
+    "make": "Scanstrut",
+    "model": "Flip Pro waterproof 12 V socket",
+    "part_number": null,
+    "price_eur": 28.95,
+    "price_basis": "incl_vat",
+    "price_source": "Tigerexped (19 % German VAT)",
+    "weight_kg": 0.1,
+    "dimensions_mm": null,
+    "power": {
+      "voltage_v": 12,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {
+      "weight_basis": "estimate"
+    },
+    "eu_availability": "Tigerexped, in stock"
+  },
+  "location": {
+    "zone": "bed_rear",
+    "notes": "Kitchen, fridge slide, roof-tent entry and rear seat."
+  },
+  "install_notes": "Run the astro mount, camera, dew heaters and mini PC from a fused 12 V outlet directly (no inverter). A 15-20 m 12 V extension lead of 6 mm2 from the canopy serves a telescope set up away from the truck, for under 2 kg.",
+  "runner_up": {
+    "make": "Scanstrut",
+    "model": "Ventura 12 V power outlet (SC-V-DC1)",
+    "price_eur": 46.95,
+    "weight_kg": null,
+    "why": "Choose it for an IP68/IP69K sealed housing in exposed spots. A 15 A version (SC-V-DC2) also exists."
+  },
+  "confidence": "partly_sourced",
+  "gaps": [
+    "Quantity of 4 is inferred from the outlet locations in the notes.",
+    "Weight is an estimate."
+  ],
+  "sources": [
+    "Tigerexped plugs and sockets",
+    "Scanstrut Ventura series"
+  ]
+}

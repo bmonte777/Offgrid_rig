@@ -1,0 +1,64 @@
+{
+  "id": "winter-fuel-cell",
+  "category": "power",
+  "subcategory": "Winter gap-filler",
+  "name": "Methanol fuel cell (winter gap-filler)",
+  "quantity": 1,
+  "priority": "optional",
+  "purpose": "A silent, automatic generator that tops up the battery from methanol in any weather, for long winter stays when solar is not enough.",
+  "why_this_one": "Best-fitting gap-filler if price is no object: 6.9 kg, up to 1.8 kWh/day, silent and automatic, and safe to run next to a sleeping family. One 10 L cartridge (8.4 kg, EUR 71) holds about 11.1 kWh.",
+  "pick": {
+    "make": "SFC Energy",
+    "model": "EFOY 150 fuel cell",
+    "part_number": null,
+    "price_eur": 5200.0,
+    "price_basis": "incl_vat",
+    "price_source": "Reimo (art. 72244)",
+    "weight_kg": 6.9,
+    "dimensions_mm": "448 x 198 x 275",
+    "power": {
+      "voltage_v": 12,
+      "capacity_wh": null,
+      "output_w": 75,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {
+      "max_charge_a": 7.1,
+      "max_ah_per_day": 150,
+      "kwh_per_day_max": 1.8,
+      "methanol_l_per_kwh": 0.9,
+      "operating_temp_c": "-20 to +40",
+      "cartridge_m10": "10 L, 8.4 kg, 11.1 kWh, EUR 71 incl. VAT, 230 x 193 x 318 mm",
+      "cartridge_m5": "5 L, 460 Ah at 12 V, 192 x 145 x 287 mm",
+      "carried_mass_one_month_kg": "about 16 (unit + about 1 kg mounting/exhaust kit (est.) + one M10)",
+      "cartridges_for_90_days": "2.4-4.1 M10 (20-34 kg, EUR 170-290)"
+    },
+    "eu_availability": "Reimo, about 3 weeks delivery; cartridges only through EFOY dealers; Iberian dealers not found"
+  },
+  "location": {
+    "zone": "bed_front",
+    "notes": "In the canopy with its exhaust and condensate routed outside."
+  },
+  "install_notes": "OP3 control panel and MP3 mounting plate sold separately. Charges the 12 V bank directly and starts and stops on battery voltage. Methanol is toxic and highly flammable; all fuel for a remote trip must be carried and stowed safely.",
+  "runner_up": {
+    "make": "Honda",
+    "model": "EU10i inverter generator",
+    "price_eur": 883.0,
+    "weight_kg": 13,
+    "why": "Choose it for far lower cost (about EUR 880-970, 13 kg dry, petrol shared with the truck) feeding the MultiPlus at about 0.75 kWh per hour; but it is noisy and manual, and petrol-fume stowage is needed. The cheaper EFOY 80 (6.5 kg, 0.96 kWh/day, price not found) is also an option. Weight shown is dry weight."
+  },
+  "confidence": "partly_sourced",
+  "gaps": [
+    "EFOY 80 and Pro 2800 prices, noise level and the weight of the mounting/exhaust kit not found.",
+    "No Portuguese or Spanish dealer found; no field reliability data.",
+    "Honda EU10i running time, fuel consumption per kWh and dB(A) not confirmed from an opened Honda page; EU22i unnecessary (21.1 kg)."
+  ],
+  "sources": [
+    "my-efoy.com",
+    "EFOY flyer",
+    "Reimo",
+    "Honda EU10i manual",
+    "billiger.de"
+  ]
+}

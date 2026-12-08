@@ -55,7 +55,7 @@ An A4 PDF laid out like a catalogue: one gear item per page with a **photorealis
 | Not wanted for now | Playwright/PDF library installs (ask again when the PDF build starts), phone scanning |
 
 ## Model / effort
-Opus 5.5 at `high` by default; Fable 5.2 at `high` for the pilot page and hard modelling / lookdev; Sonnet 5.5 at `medium` for mechanical batch work.
+Updated 2026-12-08 to cut usage: see the usage rules in `CLAUDE.md`, which take precedence. In short: Opus 5.5 at `medium` by default and `high` for the pilot page, design system and hard modelling/lookdev; Sonnet 5.5 for subagents and mechanical batch work, one at a time; no Fable.
 
 ## Task plan
 1. Brief (done)

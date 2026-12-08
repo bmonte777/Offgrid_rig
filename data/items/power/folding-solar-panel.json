@@ -1,0 +1,63 @@
+{
+  "id": "folding-solar-panel",
+  "category": "power",
+  "subcategory": "Solar",
+  "name": "Folding solar panel",
+  "quantity": 1,
+  "priority": "recommended",
+  "purpose": "A 195 W folding panel you set up beside the truck on a long lead, so the truck can stay in the shade while the panel sits in the sun. Propped at about 60 degrees it roughly doubles winter yield per watt.",
+  "why_this_one": "Its 33.5 V working voltage suits the Victron 75/15 controller and a 10 m extension lead far better than a power-station panel, and it already carries an Anderson plug. About 7 kg for 195 W, in line with the 8.5 kg allowance.",
+  "pick": {
+    "make": "Offgridtec",
+    "model": "FSP-2 195W Ultra foldable",
+    "part_number": "3-01-012680",
+    "price_eur": 339.45,
+    "price_basis": "incl_vat",
+    "price_source": "Offgridtec (Germany, 19 % German VAT)",
+    "weight_kg": 7.12,
+    "dimensions_mm": "820 x 440 x 20 folded; 820 x 1545 x 6 unfolded",
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": 195,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {
+      "vmp_v": 33.5,
+      "imp_a": 5.82,
+      "voc_v": 39.4,
+      "isc_a": 6.17,
+      "cells": "SunPower back-contact, >24 % efficiency",
+      "cable": "6.0 m solar cable with Anderson connector, 0.5 m controller cable, 1 m battery cable with 15 A fuse holder",
+      "yield_kwh_per_day_60deg_lisbon": "0.72 (December, 220 W reference)"
+    },
+    "eu_availability": "Offgridtec, shipped in 1-3 days; expect about +3 % for Portuguese 23 % VAT"
+  },
+  "location": {
+    "zone": "carried",
+    "notes": "Folded flat against the canopy side wall or on top of the drawers (820 x 440 x 20 mm folded)."
+  },
+  "install_notes": "Plug into the canopy solar inlet via a 10 m extension lead (about 1.5 kg is included in the 8.5 kg allowance, weight not itemised). No stand is supplied: carry a light prop (two fibreglass tent-pole legs or lean it on a wheel or box) to reach 60 degrees facing south in winter. Runs on its own SmartSolar MPPT 75/15 so shade and orientation differ from the roof array.",
+  "runner_up": {
+    "make": "EcoFlow",
+    "model": "NextGen 220W bifacial portable panel",
+    "price_eur": 390,
+    "weight_kg": 7.0,
+    "why": "Choose it for the sturdier adjustable legs, IP68 and 25 W more rating; its low 18.4 V working voltage is marginal for a 12 V MPPT, so keep the lead to 5 m of 6 mm2. Price is one German retailer (Fritz Berger); weight conflicts between 5.1, 7.0 and 7.48 kg. Not the older 2023 EcoFlow 220 W (9.6 kg)."
+  },
+  "confidence": "partly_sourced",
+  "gaps": [
+    "Offgridtec page gives two maximum system voltages (75 V and 45 V); irrelevant for one panel on its own MPPT.",
+    "Offgridtec FSP-2 225W variants returned 404 so availability is unconfirmed.",
+    "Temperature coefficients not sourced.",
+    "10 m extension lead weight and price not sourced.",
+    "The heise price comparison lists from EUR 272.90, possibly the German 0 % VAT price, which does not apply."
+  ],
+  "sources": [
+    "Offgridtec product page",
+    "Fritz Berger (EcoFlow)",
+    "OutdoorGearLab",
+    "Victron SmartSolar 75/15 datasheet"
+  ]
+}

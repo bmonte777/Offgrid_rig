@@ -1,0 +1,58 @@
+{
+  "id": "usb-c-outlets-interior",
+  "category": "power",
+  "subcategory": "Outlets",
+  "name": "USB-C power outlets (interior)",
+  "quantity": 3,
+  "priority": "recommended",
+  "purpose": "100 W USB-C sockets for the laptop, tablets and phones. Most marine USB-C sockets only deliver 36 W per port on 12 V, so this one boosts the voltage to reach 100 W.",
+  "why_this_one": "A buck-boost design delivers the full 20 V/5 A that a laptop needs from a 12 V bus, where ordinary '60 W' sockets cap at 36 W. About 0.1 kg each and stocked in Germany.",
+  "pick": {
+    "make": "texdev (Tigerexped)",
+    "model": "convertiger100 EVO-1C USB-C PD 100 W (in a Berker frame)",
+    "part_number": null,
+    "price_eur": 59.95,
+    "price_basis": "incl_vat",
+    "price_source": "Tigerexped (listed range EUR 59.95-73.95 depending on frame; 19 % German VAT)",
+    "weight_kg": 0.1,
+    "dimensions_mm": null,
+    "power": {
+      "voltage_v": 12,
+      "capacity_wh": null,
+      "output_w": 100,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {
+      "usb_c": "100 W (20 V/5 A), PD 3.0, QC, PPS",
+      "input_v": "10-30",
+      "full_power_needs_input_above_v": 11.8,
+      "standby_ma": "< 5",
+      "cable_12v": "2.5 mm2 up to 4 m total run, 4 mm2 up to 7 m",
+      "draw_at_100w_a": "about 9-11"
+    },
+    "eu_availability": "Tigerexped, in stock; units sold before January 2026 were recalled, current units have lever-clamp terminals"
+  },
+  "location": {
+    "zone": "bed_rear",
+    "notes": "Interior points: kitchen, rear seat, laptop point."
+  },
+  "install_notes": "Each needs its own 15 A fused circuit in 2.5-4 mm2 cable and a 5 A e-marked cable. Power the astrophotography laptop from one by USB-C PD and the mount, camera and dew heaters from a fused 12 V outlet, keeping the night nearer 60-80 W.",
+  "runner_up": {
+    "make": "Scanstrut",
+    "model": "Flip Pro Max dual USB-C (SC-USB-F3)",
+    "price_eur": null,
+    "weight_kg": 0.09,
+    "why": "Choose it for a simple flip-lid socket if 36 W per port (12 V system) is enough; USD 59.99 in the US, EU price not found."
+  },
+  "confidence": "partly_sourced",
+  "gaps": [
+    "Quantity of 3 is inferred from the interior points listed in the notes (kitchen, rear seat, laptop point).",
+    "Price depends on the frame chosen; EUR 59.95 is the lowest listed.",
+    "Scanstrut Flip Pro Max EU price not found."
+  ],
+  "sources": [
+    "Tigerexped convertiger100",
+    "Camping World (Scanstrut)"
+  ]
+}

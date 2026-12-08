@@ -1,0 +1,52 @@
+{
+  "id": "winter-second-folding-panel",
+  "category": "power",
+  "subcategory": "Solar",
+  "name": "Second folding panel (winter)",
+  "quantity": 1,
+  "priority": "optional",
+  "purpose": "A second folding panel carried only on winter trips. At 60 degrees it adds about 0.7 kWh/day in December and closes the winter energy gap without a generator.",
+  "why_this_one": "The first and cheapest winter fix: about 7 kg and EUR 340 of free energy, ahead of the fuel cell or generator.",
+  "pick": {
+    "make": "Offgridtec",
+    "model": "FSP-2 195W Ultra foldable",
+    "part_number": "3-01-012680",
+    "price_eur": 339.45,
+    "price_basis": "incl_vat",
+    "price_source": "Offgridtec (19 % German VAT)",
+    "weight_kg": 7.12,
+    "dimensions_mm": "820 x 440 x 20 folded",
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": 195,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {
+      "combined_tilted_array_kwh_per_day_december": "about 1.45 (440 W tilted)"
+    },
+    "eu_availability": "Offgridtec"
+  },
+  "location": {
+    "zone": "carried",
+    "notes": "Flat in the canopy when travelling, with the first folding panel."
+  },
+  "install_notes": "Needs its own MPPT input or a second controller; put the two panels in parallel only after checking the MPPT 75/15 limits (15 A short-circuit current). The notes do not specify the controller arrangement.",
+  "runner_up": {
+    "make": "EcoFlow",
+    "model": "NextGen 220W bifacial portable panel",
+    "price_eur": 390,
+    "weight_kg": 7.0,
+    "why": "Same runner-up as the first folding panel."
+  },
+  "confidence": "partly_sourced",
+  "gaps": [
+    "Controller arrangement for two portable panels not specified in the notes.",
+    "Second panel is an inference from the notes' 'second 220 W folding panel' suggestion."
+  ],
+  "sources": [
+    "Offgridtec product page",
+    "power_electrical.md"
+  ]
+}

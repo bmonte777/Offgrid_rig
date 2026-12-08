@@ -1,0 +1,54 @@
+{
+  "id": "fuse-block",
+  "category": "power",
+  "subcategory": "Distribution",
+  "name": "12-way fuse block",
+  "quantity": 1,
+  "priority": "essential",
+  "purpose": "A labelled blade-fuse block that feeds the fridge, lights, outlets and tent from the main busbar. Each circuit is protected separately.",
+  "why_this_one": "A 12-circuit block with a negative bus covers every branch circuit in one place at the kitchen side.",
+  "pick": {
+    "make": "Blue Sea Systems",
+    "model": "ST Blade fuse block, 12 circuits with negative bus and cover",
+    "part_number": "5026",
+    "price_eur": null,
+    "price_basis": null,
+    "price_source": "No EU shop price confirmed (eBay.de about EUR 30-50 US sellers, EUR 91-97 UK sellers)",
+    "weight_kg": 0.5,
+    "dimensions_mm": null,
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {
+      "weight_basis": "estimate",
+      "rating_note": "100 A block / 30 A per circuit is unverified recollection"
+    },
+    "eu_availability": "Blue Sea sold via Waveinn (Spain) for other items; the 5026 EU price was not found"
+  },
+  "location": {
+    "zone": "bed_rear",
+    "notes": "At the kitchen side of the canopy."
+  },
+  "install_notes": "Feed from the Lynx with 16 mm2 and an 80-100 A fuse. Keep the pressure water pump off the electronic switch panel and on an ordinary fused rocker switch or relay.",
+  "runner_up": {
+    "make": "Tigerexped (texdev)",
+    "model": "12-way blade fuse holder with negative rail, 100 A total",
+    "price_eur": 19.95,
+    "weight_kg": null,
+    "why": "Choose it for a cheaper EU-stocked option (EUR 19.95-39.95, with blown-fuse LEDs and a transparent labelled cover)."
+  },
+  "confidence": "estimate",
+  "gaps": [
+    "No EU retail price confirmed for the Blue Sea 5026 (Blue Sea site and SVB returned HTTP 403).",
+    "Weight is an estimate; ratings unverified."
+  ],
+  "sources": [
+    "Tigerexped distribution",
+    "eBay.de",
+    "Fisheries Supply"
+  ]
+}

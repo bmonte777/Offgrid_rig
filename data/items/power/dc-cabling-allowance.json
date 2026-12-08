@@ -1,0 +1,51 @@
+{
+  "id": "dc-cabling-allowance",
+  "category": "power",
+  "subcategory": "Distribution",
+  "name": "Cabling, lugs and conduit allowance",
+  "quantity": 1,
+  "priority": "essential",
+  "purpose": "All the heavy DC cable, lugs and conduit between the truck, the battery, the chargers and the loads. It needs to be sized and fused properly because the currents are large.",
+  "why_this_one": "This allowance keeps the heavy cable runs short and correctly sized so voltage drop stays near 3 %.",
+  "pick": {
+    "make": null,
+    "model": "Allowance: 10 m of 25 mm2, 3 m of 50-70 mm2, branch wiring, lugs, conduit",
+    "part_number": null,
+    "price_eur": null,
+    "price_basis": null,
+    "price_source": null,
+    "weight_kg": 7.0,
+    "dimensions_mm": null,
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {
+      "weight_basis": "estimate"
+    },
+    "eu_availability": null
+  },
+  "location": {
+    "zone": "carried",
+    "notes": "Throughout: truck 12 V battery under the rear seat to the canopy, and around the power wall."
+  },
+  "install_notes": "Truck battery to the Orion input about 5 m of 25 mm2 with 60-80 A fuses. Branch circuits per the distribution notes. No brand or Anderson connector pick is sourced.",
+  "runner_up": {
+    "make": "Generic",
+    "model": "Trimmed cable allowance (lighter variant)",
+    "price_eur": null,
+    "weight_kg": 6.0,
+    "why": "Choose it if wiring runs are shorter than assumed; saves about 1 kg."
+  },
+  "confidence": "estimate",
+  "gaps": [
+    "Weight is an estimate; no price, cable brand or Anderson connector pick sourced.",
+    "Includes only part of the 'outlets, switch panel, lighting wiring' 1.5 kg estimate in the notes, which is covered in the outlet items."
+  ],
+  "sources": [
+    "power_electrical.md weight table"
+  ]
+}

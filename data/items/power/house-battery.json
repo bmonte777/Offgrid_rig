@@ -1,0 +1,69 @@
+{
+  "id": "house-battery",
+  "category": "power",
+  "subcategory": "Storage",
+  "name": "House battery",
+  "quantity": 1,
+  "priority": "essential",
+  "purpose": "A single 12 V lithium battery that stores 3.84 kWh to run the fridge, Starlink, lighting and an astrophotography night. It heats itself in the cold so it can still charge on frosty mornings.",
+  "why_this_one": "Lightest and cheapest per kWh of the heated options (6.85 kg/kWh) and sized for about 3 days of base load or one astro night plus a base day. A larger 460 Ah battery would add about 12 kg for about 2 extra days, which the payload does not justify.",
+  "pick": {
+    "make": "Epoch",
+    "model": "12V 300Ah Essential (heated, Bluetooth)",
+    "part_number": "12300A-H",
+    "price_eur": 1166.95,
+    "price_basis": "incl_vat",
+    "price_source": "Epoch EU store",
+    "weight_kg": 26.3,
+    "dimensions_mm": "349 x 194 x 254 (body; 394 long at handles, 267 high with terminal bolts)",
+    "power": {
+      "voltage_v": 12.8,
+      "capacity_wh": 3840,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {
+      "max_continuous_charge_a": 200,
+      "recommended_charge_a": 100,
+      "max_continuous_discharge_a": 200,
+      "recommended_sustained_discharge_a": 150,
+      "peak_discharge_a": 400,
+      "peak_duration_s": 3,
+      "cycles": "4000+",
+      "ip_rating": "IP54",
+      "warranty_years": 11,
+      "kg_per_kwh": 6.85,
+      "heating": "Charging blocked below 0 C; a charger supplying at least 0.5 A powers the internal heaters from incoming charge only; charging resumes at 5 C; heating tested to -20 C"
+    },
+    "eu_availability": "Epoch EU web store, in stock; shipping origin and Portuguese delivery terms not stated"
+  },
+  "location": {
+    "zone": "bed_front",
+    "notes": "Low and forward in the canopy against the cab-side bulkhead. Not under the rear seat: the truck's own 12 V battery is there."
+  },
+  "install_notes": "Strap or bolt to the bed floor; an insulated box is worthwhile for frequent winter trips. IP54 means keep it out of standing water and direct spray. The heater runs only from charge current, so it does not drain the battery overnight but takes part of the first solar or DC-DC energy each cold morning. A 200 A BMS supports the 2 kVA inverter (about 135-145 A at full output). Up to 4 can be paralleled.",
+  "runner_up": {
+    "make": "Victron",
+    "model": "Lithium SuperPack NG 12.8V/200Ah x2 in parallel (heated, built-in BMS)",
+    "price_eur": 2496,
+    "weight_kg": 41,
+    "why": "Choose it if single-brand Victron integration and support matter more than about 15 kg and about EUR 1,900 (2 x 130 W heaters, 5.12 kWh, IP65, price ex VAT). A single SuperPack 200Ah NG (20.5 kg, 2.56 kWh, EUR 1,248.16 ex VAT) is the lightest heated Victron option, with about 2 days of autonomy and no induction margin. The BullTron Polar 300Ah (about EUR 1,990, 130 W heater, weight unverified) is the best-value EU-supported alternative."
+  },
+  "confidence": "partly_sourced",
+  "gaps": [
+    "Epoch EU shipping origin, stock location, delivery time to Portugal and EU warranty handling not stated.",
+    "Epoch page quotes a -20 C to 55 C charge range with heating that it does not reconcile with the 0 C / 5 C thresholds.",
+    "Epoch datasheet PDF not opened; low-temperature figures rest on the EU product page.",
+    "Exact hybrid traction-battery location not sourced; under-seat location of the truck 12 V battery is from owner reports.",
+    "Heater energy per warm-up (about 0.1-0.2 kWh) is an estimate."
+  ],
+  "sources": [
+    "Epoch EU product page",
+    "Epoch EU 12V collection",
+    "Victron price list EUR CT 2026-Q4",
+    "Victron SuperPack NG datasheet",
+    "tundras.com hybrid mod reference",
+    "Maritec (BullTron)"
+  ]
+}

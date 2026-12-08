@@ -1,0 +1,56 @@
+{
+  "id": "usb-c-outlet-exposed",
+  "category": "power",
+  "subcategory": "Outlets",
+  "name": "USB-C power outlet (weatherproof)",
+  "quantity": 1,
+  "priority": "optional",
+  "purpose": "A waterproof 100 W USB-C socket for the outside of the canopy or the tent entrance, where interior sockets would be exposed to rain and dust.",
+  "why_this_one": "The only sealed (IP68/IP69K front) socket in the notes that reaches 100 W from a 12 V system.",
+  "pick": {
+    "make": "Scanstrut",
+    "model": "Ventura 100 W USB-C socket (SC-V-USB-02)",
+    "part_number": "SC-V-USB-02",
+    "price_eur": null,
+    "price_basis": null,
+    "price_source": "EU price not found (dual 36 W version is EUR 79.95)",
+    "weight_kg": 0.25,
+    "dimensions_mm": "60.3 x 68 x 81.4",
+    "power": {
+      "voltage_v": 12,
+      "capacity_wh": null,
+      "output_w": 100,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {
+      "profiles": "5/9/12/15 V at 3 A, 20 V at 5 A",
+      "input_v": "11.5-33",
+      "max_input_a_12v": 11,
+      "ip_rating": "IP68/IP69K front, lid closed",
+      "standby_w": 0.01
+    },
+    "eu_availability": "Scanstrut; EU stockist and price not found (Tigerexped lists the SC-V-USB-01)"
+  },
+  "location": {
+    "zone": "canopy_wall_right",
+    "notes": "Canopy exterior or tent entry."
+  },
+  "install_notes": "Own 15 A fused circuit in 2.5-4 mm2 cable. Needs a 32 mm cut-out.",
+  "runner_up": {
+    "make": "Scanstrut",
+    "model": "Ventura Dual USB-C (SC-V-USB-01)",
+    "price_eur": 79.95,
+    "weight_kg": 0.25,
+    "why": "Choose it if 36 W per port is enough; it is stocked at Tigerexped (price incl. VAT, weight is the article weight)."
+  },
+  "confidence": "estimate",
+  "gaps": [
+    "No EU price for the SC-V-USB-02; weight from the notes' table ('about 0.25 kg').",
+    "Scanstrut's page does not state the full 100 W is available on a 12 V input (the 11 A input rating implies it)."
+  ],
+  "sources": [
+    "Scanstrut SC-V-USB-02",
+    "Tigerexped"
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "id": "roof-solar-panels",
+  "category": "power",
+  "subcategory": "Solar",
+  "name": "Roof solar panels",
+  "quantity": 2,
+  "priority": "essential",
+  "purpose": "Two fixed panels on the roof-tent lid give 380 W of solar to keep the battery topped up through the day. Together with the portable panel they carry the rig's base load.",
+  "why_this_one": "The Victron 190 W glass panels are the only fixed panels fully sourced on weight, size and price, and glass panels remain the durable default for a 1-3 month unsupported trip. Flat panels on the roof give about 2.2 kWh/day in July but only about 0.6 kWh/day in December at Lisbon.",
+  "pick": {
+    "make": "Victron",
+    "model": "BlueSolar 190W-12V monocrystalline (series 4)",
+    "part_number": null,
+    "price_eur": 138.68,
+    "price_basis": "ex_vat",
+    "price_source": "Victron list EUR CT 2026-Q4",
+    "weight_kg": 11,
+    "dimensions_mm": "1485 x 668 x 30",
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": 190,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {
+      "array_wp": 380,
+      "array_weight_kg": 22,
+      "array_footprint_mm": "1485 x 1336",
+      "wiring": "2 in series, about 45-50 V open circuit, into SmartSolar MPPT 100/30 (100 V limit)",
+      "yield_kwh_per_day_flat_lisbon": "2.24 (July), 0.72 (January), 0.60 (December)"
+    },
+    "eu_availability": "Victron dealer network; distributor minimum order 4 pcs noted; Portuguese stock not checked"
+  },
+  "location": {
+    "zone": "canopy_roof",
+    "notes": "On the roof-tent hard-shell lid crossbars, or on a cab-roof rack. Depends on the tent chosen."
+  },
+  "install_notes": "Wire the two panels in series to the MPPT 100/30 mounted on the canopy wall near the battery. Allow 2 x 1485 x 668 mm (about 1.49 x 1.34 m) on the tent lid. If the tent has no usable top surface when open, fall back to one panel on a cab rack plus two portable panels. Derate real yield 20-30 % for dirt, shading and parking orientation. If the Solbian runner-up is fitted, wire the two panels in parallel (Voc 44 V, about 11.4 A) rather than in series: two in series reach about 95-97.5 V in the cold, too close to the 100 V limit.",
+  "runner_up": {
+    "make": "Solbian",
+    "model": "SP 60 (213 W) x2, bonded to the tent lid or a carrier plate",
+    "price_eur": null,
+    "weight_kg": 2.6,
+    "why": "Choose it if payload is tight: 2 x 213 W = 426 W for 5.2 kg versus 380 W for 22 kg, saving about 17 kg. Trade-offs: 5-year warranty, must be bonded to a rigid surface, runs hotter, cannot be unbolted on the road, EUR price unconfirmed. Lighter-still fallback: Sunman eArc 215 W (about 3.8 kg each, no EU price found). Weight shown is per panel."
+  },
+  "confidence": "partly_sourced",
+  "gaps": [
+    "Victron list price is ex VAT and the distributor minimum order of 4 pieces may apply.",
+    "Whether the chosen tent lid can carry panels (load rating, crossbar spacing) is unknown.",
+    "Solbian SP 60 EUR price unconfirmed; Sunman EU price and stockist unconfirmed.",
+    "PVGIS yields are for Lisbon, unshaded and clean; northern Portugal and mountain sites will be worse."
+  ],
+  "sources": [
+    "Victron list EUR CT 2026-Q4",
+    "PVGIS 5.3 (Lisbon)",
+    "Solbian SP series datasheet",
+    "pv magazine DE (Sunman)"
+  ]
+}
