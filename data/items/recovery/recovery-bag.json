@@ -6,7 +6,7 @@
   "quantity": 1,
   "priority": "recommended",
   "purpose": "One roll-top bag that holds the ropes, ring, shackles, damper and protector so the kit can be grabbed in one go.",
-  "why_this_one": "Large capacity at a modest price. It lives behind the rear seat or just inside the canopy door so it is reachable even when the truck is bogged to the sills.",
+  "why_this_one": "Large capacity at a modest price. It lives on the rear cab floor, so it is reachable even when the truck is bogged to the sills and the under-tray boxes are blocked by mud, sand or snow.",
   "pick": {
     "make": "ARB",
     "model": "Recovery Bag Large",
@@ -28,7 +28,7 @@
   },
   "location": {
     "zone": "cab_rear",
-    "notes": "Behind the rear seat or just inside the canopy door."
+    "notes": "On the rear cab floor, so it is reachable when the truck is bogged to the sills."
   },
   "install_notes": "Weight is an estimate.",
   "runner_up": {

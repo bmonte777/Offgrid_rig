@@ -38,7 +38,7 @@
     "zone": "front_bumper",
     "notes": "Behind the hidden-winch mount in the front bumper; the mount and bumper are covered by the vehicle-mods category."
   },
-  "install_notes": "Standard 254.0 x 114.3 mm bolt pattern; supplied with 24.4 m (80 ft) of 9.5 mm Spydura Pro synthetic rope, hawse fairlead, corded remote (3.7 m lead) and HUB wireless receiver. Warn recommends a 650 CCA minimum battery. Confirm the XD control-pack position with the mount maker. Needs the hybrid power kit (see winch-power-kit); the mount is excluded here. Keep the truck in READY while winching. Only SDHQ states hybrid plus ZEON 10/12-S fitment; owners also report C4, CBI (Covert) and RCI bumpers working with 12k winches on hybrids. Rough Country's mount is ruled out (own-brand winch only, 41.7 kg, hybrid exclusions). No EU dealer for the Tundra hidden mounts: plan a US import.",
+  "install_notes": "Standard 254.0 x 114.3 mm bolt pattern; supplied with 24.4 m (80 ft) of 9.5 mm Spydura Pro synthetic rope, hawse fairlead, corded remote (3.7 m lead) and HUB wireless receiver. Warn recommends a 650 CCA minimum battery. Confirm the XD control-pack position with the mount maker. Needs the hybrid power kit (see winch-power-kit); the mount is excluded here. Keep the truck in READY while winching. Only SDHQ states hybrid plus ZEON 10/12-S fitment; owners also report C4, CBI (Covert) and RCI bumpers working with 12k winches on hybrids. Rough Country's mount is ruled out (own-brand winch only, 41.7 kg, hybrid exclusions). No EU dealer for the Tundra hidden mounts: plan a US import. With the camper aboard the rig is about 4.3 t loaded (estimate), so the 5,443 kg rated pull is only about 1.3 times its weight: double the line through the winch ring for anything harder than a flat pull.",
   "runner_up": {
     "make": "Warn",
     "model": "ZEON XD 10-S (110010)",
@@ -51,7 +51,7 @@
     "No price or EU stockist found for the ZEON XD 10-S.",
     "Retailers list 84-85 lb (38 kg) including box; the 32 kg catalogue figure is used.",
     "No owner report of a ZEON XD specifically inside a hidden mount on a hybrid TRD Pro; intercooler and radar clearance unconfirmed.",
-    "Rating rule (winch >= 1.5x loaded weight) is background knowledge, not sourced; at 3.7 t the 12-S is marginally under 1.5x."
+    "Rating rule (winch >= 1.5x loaded weight) is background knowledge, not sourced; at about 4.3 t loaded with the camper (estimate) the 12-S is about 1.3x, so hard pulls are double-lined."
   ],
   "sources": [
     "Warn Full Line Catalog 2025 p.16-17",

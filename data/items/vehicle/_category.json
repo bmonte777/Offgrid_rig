@@ -1,7 +1,7 @@
 {
   "category": "vehicle",
-  "title": "Vehicle modifications and weight baseline",
-  "summary": "The truck is a 2022+ TRD Pro i-FORCE MAX CrewMax 5.5 ft, which already has TRD Pro suspension, a locking rear differential and underbody covers. The mod list is built around payload: heavy-load suspension with a standing air helper, LT all-terrain tyres, aluminium skids, a hidden-winch bumper, Lazer lighting on a solid-state switch panel and a small fuel reserve. Steel rock sliders, a swing-out rear bumper and a second full-size spare are left out to save weight. Most parts are US imports; only tyres, jerrycans and holder were found at EU prices.",
+  "title": "Vehicle modifications and weight",
+  "summary": "The truck is a 2022+ TRD Pro i-FORCE MAX CrewMax 5.5 ft carrying a Four Wheel Campers Hawk Flatbed on an Alublack aluminium tray, which already has TRD Pro suspension, a locking rear differential and underbody covers. Loaded for a 14-day trip the rig is estimated at about 4.3 t plus the tray's net change, against a 3,454 kg GVWR, with most of the added mass on the rear axle, so the mod list is built to carry that load: Dobinsons MRR dampers with a camper-rated rear coil, Air Lift air helpers with internal bump stops, LT 121/118 all-terrain tyres, aluminium skids, a hidden-winch bumper, Lazer lighting and two fuel cans in a vented under-tray box. Steel rock sliders, a swing-out rear bumper and a second full-size spare stay out. Most parts are US imports; tyres, jerrycans and holder are on the EU shelf.",
   "budgets": {
     "truck_baseline": {
       "curb_weight_kg": 2728,
@@ -59,20 +59,17 @@
         "lighting_lamps": 7.5,
         "lighting_harness_switch_allowance": 3,
         "front_recovery_hooks": 4,
-        "rear_shackle_block": 2
+        "flatbed_tray": "unknown: tray and stock bed weights not found (Norweld runner-up tray 260 kg)"
       },
-      "permanent_mods_total": 91.5,
-      "permanent_mods_note": "sum of the per-item net figures with EU KO3 285/65 tyres; first pass quoted +105 using +30 for 285/70 tyres (its own table sums to 99.5); about half is estimate",
+      "permanent_mods_total": 89.5,
+      "permanent_mods_note": "sum of the known per-item net figures with EU KO3 285/65 tyres, without the tray; about half is estimate (the receiver shackle block, +2 kg, was removed in Task 8 as a duplicate of the Hitch 50)",
       "console_safe_kg": "5-7 (estimate, optional, not in total)",
       "jerrycans_and_holder_empty_kg": 11.94,
-      "permanent_plus_empty_cans_and_holder_kg": 103.4,
-      "with_full_jerrycans_kg": 133.2,
-      "with_full_jerrycans_note": "91.5 + 2 cans + holder with 40 L petrol (41.74 kg); first pass quoted +143 with 38 kg for cans only",
-      "pct_of_615_kg_planning_payload": {
-        "permanent": 14.9,
-        "with_full_cans": 21.7
-      },
-      "excluded_from_total": "winch and rope (recovery category); rock sliders +77 kg if ever fitted"
+      "permanent_plus_empty_cans_and_holder_kg": 101.4,
+      "with_full_jerrycans_kg": 131.2,
+      "with_full_jerrycans_note": "89.5 + 2 cans + holder with 40 L petrol (41.74 kg)",
+      "excluded_from_total": "winch and rope (recovery category); rock sliders +77 kg if ever fitted",
+      "payload_note": "Payload is a reference figure, not a limit, since 2026-12-09."
     },
     "lighting_electrical_load": {
       "voltage_note": "currents at 14.4 V",
@@ -95,37 +92,56 @@
         "a": 1.6
       },
       "total_all_on": {
-        "w": 465,
-        "a": 31.4
+        "w": 365,
+        "a": 25.0
       },
-      "scene_lights_only_w": 100
+      "scene_lights_only_w": 100,
+      "total_note": "truck circuits on the Switch-Pros: driving, ditch and rear lights; the scene lights (100 W, 6.4 A) run from the camper's house battery since Task 8"
     },
-    "consumables_60_90_day": "not applicable; fuel cans are a standing reserve, not a day-based consumable"
+    "consumables_60_90_day": "not applicable; fuel cans are a standing reserve, not a day-based consumable",
+    "rig_weight_with_camper_estimate": {
+      "total_kg": "about 4,300 kg plus the tray's net change: a 2,820 kg stock hybrid CrewMax with a full tank plus the 1,484 kg essential + recommended 14-day load-out from tools/budget.py (camper, gear, crew, water, fuel)",
+      "vs_gvwr": "about 850 kg over the 3,454 kg GVWR before the tray's net change",
+      "rear_axle_kg": "about 2,400 against a 1,851 kg rear GAWR (rough moment estimate: stock 1,247 kg rear, camper centre of mass assumed about 0.3 m ahead of the rear axle)",
+      "front_axle_kg": "about 1,900, close to its 1,851 kg rating (bumper, winch and front-seat occupants)",
+      "rear_tyre_load": "about 1.2 t per tyre against 1,450 kg (LT 121) or 1,250 kg (factory 116)",
+      "note": "All estimates: weigh the finished rig axle by axle. Springs and air bags change ride height and control, not the axle or tyre ratings."
+    },
+    "under_tray_box_plan": {
+      "ahead_of_rear_axle": "food boxes, petrol cans in a vented box of their own, compressor (below the camper battery bay), hand tools and spares",
+      "behind_rear_axle": "recovery boards, jack and base, shovel, Wolf Packs, grey-water containers, hot shower, tarp and straps",
+      "separate_vented_boxes": "LPG (Alugas) and petrol, away from the diesel heater exhaust and the fridge box",
+      "optional": "the second fridge/freezer box on its slide",
+      "load_kg_estimate": "about 230 essential + recommended (including 40 L petrol and an 11 kg gas fill), about 300 with every option",
+      "note": "Box count and volume for the Tundra tray are unknown; order the tray to this list."
+    }
   },
   "key_findings": [
-    "Planning payload should be about 615 kg (two 2023 TRD Pro door labels), not the 726 kg brochure figure; GVWR and rear GAWR are reached almost together, so heavy items must sit ahead of the rear axle.",
-    "Springs and air bags change ride height and control only; they do not raise GVWR or GAWR.",
-    "Hybrid gets 1-1.5 in less front lift from the Dobinsons kit; net height change from stock TRD Pro is small, acceptable here.",
-    "No snorkel, long-range tank or aftermarket front locker exists for the 2022+ Tundra; the 121.9 L tank plus jerrycans is the only fuel route.",
-    "Most mods are US/Australian imports: Dobinsons, RCI, Backwoods, Switch-Pros, hooks, breather and safe. EU shelf items: KO3 285/65 R18, Front Runner cans and holder, OME/Icon/King/Bilstein/Eibach via TuningSupply, Lazer via dealers.",
-    "Fuel jerrycan loaded weight is about 1.04 kg per litre carried including can and holder; two cans add about 200 km.",
-    "About half the +91.5 kg net weight rests on estimates; weigh removed stock parts at fitting and weigh the finished truck axle by axle."
+    "With the camper the loaded rig is about 4.3 t (estimate) against a 3,454 kg GVWR, and the rear axle about 2.4 t against 1,851 kg; the suspension, tyres and recovery gear are sized for that, and the finished truck should be weighed axle by axle.",
+    "Dobinsons' catalogue rear coils top out at 250-350 kg of added load, far below the camper; the one documented Tundra plus Four Wheel Camper build runs a heavier non-catalogue Dobinsons coil (C97-145VT) plus Air Lift 88383 bags, so the coil is ordered for the camper and the bags are a standing part.",
+    "The LT 121/118 tyre is now needed for load as well as cuts: about 1.2 t per loaded rear tyre is near the factory 116 tyre's 1,250 kg.",
+    "Fuel cans move to a vented under-tray box ahead of the rear axle; the camper and the tray deck carry no petrol.",
+    "The scene lights move to the camper's house battery, so camp lighting never drains the hybrid's 12 V battery; the Switch-Pros keeps the driving, ditch and rear lights.",
+    "The under-tray boxes now hold food, gas, fuel, compressor, tools, spares and recovery gear (about 230-300 kg); box volume on the Tundra tray is unknown.",
+    "Hybrid gets 1-1.5 in less front lift from the Dobinsons kit; net height change from stock TRD Pro is small, acceptable here. Set ride height with the camper loaded so the cabover keeps FWC's cab-roof clearance at full bump.",
+    "No snorkel, long-range tank or aftermarket front locker exists for the 2022+ Tundra; the 121.9 L tank plus jerrycans is the only fuel route. A non-hybrid Tundra with a Hawk flatbed reports 19.6 L/100 km: about 620 km on the tank plus about 200 km from the cans.",
+    "Most mods are US/Australian imports: Dobinsons, Air Lift, RCI, Backwoods, Switch-Pros, hooks, breather and safe. EU shelf items: KO3 285/65 R18, Front Runner cans and holder, OME/Icon/King/Bilstein/Eibach via TuningSupply, Lazer via dealers."
   ],
   "open_questions": [
-    "Flatbed tray (Task 3): order the deck to the camper floor length (2,388 mm for the Hawk Flatbed); the 5.5 ft Tundra then carries about 0.5 m of camper behind the stock tail. Recheck suspension-kit and rear-helper-springs for the camper's weight and rear overhang, and the stock bed weight for the tray's net weight change.",
-    "Read the real door-jamb label for GVWR, front and rear GAWR and payload on the actual truck.",
+    "Ask Dobinsons which rear coil suits a constant Hawk Flatbed load on the hybrid TRD Pro (the camper build used C97-145VT on a non-hybrid).",
+    "Tray and stock bed weights, for the tray's net change: ask Alublack; weigh the removed bed.",
+    "Under-tray box count and sizes on the Alublack Tundra tray, and whether a vented jerrycan box and a recovery-board slot can be added.",
+    "Read the real door-jamb label for GVWR, front and rear GAWR on the actual truck, and the load rating of the BBS forged wheels.",
     "Does the TRD Pro already have front recovery hooks, and do they conflict with the suspension kit?",
     "Confirm with Backwoods that the Scout fits i-FORCE MAX and TRD Pro with radar, camera and light bar.",
     "Confirm RCI skid plates fit the hybrid; get the price.",
-    "Choose a receiver shackle block product (rating, weight, price).",
-    "Mud flaps and underbody/cavity corrosion treatment for coastal salt: no product was sourced.",
+    "Mud flaps and underbody/cavity corrosion treatment for coastal salt: no product was sourced (the tray may include mudguards).",
     "Front diff, transfer case and transmission breathers: no 3rd-gen kit found.",
-    "Is an air compressor wanted for the helper springs, or a fixed pressure?",
+    "Brakes stay stock under a 4.3 t rig: no brake upgrade for the 3rd-gen Tundra was researched.",
     "Is the in-cab safe worth 5-7 kg?"
   ],
   "excluded": [
     "Steel rock sliders (Backwoods 77 kg a pair): about 12 % of payload and not needed for mountain tracks, sand, mud and snow.",
-    "Full replacement or swing-out rear bumper (Expedition One, Rigid Armor 31.8 kg): weight behind the rear axle; keep stock bumper and under-bed spare.",
     "Second mounted spare: about 40 kg; carry only an unmounted carcass for remote trips.",
     "Snorkel: ARB Safari, Dobinsons and others list 2014-2021 Tundras only.",
     "Long-range replacement fuel tank (Long Range America, Transfer Flow): 2007-2021 only.",
@@ -135,6 +151,10 @@
     "Toyo Open Country A/T III in 285/70R18 (25.9 kg): not on EU shelf in this size, poor wet test results.",
     "Falken Wildpeak A/T4W 285/70R18: variant found is load range C and 30.8 kg.",
     "Timbren bump-stop helpers: expert says unloaded ride is rough.",
-    "Eibach, Bilstein, Icon, King, Fox and Westcott kits: no published constant-load rear rating; Icon camper build still needed air bags."
+    "Eibach, Bilstein, Icon, King, Fox and Westcott kits: no published constant-load rear rating; Icon camper build still needed air bags.",
+    "Full replacement or swing-out rear bumper (Expedition One, Rigid Armor 31.8 kg): weight behind the rear axle, and the tray replaces the rear end; keep the hitch receiver and under-body spare.",
+    "Receiver shackle block (generic, no product sourced): duplicated the MAXTRAX Hitch 50 in the recovery category; removed in Task 8.",
+    "Pacbrake PB42RV as the air-helper pick: no internal bump stops under a constant camper load; now the runner-up to the Air Lift 88383.",
+    "Fuel cans on the tray deck, camper or a rear carrier: no deck space under the camper, petrol stays out of the living space, and rear mounting puts weight behind the axle."
   ]
 }

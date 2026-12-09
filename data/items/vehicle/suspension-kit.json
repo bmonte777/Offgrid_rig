@@ -5,12 +5,12 @@
   "name": "Suspension kit (front and rear dampers and springs)",
   "quantity": 1,
   "priority": "essential",
-  "purpose": "Replaces the factory front coil-overs, rear shocks and rear coils with a matched, adjustable set built for a load that never comes off the truck. It controls the ride and body roll with the canopy, tent, battery, water and gear aboard.",
-  "why_this_one": "It is the best-documented matched spring-and-damper kit with a published constant-load rear coil tier of 250-350 kg, well above Old Man Emu's highest rear option of 200 kg. A slide-in-camper owner chose Dobinsons for this chassis.",
+  "purpose": "Replaces the factory front coil-overs, rear shocks and rear coils with a matched, adjustable set built for a load that never comes off the truck. It controls the ride and body roll with the camper, tray, battery, water and gear aboard.",
+  "why_this_one": "It is the best-documented matched spring-and-damper kit with a published constant-load rear coil range, and a 2023 Tundra carrying a Four Wheel Camper runs Dobinsons dampers with a heavier rear coil plus air bags. Old Man Emu's highest rear option is 200 kg.",
   "pick": {
     "make": "Dobinsons",
     "model": "MRR 3-way adjustable lift kit, 2-3 in, Tundra 2022-on (front MRR coil-overs and coils, rear MRR remote-reservoir shocks and rear springs)",
-    "part_number": "DSSKITMRA22T (rear coil C59-845V = 50 mm lift, 550-770 lb, variable rate)",
+    "part_number": "DSSKITMRA22T (rear coil to be chosen with Dobinsons for the camper; catalogue top tier C59-845V = 50 mm lift, 550-770 lb)",
     "price_eur": 3107.14,
     "price_basis": "converted_usd",
     "price_source": "US retail $3,370 (most common; seen $2,760-$3,550 = EUR 2,545-3,275); shipping/import extra",
@@ -27,9 +27,10 @@
       "net_weight_change_kg": 8,
       "net_weight_basis": "estimate",
       "front_lift_note": "hybrid gets 1-1.5 in less front lift than the same kit on a non-hybrid",
-      "rear_coil_options": "25 mm or 50 mm lift, each in 0-50, 100-200 or 250-350 kg tiers; order the 250-350 kg (550-770 lb) tier",
+      "rear_coil_options": "25 mm or 50 mm lift, each in 0-50, 100-200 or 250-350 kg tiers; even the 250-350 kg tier is well below the camper load, so ask Dobinsons for a camper-rated rear coil",
       "ome_rear_max_load_kg": 200,
-      "alt_rear_coil": "Ironman 4x4 medium-load higher-rate, 260 lb/in, 200-400 kg added load"
+      "alt_rear_coil": "Ironman 4x4 medium-load higher-rate, 260 lb/in, 200-400 kg added load",
+      "camper_build_reference": "2023 Tundra with a Four Wheel Camper: Dobinsons C59-836 front coils, IMS59-60446 front struts, C97-145VT rear coils (an 80 Series spring), IMS59-60687 rear shocks, PR59-1421 panhard bar, WA59-559K / WA59-571K rear arms, plus Air Lift 88383 air bags; IMS monotubes rather than the MRR kit; page lists a non-hybrid 3.4 L V6"
     },
     "eu_availability": "Import from US/Australia; no EU listing or Portuguese/Spanish distributor found. Dobinsons Polish site (dobinsons.pl) may take enquiries."
   },
@@ -37,13 +38,13 @@
     "zone": "underbody",
     "notes": "Front and rear axle positions; dampers and springs at all four corners."
   },
-  "install_notes": "Replaces the factory TRD Pro Fox 2.5 in front coil-overs, Fox rear remote-reservoir shocks and rear coils; the stock parts' weights are unknown, so the +8 kg net is an estimate (weigh the removed parts at fitting). Order the top-tier rear coil; keep the rear air helper as a standing part. Upper control arms are part of the 'with UCA' kits. If the OEM TRD front recovery hooks are fitted, check the hook's stabiliser-bar bracket against the kit's bar spacer (conflict reported with the TRD 3 in lift kit). Springs change ride height and control only; they do not raise GVWR or GAWR. A lighter, cheaper variant is to keep the factory Fox dampers and change only the rear coils; no source confirms the stock rear shocks control a much stiffer spring.",
+  "install_notes": "Replaces the factory TRD Pro Fox 2.5 in front coil-overs, Fox rear remote-reservoir shocks and rear coils; the stock parts' weights are unknown, so the +8 kg net is an estimate (weigh the removed parts at fitting). With the camper the rear axle carries about 1.2 t more than stock (estimate, before the tray's net change), far above the 250-350 kg top coil tier: order the rear coils for the camper with Dobinsons (the camper build above uses C97-145VT) and keep the rear air helpers as a standing part. Set ride height with the camper loaded so the cabover keeps FWC's cab-roof clearance at full bump. Upper control arms are part of the 'with UCA' kits. If the OEM TRD front recovery hooks are fitted, check the hook's stabiliser-bar bracket against the kit's bar spacer (conflict reported with the TRD 3 in lift kit). Springs change ride height and control only; they do not raise GVWR or GAWR. A lighter, cheaper variant is to keep the factory Fox dampers and change only the rear coils; no source confirms the stock rear shocks control a much stiffer spring.",
   "runner_up": {
     "make": "ARB / Old Man Emu",
     "model": "BP-51 3 in kit with upper control arms (front 0-150 kg, rear 200 kg)",
     "price_eur": 3954,
     "weight_kg": null,
-    "why": "Choose it for the only top-tier damper kit with a confirmed EU shelf price (TuningSupply EUR 4,236, UCAs not confirmed in the listing); its 200 kg rear coil is under-rated for this load, so air helpers must do more of the work. TRD Pro is not in OME's fitment table."
+    "why": "Choose it for the only top-tier damper kit with a confirmed EU shelf price (TuningSupply EUR 4,236, UCAs not confirmed in the listing); its 200 kg rear coil is far under-rated for the camper, so air helpers must do more of the work. TRD Pro is not in OME's fitment table."
   },
   "confidence": "partly_sourced",
   "gaps": [
@@ -51,13 +52,15 @@
     "Spring rate of the C59-845V and of the stock TRD Pro rear coil not found.",
     "Whether the Dobinsons kit fits the TRD Pro's factory remote-reservoir mounts and the hybrid is not confirmed.",
     "EUR price and EU stockist not found; US price converted, shipping/import extra.",
-    "Rear-axle share of permanent load (about 525 kg at GVWR, estimate) may exceed even the 350 kg coil tier; a camper build on this chassis added air bags."
+    "Rear-axle share of the camper load (about 1.2 t, estimate) is far above the 350 kg catalogue coil tier; the rate of a camper-rated coil and Dobinsons' advice are not confirmed.",
+    "The camper build reference is a non-hybrid; fit of C97-145VT on the hybrid not confirmed."
   ],
   "sources": [
     "Dobinsons USA",
     "Runnin4Tacos",
     "ARB USA 3207K",
     "TuningSupply",
-    "tundras.com camper build threads"
+    "tundras.com camper build threads",
+    "2023 Tundra + Four Wheel Camper build list"
   ]
 }

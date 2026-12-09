@@ -6,7 +6,7 @@
   "quantity": 1,
   "priority": "essential",
   "purpose": "Grip boards pushed under the tyres to get out of sand, mud or snow.",
-  "why_this_one": "Hard-anodised alloy teeth stand up to wheelspin under 3.5 t, and the pair is in stock in Portugal. The lighter Lite model is aimed at smaller vehicles.",
+  "why_this_one": "Hard-anodised alloy teeth stand up to wheelspin under a heavy truck (the loaded camper rig is about 4.3 t, estimate), and the pair is in stock in Portugal. The lighter Lite model is aimed at smaller vehicles.",
   "pick": {
     "make": "MAXTRAX",
     "model": "Xtreme (Stealth Black)",
@@ -27,10 +27,10 @@
     "eu_availability": "Dometic Portugal, in stock"
   },
   "location": {
-    "zone": "camper_wall_right",
-    "notes": "Outside the canopy on side brackets, or flat on the roof rack beside the tent."
+    "zone": "tray_boxes",
+    "notes": "In a board slot under the tray deck if the tray maker offers one; otherwise on MAXTRAX mounting pins on the outside of an under-tray box door, reachable when bogged."
   },
-  "install_notes": "Weight is per pair (4.5 kg each). Mounting pin set (4 quick-release pins, holds 1-2 pairs): EUR 46.99, 0.4 kg, Dometic DE; not in this file's totals. It does not bolt directly to a Front Runner Slimline II without side brackets. Second pair (nice-to-have, solo sand/mud travel): 9.0 kg, EUR 559.",
+  "install_notes": "Weight is per pair (4.5 kg each). Mounting pin set (4 quick-release pins, holds 1-2 pairs): EUR 46.99, 0.4 kg, Dometic DE; not in this file's totals. The camper's pop-up roof cannot carry them. Second pair (nice-to-have, solo sand/mud travel): 9.0 kg, EUR 559.",
   "runner_up": {
     "make": "MAXTRAX",
     "model": "MKII (lighter)",

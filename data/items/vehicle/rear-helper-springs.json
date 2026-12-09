@@ -5,15 +5,15 @@
   "name": "Rear air helper springs",
   "quantity": 1,
   "priority": "essential",
-  "purpose": "Bolt-on air bags beside the rear coils that are run at low pressure to trim side-to-side lean and seasonal load changes. They level the truck but do not raise its payload or axle rating.",
-  "why_this_one": "The Pacbrake bag is complete with brackets, rated 5,000 lb and costs about half the Air Lift equivalent proven on this chassis. The follow-up notes say to keep an air helper as a standing part of the system because the rear axle share of the load is likely above the coil tier.",
+  "purpose": "Bolt-on air bags beside the rear coils that carry part of the camper's constant load and trim side-to-side lean. They level the truck but do not raise its payload or axle rating.",
+  "why_this_one": "It is the exact part proven on a 2023 Tundra carrying a Four Wheel Camper, and its internal bump stops keep a cushion under the camper if a bag loses air. Rated 5,000 lb, like the cheaper Pacbrake.",
   "pick": {
-    "make": "Pacbrake",
-    "model": "Alpha HD PB42RV rear air helper",
-    "part_number": "PB42RV",
-    "price_eur": 344,
+    "make": "Air Lift",
+    "model": "LoadLifter 5000 Ultimate with internal jounce bumpers",
+    "part_number": "88383",
+    "price_eur": 606,
     "price_basis": "converted_usd",
-    "price_source": "etrailer expert answer, $373.51; shipping/import extra",
+    "price_source": "etrailer expert answer, $656.99; shipping/import extra",
     "weight_kg": null,
     "dimensions_mm": null,
     "power": {
@@ -28,33 +28,33 @@
       "net_weight_basis": "estimate",
       "rated_load_lb": 5000,
       "rated_load_kg": 2268,
-      "min_pressure_psi_note": "internal jounce bumpers unnecessary if bags always hold 20 psi or more",
-      "compressor_option": "Firestone Air Command F2610 about EUR 387"
+      "cradles": "the camper build mounts them on Daystar cradles KU09140BK",
+      "inflation": "fill valves at the tray rear, filled from the on-board ARB compressor (recovery category); a dedicated Air Lift WirelessAIR (about EUR 662) is not needed for a load that stays on"
     },
     "eu_availability": "No EU listing found; US import."
   },
   "location": {
     "zone": "underbody",
-    "notes": "Beside each rear coil spring."
+    "notes": "Beside each rear coil spring; fill valves at the tray rear."
   },
-  "install_notes": "Net +5 kg is an estimate for bags plus lines. Use stainless or brass nuts: the supplied thin nuts corrode quickly (owner report). Add a compressor (Firestone Air Command F2610, about EUR 387, or Air Lift WirelessAIR, about EUR 662) if on-the-road adjustment is wanted. PB62RV with internal jounce bumpers is EUR 416. Not for rear-air-suspension trucks. Clearance with the hybrid's hardware is not confirmed.",
+  "install_notes": "Net +5 kg is an estimate for bags plus lines. With a lift kit the bags may need spacer cradles: the camper build uses Daystar KU09140BK. Set the pressure with the camper loaded and check it weekly; fill from the ARB compressor under the tray. Not for rear-air-suspension trucks. Clearance with the hybrid's hardware is not confirmed.",
   "runner_up": {
-    "make": "Air Lift",
-    "model": "LoadLifter 5000 Ultimate with internal bump stops (88383)",
-    "price_eur": 606,
+    "make": "Pacbrake",
+    "model": "Alpha HD PB42RV rear air helper",
+    "price_eur": 344,
     "weight_kg": null,
-    "why": "Choose it for the exact part proven on a 2023 Tundra with a Four Wheel Camper. A maintenance-free alternative with no lines or leaks is the SumoSprings SSR-631-54 (1,270 kg at 50 % compression), which cannot be trimmed side to side."
+    "why": "Choose it to save about EUR 260: complete with brackets and rated 5,000 lb, but without internal bump stops (PB62RV with them is EUR 416), and owners report the thin nuts corrode, so fit stainless. SumoSprings SSR-631-54 (1,270 kg at 50 % compression) has no lines to leak but cannot be trimmed side to side."
   },
   "confidence": "partly_sourced",
   "gaps": [
     "Weights of all helper kits not published; +5 kg is an estimate.",
     "No source addresses clearance with the hybrid's hardware.",
-    "Timbren and SumoSprings manufacturer part numbers and weights not confirmed.",
-    "Compressor choice not made."
+    "Whether the Daystar cradles are needed with the Dobinsons lift is not confirmed.",
+    "Air Lift price is a US retail figure from an etrailer answer."
   ],
   "sources": [
     "etrailer",
-    "tundras.com thread",
+    "2023 Tundra + Four Wheel Camper build list",
     "tundras.com camper build",
     "SuperSprings"
   ]

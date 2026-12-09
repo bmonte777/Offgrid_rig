@@ -28,9 +28,9 @@
   },
   "location": {
     "zone": "rear_hitch",
-    "notes": "In the 2 in receiver; stow in the bag when not needed."
+    "notes": "In the 2 in receiver under the camper's rear overhang; stowed in the recovery bag when not needed."
   },
-  "install_notes": "CNC 6061 billet aluminium, WLL 8,800 kg, destructive load 44,000 kg, fits 50 mm / 2 in receivers. Confirm the truck's receiver size (US trucks use 2 in) before ordering.",
+  "install_notes": "CNC 6061 billet aluminium, WLL 8,800 kg, destructive load 44,000 kg, fits 50 mm / 2 in receivers. Confirm the truck's receiver size (US trucks use 2 in) before ordering. The receiver stays on the chassis when the tray goes on; check the camper's 0.5 m overhang leaves room to fit the pin and a soft shackle.",
   "runner_up": {
     "make": "Factor 55",
     "model": "HitchLink 2.0",

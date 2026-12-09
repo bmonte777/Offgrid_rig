@@ -6,7 +6,7 @@
   "quantity": 1,
   "priority": "recommended",
   "purpose": "A solid-state switch panel that powers and switches every added light and gives each its own circuit and protection.",
-  "why_this_one": "The documented option, with 8 circuits that cover the layout if the ditch pair and scene lights share outputs.",
+  "why_this_one": "The documented option; with the scene lights moved to the camper's house circuits, its 8 circuits switch the driving, ditch and rear lights separately with spares.",
   "pick": {
     "make": "Switch-Pros",
     "model": "SP9100 switch panel power system (8-circuit)",
@@ -32,9 +32,9 @@
   },
   "location": {
     "zone": "cab_front",
-    "notes": "Panel in the cab; module in the canopy or engine bay per harness routing."
+    "notes": "Switch panel on the dash; module in the engine bay near the front lights."
   },
-  "install_notes": "The 3 kg is an allowance for all lighting harnesses, brackets and the module. Nine circuits are needed if every pair is switched separately. Scene lights on dimmable circuits for astrophotography.",
+  "install_notes": "The 3 kg is an allowance for all truck lighting harnesses, brackets and the module. It switches the driving, ditch and rear lights from the truck's 12 V; the scene lights run from the camper's house battery (Task 8).",
   "runner_up": {
     "make": "Switch-Pros",
     "model": "RCR-Force 12 (12-circuit)",

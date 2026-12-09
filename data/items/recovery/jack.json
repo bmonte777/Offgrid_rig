@@ -27,10 +27,10 @@
     "eu_availability": "4x4 Sint Annaland (NL)"
   },
   "location": {
-    "zone": "camper_wall_left",
-    "notes": "Lying flat in the bed or in its bag along the canopy side."
+    "zone": "tray_boxes",
+    "notes": "Lying flat in its bag in an under-tray box with the jack base; 890 mm long closed."
   },
-  "install_notes": "Needs solid lift points (steel bumper, sliders, recovery points) or a wheel-lift strap, so the vehicle-mods category must provide them. Aircraft-grade 6061-T6 aluminium, up to 13 mm per stroke, compressed 890 mm, extended 1,432 mm. A second page also shows 9.5 kg. A ratchet strap doubles as a wheel-lift strap.",
+  "install_notes": "Lift at the axle tubes, chassis rails, the steel winch bumper or rated recovery points, or use a wheel-lift strap; never at the tray, its boxes or the camper. A loaded rear wheel carries about 1.2 t with the camper (estimate), within the 2,000 kg rating. Aircraft-grade 6061-T6 aluminium, up to 13 mm per stroke, compressed 890 mm, extended 1,432 mm. A second page also shows 9.5 kg. A ratchet strap doubles as a wheel-lift strap.",
   "runner_up": {
     "make": "Truck bottle jack",
     "model": "Safe Jack-style extension kit and base plate",

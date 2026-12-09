@@ -5,7 +5,7 @@
   "name": "Jerrycan holder (double)",
   "quantity": 1,
   "priority": "recommended",
-  "purpose": "A steel cradle that holds both cans upright and strapped down so they cannot move in the bed.",
+  "purpose": "A steel cradle that holds both cans upright and strapped down so they cannot move in their under-tray box.",
   "why_this_one": "Fully documented and EU-stocked, and it matches the Front Runner cans.",
   "pick": {
     "make": "Front Runner (Dometic)",
@@ -31,10 +31,10 @@
     "eu_availability": "Dometic EU web shop (Germany)."
   },
   "location": {
-    "zone": "camper_front",
-    "notes": "At the front of the bed, bolted to a canopy load bar, bed-floor rail or side panel with backing plates."
+    "zone": "tray_boxes",
+    "notes": "Bolted to the floor of a vented under-tray box of its own, ahead of the rear axle and away from the heater exhaust, the gas box and the fridge box."
   },
-  "install_notes": "Designed for Front Runner rack slats but a flat-bolted cradle, so it can be fitted elsewhere with backing plates. No lock: use a cable lock or Front Runner's Rack Accessory Lock. The single holder JCHO013 is EUR 82.99, 2.4 kg. Two cans plus holder are 11.9 kg empty and about 41.7 kg with 40 L.",
+  "install_notes": "Designed for Front Runner rack slats but a flat-bolted cradle, so it bolts to a tray-box floor with backing plates. No lock: use a cable lock or Front Runner's Rack Accessory Lock. The single holder JCHO013 is EUR 82.99, 2.4 kg. Two cans plus holder are 11.9 kg empty and about 41.7 kg with 40 L.",
   "runner_up": {
     "make": null,
     "model": null,
@@ -45,7 +45,7 @@
   "confidence": "sourced",
   "gaps": [
     "No runner-up named in the notes (single holder JCHO013 is the only alternative listed).",
-    "No holder with an integrated lock, or made for the Tundra bed, found."
+    "No holder with an integrated lock, or made for a tray box, found."
   ],
   "sources": [
     "Dometic Front Runner JCHO014"

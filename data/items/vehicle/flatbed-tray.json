@@ -38,7 +38,7 @@
     "zone": "tray_deck",
     "notes": "In place of the bed, from the back of the cab to the rear of the truck, deck about 1.05 m above the ground (estimate)."
   },
-  "install_notes": "Bolts to the chassis on its own subframe after the bed is removed. Specify the deck length to the camper floor and confirm the cab gap and rear overhang with the camper maker. The Tundra's fuel filler, tail lights, number-plate light, reversing camera and trailer wiring all live in the stock bed and tailgate, so the tray must relocate the filler neck and carry new lights and camera mounts. Keep access to the under-body spare wheel and the hitch receiver. Under-tray boxes should hold heavy items ahead of the rear axle where possible.",
+  "install_notes": "Bolts to the chassis on its own subframe after the bed is removed. Specify the deck length to the camper floor and confirm the cab gap and rear overhang with the camper maker. The Tundra's fuel filler, tail lights, number-plate light, reversing camera and trailer wiring all live in the stock bed and tailgate, so the tray must relocate the filler neck and carry new lights and camera mounts. Keep access to the under-body spare wheel and the hitch receiver. Under-tray boxes should hold heavy items ahead of the rear axle where possible. The under-tray boxes now hold the food boxes, the gas box, the optional fridge box, the fuel cans, the compressor, jack, tools, spares and recovery boards: order the box count and sizes to that list (box plan in the vehicle category), heaviest ahead of the rear axle. Ask for a vented jerrycan box and a recovery-board slot under the deck.",
   "runner_up": {
     "make": "Norweld",
     "model": "Tundra dual-cab tray (Deluxe / Deluxe Plus / Elite)",
@@ -85,7 +85,8 @@
     "Stock Tundra 5.5 ft bed weight not found, so the net weight change is unknown.",
     "Whether a tray can be built to the 2,388 mm camper floor length, and the rear overhang it leaves, needs a quote.",
     "Norweld price, width, Tundra generation and camper mounts not found.",
-    "No EU-sold aluminium flatbed for the 2022+ Tundra found."
+    "No EU-sold aluminium flatbed for the 2022+ Tundra found.",
+    "Under-tray box count, sizes and volume for the Tundra tray not known; the Task 8 box plan may not fit."
   ],
   "sources": [
     "Evergreen Offroad: Alublack flatbed tray, Tacoma 3rd gen / Tundra 3rd gen 2022-2024 (search summary)",

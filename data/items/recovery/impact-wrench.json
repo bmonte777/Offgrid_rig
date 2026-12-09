@@ -28,9 +28,9 @@
   },
   "location": {
     "zone": "carried",
-    "notes": "In the cab or bed."
+    "notes": "On the rear cab floor or in an under-tray box."
   },
-  "install_notes": "Weight: wrench with 5 Ah battery 2.3 kg (sourced), plus a spare battery (about 0.7 kg) and charger/sockets (estimate), 3.5 kg total. Breakaway torque 881 Nm. The charger M12-18 AC (4932459205) is stocked by Klium NL, Galaxus DE and Onninen FI. Batteries can also be charged from the bed inverter with the mains charger.",
+  "install_notes": "Weight: wrench with 5 Ah battery 2.3 kg (sourced), plus a spare battery (about 0.7 kg) and charger/sockets (estimate), 3.5 kg total. Breakaway torque 881 Nm. The charger M12-18 AC (4932459205) is stocked by Klium NL, Galaxus DE and Onninen FI. Batteries can also be charged from the camper's inverter with the mains charger.",
   "runner_up": {
     "make": "Makita",
     "model": "LXT 18 V with DC18SE vehicle charger",

@@ -2,10 +2,10 @@
   "id": "scene-lights",
   "category": "vehicle",
   "subcategory": "Lighting",
-  "name": "Camp scene lights (canopy)",
+  "name": "Camp scene lights (camper)",
   "quantity": 4,
   "priority": "recommended",
-  "purpose": "Four floodlights on the canopy that light the camp for cooking and setting up. They are on their own circuits so the camp can be kept dark.",
+  "purpose": "Four floodlights on the camper's corners that light the camp for cooking and setting up. They run from the house battery on their own switches, so the camp can be kept dark.",
   "why_this_one": "The same compact sealed pod as the ditch and rear lights; 100 W in total for all four, low enough to run from the house battery for camp set-up.",
   "pick": {
     "make": "Lazer Lamps",
@@ -34,10 +34,10 @@
     "eu_availability": "Sold through Lazer's European dealers; not checked."
   },
   "location": {
-    "zone": "camper_wall_left",
-    "notes": "Two per side, or one per side plus two at the rear, outside the canopy."
+    "zone": "camper_body",
+    "notes": "One high on each corner of the camper body, aimed outwards; the factory awning light covers the entry side."
   },
-  "install_notes": "Four draw 100 W, 6.4 A. For astrophotography, switch these on separate, ideally dimmable, circuits (a design note, not a sourced fact). Power source (truck 12 V or house battery) to be decided with the power category.",
+  "install_notes": "Four draw 100 W, 6.4 A; a one-hour camp set-up is about 100 Wh (estimate, not in the base energy day). Wire them from the camper's DC distribution and house battery, not the Switch-Pros, so they never drain the hybrid's 12 V battery with the engine off. Ask FWC where the walls can take bolts and a cable gland. For astrophotography, switch them in pairs on separate, ideally dimmable, circuits (a design note, not a sourced fact).",
   "runner_up": {
     "make": "Lazer Lamps",
     "model": "Utility-45 (00U45)",
@@ -47,7 +47,8 @@
   },
   "confidence": "partly_sourced",
   "gaps": [
-    "Dimming and power source (house vs truck) not decided.",
+    "Dimming not decided (power source decided in Task 8: house battery).",
+    "Mounting points on the FWC body not confirmed.",
     "EU dealer price not verified."
   ],
   "sources": [

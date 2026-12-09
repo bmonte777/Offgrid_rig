@@ -33,10 +33,10 @@
     "eu_availability": "Euro4x4parts (FR), 4x4 Sint Annaland (NL), in stock"
   },
   "location": {
-    "zone": "camper_front",
-    "notes": "Inside the canopy near the auxiliary electrics, with an air chuck at the tailgate."
+    "zone": "tray_boxes",
+    "notes": "In a sealed, ventilated under-tray box at the front of the tray, below the camper's battery bay; air couplings at the front and rear of the tray."
   },
-  "install_notes": "Hard-mount. Fused 50-70 A feed (draw 50.4 A at 200 kPa, 68.6 A maximum per US retailers; draw_w is 12 V x 50.4 A); supplied with loom, relay, pressure switch and bracket; 4 L tank optional. Allow about 2 kg for 6-8 m hose, chuck and fittings (estimate, not in the item weight). The engine bay is crowded and the 12 V battery is under the rear seat. Run it in READY mode or from the house battery.",
+  "install_notes": "Hard-mount. Fused 50-70 A feed (draw 50.4 A at 200 kPa, 68.6 A maximum per US retailers; draw_w is 12 V x 50.4 A); supplied with loom, relay, pressure switch and bracket; 4 L tank optional. Allow about 2 kg for 6-8 m hose, chuck and fittings (estimate, not in the item weight). Feed it from the house battery in the camper's battery bay through a short fused cable via the floor (the 200 A BMS covers the 69 A peak), so it runs with the engine off and never loads the hybrid's small 12 V battery under the rear seat. One air-up of four tyres is about 130 Wh (estimate: about 10 minutes at about 60 A). The same couplings fill the rear air helper springs. Keep the box dry and the intake filter clear of road dust.",
   "runner_up": {
     "make": "ARB",
     "model": "CKMA12 single compressor",

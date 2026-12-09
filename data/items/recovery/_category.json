@@ -1,12 +1,12 @@
 {
   "category": "recovery",
   "title": "Recovery, tools and spares",
-  "summary": "A 12,000 lb synthetic-rope winch (Warn ZEON XD 12-S) is the core, powered through a dedicated 1/0 AWG cable run to the 12 V battery under the rear seat because the hybrid has no battery under the bonnet. Soft recovery gear (MAXTRAX ropes, Core and Fuse shackles, ring, Hitch 50) is all stocked in the EU, with boards, a jack and a hard-mounted twin compressor completing self-recovery. The hand-tool kit is built around textile rolls to save weight, with a cordless impact wrench, a jump starter and a hybrid-capable scan tool. Spares are mostly fluids and consumables: almost none of the Tundra's known faults can be fixed with carried parts, so the best spare is a truck with all recalls and updates done before departure.",
+  "summary": "A 12,000 lb synthetic-rope winch (Warn ZEON XD 12-S) is the core, powered through a dedicated 1/0 AWG cable run to the 12 V battery under the rear seat because the hybrid has no battery under the bonnet. With the camper aboard the rig is about 4.3 t loaded (estimate), so hard winch pulls are double-lined through the snatch ring and the 12 t kinetic rope sits at the top of its sizing range. Soft recovery gear lives in a bag on the rear cab floor, reachable when the truck is bogged; the boards, jack, compressor, tools and spares move from the old bed and canopy into the under-tray boxes, and the compressor now runs from the camper's house battery and also fills the rear air helpers. Spares are mostly fluids and consumables: almost none of the Tundra's known faults can be fixed with carried parts, so the best spare is a truck with all recalls and updates done before departure.",
   "budgets": {
     "weight_note": "Researcher tallies; the follow-up used the 32 kg winch weight. Winch mount/bumper, spare wheel, board pins and the Fuse shackle are not in item weights. About half the weight rests on estimates.",
     "weight_essential_tier_kg": "about 132 (first-pass tally about 138 with the 38.1 kg winch; minus 6 kg for the official 32 kg figure; hand-tool kit 14.4 kg in place of 16)",
     "weight_nice_to_have_tier_kg": "about 60: Deadman anchor 5.0, second board pair 9.0, snow chains about 10, tyre levers/bead tools 4.0, battery chainsaw 5.5, Tirfor T-516 with 20 m wire rope about 25.5 (excluded from items), machete 0.6",
-    "weight_everything_kg": "about 192 (first pass about 198), roughly 28% of a 680 kg payload",
+    "weight_everything_kg": "about 192 (first pass about 198); tools/budget.py counts 152 kg of known item weights",
     "weight_where_to_cut": "Winch plus hybrid cabling is about 38 kg, mostly ahead of the front axle. Spares and hand tools (about 36 kg) are the softest numbers and easiest to trim by 8-10 kg. Seasonal gear (chains, anchor, second boards, chainsaw) is loaded per trip.",
     "eur_known_note": "No full total attempted; many prices are missing. Sourced EUR (incl. VAT unless stated): winch 2,717; boards 559 plus pins 46.99; Deadman 349.95; ARB Jack 1,379.06 (1,046.19 ex VAT elsewhere); jack base 92.59; compressor 751.69; Indeflate 4 363; deflator 105.13; Speedy Seal II 112.99; snow chains about 297; premium soft-recovery kit about 1,200-1,350 at about 10-11 kg; hybrid power kit about USD 1,000.",
     "consumables_30_day_baseline_kg": {
@@ -42,27 +42,44 @@
     "jump_starting": {
       "procedure": "Positive to the + terminal under the bonnet in the fuse box, negative to unpainted metal, power switch with brake applied until READY. Never touch orange cables; the hybrid cannot be push-started.",
       "toyota_bulletin": "T-SB-0033-22: aux battery at least 12.6 V; disconnect negative for storage over 30 days, or run hybrid ON in P for 30 minutes every 2 months."
+    },
+    "ratings_with_camper": {
+      "loaded_rig_kg_estimate": "about 4,300 kg plus the tray's net change: a 2,820 kg stock hybrid CrewMax with a full tank plus the 1,484 kg essential + recommended 14-day load-out from tools/budget.py (camper, gear, crew, water, fuel)",
+      "winch": "5,443 kg rated pull is about 1.3x the loaded rig; 1.5x would need about 6.5 t, so double-line through the winch ring for anything harder than a flat pull",
+      "kinetic_rope": "12 t MBS is about 2.8x (MAXTRAX 2-3x: 8.6-12.9 t; Factor 55 4:1-6:1: 17-26 t)",
+      "jack": "2,000 kg rating against about 1.2 t per loaded rear wheel (estimate)",
+      "compressor_energy_wh_per_air_up": "about 130 (estimate: about 10 minutes at about 60 A from the house battery)"
+    },
+    "storage_with_camper": {
+      "rear_cab_floor": "recovery bag (soft shackles, kinetic and static ropes, winch ring, damper, tree protector, bow shackle), tyre plug kit, deflator, jump starter, impact wrench",
+      "under_tray_boxes": "compressor and inflation hose, jack and base, boards (or a board slot under the deck), shovel, hand tools, spares, saws and axe, straps, tarp, chocks, ground anchor and chains",
+      "front": "winch in the hidden-winch bumper; power kit along the driver-side cab edge",
+      "rear_hitch": "MAXTRAX Hitch 50 in the receiver under the camper's rear overhang"
     }
   },
   "key_findings": [
+    "With the camper the loaded rig is about 4.3 t (estimate), about 0.6 t more than the 3.7 t used in the first pass: winch, rope and board margins all shrink.",
+    "The 12-S winch is about 1.3x the loaded rig; the snatch ring that doubles the line is now a working part of every hard pull, not just a safety margin.",
+    "Everything that lived in the bed or canopy goes into the under-tray boxes; the recovery bag stays on the rear cab floor so it can be reached when mud or sand blocks the boxes.",
+    "The compressor moves to an under-tray box on the house battery: it runs with the engine off, keeps load off the hybrid's small 12 V battery and fills the rear air helpers.",
+    "The camper's pop-up roof carries the solar panels and lifts, so the boards cannot go on the roof.",
     "The hybrid's 12 V battery is under the rear seat, so the winch needs a long fused heavy-cable run (about 7.6 m of 1/0 conductor) or the SDHQ power kit; do not use the fuse-box lug or jump post.",
     "Warn's catalogue weight for the ZEON XD 12-S is 32 kg, not the 38 kg retailer figure.",
     "Only SDHQ states hybrid fitment with a ZEON 10/12-S; Rough Country's mount is ruled out and no hidden mount has an EU dealer (plan a US import).",
-    "At 3.7 t the 12-S is marginally under the 1.5x rule; a snatch ring to double the line is the safety margin.",
-    "Kinetic rope sizing rules disagree (MAXTRAX 2-3x vs Factor 55 4:1-6:1); a 24 mm / 12-13 t rope sits between them.",
-    "The jack needs solid lift points, which the vehicle-mods category must supply (sliders, steel bumper or a wheel-lift strap).",
+    "Kinetic rope sizing rules disagree (MAXTRAX 2-3x vs Factor 55 4:1-6:1); the 24 mm / 12 t rope is at the top of the MAXTRAX range for the camper rig.",
+    "The jack lifts at the axle tubes, chassis rails, steel winch bumper or a wheel-lift strap; the tray, its boxes and the camper are not lift points. No sliders are fitted.",
     "The factory direct TPMS will alarm continuously when aired down.",
     "Known 3rd-gen faults (main-bearing recall on petrol-only engines, axle-shaft studs on early 2022 builds, fuel-line chafing, neutral creep, reverse lamps) are not fixable with carried parts: confirm by VIN that all recalls and updates are done. The i-FORCE MAX is not in the engine recall.",
     "Expect stored fault codes after any 12 V disconnect on this platform; Toyota Techstream with a J2534 interface is the only certain full-coverage scan route.",
-    "Snow chains: Konig XG-12 Pro 274 fits 285/65-18; 285/70 R18 has no listed fit, an argument for staying at 285/65 R18."
+    "Snow chains: the tyres stay at 285/65 R18 (Task 8), which the Konig XG-12 Pro 274 fits; 285/70 R18 has no listed fit."
   ],
   "open_questions": [
-    "Which tyre size will be fitted (285/65 R18 stock or 285/70 R18)? It decides the chain choice.",
-    "Will the vehicle-mods category fit sliders or bumpers with jacking points for the ARB Jack?",
+    "Is a heavier kinetic rope (25 mm, about 15 t) wanted for the 4.3 t camper rig? No heavier MAXTRAX rope was sourced.",
+    "Can the tray maker add a recovery-board slot under the deck, or should the boards go on pins on a box door?",
     "Is the spare steel or alloy (torque 209 versus 131 N m; wrench range)?",
     "Is a US import of the SDHQ kit and hidden mount acceptable, or should the cable run be built locally?",
     "Is the receiver 2 in (Hitch 50 and HitchLink fit)?",
-    "Is a Tirfor or battery chainsaw wanted for remote trips, given payload cost?",
+    "Is a Tirfor or battery chainsaw wanted for remote trips, given weight?",
     "Is a direct US order for the DMOS shovel acceptable?"
   ],
   "excluded": [
@@ -75,6 +92,8 @@
     "MAXTRAX Lite boards as the only boards: aimed at lighter vehicles.",
     "Knipex five-Cobra roll: three sizes duplicate for vehicle work.",
     "Safe Jack kit: US-only.",
-    "Front-mounted winch battery: 15-25 kg ahead of the axle and still needs a rear charge feed."
+    "Front-mounted winch battery: 15-25 kg ahead of the axle and still needs a rear charge feed.",
+    "Recovery boards on the camper roof: the pop-up lid lifts and carries the solar panels.",
+    "Compressor on the truck's 12 V battery: the hybrid's battery is small and under the rear seat; the house battery feeds it instead."
   ]
 }
