@@ -1,7 +1,7 @@
 """ARB Recovery Bag Large (ARB501A), hero model (item: data/items/recovery/recovery-bag.json).
 
 Size from one WebSearch (ARB US store): 14 in tall, 16 in wide, 10 in deep = 356 x 406 x 254 mm;
-1.0 kg from the item. The item text calls it a roll-top bag; the ARB Large bag is a zipped box bag,
+1.0 kg from the item. The ARB Large bag is a zipped box bag (the item text said roll-top until B12),
 so the model follows the product: black heavy nylon body (packed, bulging a little), zip-around lid
 with orange piping, two black webbing straps running up the front and back into carry handles over
 the lid, webbing end handles, an orange front band with a reflective strip. No logo.
