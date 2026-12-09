@@ -31,7 +31,7 @@
     "price_basis": "incl_vat"
   },
   "location": {
-    "zone": "bed_front",
+    "zone": "camper_front",
     "notes": "On the pump outlet line beside the pump."
   },
   "install_notes": "T it into the line between pump and outlets.",

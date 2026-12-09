@@ -34,7 +34,7 @@
     "eu_availability": "Sold through Lazer's European dealers; not checked."
   },
   "location": {
-    "zone": "canopy_wall_left",
+    "zone": "camper_wall_left",
     "notes": "Two per side, or one per side plus two at the rear, outside the canopy."
   },
   "install_notes": "Four draw 100 W, 6.4 A. For astrophotography, switch these on separate, ideally dimmable, circuits (a design note, not a sourced fact). Power source (truck 12 V or house battery) to be decided with the power category.",

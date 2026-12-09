@@ -69,9 +69,13 @@ def locator(zone_id):
     svg = svg.replace('stroke="black"', 'stroke="#16181a"')
     vb = " ".join(map(str, z["viewBox"]))
     svg = re.sub(r'<svg [^>]*>', f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="{vb}" role="img" aria-label="Truck locator">', svg, count=1)
+    # a ghost is a rect [x, y, w, h] or a polygon {"points": [[x, y], ...]}
+    style = 'fill="none" stroke="#8a8f95" stroke-width="2" stroke-dasharray="7 6"'
     ghosts = "".join(
-        f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="4" fill="none" stroke="#8a8f95" stroke-width="2" stroke-dasharray="7 6"/>'
-        for x, y, w, h in z["ghosts"].values())
+        f'<polygon points="{" ".join(f"{px},{py}" for px, py in g["points"])}" stroke-linejoin="round" {style}/>'
+        if isinstance(g, dict) else
+        f'<rect x="{g[0]}" y="{g[1]}" width="{g[2]}" height="{g[3]}" rx="4" {style}/>'
+        for g in z["ghosts"].values())
     zone = z["zones"].get(zone_id, {"label": zone_id, "rect": None})
     hl = ""
     if zone["rect"]:

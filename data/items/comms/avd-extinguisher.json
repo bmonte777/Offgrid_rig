@@ -31,7 +31,7 @@
     "eu_availability": null
   },
   "location": {
-    "zone": "bed_front",
+    "zone": "camper_front",
     "notes": "Bracketed inside the canopy door next to the house battery and inverter."
   },
   "install_notes": "Mount on a bracket where it can be reached without reaching across the battery bay.",

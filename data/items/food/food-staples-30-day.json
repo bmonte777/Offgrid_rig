@@ -35,7 +35,7 @@
     "eu_availability": "Local supermarkets; Convar/EF egg, milk and butter powders via freezedriedandco.com"
   },
   "location": {
-    "zone": "bed_front",
+    "zone": "camper_front",
     "notes": "In the 60 L aluminium boxes; oily items in retail packs, rotated within about a year."
   },
   "install_notes": "Weight is the 90% share of the notes' 67 kg packed total for four (an estimate). Portion white rice, pasta, oats, lentils, beans and milk powder into Mylar with an oxygen absorber (sugar without one); keep nuts, peanut butter, wholegrain flour and brown rice in retail packs.",

@@ -31,7 +31,7 @@
     "price_basis": "incl_vat"
   },
   "location": {
-    "zone": "bed_front",
+    "zone": "camper_front",
     "notes": "Along the canopy bulkhead between tank, pump and outlets."
   },
   "install_notes": "Layout: tank outlet (1/2 inch BSP) to inline strainer, pump, T-piece to the exterior outlet and the shower feed. Quick-connects: GEKA on the fill side, Reich plug coupling on the outlet side.",

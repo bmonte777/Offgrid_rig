@@ -27,7 +27,7 @@
     "eu_availability": "4x4 Sint Annaland (NL)"
   },
   "location": {
-    "zone": "canopy_wall_left",
+    "zone": "camper_wall_left",
     "notes": "Lying flat in the bed or in its bag along the canopy side."
   },
   "install_notes": "Needs solid lift points (steel bumper, sliders, recovery points) or a wheel-lift strap, so the vehicle-mods category must provide them. Aircraft-grade 6061-T6 aluminium, up to 13 mm per stroke, compressed 890 mm, extended 1,432 mm. A second page also shows 9.5 kg. A ratchet strap doubles as a wheel-lift strap.",

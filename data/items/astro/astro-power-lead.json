@@ -34,7 +34,7 @@
     "eu_availability": "Generic parts; no dealer prices retrieved"
   },
   "location": {
-    "zone": "tailgate",
+    "zone": "tray_rear",
     "notes": "Outlet at the rear of the canopy on the tailgate side or rear corner nearest the set-up spot."
   },
   "install_notes": "Feed from the house battery in 6-10 mm2, fused 25-30 A at the battery end (also sits above the powerbox's 20 A limit). Outlet permanently live, nominal 12-13.8 V. Drip loop and connectors off the ground. Charging sources (solar, alternator DC-DC) should be off during imaging unless the isolated converter is fitted. Design the outlet with the truck's electrical designer. Also add one USB-C PD outlet of 100 W or more in the cab or canopy if the laptop is charged from DC.",

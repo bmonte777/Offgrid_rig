@@ -37,7 +37,7 @@
     "eu_availability": "Reimo, about 3 weeks delivery; cartridges only through EFOY dealers; Iberian dealers not found"
   },
   "location": {
-    "zone": "bed_front",
+    "zone": "camper_front",
     "notes": "In the canopy with its exhaust and condensate routed outside."
   },
   "install_notes": "OP3 control panel and MP3 mounting plate sold separately. Charges the 12 V bank directly and starts and stops on battery voltage. Methanol is toxic and highly flammable; all fuel for a remote trip must be carried and stowed safely.",

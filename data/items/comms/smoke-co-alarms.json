@@ -33,7 +33,7 @@
     "eu_availability": null
   },
   "location": {
-    "zone": "canopy_roof",
+    "zone": "camper_roof",
     "notes": "Ei650 on the canopy ceiling toward the electrical bay and away from the cooking hatch; Ei208D inside the rooftop tent at head height at night, in the canopy by day."
   },
   "install_notes": "Test the smoke alarm monthly; a closed aluminium canopy in an Iberian summer will exceed 40 C, so treat it as a consumable. A smoke alarm is of little use in a fabric rooftop tent.",

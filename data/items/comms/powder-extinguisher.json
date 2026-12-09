@@ -33,7 +33,7 @@
     "eu_availability": null
   },
   "location": {
-    "zone": "canopy_wall_left",
+    "zone": "camper_wall_left",
     "notes": "Just inside the canopy side door nearest the kitchen/tailgate, reachable from outside and away from the stove."
   },
   "install_notes": "On its vehicle bracket.",

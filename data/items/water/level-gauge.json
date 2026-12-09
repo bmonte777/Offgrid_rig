@@ -30,7 +30,7 @@
     "price_basis": "incl_vat"
   },
   "location": {
-    "zone": "bed_front",
+    "zone": "camper_front",
     "notes": "Probe in the tank, display on the canopy wall near the outlet."
   },
   "install_notes": "The 42 L tank is 345 mm tall, so the 33 cm probe fits numerically. Price is the sum of probe and display.",

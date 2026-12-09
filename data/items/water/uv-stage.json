@@ -34,7 +34,7 @@
     "price_basis": "incl_vat"
   },
   "location": {
-    "zone": "bed_front",
+    "zone": "camper_front",
     "notes": "On the bulkhead plumbing run, after the pump and before the outlet."
   },
   "install_notes": "Plumb after the pump and before the tap; throttling the tap towards 2-5 L/min reaches 99.99-99.999 %. Energised only while water flows. Draw shown is the stated maximum.",

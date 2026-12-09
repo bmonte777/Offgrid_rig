@@ -31,7 +31,7 @@
     "eu_availability": "Kaiserkraft export shop; EUR 500 minimum order; no retail source found"
   },
   "location": {
-    "zone": "bed_front",
+    "zone": "camper_front",
     "notes": "Along the bed floor or canopy frame, each box stack strapped to at least two rails."
   },
   "install_notes": "Bolt through the bed floor or canopy frame with backing plates. No load rating was found, so treat capacity as unverified. Single-stud or double-stud fittings are not sourced.",

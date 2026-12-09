@@ -33,7 +33,7 @@
     "eu_availability": "Victron dealer network; distributor minimum order 4 pcs noted; Portuguese stock not checked"
   },
   "location": {
-    "zone": "canopy_roof",
+    "zone": "camper_roof",
     "notes": "On the roof-tent hard-shell lid crossbars, or on a cab-roof rack. Depends on the tent chosen."
   },
   "install_notes": "Wire the two panels in series to the MPPT 100/30 mounted on the canopy wall near the battery. Allow 2 x 1485 x 668 mm (about 1.49 x 1.34 m) on the tent lid. If the tent has no usable top surface when open, fall back to one panel on a cab rack plus two portable panels. Derate real yield 20-30 % for dirt, shading and parking orientation. If the Solbian runner-up is fitted, wire the two panels in parallel (Voc 44 V, about 11.4 A) rather than in series: two in series reach about 95-97.5 V in the cold, too close to the 100 V limit.",

@@ -33,7 +33,7 @@
     "eu_availability": null
   },
   "location": {
-    "zone": "canopy_roof",
+    "zone": "camper_roof",
     "notes": "Through-bolted on the canopy roof ahead of the rooftop tent; the metal roof acts as ground plane."
   },
   "install_notes": "Needs a hole in the canopy roof; keep the cable tails short.",

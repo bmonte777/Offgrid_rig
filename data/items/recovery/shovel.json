@@ -27,7 +27,7 @@
     "eu_availability": "US import"
   },
   "location": {
-    "zone": "canopy_wall_left",
+    "zone": "camper_wall_left",
     "notes": "Strapped outside the canopy or inside the door, within reach."
   },
   "install_notes": "Three working lengths: 74 / 104 / 130 cm. Weight 1.7 kg is the midpoint of the sourced 1.6-1.8 kg range.",

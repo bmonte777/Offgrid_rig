@@ -27,7 +27,7 @@
     "eu_availability": "EU tool dealers"
   },
   "location": {
-    "zone": "bed_front",
+    "zone": "camper_front",
     "notes": "Low and forward in the bed, or under the rear seat."
   },
   "install_notes": "Target 14.4 kg, about 2.8 kg sourced: 3/8 in sockets 1.9 kg (SB 6 is 1.68 kg and lacks a 14 mm socket; add 14 mm and deep 10/12/14), 1/4 in bits 0.7, wheel/torque 3.6 (Click-Torque C 3 40-200 Nm, 510 mm; 1/2 in breaker bar 600 mm; 21/22 mm impact sockets; extension), pliers 1.9 (Cobra 250 is 335 g), spanners 8-19 mm 1.5, drivers and keys 0.8, striking/cutting 2.0, electrical 1.5 (Fluke 117 is 0.55 kg), two rolls 0.5. Toyota fasteners: 10/12/14/17/19 mm. Wheel nuts M14 x 1.5: 131 N m aluminium, 209 N m steel; if the spare is steel use the Click-Torque C 4 (60-300 Nm). The five-Cobra Knipex roll (1.57 kg, EUR 262.85) is not recommended. A Fluke 101-class meter saves about 0.4 kg.",

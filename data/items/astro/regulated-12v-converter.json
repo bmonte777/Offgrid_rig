@@ -37,7 +37,7 @@
     "eu_availability": "Offgridtec, 1-3 working days; widely stocked by Victron dealers"
   },
   "location": {
-    "zone": "bed_rear",
+    "zone": "camper_rear",
     "notes": "Inside the canopy next to the astro outlet at the rear."
   },
   "install_notes": "Set output to about 13.0 V. Fit next to the astro outlet. The 87 % efficiency adds about 13 % to the energy drawn from the house battery. The 12/12-18 terminals take 16 mm2. Not intended for battery charging.",

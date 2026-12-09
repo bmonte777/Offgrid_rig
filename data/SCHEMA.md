@@ -38,8 +38,8 @@ Each category folder also holds `_category.json`, described at the end of this f
     "eu_availability": "Epoch EU web store; shipping origin not stated"
   },
   "location": {
-    "zone": "bed_front",
-    "notes": "Low and forward in the canopy; not under the rear seat (hybrid battery there)."
+    "zone": "camper_front",
+    "notes": "Battery bay under the front dinette seat, low and ahead of the rear axle."
   },
   "install_notes": "Mounting, wiring, fusing, anything the installer must know.",
   "runner_up": {
@@ -80,24 +80,27 @@ Holds the load-out assumptions that are not item data: occupants, food days, and
 
 ## Location zones
 
-> The bed, canopy and rooftop-tent zones below come from the dropped canopy + rooftop-tent layout. The flatbed-camper task (BRIEF.md, Task 3) replaces them with camper and tray zones; until then, existing items keep their old zone.
+The zones follow the pop-up flatbed camper layout (Task 3, 2026-12-09): the bed is replaced by an aluminium tray and the camper sits on the tray, with its cabover bed over the cab roof. When the zones changed, items on the old canopy and tent zones were moved mechanically (`bed_front` to `camper_front`, `bed_rear` to `camper_rear`, `canopy_wall_*` to `camper_wall_*`, `canopy_roof` to `camper_roof`, `rooftop_tent` to `camper_cabover`, `tailgate` to `tray_rear`); their `notes` still describe the old positions until each category task rewrites them.
 
 | Zone | Where |
 |---|---|
 | `engine_bay` | Under the bonnet |
 | `front_bumper` | Bumper, winch, front recovery points |
-| `roofline_front` | Cab roof or windscreen-line lights and antennas |
+| `roofline_front` | Cab roof or windscreen-line lights and antennas (under the cabover nose) |
 | `cab_front` | Dash, centre console, front footwells |
 | `cab_rear` | Rear seats and floor. The hybrid battery is under the rear seat, so the space below it is not usable. |
 | `underbody` | Skid plates, sliders, spare wheel |
-| `bed_front` | Bed floor, front half, inside the canopy |
-| `bed_rear` | Bed floor, rear half, drawers and slides, inside the canopy |
-| `canopy_wall_left` | Left canopy wall, inside or outside |
-| `canopy_wall_right` | Right canopy wall, inside or outside |
-| `canopy_roof` | On the canopy roof: rack, solar, tent base |
-| `rooftop_tent` | Inside the tent |
+| `tray_deck` | The tray itself: deck, headboard, camper mounts |
+| `tray_boxes` | Under-tray boxes and tanks, between the wheels and behind the rear wheel |
+| `tray_rear` | Rear of the tray: steps, rear lights, rear bar |
+| `camper_body` | The whole camper (the camper item itself, or fixtures that span it) |
+| `camper_front` | Camper interior, front half, low: dinette, under-seat bays (battery bay, tanks) |
+| `camper_rear` | Camper interior, rear half, low: kitchen, entry door, wet bath, cupboards |
+| `camper_cabover` | Cabover bed over the cab roof, and the pop-up sleeping area |
+| `camper_wall_left` | Left camper wall, inside or outside (lockers, hatches) |
+| `camper_wall_right` | Right camper wall, inside or outside |
+| `camper_roof` | On the camper roof: solar, fans, roof rack |
 | `awning_side` | Under or around the awning |
-| `tailgate` | Tailgate and rear opening |
 | `rear_hitch` | Receiver and rear bumper |
 | `carried` | Portable kit stowed wherever there is space; say where in `notes` |
 

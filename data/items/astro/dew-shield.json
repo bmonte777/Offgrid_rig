@@ -29,7 +29,7 @@
     "eu_availability": "Teleskop-Express"
   },
   "location": {
-    "zone": "canopy_wall_left",
+    "zone": "camper_wall_left",
     "notes": "Stored flat against the canopy wall."
   },
   "install_notes": "Buy the size that matches the owner's tube.",

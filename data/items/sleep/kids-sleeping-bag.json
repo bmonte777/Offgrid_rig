@@ -32,7 +32,7 @@
     "eu_availability": "Deuter, Outdoortrends"
   },
   "location": {
-    "zone": "rooftop_tent",
+    "zone": "camper_cabover",
     "notes": "Stays packed inside the closed tent."
   },
   "install_notes": "Add a liner if the heater is not running. Kids' comfort at -10 C is unverified.",

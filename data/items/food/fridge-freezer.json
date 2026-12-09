@@ -42,7 +42,7 @@
     "eu_availability": "Dometic Portugal store, EUR 1,099; German store EUR 1,099; Finnish store EUR 1,195; Coolblue NL shows it unavailable"
   },
   "location": {
-    "zone": "bed_rear",
+    "zone": "camper_rear",
     "notes": "Tailgate end of the bed so the lid can be opened in place (with or without the slide); in the canopy it sits in 35-40 C summer heat."
   },
   "install_notes": "Secure with the Dometic CFX Fixing Kit or the slide's straps. Daily Wh is the notes' calculated 0.71 kWh/day at 12 V (59 Ah) for fridge plus freezer at 32 C ambient; it is not a measurement. Log the fridge with the battery monitor on the first summer trip and size solar to the logged figure; budget 60-100 Ah/day in Iberian summer and under 40 Ah/day in cool weather.",

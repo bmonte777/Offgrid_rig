@@ -36,7 +36,7 @@
     "eu_availability": "Starlink Portugal; also a kit listing at PcComponentes Portugal. The Mini 2 is not available in the EU."
   },
   "location": {
-    "zone": "canopy_roof",
+    "zone": "camper_roof",
     "notes": "Fixed flat mount on the canopy roof or rack beside the rooftop tent, on a quick-release so the dish can sit on its 15 m cable away from trees."
   },
   "install_notes": "Feed from a fused 12 V house-battery circuit; the dish takes 12-48 V directly, so no inverter is needed. On a long 12 V run use a 12 V to 24/30 V step-up or a 100 W USB-C PD outlet with a PD-to-barrel cable near the dish to avoid voltage drop (unverified). Schedule it off overnight: that is the biggest single power saving in this category. A Roam plan is needed for in-motion use and can be paused to the standby tier. Cable and mount allowance about 0.4-0.6 kg (estimate, not in the 1.10 kg).",

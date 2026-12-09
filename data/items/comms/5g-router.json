@@ -35,7 +35,7 @@
     "eu_availability": null
   },
   "location": {
-    "zone": "bed_front",
+    "zone": "camper_front",
     "notes": "Inside the canopy electrical bay or behind the rear seat."
   },
   "install_notes": "Feed from a fused 12 V house-battery circuit. The WAN port can take the Starlink Mini's Ethernet for automatic failover (unverified). Use one Portuguese home data SIM and one EU-roaming data SIM (or a SIM-format eSIM adapter); keep phone travel eSIMs as a third path.",

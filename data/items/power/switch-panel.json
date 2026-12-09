@@ -33,7 +33,7 @@
     "eu_availability": "Tigerexped, Germany; ships abroad"
   },
   "location": {
-    "zone": "bed_rear",
+    "zone": "camper_rear",
     "notes": "Keypad at the kitchen side; control box nearby (1 m USB cable supplied, up to 5 m)."
   },
   "install_notes": "Do not use it for diaphragm pressure pumps (maker warns of back-EMF spikes); wire the pump through an ordinary fused rocker switch or relay.",

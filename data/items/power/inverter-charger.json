@@ -39,7 +39,7 @@
     "eu_availability": "Solartech, Offgridtec; Portuguese stock not confirmed (order via a Victron dealer such as CCBS Energia)"
   },
   "location": {
-    "zone": "bed_front",
+    "zone": "camper_front",
     "notes": "Vertical on the canopy front bulkhead within about 1 m of the battery, in a dry ventilated spot away from the kitchen and water side."
   },
   "install_notes": "Cables to the Lynx 50-70 mm2 with a 200-250 A fuse. Standby burns 10 W (240 Wh/day, over 20 % of base load), so keep it switched off or in search mode (3 W) when not needed; wire a remote on/off. The 80 A charger (about 1 kW) refills the battery from empty in about 4 hours and PowerAssist copes with weak 6 A bollards. Power feed comes from the shore inlet through a small RCD/MCB enclosure. Fit a Victron VE.Bus Smart dongle (EUR 109.20 ex VAT) only if remote control is wanted.",

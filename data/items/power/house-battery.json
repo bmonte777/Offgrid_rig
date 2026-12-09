@@ -39,7 +39,7 @@
     "eu_availability": "Epoch EU web store, in stock; shipping origin and Portuguese delivery terms not stated"
   },
   "location": {
-    "zone": "bed_front",
+    "zone": "camper_front",
     "notes": "Low and forward in the canopy against the cab-side bulkhead. Not under the rear seat: the truck's own 12 V battery is there."
   },
   "install_notes": "Strap or bolt to the bed floor; an insulated box is worthwhile for frequent winter trips. IP54 means keep it out of standing water and direct spray. The heater runs only from charge current, so it does not drain the battery overnight but takes part of the first solar or DC-DC energy each cold morning. A 200 A BMS supports the 2 kVA inverter (about 135-145 A at full output). Up to 4 can be paralleled.",

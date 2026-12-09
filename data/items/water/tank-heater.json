@@ -31,7 +31,7 @@
     "price_basis": "incl_vat"
   },
   "location": {
-    "zone": "bed_front",
+    "zone": "camper_front",
     "notes": "Under the 42 L tank."
   },
   "install_notes": "Also leave 10 % air gap on freezing nights and drain the pump and hoses. Fitting it means a switched 12 V feed from the house battery.",

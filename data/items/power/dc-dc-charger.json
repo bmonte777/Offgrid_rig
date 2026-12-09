@@ -38,7 +38,7 @@
     "eu_availability": "Galaxus, Tigerexped (Germany); Portuguese Victron dealers on order (not confirmed in stock at Mauser)"
   },
   "location": {
-    "zone": "bed_front",
+    "zone": "camper_front",
     "notes": "On the canopy front bulkhead 'power wall' with the battery, close to the Lynx. The input cable runs about 4.5-5 m to the truck's 12 V battery under the rear seat."
   },
   "install_notes": "Connect at the truck 12 V battery itself, not the under-hood jump post (an owner reported faults after a shop install on the jump post). Input cable 25 mm2 (about 0.35 V round-trip drop at 50 A over 5 m), fused 60-80 A within 20 cm of the truck battery and again at the house busbar; output about 1 m of 16-25 mm2 with 60 A. Use the Orion's standard voltage-based engine detection (the hybrid's 12 V bus is held near 14 V when READY) and add a READY-state signal only if the charger cycles on and off. Keep the input low-voltage lock-out at the 12.5 V default (restart 12.8 V). Commissioning: set the input limit to 30 A, log the truck 12 V bus and charger input voltage for 20-30 minutes with normal loads on, then step to 40 A and 50 A; back off one step if the bus sags below about 13.2 V or any warning appears. Do not fit the 70 A unit or parallel units. Never tap the 288 V traction battery. Note accessory mode times out after about an hour.",

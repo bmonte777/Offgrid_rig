@@ -32,7 +32,7 @@
     "eu_availability": "Tigerexped, in stock"
   },
   "location": {
-    "zone": "tailgate",
+    "zone": "tray_rear",
     "notes": "At the rear of the canopy, labelled."
   },
   "install_notes": "Use a 10 m extension lead from the inlet to the panel. SB50 crimps are available for 16, 10 and 4-6 mm2.",

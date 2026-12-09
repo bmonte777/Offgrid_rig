@@ -32,7 +32,7 @@
     "eu_availability": null
   },
   "location": {
-    "zone": "canopy_roof",
+    "zone": "camper_roof",
     "notes": "Driver-side front corner of the canopy rack or bonnet/wing edge, below the rooftop-tent line."
   },
   "install_notes": "Fit on a PL foot bolted to a stainless bracket and bond to the body for a ground plane. Foot, bracket and 4-5 m of coax add about 1.0 kg (estimate, not in the 0.54 kg). No purpose-made bonnet-lip bracket for the Tundra was found.",

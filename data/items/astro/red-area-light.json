@@ -30,7 +30,7 @@
     "eu_availability": "awn.de (out of stock)"
   },
   "location": {
-    "zone": "bed_rear",
+    "zone": "camper_rear",
     "notes": "One inside the canopy and one at the tailgate."
   },
   "install_notes": "Specify to the electrical designer: red channel on a separate switch from white, PWM dimmer down to a few percent, no on-with-door trigger. Own switch and dimmer.",

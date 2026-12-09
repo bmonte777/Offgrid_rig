@@ -33,7 +33,7 @@
     "eu_availability": "Euro4x4parts (FR), 4x4 Sint Annaland (NL), in stock"
   },
   "location": {
-    "zone": "bed_front",
+    "zone": "camper_front",
     "notes": "Inside the canopy near the auxiliary electrics, with an air chuck at the tailgate."
   },
   "install_notes": "Hard-mount. Fused 50-70 A feed (draw 50.4 A at 200 kPa, 68.6 A maximum per US retailers; draw_w is 12 V x 50.4 A); supplied with loom, relay, pressure switch and bracket; 4 L tank optional. Allow about 2 kg for 6-8 m hose, chuck and fittings (estimate, not in the item weight). The engine bay is crowded and the 12 V battery is under the rear seat. Run it in READY mode or from the house battery.",

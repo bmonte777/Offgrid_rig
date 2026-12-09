@@ -229,6 +229,7 @@
     "Victron MPPTs and the SmartShunt are stocked in Portugal (Mauser, at or below list); Orion XS, MultiPlus, Cerbo and Lynx are not confirmed in Portuguese stock, so order through a dealer such as CCBS Energia (Lisbon, by quotation) or a German shop (Tigerexped, Offgridtec)."
   ],
   "open_questions": [
+    "Camper overlap (Task 3, FWC Hawk Flatbed): the camper comes pre-wired for roof solar (factory 250 W or 500 W) with one lithium battery standard and up to 5 with a Redarc Manager Alpha 75, plus an optional inverter. Decide which of roof-solar-panels, mppt-roof-100-30, house-battery, dc-dc-charger, inverter-charger, battery-monitor-shunt and the 12 V outlets come from FWC options and which are fitted aftermarket; move fixed solar to the camper roof.",
     "Does the chosen roof tent lid carry panels (load rating, crossbar spacing, surface for bonded panels), or should one panel go on a cab rack?",
     "Is induction cooking wanted? If not, downsize the inverter to the 12/1600/70-16 (saves about 5.5 kg) or 12/1200.",
     "Fixed panels: glass (22 kg, durable) or Solbian SP 60 (5.2 kg, saves about 17 kg, 5-year warranty, price unconfirmed)?",

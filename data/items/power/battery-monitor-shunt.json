@@ -29,7 +29,7 @@
     "eu_availability": "Mauser (Portugal) lists it with stock"
   },
   "location": {
-    "zone": "bed_front",
+    "zone": "camper_front",
     "notes": "On the battery negative on the 'power wall' at the canopy front bulkhead."
   },
   "install_notes": "Every Victron unit chosen has Bluetooth, so the shunt plus the VictronConnect phone app is the lighter option without a Cerbo and display.",

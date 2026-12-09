@@ -46,7 +46,7 @@ The research text stays in the item's main fields. What the page prints lives in
 - Caveats, estimates and conflicting figures go in `data_note`, not in the main copy.
 
 ## Truck locator
-The traced side view (`line-drawings/tundra_side.svg`) cropped to the truck, with the item's `location.zone` filled in translucent orange. Zone rectangles live in `catalogue/zones.json`. **To redo in the camper task:** the ghost outlines and the bed, canopy and tent zones still show the dropped canopy + rooftop-tent layout; replace them with the pop-up flatbed camper, its tray and its zones.
+The traced side view (`line-drawings/tundra_side.svg`) cropped to the truck, with the item's `location.zone` filled in translucent orange. Zone rectangles live in `catalogue/zones.json`. Dashed ghosts show the pop-up flatbed camper (Four Wheel Campers Hawk Flatbed), its tray and the under-tray boxes; a ghost is a rect or a polygon (`{"points": [...]}`). The camper rises about 0.8 m above the cab roof and overhangs the stock tail by about 0.5 m, so the viewBox is wider and taller than the bare truck.
 
 ## Hero renders
 - File: `renders/<item-id>.jpg`, 2200 × 1324 px (186 × 112 mm at 300 dpi), sRGB, JPEG quality 92.

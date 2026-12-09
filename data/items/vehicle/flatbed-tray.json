@@ -1,0 +1,94 @@
+{
+  "id": "flatbed-tray",
+  "category": "vehicle",
+  "subcategory": "Tray and body",
+  "name": "Aluminium flatbed tray (bed delete)",
+  "quantity": 1,
+  "priority": "essential",
+  "purpose": "Replaces the pickup bed with a flat aluminium deck bolted to the chassis. It gives the pop-up camper a full-width, flat floor to sit on, and puts lockable boxes under the deck for heavy, dirty or bulky kit.",
+  "why_this_one": "It is the one aluminium flatbed found that is listed for the 3rd-generation Tundra and built for campers, with a T-slot for camper tie-downs and a camper wiring panel. No EU-sold tray made for the 2022+ Tundra was found.",
+  "pick": {
+    "make": "Alublack",
+    "model": "Flatbed tray, Tundra 3rd gen",
+    "part_number": null,
+    "price_eur": 11939.9,
+    "price_basis": "converted_usd",
+    "price_source": "Evergreen Offroad listing, USD sale price, Dec 2026",
+    "weight_kg": null,
+    "dimensions_mm": null,
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {
+      "net_weight_change_kg": null,
+      "net_weight_basis": "unknown: tray weight and stock bed weight both not found",
+      "material": "aluminium (alloy and plate thickness not found)",
+      "camper_mounting": "T-slot rails for camper tie-downs and a camper wiring panel",
+      "fitment": "Listed for Tundra 3rd gen 2022-2024; 2025-on not confirmed",
+      "length_needed_mm": 2388,
+      "length_note": "To match the Hawk Flatbed camper floor; a standard 5.5 ft bed-delete tray is about 2.0 m (Norweld 1,986 mm)"
+    },
+    "eu_availability": "US import only; no EU dealer found."
+  },
+  "location": {
+    "zone": "tray_deck",
+    "notes": "In place of the bed, from the back of the cab to the rear of the truck, deck about 1.05 m above the ground (estimate)."
+  },
+  "install_notes": "Bolts to the chassis on its own subframe after the bed is removed. Specify the deck length to the camper floor and confirm the cab gap and rear overhang with the camper maker. The Tundra's fuel filler, tail lights, number-plate light, reversing camera and trailer wiring all live in the stock bed and tailgate, so the tray must relocate the filler neck and carry new lights and camera mounts. Keep access to the under-body spare wheel and the hitch receiver. Under-tray boxes should hold heavy items ahead of the rear axle where possible.",
+  "runner_up": {
+    "make": "Norweld",
+    "model": "Tundra dual-cab tray (Deluxe / Deluxe Plus / Elite)",
+    "price_eur": null,
+    "weight_kg": 260,
+    "why": "Choose it for a complete Australian tray: 1,986 mm long, 4 mm one-piece aluminium floor, under-tray toolboxes, a 1,200 mm rear drawer and a 58 L water tank. Price is by quote and the generation and camper mounts are not confirmed."
+  },
+  "page": {
+    "subtitle": "Aluminium flatbed tray, bed delete",
+    "install": "Bolts to the chassis on its own subframe once the bed is off. Order the deck to the camper's floor length. The fuel filler, tail lights, plate light, reversing camera and trailer plug all sit in the stock bed and tailgate, so the tray must relocate the filler and carry new lights and camera. Keep the spare wheel and hitch reachable; load the boxes ahead of the rear axle.",
+    "runner_up": "Norweld Tundra dual-cab tray, price by quote, from 260 kg. Choose it for a complete tray: 1,986 mm, toolboxes, rear drawer and 58 L water tank.",
+    "data_note": "Price is a US sale price from a search summary, converted from USD 12,950. Tray dimensions and weight for the Tundra were not found.",
+    "specs": [
+      {
+        "label": "Fits",
+        "value": "Tundra 3rd gen",
+        "note": "2022-2024 listed"
+      },
+      {
+        "label": "Material",
+        "value": "Aluminium",
+        "note": "alloy not stated"
+      },
+      {
+        "label": "Camper",
+        "value": "T-slot",
+        "note": "tie-down rails, camper wiring panel"
+      },
+      {
+        "label": "Length",
+        "value": "2388 mm",
+        "note": "to match the camper floor"
+      },
+      {
+        "label": "Weight",
+        "value": "tbc",
+        "note": "not published"
+      }
+    ]
+  },
+  "confidence": "partly_sourced",
+  "gaps": [
+    "Alublack Tundra tray length, width, weight, side boxes and alloy not found; listing page was blocked (HTTP 429).",
+    "Stock Tundra 5.5 ft bed weight not found, so the net weight change is unknown.",
+    "Whether a tray can be built to the 2,388 mm camper floor length, and the rear overhang it leaves, needs a quote.",
+    "Norweld price, width, Tundra generation and camper mounts not found.",
+    "No EU-sold aluminium flatbed for the 2022+ Tundra found."
+  ],
+  "sources": [
+    "Evergreen Offroad: Alublack flatbed tray, Tacoma 3rd gen / Tundra 3rd gen 2022-2024 (search summary)",
+    "Norweld: ute trays, Toyota Tundra (norweld.com.au/ute-trays/vehicle/toyota-tundra)"
+  ]
+}

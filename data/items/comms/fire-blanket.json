@@ -29,7 +29,7 @@
     "eu_availability": null
   },
   "location": {
-    "zone": "canopy_wall_left",
+    "zone": "camper_wall_left",
     "notes": "Inside the kitchen-side canopy door."
   },
   "install_notes": "Mount in its rigid box where it can be pulled from outside.",

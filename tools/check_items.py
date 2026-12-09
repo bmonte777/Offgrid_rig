@@ -10,8 +10,9 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent / "data" / "items"
 ZONES = {
     "engine_bay", "front_bumper", "roofline_front", "cab_front", "cab_rear",
-    "underbody", "bed_front", "bed_rear", "canopy_wall_left", "canopy_wall_right",
-    "canopy_roof", "rooftop_tent", "awning_side", "tailgate", "rear_hitch", "carried",
+    "underbody", "tray_deck", "tray_boxes", "tray_rear", "camper_body", "camper_front", "camper_rear",
+    "camper_cabover", "camper_wall_left", "camper_wall_right", "camper_roof",
+    "awning_side", "rear_hitch", "carried",
 }
 REQUIRED = ["id", "category", "subcategory", "name", "quantity", "priority", "purpose",
             "why_this_one", "pick", "location", "install_notes", "runner_up",

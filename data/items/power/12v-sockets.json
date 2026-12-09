@@ -29,7 +29,7 @@
     "eu_availability": "Tigerexped, in stock"
   },
   "location": {
-    "zone": "bed_rear",
+    "zone": "camper_rear",
     "notes": "Kitchen, fridge slide, roof-tent entry and rear seat."
   },
   "install_notes": "Run the astro mount, camera, dew heaters and mini PC from a fused 12 V outlet directly (no inverter). A 15-20 m 12 V extension lead of 6 mm2 from the canopy serves a telescope set up away from the truck, for under 2 kg.",

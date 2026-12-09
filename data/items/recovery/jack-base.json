@@ -27,7 +27,7 @@
     "eu_availability": "4x4 Sint Annaland (NL), in stock"
   },
   "location": {
-    "zone": "canopy_wall_left",
+    "zone": "camper_wall_left",
     "notes": "With the jack."
   },
   "install_notes": "High-density polyethylene.",

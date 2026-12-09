@@ -30,7 +30,7 @@
     "eu_availability": "Blue Sea sold via Waveinn (Spain) for other items; the 5026 EU price was not found"
   },
   "location": {
-    "zone": "bed_rear",
+    "zone": "camper_rear",
     "notes": "At the kitchen side of the canopy."
   },
   "install_notes": "Feed from the Lynx with 16 mm2 and an 80-100 A fuse. Keep the pressure water pump off the electronic switch panel and on an ordinary fused rocker switch or relay.",

@@ -30,7 +30,7 @@
     "eu_availability": null
   },
   "location": {
-    "zone": "canopy_roof",
+    "zone": "camper_roof",
     "notes": "On the roof-tent lid crossbars or a cab-roof rack."
   },
   "install_notes": "For Solbian panels: bond to the lid skin or to a thin aluminium/composite carrier plate bolted to the lid crossbars so they can be removed with the plate.",

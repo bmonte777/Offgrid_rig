@@ -32,7 +32,7 @@
     "eu_availability": "Victron dealers; Mauser lists the BlueSolar 75/15 at EUR 44.00 (SmartSolar not seen there)"
   },
   "location": {
-    "zone": "bed_front",
+    "zone": "camper_front",
     "notes": "Next to the roof MPPT on the canopy wall near the battery."
   },
   "install_notes": "Fed from the Anderson inlet on the canopy rear. Networks over VE.Direct/VE.Smart with the shunt.",

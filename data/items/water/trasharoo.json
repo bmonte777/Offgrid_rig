@@ -31,7 +31,7 @@
     "price_basis": "incl_vat"
   },
   "location": {
-    "zone": "tailgate",
+    "zone": "tray_rear",
     "notes": "Needs an externally mounted spare; otherwise on a rear ladder, swing-out carrier or the canopy rear frame."
   },
   "install_notes": "Mounting belongs to the exterior and recovery part of the build: if the spare stays in the factory under-bed position, the bag has to hang from another rear point.",

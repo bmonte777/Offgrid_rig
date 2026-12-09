@@ -30,7 +30,7 @@
     "eu_availability": "Mauser (Portugal, seven stores plus mauser.pt) lists it with stock"
   },
   "location": {
-    "zone": "bed_front",
+    "zone": "camper_front",
     "notes": "On the canopy wall or front bulkhead near the battery, so output leads are short."
   },
   "install_notes": "Lynx to MPPT: 10 mm2 with a 40 A fuse. Keep the array open-circuit voltage safely under 100 V at the coldest temperature.",

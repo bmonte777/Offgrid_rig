@@ -34,7 +34,7 @@
     "eu_availability": "Marine chandlers; Irish retailer price from snippet"
   },
   "location": {
-    "zone": "canopy_wall_left",
+    "zone": "camper_wall_left",
     "notes": "Suggested: two inside the canopy, one over the tailgate, two under the awning side."
   },
   "install_notes": "Each strip's switch picks white or red. Hella advises against its dimmer on this dual-colour series, so brightness is set by how many strips are on. The Skycamp 4.0's built-in red channel covers the tent.",

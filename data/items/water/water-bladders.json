@@ -33,7 +33,7 @@
     "price_basis": "incl_vat"
   },
   "location": {
-    "zone": "bed_front",
+    "zone": "camper_front",
     "notes": "Stow empty in a drawer (bed_rear); when full, lay flat on the bed floor against the front bulkhead."
   },
   "install_notes": "Quantity 4 gives the 100 L mode (60.5 L fixed plus 40 L); two bags (20 L, about 0.5 kg) is the middle option. Soft bladders freeze through quickly: in freezing conditions keep them inside the canopy or in the cab. This replaces the 40 L footwell tank as the 100 L mode in the first pass.",

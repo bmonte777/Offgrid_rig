@@ -33,7 +33,7 @@
     "eu_availability": null
   },
   "location": {
-    "zone": "bed_rear",
+    "zone": "camper_rear",
     "notes": "LPG sensor on a vertical surface 10-30 cm above the floor, below sleeping areas and away from heater outlets and batteries; CO sensor as high as possible near the ceiling."
   },
   "install_notes": "Follow the maker's mounting positions. Draw is about 86 mA at 12 V with one LPG and one CO sensor.",

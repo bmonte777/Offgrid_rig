@@ -33,7 +33,7 @@
     "eu_availability": "Scanstrut; EU stockist and price not found (Tigerexped lists the SC-V-USB-01)"
   },
   "location": {
-    "zone": "canopy_wall_right",
+    "zone": "camper_wall_right",
     "notes": "Canopy exterior or tent entry."
   },
   "install_notes": "Own 15 A fused circuit in 2.5-4 mm2 cable. Needs a 32 mm cut-out.",
