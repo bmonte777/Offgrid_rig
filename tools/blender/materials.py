@@ -247,3 +247,78 @@ def carbon(name="Carbon", tow=0.003, coat=1.0, rough=0.32):
     l.new(chk.outputs["Fac"], bump.inputs["Height"])
     l.new(bump.outputs["Normal"], b.inputs["Normal"])
     return m
+
+
+def wood(name, light="#c9a074", dark="#8a6038", rough=0.45, grain=90.0, axis="X", coat=0.15):
+    """Oiled or lacquered hardwood (hickory, ash handles; added in B10): long grain lines along `axis`
+    (object space), distorted by noise, with darker latewood bands and a fine pore bump."""
+    m, n, l, b = principled(name)
+    tc = n.new("ShaderNodeTexCoord")
+    mp = n.new("ShaderNodeMapping")
+    # stretch the coordinates along the grain so the wave bands run lengthwise
+    mp.inputs["Scale"].default_value = {"X": (0.04, 1, 1), "Y": (1, 0.04, 1), "Z": (1, 1, 0.04)}[axis]
+    l.new(tc.outputs["Object"], mp.inputs["Vector"])
+    wave = n.new("ShaderNodeTexWave")
+    wave.wave_type = "RINGS"
+    wave.rings_direction = {"X": "X", "Y": "Y", "Z": "Z"}[axis]
+    wave.inputs["Scale"].default_value = grain
+    wave.inputs["Distortion"].default_value = 6.0
+    wave.inputs["Detail"].default_value = 3.0
+    wave.inputs["Detail Scale"].default_value = 1.5
+    l.new(mp.outputs["Vector"], wave.inputs["Vector"])
+    ramp = n.new("ShaderNodeValToRGB")
+    ramp.color_ramp.elements[0].position = 0.35
+    ramp.color_ramp.elements[0].color = srgb(light)
+    ramp.color_ramp.elements[1].position = 0.95
+    ramp.color_ramp.elements[1].color = srgb(dark)
+    l.new(wave.outputs["Fac"], ramp.inputs["Fac"])
+    # large blotchy variation so the handle is not uniformly striped
+    big = n.new("ShaderNodeTexNoise")
+    big.inputs["Scale"].default_value = 12
+    l.new(tc.outputs["Object"], big.inputs["Vector"])
+    mix = n.new("ShaderNodeMix")
+    mix.data_type = "RGBA"
+    mix.blend_type = "MULTIPLY"
+    mix.inputs["Factor"].default_value = 0.25
+    l.new(ramp.outputs["Color"], mix.inputs["A"])
+    l.new(big.outputs["Color"], mix.inputs["B"])
+    l.new(mix.outputs["Result"], b.inputs["Base Color"])
+    b.inputs["Roughness"].default_value = rough
+    b.inputs["Coat Weight"].default_value = coat
+    b.inputs["Coat Roughness"].default_value = 0.25
+    pore = n.new("ShaderNodeTexNoise")
+    pore.inputs["Scale"].default_value = 1500
+    l.new(mp.outputs["Vector"], pore.inputs["Vector"])
+    bump = n.new("ShaderNodeBump")
+    bump.inputs["Strength"].default_value = 0.12
+    bump.inputs["Distance"].default_value = 0.0002
+    l.new(pore.outputs["Fac"], bump.inputs["Height"])
+    l.new(bump.outputs["Normal"], b.inputs["Normal"])
+    return m
+
+
+def leather(name, hexcol="#7a4a2a", rough=0.55):
+    """Vegetable-tanned leather (sheaths, straps; added in B10): pebbled bump, uneven tone."""
+    m, n, l, b = principled(name)
+    tc = n.new("ShaderNodeTexCoord")
+    big = n.new("ShaderNodeTexNoise")
+    big.inputs["Scale"].default_value = 30
+    l.new(tc.outputs["Object"], big.inputs["Vector"])
+    mix = n.new("ShaderNodeMix")
+    mix.data_type = "RGBA"
+    mix.inputs["Factor"].default_value = 0.0
+    mix.inputs["A"].default_value = _col(hexcol)
+    c = _col(hexcol)
+    mix.inputs["B"].default_value = (c[0] * 0.7, c[1] * 0.7, c[2] * 0.7, 1)
+    l.new(big.outputs["Fac"], mix.inputs["Factor"])
+    l.new(mix.outputs["Result"], b.inputs["Base Color"])
+    vor = n.new("ShaderNodeTexVoronoi")
+    vor.inputs["Scale"].default_value = 900
+    l.new(tc.outputs["Object"], vor.inputs["Vector"])
+    bump = n.new("ShaderNodeBump")
+    bump.inputs["Strength"].default_value = 0.2
+    bump.inputs["Distance"].default_value = 0.0002
+    l.new(vor.outputs["Distance"], bump.inputs["Height"])
+    l.new(bump.outputs["Normal"], b.inputs["Normal"])
+    _rough_var(n, l, b, tc, rough, 0.08)
+    return m

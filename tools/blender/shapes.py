@@ -394,3 +394,91 @@ def wrap_cyl(ob, r, cx=0.0, cy=0.0, a0_deg=0.0, max_edge=0.003):
     nob = bpy.data.objects.new(name, me)
     prod_coll().objects.link(nob)
     return nob
+
+
+def loft_bm(rings, cap_start=True, cap_end=True):
+    """Skin a list of closed rings (each a list of (x, y, z), all the same length) into a solid; ends
+    are capped with n-gons (added in B10 for axe heads, handles and tyre levers)."""
+    bm = bmesh.new()
+    vr = [[bm.verts.new(p) for p in ring] for ring in rings]
+    n = len(rings[0])
+    for a, b in zip(vr, vr[1:]):
+        for i in range(n):
+            j = (i + 1) % n
+            bm.faces.new((a[i], a[j], b[j], b[i]))
+    if cap_start:
+        bm.faces.new(list(reversed(vr[0])))
+    if cap_end:
+        bm.faces.new(vr[-1])
+    bmesh.ops.recalc_face_normals(bm, faces=list(bm.faces))
+    return bm
+
+
+def superellipse(cx, cz, hx, hz, n=32, p=0.5, plane="XZ", y=0.0):
+    """Closed ring of n points: |x/hx|^(2/p) + |z/hz|^(2/p) = 1 (p=1 ellipse, p<1 boxier), in the
+    given plane at offset y along the third axis. Returned as (x, y, z) tuples."""
+    out = []
+    for i in range(n):
+        t = 2 * math.pi * i / n
+        c, s = math.cos(t), math.sin(t)
+        u = cx + hx * math.copysign(abs(c) ** p, c)
+        v = cz + hz * math.copysign(abs(s) ** p, s)
+        if plane == "XZ":
+            out.append((u, y, v))
+        elif plane == "YZ":
+            out.append((y, u, v))
+        else:  # XY
+            out.append((u, v, y))
+    return out
+
+
+def profile_bm(pts, depth, center=0.0, plane="XZ"):
+    """Solid from a closed 2D outline (concave is fine) extruded `depth` across it, centred at `center`
+    on the third axis. plane "XZ" (outline seen from the front, extruded along Y) or "XY" (seen from
+    above, extruded along Z). Soften the result with soften() for rounded edges (added in B10)."""
+    bm = bmesh.new()
+    if plane == "XZ":
+        vs = [bm.verts.new((u, center - depth / 2, v)) for u, v in pts]
+        off = Vector((0, depth, 0))
+    else:
+        vs = [bm.verts.new((u, v, center - depth / 2)) for u, v in pts]
+        off = Vector((0, 0, depth))
+    f = bm.faces.new(vs)
+    bmesh.ops.triangulate(bm, faces=[f], ngon_method="EAR_CLIP")
+    ex = bmesh.ops.extrude_face_region(bm, geom=list(bm.faces))
+    for e in ex["geom"]:
+        if isinstance(e, bmesh.types.BMVert):
+            e.co += off
+    bmesh.ops.recalc_face_normals(bm, faces=list(bm.faces))
+    return bm
+
+
+def smooth_outline(pts, n=6, closed=True):
+    """Round off a coarse polygon by Chaikin corner cutting (n passes)."""
+    p = [tuple(x) for x in pts]
+    for _ in range(n):
+        q = []
+        m = len(p) if closed else len(p) - 1
+        for i in range(m):
+            a, b = p[i], p[(i + 1) % len(p)]
+            q.append(tuple(0.75 * a[k] + 0.25 * b[k] for k in range(len(a))))
+            q.append(tuple(0.25 * a[k] + 0.75 * b[k] for k in range(len(a))))
+        if not closed:
+            q = [p[0]] + q + [p[-1]]
+        p = q
+    return p
+
+
+def sharpen(ob, angle=30):
+    """Mark edges sharper than `angle` degrees as sharp, so smooth-shaded caps of cylinders and lathed
+    parts stay flat instead of shading like a dome (added in B10)."""
+    me = ob.data
+    bm = bmesh.new()
+    bm.from_mesh(me)
+    lim = math.radians(angle)
+    for e in bm.edges:
+        if len(e.link_faces) == 2 and e.calc_face_angle(0.0) > lim:
+            e.smooth = False
+    bm.to_mesh(me)
+    bm.free()
+    return ob
