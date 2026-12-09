@@ -2,10 +2,10 @@
   "id": "astro-power-lead",
   "category": "astro",
   "subcategory": "Power & data",
-  "name": "Fused astro power lead and outlet from the truck",
+  "name": "Fused astro outlet and lead from the camper",
   "quantity": 1,
   "priority": "essential",
-  "purpose": "A dedicated, always-live 12 V outlet at the rear of the canopy with a heavy fused lead out to the mount. It supplies the whole astro rig from the house battery.",
+  "purpose": "A dedicated, always-live 12 V outlet low on the outside of the camper's rear wall, with a heavy fused lead out to the mount. It runs the whole astro rig from the camper's 7.68 kWh house battery.",
   "why_this_one": "Cable of 6 mm2 flexible twin-core in 5-6 m drops only about 0.29 V at 10 A, and silicone or rubber sheath stays supple when frozen. A high-current connector avoids cigarette-lighter plugs, which loosen and are limited to about 10 A.",
   "pick": {
     "make": null,
@@ -29,15 +29,16 @@
       "fuse_a": "25-30 at battery end",
       "voltage_drop_v_5m_10a": 0.29,
       "peak_current_a": "12-15",
-      "weight_note": "1.7 kg is the notes' estimate for the 6 m lead with connectors, fuse holder and short DC/GX12/RCA leads together"
+      "weight_note": "1.7 kg is the notes' estimate for the 6 m lead with connectors, fuse holder and short DC/GX12/RCA leads together",
+      "feed_run": "About 3 m in 10 mm2 from the battery bay to the rear wall: about 0.1 V drop at 10 A (calculated), about 0.4 V to the scope with the 5 m lead"
     },
     "eu_availability": "Generic parts; no dealer prices retrieved"
   },
   "location": {
-    "zone": "tray_rear",
-    "notes": "Outlet at the rear of the canopy on the tailgate side or rear corner nearest the set-up spot."
+    "zone": "camper_rear",
+    "notes": "Outlet in a lidded weatherproof housing low on the outside of the camper's rear wall, at the corner away from the entry door and awning; fed from the DC distribution in the battery bay under the front dinette."
   },
-  "install_notes": "Feed from the house battery in 6-10 mm2, fused 25-30 A at the battery end (also sits above the powerbox's 20 A limit). Outlet permanently live, nominal 12-13.8 V. Drip loop and connectors off the ground. Charging sources (solar, alternator DC-DC) should be off during imaging unless the isolated converter is fitted. Design the outlet with the truck's electrical designer. Also add one USB-C PD outlet of 100 W or more in the cab or canopy if the laptop is charged from DC.",
+  "install_notes": "Feed from the camper's DC distribution in the battery bay in 6-10 mm2, fused 25-30 A at the distribution end (above the powerbox's 20 A limit), through the isolated converter if fitted. Outlet permanently live, nominal 12-13.8 V. Ask FWC where the rear wall can take the housing and a cable gland, as for the scene lights. Drip loop and connectors off the ground. At night the roof solar gives nothing and the Orion XS is idle with the truck parked, so the bank rests below the powerbox's 14 V ceiling; on hook-up, switch the MultiPlus charger off while imaging unless the isolated converter is fitted. The laptop charges from the 100 W USB-C point at the dinette (power/usb-c-outlets-interior), so no extra DC outlet is needed.",
   "runner_up": {
     "make": null,
     "model": null,
@@ -50,7 +51,8 @@
     "No dealer prices for 6 mm2 cable, connectors or fuse holder.",
     "Weight is an estimate and includes the short leads listed in astro-cables-connectors.",
     "Pick has no make or model; it is a specification.",
-    "No runner-up in the notes except the direct-lead variant under the converter."
+    "No runner-up in the notes except the direct-lead variant under the converter.",
+    "FWC has not confirmed where the rear wall can take an outlet housing."
   ],
   "sources": [
     "Notes: power section (voltage-drop calculation)"

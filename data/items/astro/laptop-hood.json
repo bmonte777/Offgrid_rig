@@ -6,7 +6,7 @@
   "quantity": 1,
   "priority": "optional",
   "purpose": "A fabric hood that shields screen light from the night and keeps dew off the laptop when it must sit outside.",
-  "why_this_one": "The Geoptik 30A091 is EU-made, folds flat into the laptop sleeve and is stated to prevent condensation. With the mini-PC workflow the laptop mostly stays in the cab.",
+  "why_this_one": "The Geoptik 30A091 is EU-made, folds flat into the laptop sleeve and is stated to prevent condensation. With the mini-PC workflow the laptop mostly stays at the camper's dinette.",
   "pick": {
     "make": "Geoptik",
     "model": "Privacy and glare protection 30A091 (15-15.6 inch)",
@@ -34,7 +34,7 @@
     "zone": "carried",
     "notes": "In the laptop sleeve or astro case."
   },
-  "install_notes": "Use 30A090 for a 17 inch laptop. A rigid plastic crate on its side that also carries the cables does the same job at zero added weight.",
+  "install_notes": "Use 30A090 for a 17 inch laptop. A rigid plastic crate on its side that also carries the cables does the same job at zero added weight. Only needed when the laptop runs outside at the scope.",
   "runner_up": {
     "make": "Walimex",
     "model": "Pop-up laptop tent 50 x 50 x 50 cm",

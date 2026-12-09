@@ -32,7 +32,7 @@
     "zone": "camper_rear",
     "notes": "Kitchen (fridge), dinette, cabover bed and inside the entry door for outdoor leads."
   },
-  "install_notes": "Run the astro mount, camera, dew heaters and mini PC from a fused 12 V outlet directly (no inverter). A 15-20 m 12 V extension lead of 6 mm2 from the camper door socket serves a telescope set up away from the truck, for under 2 kg.",
+  "install_notes": "Run the astro mount, camera, dew heaters and mini PC from a fused 12 V outlet directly (no inverter). The telescope gets its own fused SB50 outlet on the camper's rear wall and a 5-6 m lead (astro/astro-power-lead); a 15-20 m run of 6 mm2 would drop about 0.9-1.2 V at 10 A (calculated), too close to the powerbox's 12 V floor.",
   "runner_up": {
     "make": "Scanstrut",
     "model": "Ventura 12 V power outlet (SC-V-DC1)",

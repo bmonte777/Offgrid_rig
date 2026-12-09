@@ -6,7 +6,7 @@
   "quantity": 1,
   "priority": "optional",
   "purpose": "Gets the mount accurately aligned to the pole. The software method needs no extra hardware.",
-  "why_this_one": "The NINA Three Point Polar Alignment plugin is free, weightless and works when Polaris is hidden by the truck, awning or a ridge.",
+  "why_this_one": "The NINA Three Point Polar Alignment plugin is free, weightless and works when Polaris is hidden by the camper, awning or a ridge.",
   "pick": {
     "make": "N.I.N.A.",
     "model": "Three Point Polar Alignment plugin (software)",

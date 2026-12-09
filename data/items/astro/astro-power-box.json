@@ -6,7 +6,7 @@
   "quantity": 1,
   "priority": "essential",
   "purpose": "One box on the telescope that takes a single 12 V feed and splits it into switched, metered outputs for the mount, cooled camera, dew heaters and focuser, plus a USB hub for the cameras. Only two cables then leave the moving scope.",
-  "why_this_one": "Pegasus Astro's Ultimate Powerbox v3 carries 20 A with per-port metering, three automatic dew channels and 8 USB ports at 400 g. Its XT60 input matches the high-current lead from the truck.",
+  "why_this_one": "Pegasus Astro's Ultimate Powerbox v3 carries 20 A with per-port metering, three automatic dew channels and 8 USB ports at 400 g. Its XT60 input matches the high-current lead from the camper's astro outlet.",
   "pick": {
     "make": "Pegasus Astro",
     "model": "Ultimate Powerbox v3 (UPBv3)",
@@ -38,9 +38,9 @@
   },
   "location": {
     "zone": "carried",
-    "notes": "Mounted on the telescope dovetail at the scope; stowed in the Peli case in the canopy."
+    "notes": "Mounted on the telescope dovetail at the scope; travels in the Peli case."
   },
-  "install_notes": "Fit to the telescope or dovetail (VESA-compatible case) with connectors on the underside. Feed from the truck lead via XT60. Use its current and voltage logging over two real nights to replace the energy-budget estimates. Its input window is only 12-14 V, so keep charging sources off or fit the isolated converter.",
+  "install_notes": "Fit to the telescope or dovetail (VESA-compatible case) with connectors on the underside. Feed from the camper's astro lead via XT60. Use its current and voltage logging over two real nights to replace the energy-budget estimates. Its input window is only 12-14 V, so keep charging sources off or fit the isolated converter.",
   "runner_up": {
     "make": "Pegasus Astro",
     "model": "Pocket Powerbox Advance Gen2",

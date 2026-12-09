@@ -5,7 +5,7 @@
   "name": "Red-only handheld torch",
   "quantity": 2,
   "priority": "essential",
-  "purpose": "A red-only torch for reading charts, cables and controls without ruining night vision. One lives in the cab door pocket and one in the astro case.",
+  "purpose": "A red-only torch for reading charts, cables and controls without ruining night vision. One lives by the camper's entry door and one in the astro case.",
   "why_this_one": "The Celestron 93588 has two red LEDs and no white at all, dims with a thumbwheel and works with gloves, so accidental white light is impossible.",
   "pick": {
     "make": "Celestron",
@@ -30,8 +30,8 @@
     "eu_availability": "Teleskop-Express, 2 left"
   },
   "location": {
-    "zone": "cab_front",
-    "notes": "One in the cab door pocket; one in the astro electronics case."
+    "zone": "camper_rear",
+    "notes": "One by the camper's entry door; one in the Peli case."
   },
   "install_notes": "Do not run at full brightness; a red beam that is too bright still costs night vision.",
   "runner_up": {

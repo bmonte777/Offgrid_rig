@@ -5,8 +5,8 @@
   "name": "Padded soft bags for scope, mount and tripod",
   "quantity": 1,
   "priority": "recommended",
-  "purpose": "Padded bags for the telescope, tripod and tracker, carried in the sealed canopy drawers.",
-  "why_this_one": "Oklop bags weigh a fraction of a hard case and are enough when the canopy itself is dust-sealed. Using them instead of a second hard case saves about 4-5 kg.",
+  "purpose": "Padded bags for the telescope, tripod and tracker, carried inside the camper.",
+  "why_this_one": "Oklop bags weigh a fraction of a hard case and are enough inside the closed camper, out of the dust. Using them instead of a second hard case saves about 4-5 kg.",
   "pick": {
     "make": "Oklop",
     "model": "Padded bags (mount, refractor, tracker)",
@@ -28,9 +28,9 @@
   },
   "location": {
     "zone": "camper_rear",
-    "notes": "In canopy drawers."
+    "notes": "Telescope and tracker bags strapped on the camper floor in front of the rear dinette while driving, or in the rear cupboards; never loose on the cabover bed. The tripod bag rides in the astro under-tray box."
   },
-  "install_notes": "Optics and cameras ride in foam, heaviest end down, on a closed-cell foam layer away from the tailgate. Notes estimate 6-8 kg for a second hard case or bags.",
+  "install_notes": "Optics and cameras ride in foam, heaviest end down, on a closed-cell foam layer. Inside the heated camper they stay clean and dry; set the telescope out about an hour before imaging so it cools to night temperature (background knowledge). Notes estimate 6-8 kg for a second hard case or bags.",
   "runner_up": {
     "make": null,
     "model": null,

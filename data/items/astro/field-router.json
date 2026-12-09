@@ -5,7 +5,7 @@
   "name": "Travel router (private field network)",
   "quantity": 1,
   "priority": "optional",
-  "purpose": "A small USB-powered router that makes a private Wi-Fi network so the cab or tent can reach the mini-PC at the mount.",
+  "purpose": "A small USB-powered router that makes a private Wi-Fi network so the laptop in the camper can reach the mini-PC at the mount when the camper's own router does not reach.",
   "why_this_one": "NINA and PHD2 run on the mini-PC, so a dropped link does not stop the sequence.",
   "pick": {
     "make": null,
@@ -30,9 +30,9 @@
   },
   "location": {
     "zone": "carried",
-    "notes": "Beside the mini-PC or in the cab."
+    "notes": "Clipped to the tripod beside the mini-PC; only needed if the camper router's Wi-Fi does not reach the scope."
   },
-  "install_notes": "Power from USB.",
+  "install_notes": "Try the camper's Teltonika RUTM50 Wi-Fi first (comms/5g-router, in the battery bay): the scope stands only 3-5 m away, but aluminium walls weaken Wi-Fi. Use this router, or the mini-PC's own hotspot, if the link drops. Power from USB.",
   "runner_up": {
     "make": null,
     "model": null,

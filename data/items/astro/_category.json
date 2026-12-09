@@ -1,7 +1,7 @@
 {
   "category": "astro",
   "title": "Astrophotography field support",
-  "summary": "Field-support gear only: the owner already has the camera, lenses, star tracker, telescope and GoTo mount. The full GoTo rig runs from the truck's house battery through one fused 6 mm2 lead, an optional isolated Victron Orion-Tr converter and a Pegasus Ultimate Powerbox v3 on the scope; a fanless N100 mini-PC at the mount (laptop as the alternative) cuts computing load to about a fifth. A 245 Wh EcoFlow River 3 serves the light star-tracker rig or a remote spot. The tripod stands on the ground on vibration pads, never on the truck, and everything on the dark side is red-only.",
+  "summary": "Field-support gear only: the owner already has the camera, lenses, star tracker, telescope and GoTo mount. The Four Wheel Campers Hawk Flatbed is the base: the full GoTo rig runs from the camper's 7.68 kWh house battery through an optional isolated Victron Orion-Tr converter in the battery bay, a dedicated fused outlet low on the camper's rear wall and a 5-6 m lead to a Pegasus Ultimate Powerbox v3 on the scope. A fanless N100 mini-PC at the mount runs the session while the laptop stays at the dinette on its 100 W USB-C point, so the operator works from inside the warm camper. The tripod stands on pads 3-5 m away with the camper on its north side as windbreak and light screen, never on the vehicle; the mount head and counterweights ride in an under-tray box, the optics in soft bags inside the camper, and everything on the dark side is red-only. The EcoFlow River 3 becomes optional, for the tracker rig away from camp.",
   "budgets": {
     "energy_wh_10h_winter_night": {
       "tracker_rig_first_pass": "Star tracker + Sony, no computer: 75-135 Wh at the loads, about 90-160 Wh with about 85 % pack efficiency (assumption). 8 h night: about 70-130 Wh. About 7-13 Ah at 12.8 V from the house battery.",
@@ -9,16 +9,8 @@
       "goto_rig_mini_pc": "Mount 110-130, cooled camera electronics 47, cooler (winter) 80-150, guide camera/focuser/hub 30-50, dew 80-160, mini-PC 60-110: 410-650 Wh at the loads (41-65 W average). Via Orion-Tr (87 %, plus 13 %): about 470-750 Wh. Amp-hours at 12.8 V: 32-51 Ah (37-59 Ah via Orion-Tr). 8 h night: about 330-520 Wh.",
       "goto_rig_laptop": "Laptop powered all night at 30-45 W (assumption) instead of the mini-PC: 650-990 Wh (65-99 W average). Via Orion-Tr: about 750-1,140 Wh. Amp-hours: 51-77 Ah (59-89 Ah via Orion-Tr).",
       "overall_planning_range": "450-1,000 Wh (35-80 Ah at 12.8 V) per winter night for the deep-sky rig.",
-      "summer": "Cooler load 20-30 W on hot nights but nights are only 6-7 h and dew heating is minimal, so summer totals are lower."
-    },
-    "needs_from_truck": {
-      "voltage": "Nominal 12-13.8 V (powerbox window 12-14 V); isolated converter set to about 13.0 V if fitted",
-      "current": "Average 4-8 A all night; peaks about 12-15 A (about 105 W / 8.5 A with mini-PC; about 170 W / 14 A with a laptop charging at 65 W)",
-      "ah_per_night": "About 35-80 Ah at 12.8 V (32-51 Ah mini-PC case; 51-77 Ah laptop case; 37-89 Ah via Orion-Tr)",
-      "outlet": "Dedicated, permanently live 12 V DC astro outlet, SB50/Anderson/XT90-class connector (not a cigarette socket); plus one USB-C PD outlet of 100 W or more if the laptop is charged from DC",
-      "fusing": "25-30 A at the battery end for 6 mm2; the powerbox adds per-port protection (20 A maximum)",
-      "location": "Rear of the canopy, tailgate side or rear corner nearest the set-up spot; fed in 6-10 mm2 from the house battery; voltage drop about 0.29 V at 10 A over 5 m of 6 mm2",
-      "charging_sources": "Solar is irrelevant at night; alternator DC-DC should be off during imaging unless the Orion-Tr is fitted"
+      "summer": "Cooler load 20-30 W on hot nights but nights are only 6-7 h and dew heating is minimal, so summer totals are lower.",
+      "house_battery_share": "A winter deep-sky night of 450-1,000 Wh is 7-14 % of the 6.91 kWh usable in the camper bank. The power budget plans a 100 W design figure (800 Wh summer, 1,100 Wh winter), which leaves about 2.8 winter astro days with no sun (power/_category.json)."
     },
     "measured_power_figures": {
       "mount_eq6": "About 11 W tracking, 22 W slew (older EQ6 Pro, 13 kg payload); forum: 0.50 A parked, 0.76 A tracking, 1.90 A slewing at 12 V; both heater strips 0.37 A (search summary)",
@@ -31,15 +23,6 @@
       "whole_rig_reports": "About 44 W average over 6 h from a 268 Wh pack; EQ8-R rig with cooled camera and heaters used about 55 % of a 1,229 Wh station in one night (about 676 Wh); ZWO AM3 rig 12.6 V at 2.5-3.0 A plus heaters 0.8 A; maker planning range 5.6-6.6 A average; station overhead 7-9 W",
       "advice": "Log two real nights with the powerbox and replace the estimates."
     },
-    "keeping_the_tundra_dark": {
-      "switches": "Before dark set the cab interior-light rocker (left of the lower button cluster, knee height) to OFF, not DOOR, and the bed/cargo lamp control to OFF; owner reports say anything left on is cut by a roughly 20-minute battery saver",
-      "key_proximity": "Two owner threads blame the proximity key for waking interior, ambient or bed lights; keep the key away or in a signal-blocking pouch",
-      "access": "Unlock and open everything needed in daylight, then do not lock or unlock with the fob; reach astro gear through the canopy's own doors so factory door-triggered circuits stay undisturbed",
-      "engine": "Do not start the engine or switch ignition on, which avoids DRLs, the instrument cluster and the 14 inch screen",
-      "latch_trick": "If a lamp ignores switches, close the latch by hand (screwdriver or carabiner) so the body computer sees it as shut; sourced for the 4Runner tailgate, unverified on the Tundra",
-      "cover": "Red gel or black tape on puddle lamps, ambient strips, switch back-lighting and charge indicators",
-      "not_found": "No Tundra 2022+ source for disabling welcome lighting, puddle lamps, DRL behaviour when parked or a screen-off procedure; Toyota's customisation table (generic) lists DRL and welcome-lamp on/off; a hidden blackout switch is an electrical-design decision; North American manual and menus apply to an imported truck (reasoning)"
-    },
     "planning_apps_portugal": {
       "primary": "Clear Outside (free, 7 days, cloud by level, dew point, humidity, frost, darkness times, sky-quality estimate; verified for Alqueva)",
       "seeing": "meteoblue Astronomy Seeing (verified for Evora; free page 3 days, 7 days needs paid point+ listed at EUR 50)",
@@ -48,33 +31,69 @@
       "practice": "None advertises offline forecasts; save PDFs or screenshots for 3-7 days before leaving coverage and download offline maps; NINA/PHD2 need no connection once the sky-atlas cache and plate-solver index files are installed; Windy, lightpollutionmap.info and SkySafari not checked"
     },
     "category_weight_kg": {
-      "full_kit": "About 37-40 kg (19.9 kg sourced plus about 17-20 kg estimated). Main blocks: Peli case 7.98, second case or bags 6-8, River 3 3.54, chair 4.9, tarp and windbreak about 2.5, pads plus plates plus level about 2.0, lead and short leads 1.7, TeleGizmos cover 1.4, Orion-Tr 1.3, laptop hood/crate/table share 2-3.",
-      "minimum_kit": "About 22-25 kg: drop the chair (-4.9), use Oklop bags instead of a second hard case (-4 to -5), omit the River 3 when only the deep-sky rig is carried (-3.5), 12/12-9 converter (0.42 kg) or none (-1.3).",
-      "note": "The owner's own imaging gear (mount, counterweights, tripod, telescope, cameras, laptop) is not included and likely weighs more; roughly half of this weight is estimated."
+      "known": "22.8 kg with known weights: essential 2.3, recommended 11.4, optional 9.2 (check_items.py).",
+      "essential_recommended": "About 22-24 kg: 13.6 kg known plus about 8-10 kg estimated (soft bags 6-8, pads, dew straps, headlamps, film and small leads).",
+      "full_kit": "About 34-37 kg: adds the chair 4.9, River 3 3.54, tarp and windbreak about 2.5, plates 0.6 and small items. The camp table is counted in food (food/camp-table).",
+      "note": "The owner's own imaging gear (mount, counterweights, tripod, telescope, cameras, laptop) is not included and likely weighs more; payload is no longer a limit, so weights are for information."
     },
-    "cost_note": "Notes' partial roll-up of top picks with EUR prices: about EUR 2,860-3,035 before the River 3, cables, headlamp, dummy battery, dew straps, second case or bags, table and site tools."
+    "cost_note": "Known prices: EUR 3,309 (essential 856, recommended 1,799, optional 654), before the cables, lead and outlet, desiccant, River 3, headlamps, soft bags, dummy battery, plates, tarp and router, which have no sourced price.",
+    "needs_from_camper": {
+      "voltage": "Nominal 12-13.8 V (powerbox window 12-14 V); isolated converter set to about 13.0-13.2 V if fitted",
+      "current": "Average 4-8 A all night; peaks about 12-15 A (about 105 W / 8.5 A with mini-PC; the laptop draws from its own USB-C circuit)",
+      "ah_per_night": "About 35-80 Ah at 12.8 V (32-51 Ah mini-PC case; 51-77 Ah laptop case; 37-89 Ah via Orion-Tr)",
+      "outlet": "Dedicated, permanently live 12 V DC astro outlet, SB50/Anderson/XT90-class (astro/astro-power-lead), low on the outside of the camper's rear wall at the corner away from the entry door and awning. The laptop uses the 100 W USB-C point at the dinette (power/usb-c-outlets-interior); the general 12 V sockets (power/12v-sockets) are not used for the rig.",
+      "fusing": "25-30 A at the battery-bay DC distribution for 6 mm2; the powerbox adds per-port protection (20 A maximum)",
+      "feed": "About 3 m of 10 mm2 from the battery bay under the front dinette to the rear-wall outlet, then the 5-6 m lead in 6 mm2: about 0.4 V drop at 10 A in all (calculated)",
+      "charging_sources": "At night the 500 W roof solar gives nothing and the Orion XS is idle with the truck parked, so the bank rests below 14 V. On hook-up, switch the MultiPlus charger off while imaging unless the Orion-Tr is fitted."
+    },
+    "keeping_the_rig_dark": {
+      "camper": "Switch off the factory white LEDs, the awning light and the four scene lights; use the red side of the Hella strips (galley, cabover, entry door). The pop-up's soft walls glow when lit inside, so keep inside light red and low and fit the quilted thermal pack in winter (reasoning). Cover the fridge, Victron, heater-controller, router and USB LEDs with red film or black tape.",
+      "red_strip": "Hella advises against a dimmer on its dual-colour strip, so a layer of LEE 027 film dims the red strip by the entry door if it is too bright (astro/red-film-truck-lamps).",
+      "truck_switches": "Before dark set the cab interior-light rocker (left of the lower button cluster, knee height) to OFF, not DOOR; owner reports say anything left on is cut by a roughly 20-minute battery saver. The bed and its cargo lamps are gone with the flatbed tray.",
+      "key_proximity": "Two owner threads blame the proximity key for waking interior or ambient lights; keep the key away or in a signal-blocking pouch.",
+      "access": "Work through the camper's entry door, which is not on the truck's body computer; open the cab only in daylight and do not lock or unlock with the fob during a session.",
+      "engine": "Do not start the engine or switch ignition on, which avoids DRLs, the instrument cluster and the 14 inch screen; the Orion XS charges only with the truck READY, so top up the bank by day.",
+      "cover": "Red gel or black tape on puddle lamps, ambient strips, switch backlighting and charge indicators in the cab.",
+      "not_found": "No Tundra 2022+ source for disabling welcome lighting, puddle lamps, DRL behaviour when parked or a screen-off procedure; Toyota's customisation table (generic) lists DRL and welcome-lamp on/off; North American manual and menus apply to an imported truck (reasoning)"
+    },
+    "set_up_site": {
+      "distance": "Tripod 3-5 m from the truck on vibration pads (plates on sand or soil), clear of the entry door, awning and footfall.",
+      "camper_north": "Park so the camper is on the scope's north side: from 3 m away Polaris (37-42 deg up in mainland Portugal) clears the raised roof, about 3.3 m above the ground (tray deck about 1.05 m plus 2,235 mm roof up; calculated), and the camper body blocks door and awning light. Roof down (about 2.6 m) it clears from closer still. Low northern sky is lost; the NINA plugin aligns without seeing Polaris.",
+      "heater": "Keep the scope upwind of the diesel heater's exhaust under the tray: warm air in the light path blurs stars (background knowledge).",
+      "wind": "Park with the camper upwind of the scope where the site allows; the Omegon tent screens the other sides.",
+      "levelling": "The camper's level does not matter to the scope; the tripod is levelled with its own legs."
+    },
+    "stowage": {
+      "astro_under_tray_box": "One under-tray box between the axles: Peli 1615 Air (mount head, counterweights, powerbox, mini-PC, cables), tripod bag with tarp, pads and plates, and the chair or windbreak if room allows. Heavy and low, near night temperature, reached from outside. Box sizes on the Alublack tray are still unknown.",
+      "camper_rear": "Telescope and tracker in Oklop soft bags, strapped on the floor in front of the rear dinette while driving or in the rear cupboards; telescope cover, River 3, SQM and one red torch by the entry door.",
+      "camper_front": "Orion-Tr converter in the battery bay with the Victron stack.",
+      "never": "Nothing heavy on the cabover bed or loose in the camper while driving."
+    }
   },
   "key_findings": [
-    "The deep-sky rig is best fed from the house battery: capacity is already aboard and a 245 Wh River 3 cannot carry a full winter night (450-1,000 Wh) within its 126 W DC limit.",
-    "The powerbox input window is 12-14 V while a LiFePO4 bank exceeds 14 V when charging, so either keep chargers off or fit the isolated Orion-Tr (12.2 V +/-0.2 V, 2 mV rms noise, 87 % efficient).",
-    "A power station carries 7-9 W of own overhead, as much as a mini-PC, so it is kept for the tracker rig and remote spots.",
-    "A fanless mini-PC (6-11 W) saves about 250-450 Wh per night against a laptop and lets the operator stay in the cab or tent; its price has risen to about EUR 529.",
-    "Never mount the scope on the vehicle; tripod 3-5 m away on pads, plates on soft ground.",
-    "Power figures: avoid cigarette-lighter plugs (about 10 A); 6 mm2 twin-core of 5-6 m, fused 25-30 A.",
-    "Red-only gear (torches, headlamp) cannot show white by accident; dual-colour lamps can. Single-button colour-cycling lamps should be avoided at the scope.",
-    "Pack heavy items low and forward; leave cases open by day after dew; Peli Air is the heaviest item at about 8 kg."
+    "The camper's 7.68 kWh house battery carries the deep-sky rig: a winter night of 450-1,000 Wh is 7-14 % of the usable 6.91 kWh, so the River 3 is only needed away from camp.",
+    "The rig gets its own fused SB50-class outlet low on the camper's rear wall, fed from the battery bay in 10 mm2; the general 12 V sockets and a long extension lead are not used (15-20 m of 6 mm2 drops about 0.9-1.2 V at 10 A).",
+    "The powerbox input window is 12-14 V. At night the camper bank rests below that (no sun, truck parked), so the isolated Orion-Tr matters mainly on hook-up nights and for isolating the rig from inverter and fridge noise.",
+    "The laptop stays at the dinette on its 100 W USB-C point as a remote client; the fanless mini-PC (6-11 W) at the mount runs NINA and PHD2 locally, about 250-450 Wh a night less than running the laptop at the scope.",
+    "Never mount the scope on the truck or camper: people moving inside, the fridge and wind rock it. Tripod 3-5 m away on pads, plates on soft ground.",
+    "With the camper on the scope's north side at 3 m or more, Polaris clears the raised roof (about 3.3 m above ground) and the camper screens door and awning light.",
+    "The pop-up's soft walls glow when lit from inside: inside light must be red and low during a session.",
+    "Red-only gear (torches, headlamp) cannot show white by accident; the sleep headlamps and dual-colour lamps can. The Hella strip's red is dimmed with LEE film, since Hella advises against its dimmer.",
+    "Pack heavy items low between the axles in an under-tray box; optics ride in soft bags inside the camper and need about an hour outside to cool before imaging."
   ],
   "open_questions": [
     "Which exact mount, telescope aperture, camera body, laptop and tracker does the owner have? Strap sizes, covers, cases, hoods and dummy battery all depend on it.",
     "Is observing visual as well as imaging? If imaging only, drop the chair (about 5 kg).",
-    "Will the truck have a dedicated astro outlet and a hidden blackout switch for door-triggered lamps? This is for the electrical designer.",
+    "Can FWC fit an outlet housing and cable gland low on the camper's rear wall, and is there a run from the battery bay?",
+    "Is there an under-tray box free for the Peli 1615 Air (828 x 467 x 280 mm) and the tripod bag once food, gas, fuel and tools are placed?",
+    "Does the camper router's Wi-Fi reach the scope through the aluminium walls? If not, the travel router or the mini-PC hotspot is needed.",
     "Does the owner want to measure laptop draw with NINA + PHD2 (USB-C meter) before deciding between mini-PC and laptop?",
     "Do any of the Tundra's welcome lights, puddle lamps and DRLs have a setting to disable them? Check on the truck at dusk.",
     "Mele price has more than doubled: buy it, pick a cheaper fanless N100/N150, or take the EAGLE6 instead?"
   ],
   "excluded": [
     "Camera, lenses, star tracker, telescope and GoTo mount: already owned, so no items.",
-    "Mounting the scope on the vehicle: arc-minute movement from people, wind and the fridge ruins polar alignment.",
+    "Mounting the scope on the truck, tray or camper: arc-minute movement from people inside, wind and the fridge ruins polar alignment.",
     "EcoFlow River 3 as the sole supply for the full GoTo rig: too small and DC-limited for a winter night.",
     "Celestron PowerTank Lithium Pro as top pack: only a 5 A telescope port and no USB-C PD (kept as runner-up).",
     "Omegon PowerTank 96k: out of stock and unregulated cigarette socket.",
@@ -84,6 +103,10 @@
     "Original Nitecore NU25: discontinued at the retailer checked.",
     "Wanderer Astro power boxes: no specs found.",
     "Astrospheric for Portugal: North American models.",
-    "Mounting on a pier or Berlebach Graviton: not needed for the loads described."
+    "Mounting on a pier or Berlebach Graviton: not needed for the loads described.",
+    "Laptop DC charger (astro/laptop-dc-charger, removed 2026-12-09): the camper's 100 W USB-C point at the dinette (power/usb-c-outlets-interior) does the job.",
+    "Hella EuroLED 75 red/white area lights (astro/red-area-light, removed 2026-12-09): duplicate of the white/red Hella strips at the galley, cabover and entry door (sleep/light-strip-white-red); film dims the red. Choose the EuroLED 75 with a PWM dimmer instead of the door strip if a dimmable red is wanted.",
+    "Separate field table (astro/field-table, removed 2026-12-09): the camp table (food/camp-table) is the shared table, and the laptop now works from the dinette.",
+    "Long 12 V extension lead from the camper's door socket: 15-20 m of 6 mm2 drops about 0.9-1.2 V at 10 A, too close to the powerbox's 12 V floor."
   ]
 }

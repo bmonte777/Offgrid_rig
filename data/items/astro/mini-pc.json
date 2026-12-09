@@ -5,7 +5,7 @@
   "name": "Mini-PC at the mount",
   "quantity": 1,
   "priority": "recommended",
-  "purpose": "A small fanless computer on the telescope that runs the imaging and guiding software. You control it from the cab or tent, so the laptop can stay warm and dry.",
+  "purpose": "A small fanless computer on the telescope that runs the imaging and guiding software. You control it from the camper's dinette, so the laptop stays warm and dry.",
   "why_this_one": "A fanless N100 mini-PC draws about 6-11 W against 30-60 W for a laptop, saving roughly 250-450 Wh per winter night and cutting USB runs to 0.5 m. A laptop at the scope still works as the alternative or spare controller, but takes the full rig to about 650-990 Wh per night.",
   "pick": {
     "make": "Mele",
@@ -40,7 +40,7 @@
     "zone": "carried",
     "notes": "Velcroed or bolted beside the powerbox on the scope."
   },
-  "install_notes": "Feed from a powerbox 12 V port through a 12 V to USB-C lead (Pegasus 2.1 mm male to USB-C, GBP 11); confirm PD negotiation first. NINA and PHD2 run locally so a dropped Wi-Fi link does not stop the sequence. Windows Remote Desktop host needs a Pro edition (background knowledge).",
+  "install_notes": "Feed from a powerbox 12 V port through a 12 V to USB-C lead (Pegasus 2.1 mm male to USB-C, GBP 11); confirm PD negotiation first. NINA and PHD2 run locally so a dropped Wi-Fi link does not stop the sequence. Windows Remote Desktop host needs a Pro edition (background knowledge). The laptop sits at the dinette on its 100 W USB-C point (power/usb-c-outlets-interior) as a remote client over the camper's Wi-Fi.",
   "runner_up": {
     "make": "PrimaLuceLab",
     "model": "EAGLE6",

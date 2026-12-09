@@ -5,7 +5,7 @@
   "name": "Vibration suppression pads",
   "quantity": 1,
   "priority": "recommended",
-  "purpose": "Pads under the tripod feet that damp vibration and stop the feet sinking on soft ground. The scope stands on the ground, never on the truck.",
+  "purpose": "Pads under the tripod feet that damp vibration and stop the feet sinking on soft ground. The scope stands on the ground, never on the truck or camper.",
   "why_this_one": "Celestron VSP pads are the pick with a confirmed EU price and stock. The maker claims about 50 % shorter vibration time; no imaging test data exists.",
   "pick": {
     "make": "Celestron",
@@ -30,7 +30,7 @@
     "zone": "carried",
     "notes": "In the Peli case or tripod bag."
   },
-  "install_notes": "Place the tripod 3-5 m from the truck, clear of the awning and footfall. Do not mount on the vehicle. Level the tripod with its legs. Hang the counterweight bag or power pack low between the legs.",
+  "install_notes": "Place the tripod 3-5 m from the truck, clear of the entry door, awning and footfall, and upwind of the diesel heater exhaust under the tray, whose warm air shimmers in the light path (background knowledge). With the camper on the north side at 3 m or more, Polaris (37-42 deg up in Portugal) clears the raised roof, about 3.3 m above the ground (calculated), and the camper body screens door and awning light. Do not mount on the vehicle. Level the tripod with its legs. Hang the counterweight bag or power pack low between the legs.",
   "runner_up": {
     "make": "Omegon",
     "model": "Vibration suppression pads for tripods",

@@ -33,9 +33,9 @@
   },
   "location": {
     "zone": "carried",
-    "notes": "Stored in the canopy."
+    "notes": "Folded in the camper's rear cupboard or the Peli case lid."
   },
-  "install_notes": "Park the scope horizontal with objective capped. Take cooled cameras, mini-PC and batteries into the canopy shade if the forecast exceeds the high 30s C. Cables to the truck need a drip loop with connectors off the ground. Valuables go back in the locked canopy when unattended; a cable lock deters only casual theft.",
+  "install_notes": "Park the scope horizontal with objective capped. Take cooled cameras, mini-PC and batteries into the camper's shade if the forecast exceeds the high 30s C. Cables to the camper need a drip loop with connectors off the ground. Valuables go back in the locked camper (or the camper safe) when unattended; a cable lock deters only casual theft.",
   "runner_up": {
     "make": "TeleGizmos",
     "model": "Standard (non-365) cover",

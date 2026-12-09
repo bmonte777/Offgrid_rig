@@ -6,7 +6,7 @@
   "quantity": 1,
   "priority": "optional",
   "purpose": "A pop-up tent used as a three-sided windbreak and stray-light screen around the mount.",
-  "why_this_one": "A ready-made pop-up observatory tent is the sourced option. The truck parked upwind is the zero-weight first line.",
+  "why_this_one": "A ready-made pop-up observatory tent is the sourced option. The camper parked upwind, about 3.3 m tall with the roof up, is the zero-weight first line.",
   "pick": {
     "make": "Omegon",
     "model": "Tent Observatory",
@@ -28,9 +28,9 @@
   },
   "location": {
     "zone": "carried",
-    "notes": "Packed flat in the canopy."
+    "notes": "Packed flat in the astro under-tray box or the camper's rear cupboard."
   },
-  "install_notes": "Pop-up tents of this size typically weigh several kilograms (estimate); check against payload.",
+  "install_notes": "Pop-up tents of this size typically weigh several kilograms (estimate); weight is shown for information.",
   "runner_up": {
     "make": "Explore Scientific",
     "model": "Mobile Pop-Up Observatory Tent",

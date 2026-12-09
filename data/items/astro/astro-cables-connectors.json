@@ -5,8 +5,8 @@
   "name": "Cables and connectors kit",
   "quantity": 1,
   "priority": "essential",
-  "purpose": "The short leads and adapters that tie the rig together: power to the mount, camera and focuser, dew straps, and the connector scheme to the truck lead.",
-  "why_this_one": "One connector scheme keeps it simple: Anderson or XT60 class for the truck feed, GX12 to the mount, 5.5 x 2.1 mm centre-positive for cameras and RCA for dew straps. Silicone leads stay flexible in the cold.",
+  "purpose": "The short leads and adapters that tie the rig together: power to the mount, camera and focuser, dew straps, and the connector scheme to the camper's astro lead.",
+  "why_this_one": "One connector scheme keeps it simple: Anderson or XT60 class for the camper feed, GX12 to the mount, 5.5 x 2.1 mm centre-positive for cameras and RCA for dew straps. Silicone leads stay flexible in the cold.",
   "pick": {
     "make": null,
     "model": "Powerpole/XT60 kit, GX12 mount lead, 5.5 x 2.1 mm and RCA adapters",

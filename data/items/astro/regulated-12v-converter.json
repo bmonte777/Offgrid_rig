@@ -5,7 +5,7 @@
   "name": "Isolated DC-DC converter (regulated 12 V feed)",
   "quantity": 1,
   "priority": "recommended",
-  "purpose": "Turns the truck's house-battery voltage into a clean, steady 13 V for the astro gear and isolates it from the charger, fridge and inverter noise. It protects the powerbox from the high voltage seen while charging.",
+  "purpose": "Turns the camper's house-battery voltage into a clean, steady 13 V for the astro gear and isolates it from charger, fridge and inverter noise. It protects the powerbox from the high voltage seen while charging.",
   "why_this_one": "A LiFePO4 bank sits above 14 V during charging, outside the powerbox's 12-14 V window. The Victron Orion-Tr holds 12.2 V +/-0.2 V with 2 mV rms noise and galvanic isolation.",
   "pick": {
     "make": "Victron",
@@ -37,10 +37,10 @@
     "eu_availability": "Offgridtec, 1-3 working days; widely stocked by Victron dealers"
   },
   "location": {
-    "zone": "camper_rear",
-    "notes": "Inside the canopy next to the astro outlet at the rear."
+    "zone": "camper_front",
+    "notes": "In the battery bay under the front dinette, beside the Victron stack, feeding the astro outlet on the rear wall."
   },
-  "install_notes": "Set output to about 13.0 V. Fit next to the astro outlet. The 87 % efficiency adds about 13 % to the energy drawn from the house battery. The 12/12-18 terminals take 16 mm2. Not intended for battery charging.",
+  "install_notes": "Set output to about 13.0-13.2 V to cover the roughly 0.4 V drop to the scope. Fit in the battery bay beside the Victron stack. The 87 % efficiency adds about 13 % to the energy drawn from the house battery. The 12/12-18 terminals take 16 mm2. Not intended for battery charging. The camper's bank seldom charges at night (no sun, truck parked), so the converter matters most on hook-up nights and for isolating the rig from inverter and fridge noise.",
   "runner_up": {
     "make": "Victron",
     "model": "Orion-Tr 12/12-9 (110 W)",

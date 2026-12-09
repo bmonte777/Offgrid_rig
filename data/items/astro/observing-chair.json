@@ -6,7 +6,7 @@
   "quantity": 1,
   "priority": "optional",
   "purpose": "A light, height-adjustable wooden chair for set-up and visual observing.",
-  "why_this_one": "The Geoptik Nadira is 4.9 kg, EU-made and adjusts from 23 to 78 cm. It can be dropped for imaging-only trips to save about 5 kg, since the truck's camp chairs suffice then.",
+  "why_this_one": "The Geoptik Nadira is 4.9 kg, EU-made and adjusts from 23 to 78 cm. It can be dropped for imaging-only trips to save about 5 kg, since the camp chairs (food/camp-chairs-adult) suffice then.",
   "pick": {
     "make": "Geoptik",
     "model": "Nadira",
@@ -32,7 +32,7 @@
   },
   "location": {
     "zone": "carried",
-    "notes": "In the canopy."
+    "notes": "Folded in the astro under-tray box or the camper's rear cupboard."
   },
   "install_notes": "Folded dimensions not retrieved.",
   "runner_up": {

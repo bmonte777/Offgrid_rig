@@ -6,7 +6,7 @@
   "quantity": 1,
   "priority": "recommended",
   "purpose": "A roll-up shield that extends the front of the telescope tube to slow dew forming and cut stray light.",
-  "why_this_one": "A flexible shield stores flat against the canopy wall and costs far less than an aluminium one. Refractors use their own sliding shield.",
+  "why_this_one": "A flexible shield stores flat in a case lid and costs far less than an aluminium one. Refractors use their own sliding shield.",
   "pick": {
     "make": "Celestron",
     "model": "Flexible dew shield (6/8 inch SCT)",
@@ -29,8 +29,8 @@
     "eu_availability": "Teleskop-Express"
   },
   "location": {
-    "zone": "camper_wall_left",
-    "notes": "Stored flat against the canopy wall."
+    "zone": "carried",
+    "notes": "Stored flat in the Peli case lid or with the telescope's soft bag."
   },
   "install_notes": "Buy the size that matches the owner's tube.",
   "runner_up": {

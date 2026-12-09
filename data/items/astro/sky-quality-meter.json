@@ -31,10 +31,10 @@
     "eu_availability": "Teleskop-Express, Astronome.fr, Skypoint, Telescopiomania"
   },
   "location": {
-    "zone": "cab_front",
-    "notes": "Cab door pocket."
+    "zone": "carried",
+    "notes": "With the red torch by the camper's entry door."
   },
-  "install_notes": "Take readings away from the truck and its lights.",
+  "install_notes": "Take readings away from the truck and camper lights.",
   "runner_up": {
     "make": "Unihedron",
     "model": "SQM-LU (USB)",

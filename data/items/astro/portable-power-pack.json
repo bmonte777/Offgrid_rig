@@ -4,8 +4,8 @@
   "subcategory": "Power & data",
   "name": "Portable power pack for the light star-tracker rig",
   "quantity": 1,
-  "priority": "recommended",
-  "purpose": "A small LiFePO4 power station that runs the star-tracker rig, or the deep-sky rig when set up away from the truck. Its USB-C port can also run a laptop or mini-PC.",
+  "priority": "optional",
+  "purpose": "A small LiFePO4 power station that runs the star-tracker rig away from the camper, for a hike to a darker ridge or a set-up beyond the lead. Its USB-C port can also run a laptop or mini-PC.",
   "why_this_one": "EcoFlow River 3 holds 245 Wh, covers one tracker night with margin, gives a regulated 12.6 V/10 A socket and 100 W USB-C PD, and works down to -10 C. The house battery is better for the full rig.",
   "pick": {
     "make": "EcoFlow",
@@ -37,9 +37,9 @@
   },
   "location": {
     "zone": "carried",
-    "notes": "Stowed in the canopy; hang it low between the tripod legs at the scope."
+    "notes": "In the camper's rear cupboard; at the scope, hang it low between the tripod legs."
   },
-  "install_notes": "Mind the DC port's start-current warning when camera cooler, mount and heaters start together. The 126 W DC limit is tight for the full rig. Keep it from sitting on frosty ground. Can be omitted when only the deep-sky rig is carried and the truck is always beside the mount (-3.5 kg).",
+  "install_notes": "Mind the DC port's start-current warning when camera cooler, mount and heaters start together. The 126 W DC limit is tight for the full rig. Keep it off frosty ground. At camp the camper's astro outlet runs the deep-sky rig, so this pack is only for the tracker rig away from the truck; leave it at home otherwise (-3.5 kg).",
   "runner_up": {
     "make": "Celestron",
     "model": "PowerTank Lithium Pro (158.7 Wh)",
