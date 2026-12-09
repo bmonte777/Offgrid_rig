@@ -1,21 +1,29 @@
 {
   "category": "comms",
   "title": "Communications, navigation, safety & medical",
-  "summary": "Layered, redundant communications: a Starlink Mini and a 5G router on the canopy roof for data, a Garmin inReach Messenger Plus and a GPSMAP H1i Plus handheld for satellite messaging and SOS, a subscription-free PLB as the last resort, plus PMR446, CB, ham and mesh radios and two broadcast receivers. A rugged Samsung tablet on a RAM mount is the main navigator with offline apps, backed by the handheld GPS, a paper atlas and a compass. Safety is three extinguishers (AVD for the battery bay, aerosol stick in the cab, ABC powder by the kitchen), a fire blanket, gas, CO and smoke alarms, and a modular medical system built on the Lifesystems Mountain Leader Pro with bleeding-control, splint, burn, dental, diagnostics, paediatric and medication modules. The whole category is a small share of the 680 kg payload; Starlink is the only large power load and should be scheduled off overnight.",
+  "summary": "Layered, redundant communications: a Starlink Mini and a 7-in-1 antenna on the camper's pop-up roof feed a 5G router in the battery bay below, a Garmin inReach Messenger Plus and a GPSMAP H1i Plus handheld give satellite messaging and SOS, and a subscription-free PLB is the last resort, plus PMR446, CB, ham and mesh radios and two broadcast receivers. The cab roof is under the cabover, so the CB and ham antennas move to the front winch bumper, and cab devices (tablet, dashcam, inReach) charge from the truck's switched 12 V while the camper's kit runs on the house battery. Safety now centres on the camper: the AVD extinguisher by the battery bay, ABC powder and the fire blanket at the entry door by the galley, gas, CO and smoke alarms on the fixed walls, and a door alarm on the camper and under-tray boxes. The modular medical system (Lifesystems Mountain Leader Pro with bleeding-control, splint, burn, dental, diagnostics, paediatric and medication modules) lives in a camper cupboard by the door, with the grab bag, PLB and day doses in the cab. Hand tools and spares were refitted with recovery in Task 8.",
   "budgets": {
     "weight_kg": {
-      "sum_of_item_weights_in_this_folder": 38.1,
+      "sum_of_item_weights_in_this_folder": 37.6,
       "of_which_optional_items": 11.2,
       "by_subcategory_kg": {
         "Communications": 10.0,
         "Medical": 6.6,
         "Navigation": 4.6,
-        "Safety & security": 16.8
+        "Safety & security": 16.3
       },
-      "notes_estimate_for_whole_category": "about 34 kg (range 30-38 kg), about 5% of the payload; follow-up pass kept this figure",
+      "notes_estimate_for_whole_category": "about 34 kg (range 30-38 kg) in the notes; tools/check_items.py counts 37.6 kg of known item weights after the duplicate headlamp line was removed (Task 9)",
       "basis": "item weights, many of them estimates (safe, tablet mount, antennas, medical modules); Starlink cable and mount (about 0.4-0.6 kg), CB foot/bracket/coax (about 1.0 kg) and the second bleeding-control set are only partly counted; steering lock (about 2 kg) not researched and not included",
-      "heaviest_items": "cab safe about 5 kg (estimate), ABC powder extinguisher 3.5 kg, tablet mount 2.5 kg (estimate), AVD unit 1.9 kg (estimate), 7-in-1 antenna 1.7 kg (retailer figure)",
-      "optional_items_note": "the AED (1.1 kg) and satellite phone (0.25 kg) are counted in the optional subtotal"
+      "heaviest_items": "camper safe about 5 kg (estimate), ABC powder extinguisher 3.5 kg, tablet mount 2.5 kg (estimate), AVD unit 1.9 kg (estimate), 7-in-1 antenna 1.7 kg (retailer figure)",
+      "optional_items_note": "the AED (1.1 kg) and satellite phone (0.25 kg) are counted in the optional subtotal",
+      "by_place_kg": {
+        "cab (front and rear)": 14.5,
+        "camper interior": 16.3,
+        "camper roof": 2.8,
+        "front bumper": 1.3,
+        "carried": 2.1,
+        "underbody": 0.1
+      }
     },
     "power_continuous_and_daily": {
       "always_on": {
@@ -90,33 +98,48 @@
         "meteoblue": "not researched"
       },
       "trackers": "PAJ Power Finder 4G and Invoxia subscription prices not found"
+    },
+    "storage_with_camper": {
+      "camper_roof": "Starlink Mini on a quick-release mount and the 7-in-1 antenna, cables in a service loop with the solar wiring",
+      "camper_battery_bay": "5G router, door-alarm control unit; AVD extinguisher on the dinette front beside it",
+      "camper_entry_and_galley": "ABC powder extinguisher, fire blanket, gas alarm, main first-aid box and medical modules, medication stock",
+      "camper_walls_and_beds": "Ei650 smoke alarm on the fixed upper wall, Ei208D at the cabover bed (second Ei208D at the dinette is sleep/co-alarm), camper safe in a seat box",
+      "cab": "navigation tablet on the RAM mount, inReach, CB and ham radio, dashcam, fire stick, grab bag (PLB, H1i Plus, crank radio, documents, SSD, bleeding-control kit, day doses), AED and atlas on the rear floor and seat backs",
+      "front_bumper": "CB whip (driver side) and ham NMO antenna (passenger side)"
     }
   },
   "key_findings": [
     "Starlink Mini 2 (announced 10 Nov 2026, 1.6 kg incl. battery) is not available in the EU, has no EUR price and no confirmed EU launch; the original Mini (1.10 kg, EUR 199, 12-48 V DC) stays the pick.",
     "The Mini draws 25-40 W by the datasheet but an independent test saw about 50-55 W; scheduling it off overnight is the biggest power saving in the category (24 h use costs 600-1,300 Wh/day).",
-    "Always-on loads are only about 5.6 W (router, gas alarm, WiPro alarm), about 136 Wh/day.",
-    "Redundant emergency chain: inReach Messenger Plus (Iridium two-way), GPSMAP H1i Plus (second inReach for the walking party), PLB1 (Cospas-Sarsat, no subscription), each with its own battery.",
+    "The camper's pop-up roof carries the solar panels and lifts: the Starlink and 5G antenna go on it only with FWC's approval of the mounting points and a cable service loop for the roof lift.",
+    "The battery bay is directly below the roof, so the Starlink and router cable runs are short and voltage drop is small.",
+    "The cab roof is covered by the cabover, so there is no roof ground plane for the CB or ham antennas; both move to the steel winch bumper.",
+    "Cab devices charge from the truck's switched 12 V (they never drain the hybrid's small battery when parked); camper devices run from the house battery.",
+    "Always-on loads are only about 5.6 W (router, gas alarm, door alarm), about 136 Wh/day.",
+    "Redundant emergency chain: inReach Messenger Plus (Iridium two-way), GPSMAP H1i Plus (second inReach for the walking party), PLB1 (Cospas-Sarsat, no subscription), each with its own battery. The cabover blocks the sky straight up, so the inReach sits low on the dash or goes outside at camp.",
     "The GPSMAP 67i is superseded by the H1i Plus (290 g, about EUR 900); the 67i remains cheaper while stocks last (EUR 589).",
     "A paused inReach plan keeps SOS active free for up to 12 months in Germany, which suits the second device.",
-    "Lithium fires: the notes found no test standard for extinguishing lithium batteries; AVD is a specialist backup, with powder and the aerosol stick covering the more likely fuel, cooking and electrical fires.",
-    "Particulate masks give no protection against carbon monoxide or smoke gases; adult FFP3 masks will not seal on small children, so distance and leaving early are the real protection.",
-    "A CO alarm in the rooftop tent matters whenever the petrol heater ducts into it; a smoke alarm in a canopy is of limited use and the Ei650's 40 C limit may be exceeded in summer.",
-    "Tracker and perimeter alarm limits: PAJ and Invoxia need mobile networks and a subscription; no reviewed camp perimeter alarm with EU availability was found.",
-    "The cab safe (about 5 kg, estimate) is the heaviest discretionary item.",
+    "With a diesel heater, an LPG hob and a gas water heater in a small camper, CO is the main hazard: the Thitronik CO sensor near the ceiling plus an Ei208D at each bed.",
+    "Lithium fires: the notes found no test standard for extinguishing lithium batteries; AVD is a specialist backup by the battery bay, with powder and the aerosol stick covering the more likely fuel, cooking and electrical fires.",
+    "Particulate masks give no protection against carbon monoxide or smoke gases; adult FFP3 masks will not seal on small children, so distance and leaving early are the real protection. The camper's fabric pop-up walls let smoke in.",
+    "Tracker and perimeter alarm limits: PAJ and Invoxia need mobile networks and a subscription; no reviewed camp perimeter alarm with EU availability was found. The tray and camper are aluminium, so the magnetic tracker goes on the steel chassis.",
+    "One safe is enough: the EU-sold Mobil-Safe in the camper or the US-import Tundra console vault (vehicle/console-safe).",
     "Wilderness-medicine opinion on AEDs is split; the item is optional and CPR training matters more.",
-    "Mapping stack on the tablet: OsmAnd one-time as the offline workhorse, Gaia GPS for worldwide layers, Wikiloc for Iberian tracks; the Trans Euro Trail is a motorcycle route and will not fit every section for a full-size truck with a rooftop tent."
+    "Mapping stack on the tablet: OsmAnd one-time as the offline workhorse, Gaia GPS for worldwide layers, Wikiloc for Iberian tracks; the Trans Euro Trail is a motorcycle route and many sections will not suit a full-size truck carrying a camper."
   ],
   "open_questions": [
+    "Where can the FWC pop-up roof take the Starlink mount and the 7-in-1 antenna, and can the roof be lowered with both fitted (ask FWC)?",
+    "Does the FWC Hawk Flatbed come with a factory LP/CO detector? If so, is the Thitronik gas alarm still wanted?",
+    "Camper safe or vehicle console safe (pick one)?",
     "Does any adult have cardiac risk factors, which would justify the optional AED (HeartSine 350P about EUR 1,297, 1.1 kg)?",
     "Is anyone in the family licensed for amateur radio? Without a licence the ham radios, antenna and handheld should be dropped.",
     "Will CB (27 MHz) really be used? If the truck mostly travels alone, drop the CB radio and antenna.",
     "Should the optional Iridium satellite phone (about EUR 2,020) be kept at all?",
     "Which medicines and doses does the family doctor approve for the medication pouch and the physician-directed emergency items (auto-injector, inhaler, antibiotics)?",
     "Choose the Starlink plan: Roam 100 GB (EUR 45/month), Unlimited (EUR 95/month) or pause to standby (EUR 10/month).",
-    "Where will the 7-in-1 antenna and Starlink be mounted given the canopy roof and rooftop tent layout, and is a steering lock wanted (not researched)?",
-    "Are two broadcast receivers receivers (PL-990x plus MMR-99 DAB, about 1.7 kg) worth the weight, or would only the lighter PL-330 (EUR 98) do?",
-    "How many children and what ages, for the paediatric module, child respirators (age 4+), child headlamps and splint sizes?"
+    "Is a steering lock wanted (not researched)?",
+    "Are two broadcast receivers (PL-990x plus MMR-99 DAB, about 1.7 kg) worth it, or would only the lighter PL-330 (EUR 98) do?",
+    "How many children and what ages, for the paediatric module, child respirators (age 4+) and splint sizes?"
   ],
   "excluded": [
     "Starlink Mini 2: not available in the EU, no EUR price, 1.6 kg (kept as a note in the Starlink item).",
@@ -133,6 +156,9 @@
     "Firexo 2 L, Gloria F 2 GM Kfz and water-mist extinguishers: agent type or weight unresolved, or none found at EU retailers.",
     "Pyrotechnic flares: replaced by an LED electronic flare with no expiry.",
     "Perimeter alarm kits: seller listings only, no independent test; a PIR kit is mentioned only as an outer tripwire.",
-    "BlackVue Elite 9: more than twice the Viofo price for the same job."
+    "BlackVue Elite 9: more than twice the Viofo price for the same job.",
+    "Comms headlamp set (Petzl Actik Core plus child lamps): a duplicate of sleep/headlamp-adult and sleep/headlamp-kids, which have sourced prices; removed in Task 9.",
+    "CB and ham antennas on the cab roof or camper roof: the cab roof is under the cabover and the camper roof lifts and carries the solar panels.",
+    "Magnetic tracker on the tray or camper: both are aluminium."
   ]
 }

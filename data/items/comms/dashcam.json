@@ -35,9 +35,9 @@
   },
   "location": {
     "zone": "cab_front",
-    "notes": "Windscreen behind the mirror; rear camera in the canopy window or tailgate."
+    "notes": "Windscreen behind the mirror; the rear camera moves to the camper's rear wall or the tray's rear bar, because the camper hides the cab's rear window."
   },
-  "install_notes": "Hard-wire to a fused switched feed.",
+  "install_notes": "Hard-wire to a fused switched feed on the truck's 12 V. The rear camera cable must reach about 6-7 m from the windscreen to the back of the camper (estimate) through a plug at the tray-camper joint, so check Viofo's longest rear cable or an extension before buying.",
   "runner_up": {
     "make": "BlackVue",
     "model": "Elite 9 2CH",
@@ -49,7 +49,8 @@
   "gaps": [
     "Weight and driving/parking power draw not found; draw is an estimate.",
     "BlackVue weight not found.",
-    "Weight 0.4 kg is the first-pass estimate for a 3-channel dashcam with wiring (not this model)."
+    "Weight 0.4 kg is the first-pass estimate for a 3-channel dashcam with wiring (not this model).",
+    "Rear camera cable length to the camper's rear not checked."
   ],
   "sources": [
     "heise Preisvergleich Viofo A329S",

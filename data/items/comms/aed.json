@@ -32,7 +32,7 @@
   },
   "location": {
     "zone": "cab_rear",
-    "notes": "Cab, reachable without unloading."
+    "notes": "Rear cab floor, reachable without opening the camper."
   },
   "install_notes": "Pads and battery have expiry dates; the unit self-tests.",
   "runner_up": {

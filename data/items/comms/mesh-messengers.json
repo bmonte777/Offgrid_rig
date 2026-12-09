@@ -25,7 +25,7 @@
     },
     "specs": {
       "region": "EU_868",
-      "suggested_set": "1 T-Deck Plus in the cab, 2-3 SenseCAP T1000-E cards carried by family members, optionally one node with an external 868 MHz antenna on the canopy rack",
+      "suggested_set": "1 T-Deck Plus in the cab, 2-3 SenseCAP T1000-E cards carried by family members, optionally one fixed node with an external 868 MHz antenna on the camper's front corner",
       "t1000e": "IP65 with GPS",
       "realistic_range": "1-5 km in terrain, tens of km line of sight (unverified)",
       "allowance_for_four_nodes_kg": 0.3
@@ -34,9 +34,9 @@
   },
   "location": {
     "zone": "cab_front",
-    "notes": "T-Deck Plus in the cab; trackers carried."
+    "notes": "T-Deck Plus in the cab; trackers carried; an optional fixed node high on the camper's front corner."
   },
-  "install_notes": "An optional rack node needs an external 868 MHz antenna and a power feed.",
+  "install_notes": "An optional fixed node needs an external 868 MHz antenna and a small fused feed from the camper's house battery.",
   "runner_up": {
     "make": "Seeed",
     "model": "SenseCAP T1000-E",

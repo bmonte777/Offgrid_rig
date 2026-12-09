@@ -1,11 +1,11 @@
 {
-  "id": "canopy-alarm",
+  "id": "camper-alarm",
   "category": "comms",
   "subcategory": "Safety & security",
-  "name": "Canopy and door alarm (Thitronik WiPro III)",
+  "name": "Camper door alarm (Thitronik WiPro III)",
   "quantity": 1,
   "priority": "recommended",
-  "purpose": "A wireless alarm that watches the canopy doors and tailgate with magnetic contacts so the family can sleep inside with it armed. A radio cable loop protects chairs, table and the satellite dish at camp.",
+  "purpose": "A wireless alarm that watches the camper's entry door and the under-tray box lids with magnetic contacts, so the family can sleep inside with it armed. A radio cable loop protects chairs, table and the satellite dish at camp.",
   "why_this_one": "It does what a separate perimeter alarm would do at about 0.13 W standby, with a 102 dB siren. No trustworthy stand-alone camp perimeter alarm was found.",
   "pick": {
     "make": "Thitronik",
@@ -33,10 +33,10 @@
     "eu_availability": null
   },
   "location": {
-    "zone": "cab_front",
-    "notes": "Control unit in the cab; magnetic contacts on the canopy doors and tailgate."
+    "zone": "camper_body",
+    "notes": "Control unit in the camper's battery bay on house power; magnetic contacts on the entry door and the under-tray box lids."
   },
-  "install_notes": "Works with or without CAN bus; vehicle-specific versions may be needed (its table lists European vans).",
+  "install_notes": "Run it in stand-alone mode without the CAN bus: the camper has no vehicle bus, and the cab stays on Toyota's own alarm (design note). Thitronik's vehicle tables list European vans, so ask Thitronik about a stand-alone install in a demountable camper.",
   "runner_up": {
     "make": null,
     "model": "Portable PIR driveway/perimeter alarm kit",
@@ -47,7 +47,7 @@
   "confidence": "partly_sourced",
   "gaps": [
     "Price not found.",
-    "Tundra compatibility not confirmed.",
+    "Stand-alone use in a demountable camper not confirmed with Thitronik.",
     "No reviewed perimeter alarm found."
   ],
   "sources": [

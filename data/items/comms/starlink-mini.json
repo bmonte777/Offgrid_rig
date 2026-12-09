@@ -37,9 +37,9 @@
   },
   "location": {
     "zone": "camper_roof",
-    "notes": "Fixed flat mount on the canopy roof or rack beside the rooftop tent, on a quick-release so the dish can sit on its 15 m cable away from trees."
+    "notes": "Low-profile mount on the camper's pop-up roof beside the solar panels for use on the move, on a quick-release so the dish can come off and sit on its 15 m cable in a clear spot away from trees."
   },
-  "install_notes": "Feed from a fused 12 V house-battery circuit; the dish takes 12-48 V directly, so no inverter is needed. On a long 12 V run use a 12 V to 24/30 V step-up or a 100 W USB-C PD outlet with a PD-to-barrel cable near the dish to avoid voltage drop (unverified). Schedule it off overnight: that is the biggest single power saving in this category. A Roam plan is needed for in-motion use and can be paused to the standby tier. Cable and mount allowance about 0.4-0.6 kg (estimate, not in the 1.10 kg).",
+  "install_notes": "Feed from a fused 12 V circuit on the camper's DC distribution; the dish takes 12-48 V directly, so no inverter is needed. The run from the battery bay up to the roof is short, so voltage drop is small; if the dish is used far from the camper on its 15 m cable, a 12 V to 24/30 V step-up or a 100 W USB-C PD outlet with a PD-to-barrel cable helps (unverified). The cable must pass through a service loop that lets the roof lift: ask FWC, and route it with the solar wiring. Place it where it will not shade the panels (design note). Schedule it off overnight: that is the biggest single power saving in this category. A Roam plan is needed for in-motion use and can be paused to the standby tier. Cable and mount allowance about 0.4-0.6 kg (estimate, not in the 1.10 kg).",
   "runner_up": {
     "make": "Starlink",
     "model": "Standard (Gen 3)",
@@ -53,7 +53,8 @@
     "Real-world draw conflicts: 25-40 W datasheet vs about 50-55 W independent test vs 18 W app reading; draw_w and daily_wh use the datasheet upper bound.",
     "price_basis incl_vat is assumed for the Portuguese consumer price; the price comes from a secondary site that uses referral links.",
     "Standard dish EUR price not found.",
-    "Specific flat or magnetic mount and step-up cable, with weights and prices, not researched; cable and mount weight is an estimate."
+    "Specific flat or magnetic mount and step-up cable, with weights and prices, not researched; cable and mount weight is an estimate.",
+    "Roof mount position on the FWC lid, and whether the roof can be lowered with the dish mounted, not confirmed."
   ],
   "sources": [
     "drohnen.de Starlink hardware comparison (27 Oct 2026)",

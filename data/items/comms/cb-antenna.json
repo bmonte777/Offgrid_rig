@@ -5,8 +5,8 @@
   "name": "CB antenna and mount (Sirio Turbo 2000 PL)",
   "quantity": 1,
   "priority": "optional",
-  "purpose": "The 144 cm whip antenna that gives the CB radio its range, mounted at the front corner of the canopy rack or the bonnet edge. The whip tilts down under trees and in car parks.",
-  "why_this_one": "It is the usual compromise between range and height, tilts 90 degrees and detaches for car washes, and costs about EUR 55. The 95 cm Omega 27 is the short choice if height under the rooftop tent is critical.",
+  "purpose": "The 144 cm whip antenna that gives the CB radio its range, mounted on the front winch bumper because the cab roof sits under the camper's cabover. The whip tilts down under trees and in car parks.",
+  "why_this_one": "It is the usual compromise between range and height, tilts 90 degrees and detaches for car washes, and costs about EUR 55. The 95 cm Omega 27 is the short choice if the whip must stay below the cabover nose.",
   "pick": {
     "make": "Sirio",
     "model": "Turbo 2000 PL",
@@ -32,16 +32,16 @@
     "eu_availability": null
   },
   "location": {
-    "zone": "camper_roof",
-    "notes": "Driver-side front corner of the canopy rack or bonnet/wing edge, below the rooftop-tent line."
+    "zone": "front_bumper",
+    "notes": "On a stainless bracket at the driver-side corner of the steel winch bumper, ahead of the cabover nose."
   },
-  "install_notes": "Fit on a PL foot bolted to a stainless bracket and bond to the body for a ground plane. Foot, bracket and 4-5 m of coax add about 1.0 kg (estimate, not in the 0.54 kg). No purpose-made bonnet-lip bracket for the Tundra was found.",
+  "install_notes": "The cab roof is under the camper's cabover and the camper's pop-up roof lifts, so the bumper or a bonnet-lip bracket is the only clear spot. Fit on a PL foot bolted to a stainless bracket and bond it to the chassis for a ground plane. Foot, bracket and 4-5 m of coax add about 1.0 kg (estimate, not in the 0.54 kg). No purpose-made Tundra bracket was found; check that the bumper has a spare tab once the bumper is chosen.",
   "runner_up": {
     "make": "Sirio",
     "model": "Omega 27 (95 cm)",
     "price_eur": 48.99,
     "weight_kg": null,
-    "why": "Choose it if overall height with the rooftop tent matters; shorter whip, less range."
+    "why": "Choose it if the whip must stay below the cabover nose when folded; shorter whip, less range."
   },
   "confidence": "partly_sourced",
   "gaps": [

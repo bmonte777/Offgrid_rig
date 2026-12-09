@@ -31,8 +31,8 @@
     "eu_availability": null
   },
   "location": {
-    "zone": "cab_front",
-    "notes": "Cab footwell box or insulated drawer, with the medication pouch."
+    "zone": "camper_rear",
+    "notes": "With the medication pouch in the camper cupboard; fever and allergy doses for the day ride in the cab grab bag."
   },
   "install_notes": "Keep medicines out of heat and sun. Include a written card with each child's weight, allergies and regular medicines.",
   "runner_up": {

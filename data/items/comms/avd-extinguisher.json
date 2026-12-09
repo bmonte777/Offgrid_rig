@@ -32,9 +32,9 @@
   },
   "location": {
     "zone": "camper_front",
-    "notes": "Bracketed inside the canopy door next to the house battery and inverter."
+    "notes": "On a bracket on the front dinette, beside the battery bay that holds the house batteries and the MultiPlus-II."
   },
-  "install_notes": "Mount on a bracket where it can be reached without reaching across the battery bay.",
+  "install_notes": "Mount it where it can be reached from the entry door without leaning over the open battery bay.",
   "runner_up": {
     "make": "Lith-Ex",
     "model": "1 L AVD",

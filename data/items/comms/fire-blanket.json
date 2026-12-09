@@ -29,10 +29,10 @@
     "eu_availability": null
   },
   "location": {
-    "zone": "camper_wall_left",
-    "notes": "Inside the kitchen-side canopy door."
+    "zone": "camper_rear",
+    "notes": "Inside the entry door next to the galley hob, where it can also be grabbed for the outdoor stove under the awning."
   },
-  "install_notes": "Mount in its rigid box where it can be pulled from outside.",
+  "install_notes": "Mount it in its rigid box on the cupboard face by the door, so it can be pulled from inside or by reaching in from the doorway.",
   "runner_up": {
     "make": "Gloria",
     "model": "GLD 120 (1.2 x 1.2 m)",

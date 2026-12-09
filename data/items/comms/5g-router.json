@@ -36,9 +36,9 @@
   },
   "location": {
     "zone": "camper_front",
-    "notes": "Inside the canopy electrical bay or behind the rear seat."
+    "notes": "In the camper's battery bay under the front dinette seat, beside the DC distribution and below the roof antenna."
   },
-  "install_notes": "Feed from a fused 12 V house-battery circuit. The WAN port can take the Starlink Mini's Ethernet for automatic failover (unverified). Use one Portuguese home data SIM and one EU-roaming data SIM (or a SIM-format eSIM adapter); keep phone travel eSIMs as a third path.",
+  "install_notes": "Feed from a fused 12 V circuit on the camper's DC distribution (house battery). The WAN port can take the Starlink Mini's Ethernet for automatic failover (unverified). Use one Portuguese home data SIM and one EU-roaming data SIM (or a SIM-format eSIM adapter); keep phone travel eSIMs as a third path.",
   "runner_up": {
     "make": "Peplink",
     "model": "MAX BR1 Pro 5G",

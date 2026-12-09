@@ -35,9 +35,9 @@
   },
   "location": {
     "zone": "cab_front",
-    "notes": "Dash or A-pillar with clear sky view (Iridium needs sky), on USB power; paired to the navigation tablet for typing."
+    "notes": "Low on the dash against the windscreen for a clear sky view (the cabover blocks the sky straight up); on the cab USB-C; paired to the navigation tablet. Clip it outside at camp."
   },
-  "install_notes": "Pair with the tablet for easy typing. Each inReach device needs its own plan; plan prices are in _category.json under subscriptions_and_apps. Keep it charged from the cab USB or a power bank.",
+  "install_notes": "Pair with the tablet for easy typing. Each inReach device needs its own plan; plan prices are in _category.json under subscriptions_and_apps. Keep it charged from the cab USB-C or a power bank. Iridium needs open sky: under the cabover, dash placement or clipping it outside matters.",
   "runner_up": {
     "make": "Garmin",
     "model": "inReach Mini 3 Plus",

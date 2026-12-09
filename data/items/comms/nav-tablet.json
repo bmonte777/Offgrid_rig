@@ -35,7 +35,7 @@
     "zone": "cab_front",
     "notes": "Passenger-side seat-rail mount, clear of airbags and the factory 14-inch screen."
   },
-  "install_notes": "Fed by USB-C PD from the house battery. See the tablet mount item.",
+  "install_notes": "Fed by USB-C PD from the truck's switched 12 V or its cab USB-C ports, so it charges while driving and never drains the hybrid's small 12 V battery when parked; at camp it charges from the camper's USB-C outlets. See the tablet mount item.",
   "runner_up": {
     "make": "Garmin",
     "model": "Tread 2 Overland Edition (8 inch)",

@@ -5,7 +5,7 @@
   "name": "Battery smoke and CO alarms (Ei650 and Ei208D)",
   "quantity": 1,
   "priority": "recommended",
-  "purpose": "A sealed 10-year smoke alarm for the canopy and a carbon monoxide alarm that moves into the rooftop tent at night. The CO alarm is the one that matters whenever the petrol heater ducts into the tent.",
+  "purpose": "A sealed 10-year smoke alarm for the camper and a carbon monoxide alarm at the cabover bed. The CO alarm matters most: the camper has a diesel heater, an LPG hob and a gas water heater.",
   "why_this_one": "Both have sealed batteries and cost under EUR 40 each. The Ei650 was rated good (1.9) by Stiftung Warentest, and the Ei208D has a display with alarm memory.",
   "pick": {
     "make": "Ei Electronics",
@@ -33,10 +33,10 @@
     "eu_availability": null
   },
   "location": {
-    "zone": "camper_roof",
-    "notes": "Ei650 on the canopy ceiling toward the electrical bay and away from the cooking hatch; Ei208D inside the rooftop tent at head height at night, in the canopy by day."
+    "zone": "camper_body",
+    "notes": "Ei650 high on the fixed upper wall toward the battery bay, away from the hob and heater outlet; Ei208D at the cabover bed at head height. The second Ei208D at the dinette bed is sleep/co-alarm."
   },
-  "install_notes": "Test the smoke alarm monthly; a closed aluminium canopy in an Iberian summer will exceed 40 C, so treat it as a consumable. A smoke alarm is of little use in a fabric rooftop tent.",
+  "install_notes": "Mount both on the fixed part of the camper, not the fabric pop-up walls. Test the smoke alarm monthly. An insulated aluminium camper parked in Iberian summer sun can still pass the Ei650's 40 C limit, so check it after hot spells and treat it as a consumable.",
   "runner_up": {
     "make": "Ei Electronics",
     "model": "Ei208 (no display)",
@@ -47,8 +47,7 @@
   "confidence": "partly_sourced",
   "gaps": [
     "Ei208D weight is an estimate.",
-    "No source addresses alarms in rooftop tents.",
-    "Mounting the Ei650 in a canopy is an inference."
+    "Exact positions in the FWC Hawk interior are an inference; no source covers alarms in pop-up campers."
   ],
   "sources": [
     "home&smart Ei650 review",

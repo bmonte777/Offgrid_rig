@@ -5,8 +5,8 @@
   "name": "Dual-band antenna and mount for the ham radio",
   "quantity": 1,
   "priority": "optional",
-  "purpose": "The roof or bonnet antenna that lets the ham radio reach out. It is mounted low enough to stay clear of the rooftop tent.",
-  "why_this_one": "The notes recommend an NMO mount on the bonnet lip or cab roof with the canopy roof as a bonded ground plane, but no antenna model was researched, so this is a placeholder line that keeps the weight in the budget.",
+  "purpose": "The bumper or bonnet antenna that lets the ham radio reach out. The cab roof is under the camper's cabover, so it mounts low at the front.",
+  "why_this_one": "The notes recommend an NMO mount; with the camper aboard the cab roof is covered, so it goes on the front bumper or bonnet lip. No antenna model was researched, so this is a placeholder line that keeps the weight in the budget.",
   "pick": {
     "make": null,
     "model": "VHF/UHF dual-band antenna with NMO mount and coax (Diamond / Comet class, not selected)",
@@ -29,10 +29,10 @@
     "eu_availability": null
   },
   "location": {
-    "zone": "roofline_front",
-    "notes": "Bonnet or fender-lip or cab-roof NMO mount, below the rooftop-tent line."
+    "zone": "front_bumper",
+    "notes": "NMO mount on a bracket at the passenger-side corner of the steel winch bumper (the CB whip takes the driver side), or a bonnet-lip bracket."
   },
-  "install_notes": "Bond the canopy roof if used as a ground plane. Keep coax short.",
+  "install_notes": "Bond the bracket to the chassis. With no metal roof under it, a no-ground-plane (NGP) dual-band design suits a bumper mount (design note). Keep coax short.",
   "runner_up": {
     "make": null,
     "model": null,

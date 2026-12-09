@@ -32,9 +32,9 @@
   },
   "location": {
     "zone": "cab_front",
-    "notes": "Marked pouch in the cab grab bag, not in the canopy."
+    "notes": "Marked pouch in the cab grab bag, so it leaves with whoever leaves the truck."
   },
-  "install_notes": "Keep it in the cab grab bag, not in the canopy.",
+  "install_notes": "Keep it on a person or in the cab grab bag, never stowed deep in the camper.",
   "runner_up": {
     "make": "Ocean Signal",
     "model": "rescueME PLB3",

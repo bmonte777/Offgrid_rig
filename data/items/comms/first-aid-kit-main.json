@@ -31,8 +31,8 @@
     "eu_availability": null
   },
   "location": {
-    "zone": "camper_wall_right",
-    "notes": "Red waterproof box at the canopy's nearest side door, reachable without unloading."
+    "zone": "camper_rear",
+    "notes": "Red waterproof box in the camper cupboard nearest the entry door, reachable without unpacking."
   },
   "install_notes": "Restock and check expiry dates before each trip. Keep a notepad and pencil with the kit. Label all containers.",
   "runner_up": {

@@ -33,7 +33,7 @@
     "zone": "cab_front",
     "notes": "Passenger seat rail bolts, pole and swing arm."
   },
-  "install_notes": "Fit the Pro-specific powered dock, fed by USB-C from the house battery.",
+  "install_notes": "Fit the Pro-specific powered dock, fed by USB-C from the truck's switched 12 V (not the camper's house battery, which would need a cable through the cab back).",
   "runner_up": {
     "make": "RAM Mounts",
     "model": "RAM-101B2-TC-SAM54C-V3FCU Tough-Case bundle",

@@ -5,7 +5,7 @@
   "name": "General-purpose extinguisher (Gloria P 2 GM, 2 kg ABC powder)",
   "quantity": 1,
   "priority": "essential",
-  "purpose": "The main extinguisher for fuel, cooking and brush fires, mounted on a vehicle bracket near the kitchen side of the canopy. It covers solids, liquid fuel and gas in one unit.",
+  "purpose": "The main extinguisher for fuel, cooking and brush fires, on a vehicle bracket just inside the camper's entry door by the galley. It covers solids, liquid fuel and gas in one unit.",
   "why_this_one": "It works from -30 to +60 C, comes with a bracket and gauge and costs about EUR 30. The drawbacks are a short discharge of about 10 s and corrosive residue.",
   "pick": {
     "make": "Gloria",
@@ -33,10 +33,10 @@
     "eu_availability": null
   },
   "location": {
-    "zone": "camper_wall_left",
-    "notes": "Just inside the canopy side door nearest the kitchen/tailgate, reachable from outside and away from the stove."
+    "zone": "camper_rear",
+    "notes": "On its bracket just inside the entry door by the galley, reachable from outside (for the awning stove) and away from the hob."
   },
-  "install_notes": "On its vehicle bracket.",
+  "install_notes": "On its vehicle bracket, screwed to a cupboard face that FWC confirms can take it.",
   "runner_up": {
     "make": "Firexo",
     "model": "2 L all-class liquid unit",

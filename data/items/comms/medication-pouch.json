@@ -44,10 +44,10 @@
     "eu_availability": null
   },
   "location": {
-    "zone": "cab_front",
-    "notes": "Cab footwell box or insulated drawer, not the canopy roof space."
+    "zone": "camper_rear",
+    "notes": "Main stock in a camper cupboard away from the heater outlet, the hob and sun-facing walls; a few days' doses ride in the cab grab bag."
   },
-  "install_notes": "Check expiry dates before each trip. Physician-directed items need a prescription from the family's doctor.",
+  "install_notes": "Check expiry dates before each trip. Physician-directed items need a prescription from the family's doctor. Keep heat-sensitive items in the fridge only where the label allows.",
   "runner_up": {
     "make": null,
     "model": null,

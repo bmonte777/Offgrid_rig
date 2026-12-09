@@ -63,8 +63,8 @@
           "basis": "item daily_wh 25; same all year"
         },
         {
-          "consumer": "Canopy and door alarm (Thitronik WiPro III)",
-          "item": "comms/canopy-alarm",
+          "consumer": "Camper door alarm (Thitronik WiPro III)",
+          "item": "comms/camper-alarm",
           "priority": "recommended",
           "summer": 3,
           "winter": 3,

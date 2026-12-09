@@ -1,12 +1,12 @@
 {
-  "id": "cab-safe",
+  "id": "camper-safe",
   "category": "comms",
   "subcategory": "Safety & security",
-  "name": "Cab safe (Mobil-Safe size 3)",
+  "name": "Camper safe (Mobil-Safe size 3)",
   "quantity": 1,
   "priority": "optional",
-  "purpose": "A bolt-down steel safe for passports, cash, drives and spare keys. It is one of the heavier items in this category.",
-  "why_this_one": "A German camper safe that bolts through the cab floor or console. No Tundra-specific console vault was found at EU retailers.",
+  "purpose": "A bolt-down steel safe in the camper for passports, cash, drives and spare keys. It is one of the heavier items in this category.",
+  "why_this_one": "A German camper safe made to bolt through a floor, sold in the EU. Choose it or the vehicle console safe (a US-import Tundra console vault), not both: the hybrid battery fills the space under the rear seat, so the camper has the room.",
   "pick": {
     "make": "Mobil-Safe",
     "model": "Size 3",
@@ -30,10 +30,10 @@
     "eu_availability": null
   },
   "location": {
-    "zone": "cab_rear",
-    "notes": "Bolted through the cab floor under the rear seat or inside the centre console (not below the hybrid battery)."
+    "zone": "camper_front",
+    "notes": "Bolted through the camper floor inside the second dinette seat box or a low cupboard, away from the battery bay."
   },
-  "install_notes": "Check the hybrid battery location before drilling.",
+  "install_notes": "Ask FWC where the floor can take through-bolts without hitting tanks, wiring or the tie-downs, and back the bolts with a plate under the floor.",
   "runner_up": {
     "make": "Carbest",
     "model": "Mobilsafe Safety",
