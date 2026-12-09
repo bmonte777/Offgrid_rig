@@ -187,3 +187,37 @@ def final(item_id, samples=512):
     s.render.resolution_percentage, s.cycles.samples = 100, samples
     s.render.filepath = f"{ROOT}renders/{item_id}.jpg"
     bpy.ops.render.render(write_still=True)
+
+
+def fit_frame(fill_w=0.78, fill_h=0.82, coll_name="Product", iters=4, drop=0.02):
+    """Refine the camera from frame_camera: move it along its view axis and set the lens shift so the
+    product's projected bounding box fills fill_w x fill_h of the frame, centred (a touch low by
+    `drop` to leave room for the caption). For flat-lays, whose 3D box over-estimates the view."""
+    from bpy_extras.object_utils import world_to_camera_view
+    scn = bpy.context.scene
+    cam = scn.camera
+    pts = []
+    for o in bpy.data.collections[coll_name].objects:
+        if o.hide_render or o.type not in ("MESH", "CURVE", "FONT"):
+            continue
+        pts += [o.matrix_world @ Vector(c) for c in o.bound_box]
+    aspect = RES[1] / RES[0]
+    for _ in range(iters):
+        cam.data.shift_x = cam.data.shift_y = 0.0
+        bpy.context.view_layer.update()
+        uv = [world_to_camera_view(scn, cam, p) for p in pts]
+        u0, u1 = min(p.x for p in uv), max(p.x for p in uv)
+        v0, v1 = min(p.y for p in uv), max(p.y for p in uv)
+        k = max((u1 - u0) / fill_w, (v1 - v0) / fill_h)
+        fwd = cam.matrix_world.to_quaternion() @ Vector((0, 0, -1))
+        # distance to the bbox centre scales the projected size ~linearly
+        c = sum(pts, Vector()) / len(pts)
+        d = (c - cam.location).dot(fwd)
+        cam.location += fwd * (d - d * k)
+    bpy.context.view_layer.update()
+    uv = [world_to_camera_view(scn, cam, p) for p in pts]
+    u0, u1 = min(p.x for p in uv), max(p.x for p in uv)
+    v0, v1 = min(p.y for p in uv), max(p.y for p in uv)
+    cam.data.shift_x = ((u0 + u1) / 2 - 0.5)
+    cam.data.shift_y = ((v0 + v1) / 2 - 0.5) * aspect + drop * aspect
+    return cam

@@ -190,3 +190,140 @@ def tube(name, pts, r, mat, smooth_pts=True, res=12, bevel_res=6):
     prod_coll().objects.link(ob)
     cu.materials.append(mat)
     return ob
+
+
+def group(name, objs, loc=(0, 0, 0), rot=(0, 0, 0)):
+    """Empty parent for a sub-assembly built at the origin; place it with loc / rot (radians)."""
+    e = bpy.data.objects.new(name, None)
+    prod_coll().objects.link(e)
+    for o in objs:
+        if o.parent is None:
+            o.parent = e
+    e.location = loc
+    e.rotation_euler = rot
+    return e
+
+
+# --- connector ports, opening toward -Y on a face at y (built in place; group to rotate) ---
+# M needs keys: nickel, hole, dark (tongue) and usb_blue for USB-A.
+
+def usb_c(prefix, x, y, z, M):
+    sw, sh = 0.0090, 0.0034
+    s = obj(f"{prefix}_Shell", rbox((sw, 0.005, sh), (x, y + 0.002, z), sh / 2 - 0.00001, 1, 10), M["nickel"])
+    cut(s, rbox((sw - 0.0006, 0.01, sh - 0.0006), (x, y, z), sh / 2 - 0.0003, 1, 10), f"{prefix}_In_cut")
+    b = obj(f"{prefix}_Back", box_bm((sw, 0.0004, sh), (x, y + 0.004, z)), M["hole"])
+    t = obj(f"{prefix}_Tongue", box_bm((0.0066, 0.003, 0.0007), (x, y + 0.0025, z)), M["dark"])
+    return [s, b, t]
+
+
+def usb_a(prefix, x, y, z, M, flip=False):
+    s = obj(f"{prefix}_Shell", box_bm((0.0125, 0.006, 0.0050), (x, y + 0.0025, z)), M["nickel"])
+    cut(s, box_bm((0.0119, 0.01, 0.0044), (x, y, z)), f"{prefix}_In_cut")
+    b = obj(f"{prefix}_Back", box_bm((0.0125, 0.0004, 0.005), (x, y + 0.005, z)), M["hole"])
+    t = obj(f"{prefix}_Tongue", box_bm((0.0110, 0.004, 0.0018), (x, y + 0.003, z + (-0.0008 if flip else 0.0008))),
+            M["usb_blue"])
+    return [s, b, t]
+
+
+def dc_barrel(prefix, x, y, z, M, r=0.0045):
+    """5.5 x 2.1 mm DC socket: round nickel bezel, dark bore, centre pin."""
+    s = obj(f"{prefix}_Bezel", cyl_bm(r, 0.003, (x, y + 0.0005, z), "Y", 32), M["nickel"])
+    cut(s, cyl_bm(0.00285, 0.01, (x, y, z), "Y", 24), f"{prefix}_In_cut")
+    b = obj(f"{prefix}_Back", cyl_bm(0.0029, 0.0005, (x, y + 0.004, z), "Y", 24), M["hole"])
+    p = obj(f"{prefix}_Pin", cyl_bm(0.00105, 0.004, (x, y + 0.002, z), "Y", 16), M["nickel"])
+    return [s, b, p]
+
+
+def rca(prefix, x, y, z, M, ring=None):
+    """RCA (phono) socket: optional coloured ring, nickel sleeve, dark insulator, centre hole."""
+    out = []
+    if ring:
+        out.append(obj(f"{prefix}_Ring", cyl_bm(0.0055, 0.0015, (x, y - 0.0002, z), "Y", 32), ring))
+    s = obj(f"{prefix}_Sleeve", cyl_bm(0.0041, 0.008, (x, y - 0.004, z), "Y", 32), M["nickel"])
+    cut(s, cyl_bm(0.0034, 0.02, (x, y - 0.004, z), "Y", 24), f"{prefix}_In_cut")
+    out.append(s)
+    out.append(obj(f"{prefix}_Ins", cyl_bm(0.0034, 0.004, (x, y - 0.0015, z), "Y", 24), M["dark"]))
+    out.append(obj(f"{prefix}_Hole", cyl_bm(0.0009, 0.0004, (x, y - 0.0036, z), "Y", 12), M["hole"]))
+    return out
+
+
+def rj45(prefix, x, y, z, M):
+    s = obj(f"{prefix}_Shell", box_bm((0.0160, 0.006, 0.0135), (x, y + 0.0025, z)), M["nickel"])
+    cut(s, box_bm((0.0118, 0.01, 0.0080), (x, y, z - 0.0010)), f"{prefix}_In_cut")
+    cut(s, box_bm((0.0060, 0.01, 0.0040), (x, y, z + 0.0040)), f"{prefix}_Latch_cut")
+    b = obj(f"{prefix}_Back", box_bm((0.0118, 0.0004, 0.012), (x, y + 0.005, z + 0.0005)), M["hole"])
+    return [s, b]
+
+
+def xt60_socket(prefix, x, y, z, M, yellow):
+    """Panel XT60 (female): yellow nylon body with the bevelled corner, two gold sockets."""
+    bm = box_bm((0.0158, 0.008, 0.0081), (x, y + 0.003, z))
+    bmesh.ops.bevel(bm, geom=[e for e in bm.edges if abs((e.verts[1].co - e.verts[0].co).y) > 1e-6
+                              and e.verts[0].co.x > x + 0.007 and e.verts[0].co.z > z + 0.003],
+                    offset=0.0025, segments=1, affect="EDGES")
+    s = obj(f"{prefix}_Body", bm, yellow)
+    soften(s, 0.0004, 2, 35)
+    out = [s]
+    for k, sx in enumerate((-1, 1)):
+        h = obj(f"{prefix}_Pin{k}", cyl_bm(0.0022, 0.0006, (x + sx * 0.0036, y - 0.0012, z), "Y", 24), M["hole"])
+        g = obj(f"{prefix}_Gold{k}", cyl_bm(0.0017, 0.0008, (x + sx * 0.0036, y - 0.0010, z), "Y", 24), M["gold"])
+        out += [h, g]
+    return out
+
+
+def merge_bm(bms):
+    """Merge several bmeshes into one (e.g. one cutter for a row of port holes)."""
+    out = bmesh.new()
+    for b in bms:
+        me = bpy.data.meshes.new("_tmp_merge")
+        b.to_mesh(me)
+        b.free()
+        out.from_mesh(me)
+        bpy.data.meshes.remove(me)
+    return out
+
+
+def port_mats(prefix):
+    """Standard materials for the port helpers."""
+    import materials as MAT
+    return {
+        "nickel": MAT.metal(f"{prefix}_Nickel", "#c3c5c7", 0.25),
+        "hole": MAT.simple(f"{prefix}_Hole", (0.003, 0.003, 0.003, 1), 0.7),
+        "dark": MAT.plastic(f"{prefix}_PortDark", "#141517", 0.4, 2600, 0.04),
+        "usb_blue": MAT.plastic(f"{prefix}_UsbBlue", "#1f5fb4", 0.4, 2400, 0.03),
+        "gold": MAT.metal(f"{prefix}_Gold", "#d9b45a", 0.22),
+        "yellow": MAT.plastic(f"{prefix}_Xt60", "#e8b71a", 0.42, 2600, 0.04),
+    }
+
+
+def center_layout():
+    """Shift the whole product so its XY bounding box is centred on the origin (z untouched).
+    Returns the bounding-box size (x, y, z) for studio.frame_camera."""
+    bpy.context.view_layer.update()
+    lo, hi = [1e9] * 3, [-1e9] * 3
+    for o in prod_coll().objects:
+        if o.hide_render or o.type not in ("MESH", "CURVE", "FONT"):
+            continue
+        for c in o.bound_box:
+            w = o.matrix_world @ Vector(c)
+            for i in range(3):
+                lo[i], hi[i] = min(lo[i], w[i]), max(hi[i], w[i])
+    cx, cy = (lo[0] + hi[0]) / 2, (lo[1] + hi[1]) / 2
+    for o in prod_coll().objects:
+        if o.parent is None:
+            o.location.x -= cx
+            o.location.y -= cy
+    bpy.context.view_layer.update()
+    return (hi[0] - lo[0], hi[1] - lo[1], hi[2] - max(lo[2], 0.0))
+
+
+def spiral(center, r0, r1, turns, z, start_deg=0.0, pts_per_turn=16, clockwise=False):
+    """Flat cable coil points from radius r0 to r1 over `turns` around center (x, y)."""
+    out = []
+    n = max(2, int(turns * pts_per_turn))
+    for i in range(n + 1):
+        t = i / n
+        a = math.radians(start_deg) + (-1 if clockwise else 1) * t * turns * 2 * math.pi
+        r = r0 + (r1 - r0) * t
+        out.append((center[0] + r * math.cos(a), center[1] + r * math.sin(a), z))
+    return out
