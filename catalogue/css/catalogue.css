@@ -1,0 +1,117 @@
+/* Offgrid Rig catalogue: design system "Technical datasheet" (chosen 2026-12-09).
+   Spec: catalogue/DESIGN.md. Fonts are Windows system fonts (Bahnschrift, Consolas),
+   so nothing is downloaded and Chrome embeds them in the PDF. */
+
+@page { size: A4; margin: 0 }
+
+:root {
+  /* colour tokens */
+  --ink: #16181a;        /* text, heavy rules */
+  --ink-2: #26292c;      /* body copy */
+  --mute: #5d6166;       /* labels, captions, footer */
+  --rule: #c9ccd0;       /* hairlines */
+  --tint: #f1f2f3;       /* panels (locator) */
+  --paper: #ffffff;
+  --acc: #e8590c;        /* signal orange: one accent, used sparingly */
+  --sweep-hi: #fafafa;   /* placeholder hero only; real renders bring their own sweep */
+  --sweep-lo: #dfe0e2;
+
+  /* type */
+  --sans: Bahnschrift, "Segoe UI", sans-serif;
+  --mono: Consolas, "Cascadia Mono", monospace;
+
+  /* geometry (A4 210 x 297 mm) */
+  --margin: 12mm;
+  --hero-h: 112mm;       /* hero is 186 x 112 mm: render at 2200 x 1324 px */
+  --side-w: 66mm;
+  --gap: 7mm;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0 }
+html, body { width: 210mm; background: var(--paper) }
+body {
+  font-family: var(--sans); color: var(--ink); font-size: 9pt; line-height: 1.42;
+  -webkit-print-color-adjust: exact; print-color-adjust: exact;
+  font-variant-numeric: tabular-nums;
+}
+.mono { font-family: var(--mono) }
+
+/* ---- page frame ---------------------------------------------------------- */
+.page {
+  width: 210mm; height: 297mm; padding: var(--margin);
+  display: flex; flex-direction: column; position: relative; overflow: hidden;
+  break-after: page;
+}
+
+/* ---- running head -------------------------------------------------------- */
+.head {
+  display: flex; justify-content: space-between; align-items: center;
+  font-size: 7.5pt; letter-spacing: .08em; text-transform: uppercase;
+  padding-bottom: 2.2mm; border-bottom: .6pt solid var(--ink);
+}
+.head .code { color: var(--acc); font-weight: 700; margin-right: 3mm }
+.head .tags { display: flex; gap: 1.6mm }
+
+/* tags: priority (essential = filled, recommended = outline, optional = grey) + carry */
+.tag { padding: .6mm 2mm; font-weight: 700; letter-spacing: .12em; border: .8pt solid var(--acc); color: var(--acc) }
+.tag.essential { background: var(--acc); color: #fff }
+.tag.optional { border-color: var(--mute); color: var(--mute) }
+.tag.carry { border-color: var(--ink); color: var(--ink) }
+
+/* ---- hero ---------------------------------------------------------------- */
+.hero {
+  height: var(--hero-h); margin: 4mm 0 5mm; position: relative; overflow: hidden;
+  background: radial-gradient(ellipse at 50% 35%, var(--sweep-hi) 0%, #e9eaeb 70%, var(--sweep-lo) 100%);
+  display: flex; align-items: center; justify-content: center;
+}
+.hero img { width: 100%; height: 100%; object-fit: cover; display: block }
+.hero .dim { position: absolute; left: 3mm; bottom: 2.5mm; font: 7pt var(--mono); color: var(--mute) }
+
+/* ---- title block --------------------------------------------------------- */
+.title {
+  display: grid; grid-template-columns: 1fr auto; align-items: end; gap: 6mm;
+  padding-bottom: 3mm; border-bottom: .6pt solid var(--ink);
+}
+.make { font-size: 8.5pt; letter-spacing: .18em; text-transform: uppercase; color: var(--mute); font-weight: 600 }
+h1 {
+  font-size: 34pt; line-height: .95; font-weight: 700; margin-top: 1mm;
+  font-variation-settings: "wdth" 75; letter-spacing: -.005em;
+}
+h1.long { font-size: 26pt }     /* model names over ~22 characters */
+.sub { font-size: 10.5pt; color: var(--mute); margin-top: 1.2mm }
+.price { text-align: right; white-space: nowrap }
+.price .v { font-size: 24pt; font-weight: 700; font-variation-settings: "wdth" 75; color: var(--acc); line-height: 1 }
+.price .b { font-size: 7pt; color: var(--mute); letter-spacing: .06em; text-transform: uppercase }
+
+/* ---- body grid ----------------------------------------------------------- */
+.grid { display: grid; grid-template-columns: 1fr var(--side-w); gap: var(--gap); margin-top: 4.5mm; flex: 1; min-height: 0 }
+h2 {
+  font-size: 7.5pt; letter-spacing: .14em; text-transform: uppercase; font-weight: 700;
+  margin-bottom: 1.2mm; display: flex; gap: 2mm; align-items: center;
+}
+h2::before { content: ""; width: 2.2mm; height: 2.2mm; background: var(--acc); flex: none }
+.sec + .sec { margin-top: 3.6mm }
+.sec p { color: var(--ink-2) }
+.ru { margin-top: 3.6mm; border-left: 1.6pt solid var(--ink); padding-left: 2.5mm; font-size: 7.8pt; color: #33373b }
+.note { margin-top: 3mm; font-size: 6.8pt; color: var(--mute); line-height: 1.38 }
+.note b { color: var(--ink-2); font-weight: 600 }
+
+/* ---- spec table ---------------------------------------------------------- */
+table.spec { width: 100%; border-collapse: collapse; font-size: 8pt }
+.spec td { padding: 1.15mm 0; border-bottom: .4pt solid var(--rule); vertical-align: top }
+.spec td.k { color: var(--mute); text-transform: uppercase; letter-spacing: .08em; font-size: 6.8pt; width: 16mm; padding-top: 1.5mm }
+.spec td.v { font-family: var(--mono); font-size: 8.3pt }
+.spec td.v small { display: block; color: var(--mute); font-family: var(--sans); font-size: 6.6pt }
+
+/* ---- truck locator ------------------------------------------------------- */
+.loc { margin-top: 4mm; background: var(--tint); padding: 2.5mm }
+.loc svg { display: block; width: 100% }
+.loc .cap { font-size: 6.8pt; color: var(--mute); margin-top: 1.2mm; line-height: 1.35 }
+.loc .cap b { color: var(--ink) }
+
+/* ---- footer -------------------------------------------------------------- */
+.foot {
+  display: flex; justify-content: space-between; gap: 6mm;
+  border-top: .4pt solid var(--rule); padding-top: 2mm; margin-top: 3mm;
+  font-size: 6.8pt; color: var(--mute); letter-spacing: .04em;
+}

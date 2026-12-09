@@ -49,8 +49,8 @@ An A4 PDF laid out like a catalogue: one gear item per page with a **photorealis
 | GPU | NVIDIA RTX 4070 Ti SUPER 16 GB (Cycles OptiX), Ryzen 7 7800X3D, 64 GB RAM |
 | 3D | Blender 5.3 (connected via MCP) |
 | Assets | Free (Poly Haven, BlenderKit) + paid models (Sketchfab / CGTrader) for soft goods, each purchase approved by the user first |
-| Truck 3D model | Decide after the pilot page |
-| PDF | HTML/CSS → PDF built with Python/Node + Chrome; generated from per-item data files |
+| Truck 3D model | Not chosen yet (pilot is approved, so this is now open) |
+| PDF | HTML/CSS → PDF via headless Chrome, built by `tools/build_pages.py` from the item files |
 | Version control | Git repo in this folder |
 | Not wanted for now | Playwright/PDF library installs (ask again when the PDF build starts), phone scanning |
 
@@ -59,7 +59,7 @@ Updated 2026-12-08 to cut usage: see the usage rules in `CLAUDE.md`, which take 
 
 ## Task plan
 1. Brief (done)
-2. Vehicle constraints + weight budget + design system + **pilot page** (one item fully rendered and laid out, approved before scaling up)
+2. Vehicle constraints + weight budget + design system + **pilot page** (done 2026-12-09: "Technical datasheet" style, fridge pilot approved; see `catalogue/DESIGN.md`)
 3. Power & electrical
 4. Water, hygiene & waste
 5. Food, fridge & kitchen

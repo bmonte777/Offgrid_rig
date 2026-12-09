@@ -1,0 +1,26 @@
+{
+  "_about": "Truck locator zones for the catalogue. rect = [x, y, w, h] in tundra_side.svg coordinates; the locator crops to viewBox and draws the canopy and tent as dashed ghost outlines. null rect = no highlight (caption only).",
+  "viewBox": [225, 525, 1040, 380],
+  "ghosts": {
+    "canopy": [266, 570, 308, 76],
+    "tent": [272, 545, 296, 25]
+  },
+  "zones": {
+    "engine_bay":        {"label": "Engine bay",              "rect": [965, 645, 240, 58]},
+    "front_bumper":      {"label": "Front bumper",            "rect": [1180, 690, 62, 130]},
+    "roofline_front":    {"label": "Cab roof line",           "rect": [580, 556, 280, 18]},
+    "cab_front":         {"label": "Cab, front",              "rect": [770, 572, 195, 233]},
+    "cab_rear":          {"label": "Cab, rear seats",         "rect": [580, 572, 190, 233]},
+    "underbody":         {"label": "Underbody",               "rect": [370, 800, 790, 32]},
+    "bed_front":         {"label": "Bed, front half",         "rect": [420, 648, 155, 157]},
+    "bed_rear":          {"label": "Bed, rear half",          "rect": [266, 648, 154, 157]},
+    "canopy_wall_left":  {"label": "Canopy, left wall",       "rect": [266, 572, 308, 74]},
+    "canopy_wall_right": {"label": "Canopy, right wall",      "rect": [266, 572, 308, 74]},
+    "canopy_roof":       {"label": "Canopy roof",             "rect": [266, 563, 308, 12]},
+    "rooftop_tent":      {"label": "Rooftop tent",            "rect": [272, 545, 296, 25]},
+    "awning_side":       {"label": "Awning side",             "rect": [266, 572, 308, 20]},
+    "tailgate":          {"label": "Tailgate",                "rect": [252, 648, 28, 157]},
+    "rear_hitch":        {"label": "Rear hitch",              "rect": [255, 790, 60, 25]},
+    "carried":           {"label": "Carried, stowed loose",   "rect": null}
+  }
+}

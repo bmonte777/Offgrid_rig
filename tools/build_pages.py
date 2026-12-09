@@ -1,0 +1,201 @@
+"""Build catalogue gear pages (HTML, optional PDF/PNG) from data/items.
+
+Design system: catalogue/DESIGN.md, catalogue/css/catalogue.css, catalogue/zones.json.
+Renders: renders/<item-id>.jpg (or .png); a labelled placeholder is used when missing.
+
+  python tools/build_pages.py fridge-freezer            # -> build/pages/fridge-freezer.html
+  python tools/build_pages.py fridge-freezer --pdf --png
+  python tools/build_pages.py --all
+
+Standard library only. PDF/PNG use the installed Chrome in headless mode.
+"""
+import argparse, html, json, re, subprocess, sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+ITEMS = ROOT / "data/items"
+CAT_DIR = ROOT / "catalogue"
+OUT = ROOT / "build/pages"
+CHROME = Path(r"C:\Program Files\Google\Chrome\Application\chrome.exe")
+
+# Category order = catalogue section order (and the first half of the item code).
+CATEGORIES = ["power", "water", "food", "sleep", "vehicle", "recovery", "comms", "astro"]
+PRIORITY_RANK = {"essential": 0, "recommended": 1, "optional": 2}
+CONFIDENCE = {"sourced": "sourced", "partly_sourced": "partly sourced", "estimate": "estimate"}
+E = html.escape
+
+
+def load_items():
+    items = {}
+    for f in sorted(ITEMS.glob("*/*.json")):
+        if f.name.startswith("_"):
+            continue
+        d = json.loads(f.read_text(encoding="utf-8"))
+        items[d["id"]] = d
+    return items
+
+
+def item_codes(items):
+    """03.07 style codes: category index + position by priority, subcategory, name."""
+    codes = {}
+    for ci, cat in enumerate(CATEGORIES, 1):
+        group = [d for d in items.values() if d["category"] == cat and d.get("status") != "cut"]
+        group.sort(key=lambda d: (PRIORITY_RANK.get(d["priority"], 9), d.get("subcategory") or "", d["name"]))
+        for ii, d in enumerate(group, 1):
+            codes[d["id"]] = f"{ci:02d}.{ii:02d}"
+    return codes
+
+
+def category_title(cat):
+    f = ITEMS / cat / "_category.json"
+    return json.loads(f.read_text(encoding="utf-8"))["title"] if f.exists() else cat.title()
+
+
+def eur(v):
+    return f"\u20ac{v:,.0f}" if v is not None else "price tbc"
+
+
+def num(v, unit, digits=1):
+    return f"{v:,.{digits}f} {unit}" if v is not None else None
+
+
+# ---- truck locator ----------------------------------------------------------
+def locator(zone_id):
+    z = json.loads((CAT_DIR / "zones.json").read_text(encoding="utf-8"))
+    svg = (ROOT / "line-drawings/tundra_side.svg").read_text(encoding="utf-8")
+    svg = re.sub(r'<rect[^>]*fill="white"/>', "", svg)
+    # thicken strokes: the drawing is shown about a quarter of its native size
+    svg = re.sub(r'stroke-width="([\d.]+)"', lambda m: f'stroke-width="{float(m[1]) * 2.4:.2f}"', svg)
+    svg = svg.replace('stroke="black"', 'stroke="#16181a"')
+    vb = " ".join(map(str, z["viewBox"]))
+    svg = re.sub(r'<svg [^>]*>', f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="{vb}" role="img" aria-label="Truck locator">', svg, count=1)
+    ghosts = "".join(
+        f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="4" fill="none" stroke="#8a8f95" stroke-width="2" stroke-dasharray="7 6"/>'
+        for x, y, w, h in z["ghosts"].values())
+    zone = z["zones"].get(zone_id, {"label": zone_id, "rect": None})
+    hl = ""
+    if zone["rect"]:
+        x, y, w, h = zone["rect"]
+        hl = (f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="5" fill="#e8590c" fill-opacity=".22" '
+              f'stroke="#e8590c" stroke-width="3.5"/>')
+    svg = svg.replace("<g ", ghosts + hl + "<g ", 1)
+    return svg, zone["label"]
+
+
+# ---- hero -------------------------------------------------------------------
+def hero(item):
+    for ext in ("jpg", "png"):
+        f = ROOT / "renders" / f"{item['id']}.{ext}"
+        if f.exists():
+            return f'<img src="{f.as_uri()}" alt="{E(item["pick"].get("model") or item["name"])}">'
+    return ('<svg viewBox="0 0 600 340" width="70%"><text x="300" y="175" text-anchor="middle" '
+            'font-family="Consolas" font-size="14" fill="#6d7278">RENDER PENDING</text></svg>')
+
+
+# ---- spec rows ----------------------------------------------------------------
+def spec_rows(item):
+    page, p = item.get("page", {}), item["pick"]
+    if page.get("specs"):
+        return [(r["label"], r["value"], r.get("note") or "") for r in page["specs"]]
+    pw = p.get("power") or {}
+    rows = [
+        ("Weight", num(p.get("weight_kg"), "kg"), "each" if item.get("quantity", 1) > 1 else ""),
+        ("Size", p.get("dimensions_mm"), "mm"),
+        ("Volts", num(pw.get("voltage_v"), "V", 0), ""),
+        ("Storage", num(pw.get("capacity_wh"), "Wh", 0), ""),
+        ("Output", num(pw.get("output_w"), "W", 0), ""),
+        ("Draw", num(pw.get("draw_w"), "W", 0), "typical"),
+        ("Energy", num(pw.get("daily_wh"), "Wh/day", 0), ""),
+    ]
+    if item.get("quantity", 1) > 1:
+        rows.append(("Qty", str(item["quantity"]), ""))
+    return [r for r in rows if r[1]]
+
+
+def render_page(item, code, css):
+    page, p = item.get("page", {}), item["pick"]
+    make, model = p.get("make") or "", p.get("model") or item["name"]
+    subtitle = page.get("subtitle") or item["name"]
+    sections = [("What it\u2019s for", page.get("purpose") or item["purpose"]),
+                ("Why this one", page.get("why_this_one") or item["why_this_one"]),
+                ("Install & mounting", page.get("install") or
+                 " ".join(x for x in (item["location"].get("notes"), item.get("install_notes")) if x))]
+    ru = item.get("runner_up")
+    runner = page.get("runner_up") or (
+        f"{ru.get('make') or ''} {ru.get('model') or ''}: {ru.get('why') or ''}".strip() if ru else "")
+
+    rows = "".join(f'<tr><td class="k">{E(k)}</td><td class="v">{E(v)}{f"<small>{E(n)}</small>" if n else ""}</td></tr>'
+                   for k, v, n in spec_rows(item))
+    secs = "".join(f'<div class="sec"><h2>{h}</h2><p>{E(t)}</p></div>' for h, t in sections if t)
+    loc_svg, loc_label = locator(item["location"]["zone"])
+    if item.get("carry") == "trailer":
+        loc_cap = f"<b>{loc_label}.</b> Rides on the camper trailer in the trailer layout; shown here in its truck-only position."
+    else:
+        loc_cap = f"<b>{loc_label}.</b>"
+
+    pri = item["priority"]
+    tags = f'<span class="tag {pri}">{pri}</span>'
+    if item.get("carry") == "trailer":
+        tags = f'<span class="tag carry">Trailer</span>' + tags
+    dims = " \u00b7 ".join(x for x in (f"{p['dimensions_mm'].replace(' x ', ' \u00d7 ')} mm" if p.get("dimensions_mm") else None,
+                                         num(p.get("weight_kg"), "kg")) if x)
+    basis = {"incl_vat": "incl. VAT", "ex_vat": "ex VAT", "converted_usd": "from USD", "converted_gbp": "from GBP"}.get(p.get("price_basis"), "")
+    when = re.search(r"(\w{3}) (20\d\d)", p.get("price_source") or "")
+    price_b = " \u00b7 ".join(x for x in (basis, f"{when[1]} {when[2]}" if when else None) if x)
+    qty = f" \u00d7 {item['quantity']}" if item.get("quantity", 1) > 1 else ""
+    note = f'<div class="note"><b>Data notes.</b> {E(page["data_note"])}</div>' if page.get("data_note") else ""
+    foot_l = " \u00b7 ".join(x for x in (p.get("price_source"), f"Part no. {p['part_number']}" if p.get("part_number") else None,
+                                          f"Data: {CONFIDENCE.get(item['confidence'], item['confidence'])}") if x)
+    h1_cls = ' class="long"' if len(model) > 22 else ""
+
+    return f"""<!doctype html><html lang="en"><head><meta charset="utf-8">
+<title>{E(code)} {E(make)} {E(model)}</title><style>{css}</style></head><body>
+<article class="page">
+  <header class="head"><span><span class="code">{code}</span>{E(category_title(item['category']))}</span><span class="tags">{tags}</span></header>
+  <figure class="hero">{hero(item)}<span class="dim">{E(dims)}</span></figure>
+  <div class="title">
+    <div><div class="make">{E(make)}</div><h1{h1_cls}>{E(model)}</h1><div class="sub">{E(subtitle)}</div></div>
+    <div class="price"><div class="v">{eur(p.get('price_eur'))}{qty}</div><div class="b">{E(price_b)}</div></div>
+  </div>
+  <div class="grid">
+    <div>{secs}{f'<div class="ru"><b>Runner-up.</b> {E(runner)}</div>' if runner else ''}{note}</div>
+    <aside><table class="spec">{rows}</table><div class="loc">{loc_svg}<div class="cap">{loc_cap}</div></div></aside>
+  </div>
+  <footer class="foot"><span>{E(foot_l)}</span><span class="mono">{E(item['id'])}</span></footer>
+</article></body></html>"""
+
+
+def chrome(args):
+    subprocess.run([str(CHROME), "--headless=new", "--disable-gpu", "--hide-scrollbars",
+                    "--allow-file-access-from-files", *args], check=True,
+                   stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("ids", nargs="*")
+    ap.add_argument("--all", action="store_true")
+    ap.add_argument("--pdf", action="store_true")
+    ap.add_argument("--png", action="store_true", help="screenshot at 1.5x (1191 x 1685 px)")
+    a = ap.parse_args()
+    items = load_items()
+    ids = sorted(items) if a.all else a.ids
+    if not ids:
+        ap.error("give item ids or --all")
+    codes = item_codes(items)
+    css = (CAT_DIR / "css/catalogue.css").read_text(encoding="utf-8")
+    OUT.mkdir(parents=True, exist_ok=True)
+    for i in ids:
+        if i not in items:
+            sys.exit(f"unknown item id: {i}")
+        f = OUT / f"{i}.html"
+        f.write_text(render_page(items[i], codes[i], css), encoding="utf-8")
+        if a.pdf:
+            chrome(["--no-pdf-header-footer", f"--print-to-pdf={f.with_suffix('.pdf')}", f.as_uri()])
+        if a.png:
+            chrome(["--force-device-scale-factor=1.5", "--window-size=794,1123", f"--screenshot={f.with_suffix('.png')}", f.as_uri()])
+        print(f"{codes[i]} {i} -> {f.relative_to(ROOT)}")
+
+
+if __name__ == "__main__":
+    main()
