@@ -2,8 +2,7 @@
 
 pick.dimensions_mm: 500 x 200 x 100 mm packed. One WebSearch (retailer listings) found that the
 Deadman is not a folding steel plate but an 18 in (457 mm) rip-stop polyester tarp sewn to 2 in
-Class VII sling webbing, sold with a carry bag (the Bodybag); the item file's "folding plate"
-wording is out of date. Built as a kit flat-lay: the tarp laid out with the webbing running down
+Class VII sling webbing, sold with a carry bag (the Bodybag). Built as a kit flat-lay: the tarp laid out with the webbing running down
 both sides and gathered at each end into a sewn bridle eye for a soft shackle, and the packed
 Bodybag in front. Colours (black tarp, grey webbing, white print), the bridle length (about 250 mm
 each end) and the bag shape are estimates. No outside assets: everything is scripted with soft.py.
