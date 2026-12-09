@@ -14,7 +14,7 @@
     "price_eur": 294,
     "price_basis": "converted_usd",
     "price_source": "US $319 (also $299 and $490 listings); shipping/import extra",
-    "weight_kg": null,
+    "weight_kg": 6.5,
     "dimensions_mm": null,
     "power": {
       "voltage_v": null,
@@ -44,11 +44,14 @@
   },
   "confidence": "partly_sourced",
   "gaps": [
-    "Weights, lock options and EU availability of both safes not found."
+    "Weights, lock options and EU availability of both safes not found.",
+    "Weight 6.5 kg is an estimate from comparable Tundra console safes (Tuffy 12 lb, Locker Down EXXtreme 27.85 lb); Console Vault's own weight not found."
   ],
   "sources": [
     "Console Vault",
     "Tuffy",
-    "ESP Truck"
+    "ESP Truck",
+    "Never Enough Auto: Tuffy 761-01 Tundra 2022-2025 console safe (12 lb)",
+    "Safes and More: Locker Down LD2073EX Tundra 2022-2024 (27.85 lb)"
   ]
 }

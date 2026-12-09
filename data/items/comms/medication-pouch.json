@@ -11,9 +11,9 @@
     "make": null,
     "model": "Assembled categories (no single product)",
     "part_number": null,
-    "price_eur": null,
-    "price_basis": null,
-    "price_source": null,
+    "price_eur": 60.0,
+    "price_basis": "incl_vat",
+    "price_source": "Estimate: over-the-counter packs for the listed categories, typical Portuguese pharmacy prices (prescription items excluded)",
     "weight_kg": 0.5,
     "dimensions_mm": null,
     "power": {
@@ -60,7 +60,8 @@
     "Categories only; no doses or products, by design.",
     "Weight is a 1.0 kg estimate combined with the paediatric module.",
     "American Red Cross and Cruz Vermelha lists not retrieved.",
-    "Weight 0.5 kg is half of the notes' 1.0 kg combined estimate with the paediatric module."
+    "Weight 0.5 kg is half of the notes' 1.0 kg combined estimate with the paediatric module.",
+    "Price is an estimate for over-the-counter items in the listed categories; prescription medicines are not included."
   ],
   "sources": [
     "CDC Yellow Book",

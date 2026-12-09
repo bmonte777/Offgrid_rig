@@ -11,9 +11,9 @@
     "make": "EcoFlow",
     "model": "River 3",
     "part_number": null,
-    "price_eur": null,
+    "price_eur": 249.99,
     "price_basis": "incl_vat",
-    "price_source": "Not retrieved (EU store did not load)",
+    "price_source": "Euronics.ee, Dec 2026 (maker RRP EUR 249)",
     "weight_kg": 3.54,
     "dimensions_mm": "254 x 211 x 112",
     "power": {
@@ -49,7 +49,6 @@
   },
   "confidence": "partly_sourced",
   "gaps": [
-    "EUR price for the River 3 not obtained.",
     "IP rating and low-load auto-shut-off of its DC port not confirmed.",
     "No ripple data for any power station."
   ],
@@ -57,6 +56,8 @@
     "StorageReview",
     "EcoFlow EU",
     "Teleskop-Express",
-    "AstroBackyard"
+    "AstroBackyard",
+    "Euronics.ee EcoFlow River 3 listing",
+    "Notebookcheck River 3 launch article (RRP EUR 249)"
   ]
 }

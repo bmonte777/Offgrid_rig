@@ -11,9 +11,9 @@
     "make": "RCI Off Road",
     "model": "Skid plate package, Tundra 2022+, 1/4 in 5052 aluminium (engine plate + transmission/transfer-case plate)",
     "part_number": null,
-    "price_eur": null,
+    "price_eur": 946.8,
     "price_basis": "converted_usd",
-    "price_source": "Price not found (retailer pages blocked)",
+    "price_source": "RCI Metalworks USD 841.50-1,026.90 by material and finish; the top figure (assumed aluminium) used, converted at 0.922, Dec 2026 (retailers USD 697-749, material not stated); shipping/import extra",
     "weight_kg": 21.8,
     "dimensions_mm": null,
     "power": {
@@ -47,15 +47,17 @@
   },
   "confidence": "partly_sourced",
   "gaps": [
-    "RCI price and explicit hybrid/TRD Pro fitment statement not found.",
     "Weights of the factory TRD aluminium front skid and Xply covers unknown; net +18 kg is an estimate.",
-    "Whether any aftermarket fuel-tank skid exists for the 122 L tank not known."
+    "Whether any aftermarket fuel-tank skid exists for the 122 L tank not known.",
+    "Which price in RCI's USD 841.50-1,026.90 range is the 1/4 in aluminium version is not stated; the top figure is used. Hybrid/TRD Pro fitment statement not found."
   ],
   "sources": [
     "Truck Brigade",
     "Crossed Edge Fab",
     "Tundra Lifestyle",
     "Battle Born Offroad",
-    "Toyota 2025 sourcebook"
+    "Toyota 2025 sourcebook",
+    "rcimetalworks.com: Skid Plate Package 22+ Tundra",
+    "Crossedge Fab: RCI Skid Plate Package Tundra 2022+ (aluminium 48 lb, steel 76 lb)"
   ]
 }

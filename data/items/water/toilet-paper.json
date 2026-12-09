@@ -10,8 +10,8 @@
   "pick": {
     "make": null,
     "model": "Generic toilet paper, about 30-38 rolls",
-    "price_eur": null,
-    "price_source": null,
+    "price_eur": 12.0,
+    "price_source": "Estimate: about 38 rolls at about EUR 0.30 per roll (Portuguese supermarket own brand)",
     "weight_kg": 3.5,
     "dimensions_mm": null,
     "specs": {
@@ -45,8 +45,8 @@
   "confidence": "estimate",
   "gaps": [
     "Weight is derived from a German household statistic seen only in a search summary.",
-    "No product, price or runner-up in the notes.",
-    "Children's ages are unknown."
+    "Children's ages are unknown.",
+    "No product or runner-up; price is an estimate."
   ],
   "sources": [
     "Statista (via search summary)"

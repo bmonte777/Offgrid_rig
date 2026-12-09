@@ -11,9 +11,9 @@
     "make": null,
     "model": "Assembled module (no single product)",
     "part_number": null,
-    "price_eur": null,
-    "price_basis": null,
-    "price_source": null,
+    "price_eur": 70.0,
+    "price_basis": "incl_vat",
+    "price_source": "Estimate: child pulse oximeter about EUR 25, thermometer about EUR 15, SAM Junior splint about EUR 15, plasters, syringes, rehydration salts and child medicines about EUR 15",
     "weight_kg": 0.5,
     "dimensions_mm": null,
     "power": {
@@ -44,10 +44,10 @@
   },
   "confidence": "estimate",
   "gaps": [
-    "No product or price; assembled from general sources.",
     "Weight is part of a 1.0 kg combined estimate with the medication pouch.",
     "Child-size CPR mask unverified.",
-    "Weight 0.5 kg is half of the notes' 1.0 kg combined estimate with the medication pouch."
+    "Weight 0.5 kg is half of the notes' 1.0 kg combined estimate with the medication pouch.",
+    "Price is an estimate assembled from typical part prices; no single product."
   ],
   "sources": [
     "CDC Yellow Book",

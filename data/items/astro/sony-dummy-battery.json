@@ -11,10 +11,10 @@
     "make": "ZILR",
     "model": "USB-C PD to NP-FZ100 dummy battery coupler",
     "part_number": null,
-    "price_eur": null,
+    "price_eur": 57.98,
     "price_basis": "incl_vat",
-    "price_source": null,
-    "weight_kg": null,
+    "price_source": "Teltec (DE), Dec 2026",
+    "weight_kg": 0.08,
     "dimensions_mm": null,
     "power": {
       "voltage_v": 8,
@@ -45,12 +45,13 @@
   },
   "confidence": "estimate",
   "gaps": [
-    "No EU price or listing.",
-    "Exact camera body is not specified."
+    "Exact camera body is not specified.",
+    "Weight not published; 0.08 kg is an estimate for a dummy battery with a 60 cm cable."
   ],
   "sources": [
     "Adorama (ZILR, Tilta)",
     "B&H (Sony DC-C1)",
-    "Sony a7S III manual"
+    "Sony a7S III manual",
+    "Teltec: ZILR USB-C to Sony NP-FZ100 (EUR 57.98)"
   ]
 }

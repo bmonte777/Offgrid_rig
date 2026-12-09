@@ -14,7 +14,7 @@
     "price_eur": 50.0,
     "price_basis": "incl_vat",
     "price_source": "Camperstyle Portugal (new bottle about EUR 50; exchange EUR 15-20)",
-    "weight_kg": null,
+    "weight_kg": 24.0,
     "dimensions_mm": null,
     "power": {
       "voltage_v": null,
@@ -44,10 +44,10 @@
   },
   "confidence": "partly_sourced",
   "gaps": [
-    "Weights and dimensions of Portuguese bottles not sourced.",
     "Price basis assumed to include VAT.",
     "Regulator pressure for the Tupike not confirmed.",
-    "No runner-up named in the notes."
+    "No runner-up named in the notes.",
+    "Weight 24 kg is an estimate for a full 11 kg steel bottle (tare about 13 kg) with clip-on regulator; Repsol does not publish tare or dimensions on the pages read. The install note's 'not in the totals' is now out of date."
   ],
   "sources": [
     "Camperstyle Portugal",

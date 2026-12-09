@@ -11,10 +11,10 @@
     "make": null,
     "model": null,
     "part_number": null,
-    "price_eur": null,
-    "price_basis": null,
-    "price_source": null,
-    "weight_kg": null,
+    "price_eur": 12.0,
+    "price_basis": "incl_vat",
+    "price_source": "Estimate: reusable 500 g silica tub, typical EU price about EUR 12 each",
+    "weight_kg": 0.6,
     "dimensions_mm": null,
     "power": {
       "voltage_v": null,
@@ -40,8 +40,8 @@
   },
   "confidence": "estimate",
   "gaps": [
-    "No product, price or weight sourced; quantity assumed.",
-    "Runner-up left null."
+    "Runner-up left null.",
+    "No product sourced; price and weight (0.6 kg each) are estimates for a 500 g rechargeable silica tub."
   ],
   "sources": [
     "Notes inference only"

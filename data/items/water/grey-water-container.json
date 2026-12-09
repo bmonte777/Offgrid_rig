@@ -12,7 +12,7 @@
     "model": "Foul water boy 20 L, transparent, foldable with shut-off cock",
     "price_eur": 14.95,
     "price_source": "Reimo",
-    "weight_kg": null,
+    "weight_kg": 0.5,
     "dimensions_mm": null,
     "specs": {
       "capacity_l": 20
@@ -42,8 +42,8 @@
   },
   "confidence": "partly_sourced",
   "gaps": [
-    "Weight not listed (a few hundred grams at most).",
-    "Shipping to Portugal not checked."
+    "Shipping to Portugal not checked.",
+    "Weight not listed; 0.5 kg is an estimate for a foldable 20 L container with tap."
   ],
   "sources": [
     "Reimo"

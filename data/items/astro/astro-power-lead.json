@@ -11,9 +11,9 @@
     "make": null,
     "model": "6 mm2 flexible twin-core, 5-6 m, SB50/Powerpole/XT90-class outlet, XT60 at the powerbox, inline fuse 25-30 A",
     "part_number": null,
-    "price_eur": null,
+    "price_eur": 95.0,
     "price_basis": "incl_vat",
-    "price_source": null,
+    "price_source": "Estimate: 6 m of 6 mm2 twin flex about EUR 30, SB50/Powerpole and XT60/XT90 connectors about EUR 25, inline fuse holder about EUR 15, outlet housing about EUR 25",
     "weight_kg": 1.7,
     "dimensions_mm": null,
     "power": {
@@ -48,11 +48,11 @@
   },
   "confidence": "estimate",
   "gaps": [
-    "No dealer prices for 6 mm2 cable, connectors or fuse holder.",
     "Weight is an estimate and includes the short leads listed in astro-cables-connectors.",
     "Pick has no make or model; it is a specification.",
     "No runner-up in the notes except the direct-lead variant under the converter.",
-    "FWC has not confirmed where the rear wall can take an outlet housing."
+    "FWC has not confirmed where the rear wall can take an outlet housing.",
+    "Price is an estimate from typical EU part prices; not sourced."
   ],
   "sources": [
     "Notes: power section (voltage-drop calculation)"

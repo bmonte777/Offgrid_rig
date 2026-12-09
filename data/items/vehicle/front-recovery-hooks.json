@@ -14,7 +14,7 @@
     "price_eur": 469,
     "price_basis": "converted_usd",
     "price_source": "US Toyota dealer $508.50; shipping/import extra",
-    "weight_kg": null,
+    "weight_kg": 18.0,
     "dimensions_mm": null,
     "power": {
       "voltage_v": null,
@@ -44,10 +44,11 @@
   "confidence": "partly_sourced",
   "gaps": [
     "Whether the TRD Pro ships with front hooks not confirmed.",
-    "Rated capacity and weight of hooks not found.",
-    "No alternative front point sourced; net weight is an estimate."
+    "No alternative front point sourced; net weight is an estimate.",
+    "Kit weight 18 kg is an estimate from Rave Off-Road's 52 lb packed weight for the TRD conversion kit (hooks, brackets and new valance); rated capacity of the hooks not found."
   ],
   "sources": [
-    "tundras.com thread"
+    "tundras.com thread",
+    "Rave Off-Road: TRD Front End Recovery Hook Conversion Kit for 2022+ Tundra (52 lb with packaging)"
   ]
 }

@@ -11,9 +11,9 @@
     "make": "Seven Oceans",
     "model": "Emergency ration 24 x 500 g carton (2,500 kcal per 500 g)",
     "part_number": null,
-    "price_eur": null,
-    "price_basis": null,
-    "price_source": "About EUR 130 per 12 kg carton (EUR 10.83/kg) on a German comparison site",
+    "price_eur": 115.0,
+    "price_basis": "incl_vat",
+    "price_source": "Estimate: about 5 kg of Seven Oceans bars at EUR 11.00/kg (Birlin-Mühle, Dec 2026) = EUR 55, plus about 1.7 kg of freeze-dried pouches at about EUR 35/kg = EUR 60",
     "weight_kg": 6.7,
     "dimensions_mm": null,
     "power": {
@@ -51,12 +51,15 @@
     "No Portuguese or Spanish stockist found.",
     "Weight is an estimated share, not a sourced package weight.",
     "Shelf-life for Seven Oceans is 5 years on the page read (an earlier summary said 7).",
-    "Tactical Foodpack and Real Turmat kcal figures come from the first pass."
+    "Tactical Foodpack and Real Turmat kcal figures come from the first pass.",
+    "Price is an estimate: the bar share uses a sourced EUR/kg; the freeze-dried pouch share (about 1.7 kg at about EUR 35/kg) is assumed."
   ],
   "sources": [
     "Topratgeber24",
     "Freeze Dried and Co",
     "Katadyn NRG-5 PDF",
-    "military.eu"
+    "military.eu",
+    "Birlin-Mühle: Seven Oceans Standard Emergency Ration (EUR 11.00/kg)",
+    "Gearpoint NL: Seven Oceans 500 g (EUR 6.49)"
   ]
 }

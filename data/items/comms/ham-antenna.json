@@ -11,9 +11,9 @@
     "make": null,
     "model": "VHF/UHF dual-band antenna with NMO mount and coax (Diamond / Comet class, not selected)",
     "part_number": null,
-    "price_eur": null,
-    "price_basis": null,
-    "price_source": null,
+    "price_eur": 129.95,
+    "price_basis": "converted_usd",
+    "price_source": "Estimate from a typical set: Diamond NR770HNMO USD 55.99 (DX Engineering) + Diamond K400SNMO NMO mount with 13.5 ft coax USD 84.95 (Diamond price schedule, Feb 2025) = USD 140.94, converted at 0.922",
     "weight_kg": 0.8,
     "dimensions_mm": null,
     "power": {
@@ -42,10 +42,12 @@
   },
   "confidence": "estimate",
   "gaps": [
-    "Model, price and weight not researched; 0.8 kg is the notes' estimate.",
-    "No runner-up."
+    "No runner-up.",
+    "No model is selected: price is a typical Diamond antenna and NMO mount set converted from USD; 0.8 kg is the notes' estimate."
   ],
   "sources": [
-    "comms notes sections 3 and 11 (estimate)"
+    "comms notes sections 3 and 11 (estimate)",
+    "DX Engineering: Diamond NR770HNMO (USD 55.99)",
+    "Diamond Antenna retail price schedule, Feb 2025 (K400SNMO USD 84.95)"
   ]
 }

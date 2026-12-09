@@ -11,9 +11,9 @@
     "make": "Generic",
     "model": "2 x 500-600 mm tyre levers and bead lube",
     "part_number": null,
-    "price_eur": null,
-    "price_basis": null,
-    "price_source": null,
+    "price_eur": 60.0,
+    "price_basis": "incl_vat",
+    "price_source": "Estimate: two 500-600 mm tyre levers about EUR 25 each plus bead lube about EUR 10",
     "weight_kg": 3.0,
     "dimensions_mm": null,
     "power": {

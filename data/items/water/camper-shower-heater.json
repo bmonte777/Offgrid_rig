@@ -14,7 +14,7 @@
     "price_eur": 2535.5,
     "price_basis": "converted_usd",
     "price_source": "FWC Hawk+ Flatbed option sheet, USD 2,750, converted at 0.922 (Dec 2026); with the cassette toilet the package is USD 4,410",
-    "weight_kg": null,
+    "weight_kg": 19.5,
     "dimensions_mm": null,
     "power": {
       "voltage_v": null,
@@ -47,10 +47,13 @@
   "gaps": [
     "Offered on the Hawk+ sheet; availability on the Hawk Flatbed not confirmed (its option list is in images and was not read).",
     "Truma model, tank or tankless type, 12 V draw, LPG use and weight not published.",
-    "Grey-water drain outlet position and size not published."
+    "Grey-water drain outlet position and size not published.",
+    "Weight 19.5 kg is an estimate: Truma AquaGo with door and accessories (18.6 kg, Truma) plus about 1 kg of shower fittings; FWC's guide implies the AquaGo on campers built from Dec 2023, but the exact model is not confirmed."
   ],
   "sources": [
     "FWC Hawk+ Flatbed option sheet",
-    "Expedition Portal FWC indoor shower owner thread"
+    "Expedition Portal FWC indoor shower owner thread",
+    "truma.com (AU): Truma AquaGo, about 18.6 kg with accessories and door (15.5 kg bare)",
+    "Four Wheel Campers: Truma AquaGo water heater guide for owners (campers from Dec 2023)"
   ]
 }

@@ -11,9 +11,9 @@
     "make": null,
     "model": "Silica gel sachets or rechargeable canisters",
     "part_number": null,
-    "price_eur": null,
-    "price_basis": "incl_vat",
-    "price_source": "Sachets GBP 4.50 for 10 (First Light Optics)",
+    "price_eur": 10.78,
+    "price_basis": "converted_gbp",
+    "price_source": "Estimate: two packs of 10 sachets at GBP 4.50 (First Light Optics), converted at 1.198",
     "weight_kg": 0.5,
     "dimensions_mm": null,
     "power": {
@@ -40,7 +40,8 @@
   },
   "confidence": "estimate",
   "gaps": [
-    "No rechargeable canister product sourced."
+    "No rechargeable canister product sourced.",
+    "Price assumes two packs of sachets; the pack count for 0.5 kg is an estimate."
   ],
   "sources": [
     "First Light Optics"

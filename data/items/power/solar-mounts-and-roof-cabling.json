@@ -11,9 +11,9 @@
     "make": null,
     "model": "Allowance: PV isolator, about 2 m of 6-10 mm2 PV cable, MC4 or ring terminals",
     "part_number": null,
-    "price_eur": null,
-    "price_basis": null,
-    "price_source": null,
+    "price_eur": 75.0,
+    "price_basis": "incl_vat",
+    "price_source": "Estimate: PV isolator about EUR 40, 2 m of PV cable about EUR 10, MC4 connectors and terminals about EUR 10, roof gland about EUR 15",
     "weight_kg": 1.0,
     "dimensions_mm": null,
     "power": {
@@ -43,8 +43,8 @@
   },
   "confidence": "estimate",
   "gaps": [
-    "Allowance only: no product pick, price or sourced weight.",
-    "Where FWC's pre-wire ends and what it already includes (fuses, isolator) not confirmed."
+    "Where FWC's pre-wire ends and what it already includes (fuses, isolator) not confirmed.",
+    "Allowance only: price and weight are estimates, no product pick."
   ],
   "sources": [
     "power_electrical.md weight table"

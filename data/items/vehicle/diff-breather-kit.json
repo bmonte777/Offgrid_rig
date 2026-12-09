@@ -14,7 +14,7 @@
     "price_eur": 55,
     "price_basis": "converted_usd",
     "price_source": "US $60; shipping/import extra",
-    "weight_kg": null,
+    "weight_kg": 0.4,
     "dimensions_mm": null,
     "power": {
       "voltage_v": null,
@@ -45,7 +45,8 @@
   "gaps": [
     "No part number or current availability.",
     "Front diff, transfer case and transmission breathers unsourced.",
-    "No runner-up named."
+    "No runner-up named.",
+    "Weight 0.4 kg is an estimate (the item's own note says under 0.5 kg)."
   ],
   "sources": [
     "Iron Truss Fabrication listing (snippet)"

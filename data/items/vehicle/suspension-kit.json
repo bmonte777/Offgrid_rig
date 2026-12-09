@@ -14,7 +14,7 @@
     "price_eur": 3107.14,
     "price_basis": "converted_usd",
     "price_source": "US retail $3,370 (most common; seen $2,760-$3,550 = EUR 2,545-3,275); shipping/import extra",
-    "weight_kg": null,
+    "weight_kg": 50.0,
     "dimensions_mm": null,
     "power": {
       "voltage_v": null,
@@ -53,7 +53,8 @@
     "Whether the Dobinsons kit fits the TRD Pro's factory remote-reservoir mounts and the hybrid is not confirmed.",
     "EUR price and EU stockist not found; US price converted, shipping/import extra.",
     "Rear-axle share of the camper load (about 1.2 t, estimate) is far above the 350 kg catalogue coil tier; the rate of a camper-rated coil and Dobinsons' advice are not confirmed.",
-    "The camper build reference is a non-hybrid; fit of C97-145VT on the hybrid not confirmed."
+    "The camper build reference is a non-hybrid; fit of C97-145VT on the hybrid not confirmed.",
+    "Kit weight 50 kg is an estimate (2 front MRR coil-over assemblies about 12 kg each, 2 rear remote-reservoir shocks about 5 kg each, 2 rear coils about 8 kg each); Dobinsons publishes no weight. The budget uses the +8 kg net change, not this figure."
   ],
   "sources": [
     "Dobinsons USA",

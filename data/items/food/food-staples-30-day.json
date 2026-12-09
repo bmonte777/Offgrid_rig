@@ -11,9 +11,9 @@
     "make": "Supermarket staples",
     "model": "Repacked in Mylar with oxygen absorbers",
     "part_number": null,
-    "price_eur": null,
-    "price_basis": null,
-    "price_source": "No sourced cost for supermarket staples",
+    "price_eur": 170.0,
+    "price_basis": "incl_vat",
+    "price_source": "Estimate: 60.3 kg of supermarket staples at about EUR 2.80/kg on average (grains and legumes about EUR 1.5-2/kg; oil, milk and egg powder, peanut butter EUR 4-12/kg)",
     "weight_kg": 60.3,
     "dimensions_mm": null,
     "power": {
@@ -48,10 +48,10 @@
   },
   "confidence": "estimate",
   "gaps": [
-    "No sourced cost for the supermarket part.",
     "Bulk density (0.6 kg per L) is assumed.",
     "Adult 2,250 kcal/day figure is a planning assumption; split of the 67 kg total into 60.3 + 6.7 kg is proportional.",
-    "No validated shelf life for Mylar-packed staples from an authoritative source."
+    "No validated shelf life for Mylar-packed staples from an authoritative source.",
+    "Price is an estimate from typical Portuguese supermarket prices for the energy mix; not sourced."
   ],
   "sources": [
     "USAID Field Operations Guide",

@@ -14,7 +14,7 @@
     "price_eur": 1290.8,
     "price_basis": "converted_usd",
     "price_source": "FWC Hawk+ Flatbed option sheet: USD 1,075-1,400; the upper figure is used (which variant applies is not stated), converted at 0.922",
-    "weight_kg": null,
+    "weight_kg": 6.0,
     "dimensions_mm": null,
     "power": {
       "voltage_v": null,
@@ -44,9 +44,11 @@
   "confidence": "partly_sourced",
   "gaps": [
     "Weight and the variant that fits the Hawk Flatbed not published.",
-    "No published temperature rating."
+    "No published temperature rating.",
+    "Weight 6 kg is an estimate for a quilted three-layer liner for the pop-up walls plus window covers; FWC does not publish it."
   ],
   "sources": [
-    "FWC Hawk+ Flatbed option sheet"
+    "FWC Hawk+ Flatbed option sheet",
+    "Four Wheel Campers: Introducing our new Thermal Pack (quilted three-layer upper liner plus lower window covers)"
   ]
 }

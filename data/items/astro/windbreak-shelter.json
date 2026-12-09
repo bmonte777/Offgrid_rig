@@ -14,7 +14,7 @@
     "price_eur": 158.0,
     "price_basis": "incl_vat",
     "price_source": "Teleskop-Express (RRP 189)",
-    "weight_kg": null,
+    "weight_kg": 4.5,
     "dimensions_mm": null,
     "power": {
       "voltage_v": null,
@@ -38,13 +38,14 @@
     "weight_kg": null,
     "why": "Larger option; has a strongly negative review at another EU retailer."
   },
-  "confidence": "partly_sourced",
+  "confidence": "sourced",
   "gaps": [
-    "Weight and packed size not retrieved.",
-    "Provisional pick."
+    "Provisional pick.",
+    "Packed size not stated as such (Telescoop lists 42 x 32 x 22 cm, probably the carton)."
   ],
   "sources": [
     "Teleskop-Express",
-    "Astroshop"
+    "Astroshop",
+    "astroshop.eu: Omegon Tent Observatory (4.5 kg, 2.8 m base, 1.4 m high)"
   ]
 }

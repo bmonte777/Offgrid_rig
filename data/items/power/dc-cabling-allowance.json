@@ -11,9 +11,9 @@
     "make": null,
     "model": "Allowance: 12 m of 25 mm2, 4 m of 70-95 mm2, Anderson SB120 camper plug, branch wiring, lugs, conduit",
     "part_number": null,
-    "price_eur": null,
-    "price_basis": null,
-    "price_source": null,
+    "price_eur": 350.0,
+    "price_basis": "incl_vat",
+    "price_source": "Estimate: 12 m of 25 mm2 at about EUR 8/m, 4 m of 70-95 mm2 at about EUR 25/m, Anderson SB120 plug pair about EUR 60, branch wiring, lugs and conduit about EUR 90",
     "weight_kg": 8.0,
     "dimensions_mm": null,
     "power": {
@@ -42,8 +42,8 @@
   },
   "confidence": "estimate",
   "gaps": [
-    "Weight is an estimate; no price, cable brand or Anderson connector pick sourced.",
-    "Includes only part of the 'outlets, switch panel, lighting wiring' 1.5 kg estimate in the notes, which is covered in the outlet items."
+    "Includes only part of the 'outlets, switch panel, lighting wiring' 1.5 kg estimate in the notes, which is covered in the outlet items.",
+    "Price and weight are estimates from typical EU cable prices; no cable brand or Anderson connector pick sourced."
   ],
   "sources": [
     "power_electrical.md weight table"

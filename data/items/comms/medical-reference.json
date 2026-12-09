@@ -11,9 +11,9 @@
     "make": "NOLS",
     "model": "Wilderness Medicine Field Guide, 6th edition",
     "part_number": null,
-    "price_eur": null,
-    "price_basis": null,
-    "price_source": "NOLS Store (price not retrieved)",
+    "price_eur": 18.43,
+    "price_basis": "converted_usd",
+    "price_source": "NOLS Store USD 19.99, converted at 0.922, Dec 2026 (7th edition now USD 21.99)",
     "weight_kg": 0.1,
     "dimensions_mm": "4.25 x 5 in",
     "power": {
@@ -43,10 +43,11 @@
   },
   "confidence": "estimate",
   "gaps": [
-    "Price and weight of the field guide not found; 0.1 kg is an estimate."
+    "Weight not published; 0.1 kg is an estimate (the 5th edition is listed at about 2 oz). The NOLS store now also sells a 7th edition."
   ],
   "sources": [
     "NOLS Store",
-    "Simon & Schuster UK"
+    "Simon & Schuster UK",
+    "store.nols.edu: Wilderness Medicine Field Guide, 6th edition"
   ]
 }

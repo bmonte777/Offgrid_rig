@@ -11,9 +11,9 @@
     "make": "Milwaukee",
     "model": "M18 FUEL 1/2 in mid-torque impact wrench M18 FMTIW2F12",
     "part_number": "M18 FMTIW2F12",
-    "price_eur": null,
-    "price_basis": null,
-    "price_source": "No EUR price found",
+    "price_eur": 425.0,
+    "price_basis": "incl_vat",
+    "price_source": "Tööriistamaailm (EE), M18 FMTIW2F12-502X kit with 2 x 5.0 Ah and charger, Dec 2026 (Klium EUR 563.36; RRP EUR 753.19)",
     "weight_kg": 3.5,
     "dimensions_mm": null,
     "power": {
@@ -40,13 +40,14 @@
   },
   "confidence": "partly_sourced",
   "gaps": [
-    "No EUR prices.",
     "Spare battery and charger weights are estimates.",
     "Makita and Bosch not researched."
   ],
   "sources": [
     "Milwaukee EU",
     "Klium",
-    "Galaxus"
+    "Galaxus",
+    "Tööriistamaailm: Milwaukee M18 FMTIW2F12-502X",
+    "Klium: M18 FMTIW2F12-502X (4933478450)"
   ]
 }

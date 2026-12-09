@@ -14,7 +14,7 @@
     "price_eur": 59.99,
     "price_basis": "incl_vat",
     "price_source": "promobil roundup",
-    "weight_kg": null,
+    "weight_kg": 0.9,
     "dimensions_mm": null,
     "power": {
       "voltage_v": 12,
@@ -45,8 +45,8 @@
   "confidence": "partly_sourced",
   "gaps": [
     "The notes name no pick; the Dinyoan is chosen here as the cheaper, lower-power unit.",
-    "Weights not published.",
-    "Retailer and stock not stated."
+    "Retailer and stock not stated.",
+    "Weight not published; 0.9 kg is an estimate for a 150 x 100 cm fleece 12 V blanket with cable."
   ],
   "sources": [
     "promobil roundup"

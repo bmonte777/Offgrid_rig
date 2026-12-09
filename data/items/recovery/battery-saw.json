@@ -11,9 +11,9 @@
     "make": "Milwaukee",
     "model": "M18 FUEL Hatchet 20 cm pruning saw",
     "part_number": null,
-    "price_eur": null,
-    "price_basis": null,
-    "price_source": null,
+    "price_eur": 248.98,
+    "price_basis": "incl_vat",
+    "price_source": "German price comparison, bare tool M18 FHS20-0 (banemo.de), Dec 2026 (Irish retail EUR 309.95)",
     "weight_kg": 2.3,
     "dimensions_mm": null,
     "power": {
@@ -40,10 +40,12 @@
   },
   "confidence": "estimate",
   "gaps": [
-    "Weights and prices not retrieved.",
-    "Recall status of the EU top-handle model not known."
+    "Recall status of the EU top-handle model not known.",
+    "Price is for the bare tool (batteries shared with the impact wrench); maker data give 2.4 kg without battery, 3.1 kg with a 5.5 Ah pack."
   ],
   "sources": [
-    "Milwaukee EU"
+    "Milwaukee EU",
+    "testberichte.de / price comparison: Milwaukee M18 FHS20",
+    "electricalwholesaler.ie: M18 FHS20-0 (EUR 309.95)"
   ]
 }

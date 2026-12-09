@@ -14,7 +14,7 @@
     "price_eur": 606,
     "price_basis": "converted_usd",
     "price_source": "etrailer expert answer, $656.99; shipping/import extra",
-    "weight_kg": null,
+    "weight_kg": 12.0,
     "dimensions_mm": null,
     "power": {
       "voltage_v": null,
@@ -50,12 +50,14 @@
     "Weights of all helper kits not published; +5 kg is an estimate.",
     "No source addresses clearance with the hybrid's hardware.",
     "Whether the Daystar cradles are needed with the Dobinsons lift is not confirmed.",
-    "Air Lift price is a US retail figure from an etrailer answer."
+    "Air Lift price is a US retail figure from an etrailer answer.",
+    "Kit weight 12 kg is an estimate from a sibling kit's listed 30 lb (13.6 kg, probably packed); 88383's own weight not published. The budget uses the +5 kg net change, not this figure."
   ],
   "sources": [
     "etrailer",
     "2023 Tundra + Four Wheel Camper build list",
     "tundras.com camper build",
-    "SuperSprings"
+    "SuperSprings",
+    "airliftcompany.com: LoadLifter 5000 Ultimate 88388 (sibling kit, listed 30 lb)"
   ]
 }

@@ -12,7 +12,7 @@
     "model": "Water outlet set with Charisma adjustable shower head and pump switch",
     "price_eur": 57.99,
     "price_source": "Fritz Berger (was 59.99)",
-    "weight_kg": null,
+    "weight_kg": 0.6,
     "dimensions_mm": "face about 90 x 96, cut-out 62 diameter, depth about 60",
     "specs": {
       "hose": "detachable 2 m",
@@ -44,11 +44,12 @@
   },
   "confidence": "partly_sourced",
   "gaps": [
-    "Weight not published.",
-    "Shipping to Portugal not checked."
+    "Shipping to Portugal not checked.",
+    "Set weight not published; 0.6 kg is an estimate: Charisma shower with hose 0.35 kg (Reimo) plus the wall housing and switch."
   ],
   "sources": [
     "Fritz Berger",
-    "Reimo"
+    "Reimo",
+    "Reimo: Charisma hand shower with 2 m hose (0.35 kg), used for the estimate"
   ]
 }

@@ -14,7 +14,7 @@
     "price_eur": 79.0,
     "price_basis": "incl_vat",
     "price_source": "Teleskop-Express, 8 Dec 2026 (2 left)",
-    "weight_kg": null,
+    "weight_kg": 0.3,
     "dimensions_mm": null,
     "power": {
       "voltage_v": null,
@@ -44,7 +44,7 @@
   },
   "confidence": "partly_sourced",
   "gaps": [
-    "Weights of hood and tent not retrieved (hood estimated well under 0.5 kg)."
+    "Weight not published; 0.3 kg is an estimate for a fabric hood (no figure found in Dec 2026)."
   ],
   "sources": [
     "Teleskop-Express",

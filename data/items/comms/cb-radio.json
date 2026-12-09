@@ -11,9 +11,9 @@
     "make": "President",
     "model": "Bill II+",
     "part_number": null,
-    "price_eur": null,
-    "price_basis": null,
-    "price_source": "Price not found; the earlier Bill II was EUR 119.00 at Wimo and the Bill II ASC EUR 114.90 on eBay.de",
+    "price_eur": 138.0,
+    "price_basis": "incl_vat",
+    "price_source": "WiMo (FR store), Bill II+ VOX, Dec 2026 (billiger.de from EUR 126.99)",
     "weight_kg": 0.32,
     "dimensions_mm": "102 x 25 x 100",
     "power": {
@@ -44,13 +44,14 @@
   },
   "confidence": "partly_sourced",
   "gaps": [
-    "Price of the Bill II+ not found (Wimo blocked); EUR 115-119 figures are for the Bill II / II ASC.",
     "CB receive current not found."
   ],
   "sources": [
     "Wimo",
     "RigPix",
     "eBay.de",
-    "Conrad"
+    "Conrad",
+    "WiMo: President Bill II+ VOX Mini CB radio",
+    "billiger.de: President BILL II+ VOX 40373"
   ]
 }

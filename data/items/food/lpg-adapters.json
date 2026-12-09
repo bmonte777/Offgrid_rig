@@ -11,9 +11,9 @@
     "make": null,
     "model": "Euroconnector, bayonet and dish filling adapters (stainless, 67R-01 marked)",
     "part_number": null,
-    "price_eur": null,
-    "price_basis": null,
-    "price_source": "About EUR 7.60-10.40 each in the notes (about EUR 25-30 for three)",
+    "price_eur": 27.5,
+    "price_basis": "incl_vat",
+    "price_source": "Estimate: midpoint of the notes' EUR 25-30 for the three adapters (EUR 7.60-10.40 each)",
     "weight_kg": 0.5,
     "dimensions_mm": null,
     "power": {
@@ -46,7 +46,8 @@
   "gaps": [
     "Price and weight are the notes' ranges, not a single sourced product.",
     "Portugal connector conflict: myLPG.eu and Repsol say Euroconnector only, Pincamp says dish.",
-    "Regulator pressure needed for the Tupike on Portuguese bottles not confirmed."
+    "Regulator pressure needed for the Tupike on Portuguese bottles not confirmed.",
+    "Price is the midpoint of the notes' range, not one sourced product."
   ],
   "sources": [
     "myLPG.eu adapters",

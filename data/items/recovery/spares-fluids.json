@@ -11,9 +11,9 @@
     "make": "Toyota",
     "model": "Super Long Life coolant 2 L; ATF WS 2 L; 75W-85 GL-5 1.5 L; brake fluid 0.5 L; crush washers",
     "part_number": null,
-    "price_eur": null,
-    "price_basis": null,
-    "price_source": null,
+    "price_eur": 110.0,
+    "price_basis": "incl_vat",
+    "price_source": "Estimate: coolant 2 L about EUR 30, ATF WS 2 L about EUR 35, 75W-85 gear oil 1.5 L about EUR 30, brake fluid about EUR 10, crush washers about EUR 5",
     "weight_kg": 6.4,
     "dimensions_mm": null,
     "power": {
@@ -41,8 +41,8 @@
   "confidence": "partly_sourced",
   "gaps": [
     "Coolant type and brake-fluid grade not sourced.",
-    "No Toyota Portugal prices.",
-    "Fluids table is a third-party US-market compilation."
+    "Fluids table is a third-party US-market compilation.",
+    "Price is an estimate; no Toyota Portugal prices."
   ],
   "sources": [
     "Toyota-Club.net fluids table",

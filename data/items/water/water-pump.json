@@ -13,7 +13,7 @@
     "part_number": "4128-110-E04",
     "price_eur": 124.95,
     "price_source": "Toplicht (search summary); 156.97 at Nautimarket",
-    "weight_kg": null,
+    "weight_kg": 1.9,
     "dimensions_mm": "208 x 124 x 104",
     "power": {
       "voltage_v": 12,
@@ -46,11 +46,11 @@
   },
   "confidence": "partly_sourced",
   "gaps": [
-    "Weight of the Junior is not published (up to 1.9 kg assumed from the Standard model); weight_kg left null.",
     "Toplicht price comes from a search summary (page gave 404).",
     "Trail King 7 availability conflict (Reimo discontinued, Fritz Berger sold out); no successor statement found.",
     "Whale, Jabsco and Seaflo pumps not researched.",
-    "Shipping to Portugal not checked."
+    "Shipping to Portugal not checked.",
+    "Weight 1.9 kg is an estimate (the Standard model's figure); the only listed Junior weight, 4.9 lb (2.2 kg), is probably a shipping weight."
   ],
   "sources": [
     "Pentair Europe",
@@ -58,6 +58,7 @@
     "Toplicht",
     "Nautimarket",
     "Fritz Berger",
-    "Reimo"
+    "Reimo",
+    "Zoro / retailer listing for 4128-110-E04 (4.9 lb, probably shipping weight)"
   ]
 }

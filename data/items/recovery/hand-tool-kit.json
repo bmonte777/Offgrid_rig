@@ -11,9 +11,9 @@
     "make": "Wera (core set; mixed brands)",
     "model": "8100 SB 6 sockets, Click-Torque C 3, Tool-Check PLUS, Knipex Cobra 250, Fluke 117",
     "part_number": null,
-    "price_eur": null,
-    "price_basis": null,
-    "price_source": "Only part of the kit priced: Wera 8100 SB 2 EUR 225-317",
+    "price_eur": 1110.0,
+    "price_basis": "incl_vat",
+    "price_source": "Estimate built from part prices, Dec 2026: Wera 8100 SB 6 about EUR 230; Click-Torque C 3 EUR 245 (RS Online IE); Tool-Check PLUS about EUR 70; Knipex Cobra 250 about EUR 35; Fluke 117 from EUR 319 (Geizhals AT); breaker bar, spanners, crimper and tool roll about EUR 210",
     "weight_kg": 14.4,
     "dimensions_mm": null,
     "power": {
@@ -43,7 +43,8 @@
     "About 11.6 kg of the weight is estimated.",
     "No sourced price or weight for Tool-Check PLUS, Click-Torque C 3, breaker bar, spanners, crimper, or Fluke 117 price.",
     "EU tool-roll options not researched.",
-    "8100 SB 6 contents (no 14 mm) come from a retailer FAQ."
+    "8100 SB 6 contents (no 14 mm) come from a retailer FAQ.",
+    "Price is an estimate summed from typical EU part prices; only the torque wrench and multimeter were checked in Dec 2026."
   ],
   "sources": [
     "Wera datasheet",
@@ -51,6 +52,8 @@
     "Wera",
     "Knipex via RS",
     "Fluke",
-    "SDHQ install instructions PDF"
+    "SDHQ install instructions PDF",
+    "RS Online IE: Wera Click-Torque C 3 (EUR 245.17)",
+    "Geizhals AT: Fluke 117 (from EUR 319.35)"
   ]
 }

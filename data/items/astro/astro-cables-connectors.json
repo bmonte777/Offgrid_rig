@@ -11,10 +11,10 @@
     "make": null,
     "model": "Powerpole/XT60 kit, GX12 mount lead, 5.5 x 2.1 mm and RCA adapters",
     "part_number": null,
-    "price_eur": null,
+    "price_eur": 160.0,
     "price_basis": "incl_vat",
-    "price_source": null,
-    "weight_kg": null,
+    "price_source": "Estimate from the notes' EU examples: EQ6-R 12 V lead EUR 44.90 + 5.5/2.1 mm lead EUR 46.90 + coax-to-RCA adapter EUR 21.90 + Powerpole parts about EUR 45",
+    "weight_kg": 0.0,
     "dimensions_mm": null,
     "power": {
       "voltage_v": null,
@@ -43,10 +43,10 @@
   },
   "confidence": "estimate",
   "gaps": [
-    "No named EU dealer prices for Powerpole/SB50/XT60 parts.",
     "Connector wire ranges are background knowledge.",
     "Weight included in the astro power lead item.",
-    "No runner-up in the notes."
+    "No runner-up in the notes.",
+    "Price is an estimate summed from the notes' example parts; weight is 0 here because it is counted in the astro power lead."
   ],
   "sources": [
     "Teleskop-Express power category",

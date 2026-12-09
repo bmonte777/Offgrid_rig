@@ -11,10 +11,10 @@
     "make": "Oklop",
     "model": "Padded bags (mount, refractor, tracker)",
     "part_number": null,
-    "price_eur": null,
+    "price_eur": 171.31,
     "price_basis": "converted_gbp",
-    "price_source": "First Light Optics: tracker GBP 39; CEM40/CGX GBP 45; 40 l backpack GBP 89; 125/975 refractor GBP 59; 150/750 Newtonian GBP 82",
-    "weight_kg": null,
+    "price_source": "First Light Optics: mount bag GBP 45 + refractor bag GBP 59 + tracker bag GBP 39 = GBP 143, converted at 1.198, Dec 2026",
+    "weight_kg": 3.0,
     "dimensions_mm": null,
     "power": {
       "voltage_v": null,
@@ -41,9 +41,12 @@
   "confidence": "estimate",
   "gaps": [
     "No runner-up named in the notes.",
-    "Weight, EUR price and the owner's gear sizes unknown."
+    "Price is the sum of three GBP bag prices, converted; the owner's gear sizes are unknown.",
+    "Weight 3.0 kg is an estimate from listed Oklop bag weights (mount bag 0.99 kg, telescope bag 1.3 kg, tracker bag about 0.5-0.7 kg)."
   ],
   "sources": [
-    "First Light Optics"
+    "First Light Optics",
+    "First Light Optics: Oklop padded bag for small/medium mounts (0.99 kg)",
+    "Astroshop: Oklop padded bag for small telescopes (1.3 kg)"
   ]
 }

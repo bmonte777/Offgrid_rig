@@ -11,9 +11,9 @@
     "make": "Generic",
     "model": "Hose, epoxy, tape, wire, bolts, ties, gloves",
     "part_number": null,
-    "price_eur": null,
-    "price_basis": null,
-    "price_source": null,
+    "price_eur": 120.0,
+    "price_basis": "incl_vat",
+    "price_source": "Estimate: hose and clamps, epoxy putty, tapes, wire, assorted bolts, cable ties, gloves and rags at typical EU DIY prices",
     "weight_kg": 6.7,
     "dimensions_mm": null,
     "power": {
@@ -41,8 +41,8 @@
   "confidence": "estimate",
   "gaps": [
     "All weights are researcher estimates.",
-    "No prices.",
-    "No runner-up named in the notes."
+    "No runner-up named in the notes.",
+    "Price is an estimate; nothing sourced."
   ],
   "sources": [
     "Researcher's notes (unverified)"

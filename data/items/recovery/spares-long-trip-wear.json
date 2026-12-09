@@ -11,9 +11,9 @@
     "make": "Toyota",
     "model": "1 front + 1 rear brake pad set, front CV boot kit, outer tie-rod end",
     "part_number": null,
-    "price_eur": null,
-    "price_basis": null,
-    "price_source": null,
+    "price_eur": 315.0,
+    "price_basis": "incl_vat",
+    "price_source": "Estimate: front pad set about EUR 120, rear pad set about EUR 90, CV boot kit about EUR 45, outer tie-rod end about EUR 60 (OEM-quality EU prices)",
     "weight_kg": 3.7,
     "dimensions_mm": null,
     "power": {
@@ -42,7 +42,8 @@
   "gaps": [
     "CV boot kit weight not given.",
     "Depends on the vehicle-mods suspension choice.",
-    "No runner-up named in the notes."
+    "No runner-up named in the notes.",
+    "Price is an estimate; no parts prices sourced."
   ],
   "sources": [
     "Researcher's notes (unverified)",

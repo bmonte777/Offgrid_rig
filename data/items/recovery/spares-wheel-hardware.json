@@ -11,9 +11,9 @@
     "make": "Toyota",
     "model": "Wheel nuts x5, studs x3, 2 bolt-in valve stems, valve cores",
     "part_number": null,
-    "price_eur": null,
-    "price_basis": null,
-    "price_source": null,
+    "price_eur": 70.0,
+    "price_basis": "incl_vat",
+    "price_source": "Estimate: 5 Toyota wheel nuts about EUR 4 each, 3 studs about EUR 5 each, 2 bolt-in valve stems about EUR 15 each, valve cores about EUR 5",
     "weight_kg": 0.8,
     "dimensions_mm": null,
     "power": {
@@ -41,8 +41,8 @@
   "confidence": "estimate",
   "gaps": [
     "Weight is an estimate.",
-    "No price.",
-    "Not sourced from a Toyota parts list."
+    "Not sourced from a Toyota parts list.",
+    "Price is an estimate; not from a Toyota parts list."
   ],
   "sources": [
     "Toyota LSC 24TD01 (NHTSA copy)",

@@ -11,9 +11,9 @@
     "make": "Generic",
     "model": "Folding or solid rubber wheel chocks",
     "part_number": null,
-    "price_eur": null,
-    "price_basis": null,
-    "price_source": null,
+    "price_eur": 15.0,
+    "price_basis": "incl_vat",
+    "price_source": "Estimate: solid rubber or folding chock, typical EU price about EUR 15 each",
     "weight_kg": 0.5,
     "dimensions_mm": null,
     "power": {
@@ -40,8 +40,8 @@
   },
   "confidence": "estimate",
   "gaps": [
-    "Make, price and weight are unsourced.",
-    "No runner-up named in the notes."
+    "No runner-up named in the notes.",
+    "Make unsourced; price and weight are estimates."
   ],
   "sources": [
     "Researcher's notes (unverified)"

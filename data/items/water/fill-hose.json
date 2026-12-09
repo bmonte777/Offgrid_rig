@@ -12,7 +12,7 @@
     "model": "Drinking-water hose set, 10 m with GEKA couplings and 3 tap adapters",
     "price_eur": 149.0,
     "price_source": "Fritz Berger (5 m set 139 EUR)",
-    "weight_kg": null,
+    "weight_kg": 2.0,
     "dimensions_mm": null,
     "specs": {
       "length_m": 10,
@@ -43,12 +43,13 @@
   },
   "confidence": "partly_sourced",
   "gaps": [
-    "Hose set weight not published.",
-    "Runner-up price is 'from' and from a search summary."
+    "Runner-up price is 'from' and from a search summary.",
+    "Set weight not published; 2.0 kg is an estimate for 10 m of 13 mm reinforced hose with couplings and bag (Alb Filter's thinner 10 m Flextube hose alone is 1.1 kg)."
   ],
   "sources": [
     "Fritz Berger",
     "Campingwagner",
-    "Reimo"
+    "Reimo",
+    "alb-filter.com: drinking-water hose set (10 m Quarzflex 13 mm, 3 GEKA tap connectors, bag)"
   ]
 }

@@ -11,9 +11,9 @@
     "make": "Fenix",
     "model": "CL28R rechargeable lantern",
     "part_number": null,
-    "price_eur": null,
-    "price_basis": null,
-    "price_source": "No EUR price found",
+    "price_eur": 109.9,
+    "price_basis": "incl_vat",
+    "price_source": "Alza.sk, Dec 2026 (AiO.lv EUR 98.49, Mar 2026)",
     "weight_kg": 0.376,
     "dimensions_mm": null,
     "power": {
@@ -45,14 +45,14 @@
     "weight_kg": null,
     "why": "Only a price seen at a German shop; red mode not confirmed, so check before choosing it."
   },
-  "confidence": "partly_sourced",
+  "confidence": "sourced",
   "gaps": [
-    "No EUR price for the CL28R.",
     "Runner-up (and Black Diamond Moji Plus EUR 25.49) specs not checked."
   ],
   "sources": [
     "Fenix Lighting",
     "REI",
-    "Outdoortrends search"
+    "Outdoortrends search",
+    "Alza.sk: Fenix CL28R"
   ]
 }

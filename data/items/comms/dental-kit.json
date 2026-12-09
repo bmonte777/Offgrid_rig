@@ -11,9 +11,9 @@
     "make": "Dentanurse",
     "model": "First Aid Kit for Teeth",
     "part_number": null,
-    "price_eur": null,
-    "price_basis": null,
-    "price_source": "GBP 13.26 direct with free worldwide postage; UK chandlers GBP 14.95-26.90 (no EUR price)",
+    "price_eur": 15.89,
+    "price_basis": "converted_gbp",
+    "price_source": "GBP 13.26 direct from Dentanurse (free worldwide postage), converted at 1.198, Dec 2026",
     "weight_kg": 0.2,
     "dimensions_mm": null,
     "power": {
@@ -44,12 +44,13 @@
   "confidence": "partly_sourced",
   "gaps": [
     "No runner-up; no Lifesystems dental kit found.",
-    "No EUR price.",
-    "Weight is one retailer's figure."
+    "Weight is one retailer's figure.",
+    "No EU stockist found in Dec 2026; price is the maker's GBP figure converted."
   ],
   "sources": [
     "Dentanurse",
     "Seasafe",
-    "BLM"
+    "BLM",
+    "dentanurse (dentanur.myzen.co.uk): First Aid Kit for Teeth"
   ]
 }

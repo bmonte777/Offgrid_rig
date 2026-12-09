@@ -10,8 +10,8 @@
   "pick": {
     "make": null,
     "model": "Hose, T-pieces, connectors and Shurflo inlet strainer (generic)",
-    "price_eur": null,
-    "price_source": null,
+    "price_eur": 60.0,
+    "price_source": "Estimate: inlet strainer EUR 11.50 and pump connectors EUR 2.90 each (notes), plus about 3 m of hose, T-pieces and clips about EUR 35",
     "weight_kg": 1.5,
     "dimensions_mm": null,
     "specs": {
@@ -44,7 +44,8 @@
   },
   "confidence": "estimate",
   "gaps": [
-    "Contents and weight are an estimate; factory hose sizes not known."
+    "Contents and weight are an estimate; factory hose sizes not known.",
+    "Price is an estimate from the notes' part prices plus generic hose and fittings."
   ],
   "sources": [
     "Reimo pump category"

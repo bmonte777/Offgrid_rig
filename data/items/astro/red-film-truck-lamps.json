@@ -11,10 +11,10 @@
     "make": "LEE Filters",
     "model": "027 Medium Red (25 x 122 cm sheet)",
     "part_number": null,
-    "price_eur": null,
-    "price_basis": "converted_usd",
-    "price_source": "Thomann USD 5.90; EUR not shown",
-    "weight_kg": null,
+    "price_eur": 5.5,
+    "price_basis": "incl_vat",
+    "price_source": "Thomann Portugal, Dec 2026 (Thomann DE/IT EUR 5.60)",
+    "weight_kg": 0.04,
     "dimensions_mm": null,
     "power": {
       "voltage_v": null,
@@ -40,11 +40,12 @@
   },
   "confidence": "estimate",
   "gaps": [
-    "Weight not published.",
     "Light transmission not published.",
-    "Rubylith not found at any EU shop."
+    "Rubylith not found at any EU shop.",
+    "Weight not published; 0.04 kg is calculated for a 25 x 122 cm polyester sheet about 0.1 mm thick."
   ],
   "sources": [
-    "Thomann"
+    "Thomann",
+    "thomann.pt: Lee Colour Filter 027 Medium Red"
   ]
 }

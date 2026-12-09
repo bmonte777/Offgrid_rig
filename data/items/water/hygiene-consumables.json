@@ -10,8 +10,8 @@
   "pick": {
     "make": null,
     "model": "Generic personal-care consumables",
-    "price_eur": null,
-    "price_source": null,
+    "price_eur": 60.0,
+    "price_source": "Estimate: one month of toothpaste, sunscreen, sanitiser, deodorant, razors and period products for four at Portuguese supermarket prices",
     "weight_kg": 1.0,
     "dimensions_mm": null,
     "specs": {
@@ -44,7 +44,8 @@
   "gaps": [
     "All quantities are unsourced planning estimates.",
     "Children's ages unknown, so nappies, wipes and a potty seat are not sized.",
-    "No runner-up applicable."
+    "No runner-up applicable.",
+    "Price is an unsourced estimate."
   ],
   "sources": [
     "Planning estimate in the follow-up notes"

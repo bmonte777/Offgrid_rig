@@ -11,9 +11,9 @@
     "make": "Toyota",
     "model": "Engine air filter 17801-F4010, cabin filter 87139-0C010, accessory belt set, fuses and relays",
     "part_number": null,
-    "price_eur": null,
-    "price_basis": null,
-    "price_source": null,
+    "price_eur": 150.0,
+    "price_basis": "incl_vat",
+    "price_source": "Estimate: engine air filter about EUR 40, cabin filter about EUR 25, accessory belt set about EUR 60, fuses and relays about EUR 25",
     "weight_kg": 1.4,
     "dimensions_mm": null,
     "power": {
@@ -41,8 +41,8 @@
   "confidence": "estimate",
   "gaps": [
     "Belt part numbers for the hybrid not sourced.",
-    "Weights are estimates; no prices.",
-    "No runner-up named in the notes."
+    "No runner-up named in the notes.",
+    "Weights and price are estimates; no prices sourced."
   ],
   "sources": [
     "tundras.com maintenance list"

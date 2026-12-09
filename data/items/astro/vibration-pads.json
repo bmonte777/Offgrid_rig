@@ -14,7 +14,7 @@
     "price_eur": 99.0,
     "price_basis": "incl_vat",
     "price_source": "Teleskop-Express, 8 Dec 2026",
-    "weight_kg": null,
+    "weight_kg": 0.43,
     "dimensions_mm": null,
     "power": {
       "voltage_v": null,
@@ -40,11 +40,12 @@
   },
   "confidence": "partly_sourced",
   "gaps": [
-    "Weight and dimensions of the pads not retrieved.",
-    "Retailer claims conflict (50 % versus almost 100 %)."
+    "Retailer claims conflict (50 % versus almost 100 %).",
+    "Weight (15 oz for the set) is a retailer figure; dimensions not retrieved."
   ],
   "sources": [
     "Teleskop-Express",
-    "First Light Optics"
+    "First Light Optics",
+    "Astronomics: Vibration Suppression Pads, set of 3 (15 oz)"
   ]
 }

@@ -11,9 +11,9 @@
     "make": null,
     "model": "6 mm aluminium plate, 150 mm round or about 200 x 200 mm",
     "part_number": null,
-    "price_eur": null,
+    "price_eur": 8.0,
     "price_basis": "incl_vat",
-    "price_source": null,
+    "price_source": "Estimate: about EUR 8 per 6 mm aluminium plate cut to size",
     "weight_kg": 0.2,
     "dimensions_mm": null,
     "power": {
@@ -44,7 +44,7 @@
   "confidence": "estimate",
   "gaps": [
     "Weight is a calculation, not a measured product.",
-    "No EU product or price."
+    "Price is an estimate (about EUR 8 per cut plate); no EU product sourced."
   ],
   "sources": [
     "Project Nightflight",

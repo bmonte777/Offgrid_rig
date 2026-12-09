@@ -11,9 +11,9 @@
     "make": "Dometic",
     "model": "CFX Fixing Kit",
     "part_number": "9108300002",
-    "price_eur": null,
-    "price_basis": null,
-    "price_source": "Only placeholder prices on Dometic global page",
+    "price_eur": 69.0,
+    "price_basis": "incl_vat",
+    "price_source": "Estimate: Dometic EU shop sells its Quick Fixing Kits at EUR 59 (25) and EUR 69 (35/45), Dec 2026; the CFX Fixing Kit 9108300002 itself has no EUR price",
     "weight_kg": 0.8,
     "dimensions_mm": null,
     "power": {
@@ -42,10 +42,11 @@
   },
   "confidence": "partly_sourced",
   "gaps": [
-    "No usable EUR price or EU stockist.",
-    "No runner-up named in the notes (a generic ratchet-strap set would be the fallback)."
+    "No runner-up named in the notes (a generic ratchet-strap set would be the fallback).",
+    "Price is an estimate from Dometic's EU fixing kits; the strap kit 9108300002 is an APAC part with no EU price."
   ],
   "sources": [
-    "Dometic global CFX Fixing Kit page"
+    "Dometic global CFX Fixing Kit page",
+    "dometic.com (de-de): Quick Fixing Kit 35/45 9600029599, EUR 69"
   ]
 }

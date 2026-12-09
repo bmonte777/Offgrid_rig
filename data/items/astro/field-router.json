@@ -11,10 +11,10 @@
     "make": null,
     "model": "GL.iNet-class travel router (no model sourced)",
     "part_number": null,
-    "price_eur": null,
-    "price_basis": "incl_vat",
-    "price_source": null,
-    "weight_kg": null,
+    "price_eur": 91.27,
+    "price_basis": "converted_usd",
+    "price_source": "Estimate from a typical model: GL.iNet Beryl AX (GL-MT3000) USD 98.99 at the GL.iNet US store, converted at 0.922, Dec 2026",
+    "weight_kg": 0.2,
     "dimensions_mm": null,
     "power": {
       "voltage_v": null,
@@ -42,10 +42,11 @@
   },
   "confidence": "estimate",
   "gaps": [
-    "No model, price or weight sourced.",
-    "No runner-up in the notes."
+    "No runner-up in the notes.",
+    "No model is picked: price is a typical GL.iNet travel router (Beryl AX) converted from USD; weight 0.2 kg is an estimate for a pocket router, not a published figure."
   ],
   "sources": [
-    "Notes: mini-PC section"
+    "Notes: mini-PC section",
+    "store-us.gl-inet.com: Beryl AX GL-MT3000 (USD 98.99)"
   ]
 }

@@ -11,9 +11,9 @@
     "make": "RAM Mounts",
     "model": "RAM-VB-148 base + RAM-101-225B2-SAM52CP-V7CU powered dock bundle",
     "part_number": null,
-    "price_eur": null,
-    "price_basis": null,
-    "price_source": "USD 52.99 base + USD 196.49 bundle (no EUR price found)",
+    "price_eur": 230.02,
+    "price_basis": "converted_usd",
+    "price_source": "RAM Mounts US store: USD 52.99 base + USD 196.49 dock bundle = USD 249.48, converted at 0.922, Dec 2026",
     "weight_kg": 2.5,
     "dimensions_mm": null,
     "power": {
@@ -45,11 +45,13 @@
   "gaps": [
     "Weight of 2.5 kg is an estimate.",
     "No EUR prices or EU stockists.",
-    "Which pole and arm suit the Tundra cab not confirmed."
+    "Which pole and arm suit the Tundra cab not confirmed.",
+    "No EUR price: the UK RAM site sells complete Tundra laptop kits only (RAM-VB-148-SW3 GBP 365.99)."
   ],
   "sources": [
     "RAM Mounts",
     "RAM Mounts UK",
-    "PB Tech"
+    "PB Tech",
+    "rammount.com: RAM-VB-148 No-Drill base (USD 52.99)"
   ]
 }

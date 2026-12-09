@@ -11,9 +11,9 @@
     "make": "Thitronik",
     "model": "WiPro III",
     "part_number": null,
-    "price_eur": null,
-    "price_basis": null,
-    "price_source": "Price not on the page read",
+    "price_eur": 319.0,
+    "price_basis": "incl_vat",
+    "price_source": "Fritz Berger (DE), WiPro III base set, Dec 2026 (list EUR 349.95; search snippet)",
     "weight_kg": 0.09,
     "dimensions_mm": "100 x 26 x 68",
     "power": {
@@ -46,13 +46,14 @@
   },
   "confidence": "partly_sourced",
   "gaps": [
-    "Price not found.",
     "Stand-alone use in a demountable camper not confirmed with Thitronik.",
-    "No reviewed perimeter alarm found."
+    "No reviewed perimeter alarm found.",
+    "Price is from a search snippet of the Fritz Berger listing; vehicle-specific install sets cost more (about EUR 429-479)."
   ],
   "sources": [
     "Thitronik",
     "Decathlon UK listing",
-    "Fruugo listing"
+    "Fruugo listing",
+    "Fritz Berger: Thitronik Funk-Alarmanlage WiPro III (art. 7954)"
   ]
 }

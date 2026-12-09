@@ -14,7 +14,7 @@
     "price_eur": 69.0,
     "price_basis": "incl_vat",
     "price_source": "Teleskop-Express, pre-order only, expected 1 Mar 2027",
-    "weight_kg": null,
+    "weight_kg": 0.09,
     "dimensions_mm": null,
     "power": {
       "voltage_v": 12,
@@ -45,11 +45,12 @@
   "confidence": "partly_sourced",
   "gaps": [
     "Strap sizes depend on the owner's telescope.",
-    "No weights for straps.",
-    "Pegasus Astro's own straps not priced."
+    "Pegasus Astro's own straps not priced.",
+    "Strap weight not published; 0.09 kg each is taken from a comparable 40 cm strap (Omegon, 88 g)."
   ],
   "sources": [
     "Teleskop-Express",
-    "First Light Optics"
+    "First Light Optics",
+    "astroshop.eu: Omegon heater strap 40 cm for 4 in OTAs (88 g), used as a comparable"
   ]
 }

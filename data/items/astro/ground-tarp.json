@@ -11,10 +11,10 @@
     "make": null,
     "model": "Light-coloured tarp about 2 x 2 m",
     "part_number": null,
-    "price_eur": null,
+    "price_eur": 8.0,
     "price_basis": "incl_vat",
-    "price_source": null,
-    "weight_kg": null,
+    "price_source": "Estimate: a 2 x 2 m light PE tarp, typical DIY-store price",
+    "weight_kg": 0.3,
     "dimensions_mm": null,
     "power": {
       "voltage_v": null,
@@ -42,8 +42,8 @@
   },
   "confidence": "estimate",
   "gaps": [
-    "Nothing sourced: no model, price or weight.",
-    "No runner-up in the notes."
+    "No runner-up in the notes.",
+    "Price and weight are estimates for a 2 x 2 m light PE tarp; no model sourced."
   ],
   "sources": [
     "Notes: set-up section"

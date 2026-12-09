@@ -11,9 +11,9 @@
     "make": null,
     "model": "Telescopic travel rod and reel with small tackle box",
     "part_number": null,
-    "price_eur": null,
-    "price_basis": null,
-    "price_source": "No product or EUR price verified",
+    "price_eur": 60.0,
+    "price_basis": "incl_vat",
+    "price_source": "Estimate: telescopic travel rod and reel combo about EUR 45 plus a small tackle box about EUR 15, typical EU sports-shop prices",
     "weight_kg": 0.6,
     "dimensions_mm": null,
     "power": {
@@ -44,7 +44,8 @@
   "gaps": [
     "No product, price or packed length verified.",
     "Weights are from search summaries.",
-    "No runner-up named in the notes."
+    "No runner-up named in the notes.",
+    "Price is an estimate; no product verified."
   ],
   "sources": [
     "Decathlon IE",

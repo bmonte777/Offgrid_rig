@@ -11,10 +11,10 @@
     "make": null,
     "model": "Mylar pouches with oxygen absorbers",
     "part_number": null,
-    "price_eur": null,
-    "price_basis": null,
-    "price_source": "No EU supplier or price researched",
-    "weight_kg": null,
+    "price_eur": 60.0,
+    "price_basis": "incl_vat",
+    "price_source": "Estimate: about 100 Mylar pouches (1-5 L) and 100 oxygen absorbers for 60 kg of staples, typical EU online prices",
+    "weight_kg": 0.0,
     "dimensions_mm": null,
     "power": {
       "voltage_v": null,
@@ -43,9 +43,9 @@
   },
   "confidence": "estimate",
   "gaps": [
-    "No supplier, price or absorber sizing sourced.",
     "The 10% moisture rule is vendor guidance only.",
-    "No rodent-proofing test of aluminium boxes."
+    "No rodent-proofing test of aluminium boxes.",
+    "Price is an estimate (about 100 pouches and absorbers); weight is set to 0 because the item notes say packaging weight is already inside the food weights."
   ],
   "sources": [
     "USU Extension food storage packaging",

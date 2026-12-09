@@ -11,9 +11,9 @@
     "make": "MAXTRAX",
     "model": "Static Rope 5 m",
     "part_number": "MTXSR5",
-    "price_eur": null,
-    "price_basis": "incl_vat",
-    "price_source": "4x4 Sint Annaland shows only EUR 130-200 across lengths; per-length price not shown",
+    "price_eur": 156.73,
+    "price_basis": "converted_usd",
+    "price_source": "Extreme Terrain USD 169.99 (MTXSR5), converted at 0.922, Dec 2026; 4x4 Sint Annaland lists EUR 130-200 across lengths",
     "weight_kg": 1.8,
     "dimensions_mm": null,
     "power": {
@@ -40,10 +40,12 @@
   },
   "confidence": "partly_sourced",
   "gaps": [
-    "Per-length price of the 5 m rope not retrieved (range EUR 130-200)."
+    "5 m price is a converted US figure; the EU per-length price was not found (EU range EUR 130-200)."
   ],
   "sources": [
     "Nomadic Supply",
-    "4x4 Sint Annaland"
+    "4x4 Sint Annaland",
+    "Extreme Terrain: MAXTRAX Static Rope 5 m (MTXSR5)",
+    "Bushwakka: MAXTRAX Static Rope (5 m, 1.8 kg)"
   ]
 }

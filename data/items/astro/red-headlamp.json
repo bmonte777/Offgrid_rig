@@ -11,10 +11,10 @@
     "make": "Celestron",
     "model": "Night Vision Red Headlamp",
     "part_number": null,
-    "price_eur": null,
-    "price_basis": "incl_vat",
-    "price_source": "GBP 19 at First Light Optics; no EUR price found",
-    "weight_kg": null,
+    "price_eur": 22.76,
+    "price_basis": "converted_gbp",
+    "price_source": "GBP 19 at First Light Optics (UK retail GBP 19-19.99), converted at 1.198, Dec 2026",
+    "weight_kg": 0.062,
     "dimensions_mm": null,
     "power": {
       "voltage_v": null,
@@ -40,13 +40,15 @@
   },
   "confidence": "partly_sourced",
   "gaps": [
-    "No EUR price or weight for the Celestron headlamp.",
     "Red-only claim from a buying guide, not the product page.",
-    "V3.0 red activation unconfirmed."
+    "V3.0 red activation unconfirmed.",
+    "No EUR price found; GBP price converted. Weight (62 g) is from retailer spec listings, without batteries."
   ],
   "sources": [
     "Sentinel Mission guide",
     "First Light Optics",
-    "Knives and Tools"
+    "Knives and Tools",
+    "Celestron: Night Vision Red Headlamp 93581 (USD 20.95)",
+    "UK retailer spec listings (62 g / 2.2 oz, 2 x AAA)"
   ]
 }

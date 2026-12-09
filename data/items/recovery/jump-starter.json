@@ -11,9 +11,9 @@
     "make": "NOCO",
     "model": "Boost X GBX155",
     "part_number": "GBX155",
-    "price_eur": null,
-    "price_basis": null,
-    "price_source": "USD 369.95 at Summit Racing (no EUR price found)",
+    "price_eur": 295.42,
+    "price_basis": "incl_vat",
+    "price_source": "heise Preisvergleich (DE), lowest of EUR 295-420, Dec 2026",
     "weight_kg": 2.64,
     "dimensions_mm": null,
     "power": {
@@ -38,9 +38,8 @@
     "weight_kg": null,
     "why": "Choose it to save weight (about 1.5-2.5 kg, unverified specs)."
   },
-  "confidence": "partly_sourced",
+  "confidence": "sourced",
   "gaps": [
-    "No EU price.",
     "Whether the i-FORCE MAX has a conventional 12 V starter in addition to the motor-generator is not confirmed.",
     "Smaller-model specs unverified."
   ],
@@ -49,6 +48,7 @@
     "Battery Mart",
     "TechGearLab",
     "AutoReviewNest",
-    "NHTSA T-SB-0033-22"
+    "NHTSA T-SB-0033-22",
+    "heise Preisvergleich: Noco GBX155"
   ]
 }

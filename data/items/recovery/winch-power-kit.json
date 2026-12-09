@@ -11,9 +11,9 @@
     "make": "SDHQ",
     "model": "2022+ Tundra Hybrid Complete Under-Hood Power Solution Kit",
     "part_number": "SDHQ-53-3041-XK70",
-    "price_eur": null,
+    "price_eur": 1009.27,
     "price_basis": "converted_usd",
-    "price_source": "Forum quote about USD 1,000 (no EUR price found)",
+    "price_source": "SDHQ Off Road USD 1,094.65 (sale price, SKU SDHQ-53-3041-XK70), converted at 0.922, Dec 2026; shipping/import extra",
     "weight_kg": 6.0,
     "dimensions_mm": null,
     "power": {
@@ -45,16 +45,17 @@
   },
   "confidence": "partly_sourced",
   "gaps": [
-    "No EUR price or EU stockist for the SDHQ kit; USD 1,000 is a forum figure.",
     "Kit weight not published; 6.0 kg is an estimate (about 4 kg of cable).",
     "Kit is named for 2022-2023; fit on later years not stated.",
-    "A dedicated front winch battery was not found in use; judged 15-25 kg ahead of the front axle (no source)."
+    "A dedicated front winch battery was not found in use; judged 15-25 kg ahead of the front axle (no source).",
+    "No EUR price or EU stockist; price is SDHQ's own USD sale price converted."
   ],
   "sources": [
     "SDHQ install instructions PDF",
     "tundras.com hybrid mod reference",
     "tundras.com SDHQ hybrid power kit thread",
     "tundras.com winch wiring 25 hybrid",
-    "tacoma4g.com hybrid and a winch"
+    "tacoma4g.com hybrid and a winch",
+    "sdhqoffroad.com: 2022+ Tundra Hybrid SDHQ Built Under Hood Power Solution Kit (USD 1,094.65)"
   ]
 }

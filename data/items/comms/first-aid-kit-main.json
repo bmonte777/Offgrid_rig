@@ -11,9 +11,9 @@
     "make": "Lifesystems",
     "model": "Mountain Leader Pro",
     "part_number": null,
-    "price_eur": null,
-    "price_basis": null,
-    "price_source": "GBP 73.94 (RRP GBP 86.99) at NHBS; sold in the EU by Outnorth, EUR price not retrieved",
+    "price_eur": 114.99,
+    "price_basis": "incl_vat",
+    "price_source": "Lifesystems EU store, Dec 2026 (mtbiker.shop EUR 85.99 on offer)",
     "weight_kg": 1.13,
     "dimensions_mm": "290 x 190 x 110",
     "power": {
@@ -44,7 +44,6 @@
   },
   "confidence": "partly_sourced",
   "gaps": [
-    "EUR price at an EU shop not retrieved (Outnorth 403, Lifesystems 429).",
     "Full contents list not read.",
     "No runner-up named in the notes.",
     "No Portuguese medical-supply retailers identified."
@@ -55,6 +54,7 @@
     "Outnorth",
     "NOLS",
     "WMS",
-    "CDC Yellow Book"
+    "CDC Yellow Book",
+    "lifesystems.eu: Mountain Leader Pro"
   ]
 }

@@ -10,8 +10,8 @@
   "pick": {
     "make": "PackTowl",
     "model": "Personal, Body (180 g) + Hand (80 g) set",
-    "price_eur": null,
-    "price_source": "Bergfreunde (from 11.44 EUR for the smallest size)",
+    "price_eur": 33.43,
+    "price_source": "Bike24 (DE): Personal Body EUR 18.48 + Personal Hand EUR 14.95 per set, Dec 2026 (sale prices; Xtremgear Body EUR 26.60)",
     "weight_kg": 0.26,
     "dimensions_mm": "Body 640 x 1370; Hand 420 x 920",
     "specs": {
@@ -42,12 +42,13 @@
     "weight_kg": 0.28,
     "why": "Choose it for adults who want a full wrap; it is heavier. Nordisk and Sea to Summit towels were not sourced."
   },
-  "confidence": "partly_sourced",
+  "confidence": "sourced",
   "gaps": [
-    "Price for Body and Hand sizes not stated, only a 'from' price.",
-    "Alternative brands not sourced."
+    "Alternative brands not sourced.",
+    "Set price uses Bike24 sale prices; regular prices run about EUR 5-10 higher per towel."
   ],
   "sources": [
-    "Bergfreunde"
+    "Bergfreunde",
+    "Bike24: PackTowl Personal Body and Hand towels"
   ]
 }

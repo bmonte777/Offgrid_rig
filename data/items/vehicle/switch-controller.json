@@ -14,7 +14,7 @@
     "price_eur": 608,
     "price_basis": "converted_usd",
     "price_source": "Switch-Pros store $659; shipping/import extra",
-    "weight_kg": null,
+    "weight_kg": 2.0,
     "dimensions_mm": null,
     "power": {
       "voltage_v": 12,
@@ -46,9 +46,11 @@
   "gaps": [
     "Output amp ratings, weight and features not found.",
     "sPOD and Garmin PowerSwitch not specified or priced.",
-    "EU availability of all three not confirmed."
+    "EU availability of all three not confirmed.",
+    "Weight 2.0 kg is an estimate for the power module, switch panel and main harness; not published."
   ],
   "sources": [
-    "Switch-Pros store"
+    "Switch-Pros store",
+    "Newegg: Switch Pros SP-9100 8-switch panel power system (4 x 35 A + 4 x 18 A circuits)"
   ]
 }

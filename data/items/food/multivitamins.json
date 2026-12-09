@@ -11,10 +11,10 @@
     "make": null,
     "model": "Multivitamin with vitamin C (child versions for the kids)",
     "part_number": null,
-    "price_eur": null,
-    "price_basis": null,
-    "price_source": "No product or price sourced",
-    "weight_kg": null,
+    "price_eur": 6.0,
+    "price_basis": "incl_vat",
+    "price_source": "Estimate: a 30-day supermarket or pharmacy multivitamin pack, about EUR 4-8",
+    "weight_kg": 0.08,
     "dimensions_mm": null,
     "power": {
       "voltage_v": null,
@@ -45,7 +45,7 @@
   "gaps": [
     "No sourced product, daily vitamin C requirement or time to deficiency.",
     "No runner-up named in the notes.",
-    "Weight is the notes' loose range, not a figure."
+    "Price and weight (0.08 kg per 30-day pack) are estimates, not a sourced product."
   ],
   "sources": [
     "NHS scurvy page"

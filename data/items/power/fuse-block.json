@@ -11,9 +11,9 @@
     "make": "Blue Sea Systems",
     "model": "ST Blade fuse block, 12 circuits with negative bus and cover",
     "part_number": "5026",
-    "price_eur": null,
-    "price_basis": null,
-    "price_source": "No EU shop price confirmed (eBay.de about EUR 30-50 US sellers, EUR 91-97 UK sellers)",
+    "price_eur": 55.86,
+    "price_basis": "converted_usd",
+    "price_source": "US retail USD 60.59 (Zoro, 5026), converted at 0.922, Dec 2026 (US range USD 42-73)",
     "weight_kg": 0.5,
     "dimensions_mm": null,
     "power": {
@@ -45,11 +45,13 @@
   "gaps": [
     "No EU retail price confirmed for the Blue Sea 5026 (Blue Sea site and SVB returned HTTP 403).",
     "Weight is an estimate; ratings unverified.",
-    "The Hawk's factory 12 V fuse panel may already cover these circuits; check what FWC fits and add only the missing ones."
+    "The Hawk's factory 12 V fuse panel may already cover these circuits; check what FWC fits and add only the missing ones.",
+    "Price is a converted US figure; no EU shop price found in Dec 2026."
   ],
   "sources": [
     "Tigerexped distribution",
     "eBay.de",
-    "Fisheries Supply"
+    "Fisheries Supply",
+    "Zoro: Blue Sea Systems 5026 ST Blade Fuse Block"
   ]
 }

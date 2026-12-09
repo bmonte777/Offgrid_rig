@@ -14,7 +14,7 @@
     "price_eur": 339.19,
     "price_basis": "incl_vat",
     "price_source": "reifenleader.de (Germany), basis assumed incl. VAT",
-    "weight_kg": null,
+    "weight_kg": 27.6,
     "dimensions_mm": null,
     "power": {
       "voltage_v": null,
@@ -48,18 +48,20 @@
   },
   "confidence": "partly_sourced",
   "gaps": [
-    "EU-market KO3 285/65 R18 weight not found; net weight is an estimate.",
     "Stock Falken weight conflicts across listings (19.1-23.3 kg).",
     "EU price basis (VAT) not stated on the page read; Portuguese stock not checked.",
     "Not confirmed whether a 285/70R18 fits the under-body spare location.",
     "Nokian, General, Michelin candidates not specified; KO3 and Toyo tested weak in the wet.",
     "Load rating of the factory BBS forged wheels not found.",
-    "BFGoodrich load and pressure table for the 285/65 R18 121/118S not retrieved."
+    "BFGoodrich load and pressure table for the 285/65 R18 121/118S not retrieved.",
+    "Tyre weight 27.6 kg is the US LT285/65R18 125/122S (10-ply) figure; the EU 121/118S 8PR version may be slightly lighter."
   ],
   "sources": [
     "reifenleader.de",
     "Summit Racing",
     "tiresize.com",
-    "Tyre Reviews/ADAC (snippets)"
+    "Tyre Reviews/ADAC (snippets)",
+    "American Trucks: BFGoodrich KO3 LT285/65R18 125/122S (60.76 lb)",
+    "tiresize.com: All-Terrain T/A KO3 285/65R18 (about 60 lb)"
   ]
 }

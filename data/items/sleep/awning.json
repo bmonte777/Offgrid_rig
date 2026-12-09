@@ -14,7 +14,7 @@
     "price_eur": 1452.15,
     "price_basis": "converted_usd",
     "price_source": "FWC base model price sheet (dealer copy, date not stated): USD 1,575, converted at 0.922",
-    "weight_kg": null,
+    "weight_kg": 15.0,
     "dimensions_mm": null,
     "power": {
       "voltage_v": 12,
@@ -48,7 +48,8 @@
   "gaps": [
     "Awning make, weight, projection and wind rating not published; price from an undated dealer copy of the base-model price sheet.",
     "Hawk Flatbed fit of the 8 ft awning assumed from FWC photos of the Hawk+ Flatbed.",
-    "Alu-Cab runner-up brackets for a pop-up camper not available off the shelf."
+    "Alu-Cab runner-up brackets for a pop-up camper not available off the shelf.",
+    "Weight 15 kg is an estimate for an 8 ft (2.4 m) roll-out side awning with case, arms and light; FWC does not publish it."
   ],
   "sources": [
     "FWC base model price sheet (cdn.shopify.com/s/files/1/0735/4605/files/Base_Model_FWC_Price_Sheet.pdf)",

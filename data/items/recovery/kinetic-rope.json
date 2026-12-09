@@ -11,9 +11,9 @@
     "make": "MAXTRAX",
     "model": "Kinetic Rope 24 mm x 5 m",
     "part_number": "MTXKR5",
-    "price_eur": null,
-    "price_basis": "incl_vat",
-    "price_source": "4x4 Sint Annaland shows EUR 100-208 across lengths; per-length price not shown",
+    "price_eur": 110.63,
+    "price_basis": "converted_usd",
+    "price_source": "US retail USD 119.99 (Rack Attack, MTXKR5), converted at 0.922, Dec 2026; 4x4 Sint Annaland lists EUR 100-208 across lengths",
     "weight_kg": 2.5,
     "dimensions_mm": null,
     "power": {
@@ -40,13 +40,15 @@
   },
   "confidence": "partly_sourced",
   "gaps": [
-    "Per-length price of the 5 m MAXTRAX rope not retrieved.",
-    "Guidance from a recovery-training body not found; only maker guidance."
+    "Guidance from a recovery-training body not found; only maker guidance.",
+    "5 m price is a converted US figure; the EU per-length price was not found (EU range EUR 100-208)."
   ],
   "sources": [
     "MAXTRAX",
     "Factor 55 kinetic rope guide",
     "4x4 Sint Annaland",
-    "Nakatanenga KINTO"
+    "Nakatanenga KINTO",
+    "Rack Attack: MAXTRAX Kinetic Rope 5 m (MTXKR5)",
+    "Modula Racks: MAXTRAX Kinetic Rope 5 m (2.5 kg, 24 mm x 5 m)"
   ]
 }

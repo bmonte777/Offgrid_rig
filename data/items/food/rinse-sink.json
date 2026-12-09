@@ -11,9 +11,9 @@
     "make": "Sea to Summit",
     "model": "Kitchen Sink 20 L",
     "part_number": null,
-    "price_eur": null,
-    "price_basis": null,
-    "price_source": "EUR 24.95-34.95 across sizes; 20 L price not separated",
+    "price_eur": 36.8,
+    "price_basis": "incl_vat",
+    "price_source": "Ox.ee (EE), 20 L, Dec 2026 (Outnorth EUR 48.90)",
     "weight_kg": 0.153,
     "dimensions_mm": "480 x 480 x 280 (in use)",
     "power": {
@@ -42,12 +42,12 @@
     "weight_kg": null,
     "why": null
   },
-  "confidence": "partly_sourced",
+  "confidence": "sourced",
   "gaps": [
-    "20 L price not separated from the EUR 24.95-34.95 range.",
     "No runner-up named in the notes."
   ],
   "sources": [
-    "Sea to Summit EU"
+    "Sea to Summit EU",
+    "Ox.ee: Sea To Summit Kitchen Sink 20L"
   ]
 }

@@ -12,7 +12,7 @@
     "model": "Rod probe 33 cm + fresh-water tank indicator S display",
     "price_eur": 109.9,
     "price_source": "Reimo (probe 54.95 + display 54.95, summed)",
-    "weight_kg": null,
+    "weight_kg": 0.2,
     "dimensions_mm": null,
     "specs": {
       "probe_length_cm": 33,
@@ -44,7 +44,7 @@
   "confidence": "partly_sourced",
   "gaps": [
     "Probe and display compatibility was not verified.",
-    "Weights not published."
+    "Weights not published; 0.2 kg is an estimate for the probe, display and wiring."
   ],
   "sources": [
     "Reimo"

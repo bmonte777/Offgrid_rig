@@ -11,9 +11,9 @@
     "make": null,
     "model": "Autogas propane/butane",
     "part_number": null,
-    "price_eur": null,
-    "price_basis": null,
-    "price_source": "Autogas in Portugal averages EUR 1.04/L (myLPG.eu, 8 Dec 2026)",
+    "price_eur": 1.93,
+    "price_basis": "incl_vat",
+    "price_source": "Calculated: autogas EUR 1.04/L in Portugal (myLPG.eu, 8 Dec 2026) at about 0.54 kg/L = EUR 1.93 per kg",
     "weight_kg": 1.0,
     "dimensions_mm": null,
     "power": {
@@ -47,8 +47,8 @@
   "confidence": "estimate",
   "gaps": [
     "The 200 g/day figure is the notes' calculation, with no measured family-scale consumption.",
-    "Price per kg not sourced (per litre only).",
-    "Station count conflicts (560 versus about 340)."
+    "Station count conflicts (560 versus about 340).",
+    "Price per kg is calculated from the per-litre price at an assumed LPG density of 0.54 kg/L."
   ],
   "sources": [
     "myLPG.eu Portugal",

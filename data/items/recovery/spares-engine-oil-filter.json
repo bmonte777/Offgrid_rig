@@ -11,9 +11,9 @@
     "make": "Toyota",
     "model": "0W-20 ILSAC GF-6A, 2 L; spin-on oil filter; drain gasket x2",
     "part_number": null,
-    "price_eur": null,
-    "price_basis": null,
-    "price_source": null,
+    "price_eur": 44.0,
+    "price_basis": "incl_vat",
+    "price_source": "Estimate: 2 L of 0W-20 about EUR 25, oil filter about EUR 15, two drain gaskets about EUR 4 (typical EU parts prices)",
     "weight_kg": 2.3,
     "dimensions_mm": null,
     "power": {
@@ -42,7 +42,7 @@
   "gaps": [
     "Filter part-number conflict.",
     "Hybrid-specific numbers not confirmed.",
-    "No EU prices."
+    "Price is an estimate; no EU Toyota parts prices checked."
   ],
   "sources": [
     "Toyota-Club.net fluids table",

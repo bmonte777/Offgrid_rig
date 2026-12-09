@@ -11,9 +11,9 @@
     "make": "Scanstrut",
     "model": "Ventura 100 W USB-C socket (SC-V-USB-02)",
     "part_number": "SC-V-USB-02",
-    "price_eur": null,
-    "price_basis": null,
-    "price_source": "EU price not found (dual 36 W version is EUR 79.95)",
+    "price_eur": 99.0,
+    "price_basis": "incl_vat",
+    "price_source": "Estimate: the dual 36 W Ventura (SC-V-USB-01) sells at EUR 79.95-110.49 in the EU, Dec 2026; no listing for the 100 W SC-V-USB-02 found",
     "weight_kg": 0.25,
     "dimensions_mm": "60.3 x 68 x 81.4",
     "power": {
@@ -46,11 +46,12 @@
   },
   "confidence": "estimate",
   "gaps": [
-    "No EU price for the SC-V-USB-02; weight from the notes' table ('about 0.25 kg').",
-    "Scanstrut's page does not state the full 100 W is available on a 12 V input (the 11 A input rating implies it)."
+    "Scanstrut's page does not state the full 100 W is available on a 12 V input (the 11 A input rating implies it).",
+    "Price is an estimate from the dual 36 W Ventura's EU prices; no listing found for the 100 W SC-V-USB-02. Weight from the notes' table (about 0.25 kg)."
   ],
   "sources": [
     "Scanstrut SC-V-USB-02",
-    "Tigerexped"
+    "Tigerexped",
+    "AiO.lv: Scanstrut Ventura SC-V-USB-01 (EUR 110.49)"
   ]
 }

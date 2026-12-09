@@ -11,9 +11,9 @@
     "make": "DMOS",
     "model": "Delta Pro",
     "part_number": null,
-    "price_eur": null,
-    "price_basis": null,
-    "price_source": "US retailers list USD 279-399.95; no EU price found",
+    "price_eur": 321.78,
+    "price_basis": "converted_usd",
+    "price_source": "US retail USD 349.00, converted at 0.922, Dec 2026; the one EU listing found (Borràs Outdoor, special order) is EUR 540.99",
     "weight_kg": 1.7,
     "dimensions_mm": "740 (collapsed length)",
     "power": {
@@ -40,13 +40,15 @@
   },
   "confidence": "partly_sourced",
   "gaps": [
-    "No EU price or stockist for the DMOS.",
-    "Weights of the EU-stocked shovels not published."
+    "Weights of the EU-stocked shovels not published.",
+    "EU stock is special-order only; the price is a converted US figure."
   ],
   "sources": [
     "REI",
     "Cascade Rack",
     "4x4 Sint Annaland",
-    "Euro4x4parts"
+    "Euro4x4parts",
+    "Campsaver / Backcountry: DMOS Delta Pro Shovel (USD 349)",
+    "Borràs Outdoor: DMOS Collective The Delta Pro Shovel (EUR 540.99)"
   ]
 }

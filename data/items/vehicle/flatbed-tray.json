@@ -14,7 +14,7 @@
     "price_eur": 11939.9,
     "price_basis": "converted_usd",
     "price_source": "Evergreen Offroad listing, USD sale price, Dec 2026",
-    "weight_kg": null,
+    "weight_kg": 267.6,
     "dimensions_mm": null,
     "power": {
       "voltage_v": null,
@@ -81,15 +81,17 @@
   },
   "confidence": "partly_sourced",
   "gaps": [
-    "Alublack Tundra tray length, width, weight, side boxes and alloy not found; listing page was blocked (HTTP 429).",
     "Stock Tundra 5.5 ft bed weight not found, so the net weight change is unknown.",
     "Whether a tray can be built to the 2,388 mm camper floor length, and the rear overhang it leaves, needs a quote.",
     "Norweld price, width, Tundra generation and camper mounts not found.",
     "No EU-sold aluminium flatbed for the 2022+ Tundra found.",
-    "Under-tray box count, sizes and volume for the Tundra tray not known; the Task 8 box plan may not fit."
+    "Under-tray box count, sizes and volume for the Tundra tray not known; the Task 8 box plan may not fit.",
+    "Tray weight 267.6 kg is the listing's 'flatbed +/- 590 lb' figure (about 790 lb with camper boxes; 570/770 lb for the shorter version); Alublack's own spec sheet not read. Length, width, box sizes and alloy still not found."
   ],
   "sources": [
     "Evergreen Offroad: Alublack flatbed tray, Tacoma 3rd gen / Tundra 3rd gen 2022-2024 (search summary)",
-    "Norweld: ute trays, Toyota Tundra (norweld.com.au/ute-trays/vehicle/toyota-tundra)"
+    "Norweld: ute trays, Toyota Tundra (norweld.com.au/ute-trays/vehicle/toyota-tundra)",
+    "Evergreen Offroad: ALUBLACK Tacoma 3rd Gen & Tundra 3rd Gen flatbed tray (flatbed about 590 lb; about 790 lb with camper boxes)",
+    "Norweld: Tundra Deluxe trays about 260 kg (comparable)"
   ]
 }

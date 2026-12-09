@@ -14,7 +14,7 @@
     "price_eur": 39.0,
     "price_basis": "incl_vat",
     "price_source": "Teleskop-Express, 8 Dec 2026",
-    "weight_kg": null,
+    "weight_kg": 0.45,
     "dimensions_mm": null,
     "power": {
       "voltage_v": null,
@@ -42,11 +42,12 @@
   },
   "confidence": "partly_sourced",
   "gaps": [
-    "Weight not published.",
-    "Not needed for a refractor with a built-in shield."
+    "Not needed for a refractor with a built-in shield.",
+    "Weight is Celestron's figure for the Dew Shield DX (94018); the plain flexible shield may be a little lighter."
   ],
   "sources": [
     "Teleskop-Express",
-    "First Light Optics"
+    "First Light Optics",
+    "celestron.com: Dew Shield DX for C6 & C8 (94018), 1.0 lb / 0.45 kg"
   ]
 }

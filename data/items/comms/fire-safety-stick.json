@@ -11,9 +11,9 @@
     "make": "Fire Safety Stick",
     "model": "FSS100",
     "part_number": null,
-    "price_eur": null,
-    "price_basis": null,
-    "price_source": "GBP 89.00 ex VAT / GBP 106.80 inc VAT at Woodway Engineering (no EUR price found)",
+    "price_eur": 127.95,
+    "price_basis": "converted_gbp",
+    "price_source": "GBP 106.80 incl. VAT at Woodway Engineering / Huvo, converted at 1.198 (Race and Rally lists EUR 113-139, sold out), Dec 2026",
     "weight_kg": 0.365,
     "dimensions_mm": "330 x 40",
     "power": {
@@ -42,12 +42,13 @@
   },
   "confidence": "partly_sourced",
   "gaps": [
-    "No EUR price for either; GBP/USD only.",
-    "No independent test evidence for aerosol sticks."
+    "No independent test evidence for aerosol sticks.",
+    "No EU shop with stock found; price is a converted UK figure."
   ],
   "sources": [
     "Woodway Engineering",
     "BimmerWorld",
-    "Tractor Supply"
+    "Tractor Supply",
+    "Race and Rally: Fire Safety Stick 100 seconds (EUR listing)"
   ]
 }

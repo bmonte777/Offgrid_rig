@@ -11,9 +11,9 @@
     "make": "Generic",
     "model": "3 x 4 m silnylon or PU-coated tarp",
     "part_number": null,
-    "price_eur": null,
-    "price_basis": null,
-    "price_source": null,
+    "price_eur": 60.0,
+    "price_basis": "incl_vat",
+    "price_source": "Estimate: 3 x 4 m PU-coated nylon tarp, typical EU outdoor-shop price (silnylon about EUR 90-120)",
     "weight_kg": 1.15,
     "dimensions_mm": null,
     "power": {
@@ -40,8 +40,8 @@
   },
   "confidence": "estimate",
   "gaps": [
-    "Make, price and weight are unsourced.",
-    "No runner-up named in the notes."
+    "No runner-up named in the notes.",
+    "Make unsourced; price and weight are estimates."
   ],
   "sources": [
     "Researcher's notes (unverified)"
