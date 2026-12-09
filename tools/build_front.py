@@ -309,13 +309,14 @@ def budget_weight(items, plan, cats, css, foot):
         ("Gear, all tiers", fmt(sum(tot.values())), "kg", f"{len(items)} items; {n_unknown} with no weight yet", False),
         ("Essential + recommended", fmt(tot["essential"] + tot["recommended"]), "kg",
          f"of which the camper {fmt(rows['camper']['essential'])} kg dry", False),
-        ("Rig on the road", f"{rig / 1000:.1f}", "t", f"{plan['food_days']}-day load-out, essential + recommended; tray change not known", True),
+        ("Rig on the road", f"{rig / 1000:.1f}", "t", f"{plan['food_days']}-day load-out, essential + recommended; stock bed not subtracted", True),
         ("Catalogue, all picks", f"€{sum(ctot.values()) / 1000:,.0f}k", "", f"essential €{ctot['essential'] / 1000:,.0f}k; mixed price bases", False),
     ])
     road_note = (f"<b>How the rig adds up.</b> Truck {fmt(TRUCK_ON_ROAD_KG)} kg on the scales with a full tank (stock hybrid CrewMax). "
                  f"Gear is every essential and recommended line except the 30-day food and gas, which are replaced by {plan['food_days']} days "
                  f"of food ({fmt(bg.FOOD_KG_PER_DAY, 2)} kg a day) and gas. Crew {plan['occupants_kg']} kg is a planning figure for two adults and two children. "
-                 f"The tray's net change over the stock bed is not known and is not included. Reference ratings: GVWR {fmt(tb['gvwr_kg'])} kg, "
+                 f"The flatbed tray counts in full ({fmt(items['flatbed-tray']['pick']['weight_kg'])} kg); the stock bed it replaces "
+                 f"is not subtracted, so the figure errs high. Reference ratings: GVWR {fmt(tb['gvwr_kg'])} kg, "
                  f"axles {fmt(tb['gawr_front_kg'])} kg front and rear (read the door label). Payload is shown for information only: "
                  f"the catalogue is a guide to what is available, not a build that must fit. Weigh the finished rig axle by axle.")
     table_note = (f"<b>Rules.</b> Weights are per line with quantity applied; vehicle parts that replace stock ones use their net change. "
