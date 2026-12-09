@@ -196,6 +196,7 @@ def fit_frame(fill_w=0.78, fill_h=0.82, coll_name="Product", iters=4, drop=0.02)
     from bpy_extras.object_utils import world_to_camera_view
     scn = bpy.context.scene
     cam = scn.camera
+    bpy.context.view_layer.update()     # curve bounding boxes (zips, tubes) are stale until evaluated
     pts = []
     for o in bpy.data.collections[coll_name].objects:
         if o.hide_render or o.type not in ("MESH", "CURVE", "FONT"):
