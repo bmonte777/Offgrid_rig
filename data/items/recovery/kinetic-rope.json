@@ -6,7 +6,7 @@
   "quantity": 1,
   "priority": "essential",
   "purpose": "A stretchy rope that uses stored energy to snatch a stuck vehicle free. The rope must suit the lighter of the two vehicles.",
-  "why_this_one": "About 12 t breaking strength, about 2.8 times the loaded camper rig (about 4.3 t, estimate): the top of MAXTRAX's 2-3x rule, below Factor 55's 4:1. MAXTRAX is the lightest sourced system, but 5 m is short for a kinetic pull.",
+  "why_this_one": "About 12 t breaking strength, about 2.6 times the loaded camper rig (about 4.7 t, estimate): inside MAXTRAX's 2-3x rule, below Factor 55's 4:1. MAXTRAX is the lightest sourced system, but 5 m is short for a kinetic pull.",
   "pick": {
     "make": "MAXTRAX",
     "model": "Kinetic Rope 24 mm x 5 m",
@@ -30,7 +30,7 @@
     "zone": "cab_rear",
     "notes": "In the recovery bag."
   },
-  "install_notes": "MBS 12,000 kg for every length; 2 m 1.4 kg, 3 m 1.8 kg, 10 m 4.3 kg. Connect with Core or Fuse soft shackles to rated points only. Sizing rules at about 4.3 t loaded: MAXTRAX 2-3 x vehicle mass gives 8.6-12.9 t; Factor 55 4:1 to 6:1 gives 17.2-25.8 t. No heavier MAXTRAX kinetic rope was sourced; a 25 mm / 15.2 t rope is the step up.",
+  "install_notes": "MBS 12,000 kg for every length; 2 m 1.4 kg, 3 m 1.8 kg, 10 m 4.3 kg. Connect with Core or Fuse soft shackles to rated points only. Sizing rules at about 4.7 t loaded: MAXTRAX 2-3 x vehicle mass gives 9.3-14.0 t; Factor 55 4:1 to 6:1 gives 18.6-27.9 t. No heavier MAXTRAX kinetic rope was sourced; a 25 mm / 15.2 t rope is the step up.",
   "runner_up": {
     "make": "Bear Rope",
     "model": "KINTO kinetic rope 24 mm x 8 m",

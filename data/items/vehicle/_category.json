@@ -1,7 +1,7 @@
 {
   "category": "vehicle",
   "title": "Vehicle modifications and weight",
-  "summary": "The truck is a 2022+ TRD Pro i-FORCE MAX CrewMax 5.5 ft carrying a Four Wheel Campers Hawk Flatbed on an Alublack aluminium tray, which already has TRD Pro suspension, a locking rear differential and underbody covers. Loaded for a 14-day trip the rig is estimated at about 4.3 t plus the tray's net change, against a 3,454 kg GVWR, with most of the added mass on the rear axle, so the mod list is built to carry that load: Dobinsons MRR dampers with a camper-rated rear coil, Air Lift air helpers with internal bump stops, LT 121/118 all-terrain tyres, aluminium skids, a hidden-winch bumper, Lazer lighting and two fuel cans in a vented under-tray box. Steel rock sliders, a swing-out rear bumper and a second full-size spare stay out. Most parts are US imports; tyres, jerrycans and holder are on the EU shelf.",
+  "summary": "The truck is a 2022+ TRD Pro i-FORCE MAX CrewMax 5.5 ft carrying a Four Wheel Campers Hawk Flatbed on an Alublack aluminium tray, which already has TRD Pro suspension, a locking rear differential and underbody covers. Loaded for a 14-day trip the rig is estimated at about 4.7 t, against a 3,454 kg GVWR, with most of the added mass on the rear axle, so the mod list is built to carry that load: Dobinsons MRR dampers with a camper-rated rear coil, Air Lift air helpers with internal bump stops, LT 121/118 all-terrain tyres, aluminium skids, a hidden-winch bumper, Lazer lighting and two fuel cans in a vented under-tray box. Steel rock sliders, a swing-out rear bumper and a second full-size spare stay out. Most parts are US imports; tyres, jerrycans and holder are on the EU shelf.",
   "budgets": {
     "truck_baseline": {
       "curb_weight_kg": 2728,
@@ -100,7 +100,7 @@
     },
     "consumables_60_90_day": "not applicable; fuel cans are a standing reserve, not a day-based consumable",
     "rig_weight_with_camper_estimate": {
-      "total_kg": "about 4,300 kg plus the tray's net change: a 2,820 kg stock hybrid CrewMax with a full tank plus the 1,484 kg essential + recommended 14-day load-out from tools/budget.py (camper, gear, crew, water, fuel)",
+      "total_kg": "about 4,650 kg: a 2,820 kg stock hybrid CrewMax with a full tank plus the 1,830 kg essential + recommended 14-day load-out from tools/budget.py, with the flatbed tray counted in full and the stock bed not subtracted (camper, gear, crew, water, fuel)",
       "vs_gvwr": "about 850 kg over the 3,454 kg GVWR before the tray's net change",
       "rear_axle_kg": "about 2,400 against a 1,851 kg rear GAWR (rough moment estimate: stock 1,247 kg rear, camper centre of mass assumed about 0.3 m ahead of the rear axle)",
       "front_axle_kg": "about 1,900, close to its 1,851 kg rating (bumper, winch and front-seat occupants)",
@@ -117,7 +117,7 @@
     }
   },
   "key_findings": [
-    "With the camper the loaded rig is about 4.3 t (estimate) against a 3,454 kg GVWR, and the rear axle about 2.4 t against 1,851 kg; the suspension, tyres and recovery gear are sized for that, and the finished truck should be weighed axle by axle.",
+    "With the camper the loaded rig is about 4.7 t (estimate) against a 3,454 kg GVWR, and the rear axle well over its 1,851 kg rating (about 2.4 t at the earlier 4.3 t estimate); the suspension, tyres and recovery gear are sized for that, and the finished truck should be weighed axle by axle.",
     "Dobinsons' catalogue rear coils top out at 250-350 kg of added load, far below the camper; the one documented Tundra plus Four Wheel Camper build runs a heavier non-catalogue Dobinsons coil (C97-145VT) plus Air Lift 88383 bags, so the coil is ordered for the camper and the bags are a standing part.",
     "The LT 121/118 tyre is now needed for load as well as cuts: about 1.2 t per loaded rear tyre is near the factory 116 tyre's 1,250 kg.",
     "Fuel cans move to a vented under-tray box ahead of the rear axle; the camper and the tray deck carry no petrol.",
@@ -137,7 +137,7 @@
     "Confirm RCI skid plates fit the hybrid; get the price.",
     "Mud flaps and underbody/cavity corrosion treatment for coastal salt: no product was sourced (the tray may include mudguards).",
     "Front diff, transfer case and transmission breathers: no 3rd-gen kit found.",
-    "Brakes stay stock under a 4.3 t rig: no brake upgrade for the 3rd-gen Tundra was researched.",
+    "Brakes stay stock under a 4.7 t rig: no brake upgrade for the 3rd-gen Tundra was researched.",
     "Is the in-cab safe worth 5-7 kg?"
   ],
   "excluded": [

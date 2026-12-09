@@ -1,7 +1,7 @@
 {
   "category": "recovery",
   "title": "Recovery, tools and spares",
-  "summary": "A 12,000 lb synthetic-rope winch (Warn ZEON XD 12-S) is the core, powered through a dedicated 1/0 AWG cable run to the 12 V battery under the rear seat because the hybrid has no battery under the bonnet. With the camper aboard the rig is about 4.3 t loaded (estimate), so hard winch pulls are double-lined through the snatch ring and the 12 t kinetic rope sits at the top of its sizing range. Soft recovery gear lives in a bag on the rear cab floor, reachable when the truck is bogged; the boards, jack, compressor, tools and spares move from the old bed and canopy into the under-tray boxes, and the compressor now runs from the camper's house battery and also fills the rear air helpers. Spares are mostly fluids and consumables: almost none of the Tundra's known faults can be fixed with carried parts, so the best spare is a truck with all recalls and updates done before departure.",
+  "summary": "A 12,000 lb synthetic-rope winch (Warn ZEON XD 12-S) is the core, powered through a dedicated 1/0 AWG cable run to the 12 V battery under the rear seat because the hybrid has no battery under the bonnet. With the camper aboard the rig is about 4.7 t loaded (estimate), so hard winch pulls are double-lined through the snatch ring and the 12 t kinetic rope sits inside its 2-3x sizing range. Soft recovery gear lives in a bag on the rear cab floor, reachable when the truck is bogged; the boards, jack, compressor, tools and spares move from the old bed and canopy into the under-tray boxes, and the compressor now runs from the camper's house battery and also fills the rear air helpers. Spares are mostly fluids and consumables: almost none of the Tundra's known faults can be fixed with carried parts, so the best spare is a truck with all recalls and updates done before departure.",
   "budgets": {
     "weight_note": "Researcher tallies; the follow-up used the 32 kg winch weight. Winch mount/bumper, spare wheel, board pins and the Fuse shackle are not in item weights. About half the weight rests on estimates.",
     "weight_essential_tier_kg": "about 132 (first-pass tally about 138 with the 38.1 kg winch; minus 6 kg for the official 32 kg figure; hand-tool kit 14.4 kg in place of 16)",
@@ -44,7 +44,7 @@
       "toyota_bulletin": "T-SB-0033-22: aux battery at least 12.6 V; disconnect negative for storage over 30 days, or run hybrid ON in P for 30 minutes every 2 months."
     },
     "ratings_with_camper": {
-      "loaded_rig_kg_estimate": "about 4,300 kg plus the tray's net change: a 2,820 kg stock hybrid CrewMax with a full tank plus the 1,484 kg essential + recommended 14-day load-out from tools/budget.py (camper, gear, crew, water, fuel)",
+      "loaded_rig_kg_estimate": "about 4,650 kg: a 2,820 kg stock hybrid CrewMax with a full tank plus the 1,830 kg essential + recommended 14-day load-out from tools/budget.py, with the flatbed tray counted in full and the stock bed not subtracted (camper, gear, crew, water, fuel)",
       "winch": "5,443 kg rated pull is about 1.3x the loaded rig; 1.5x would need about 6.5 t, so double-line through the winch ring for anything harder than a flat pull",
       "kinetic_rope": "12 t MBS is about 2.8x (MAXTRAX 2-3x: 8.6-12.9 t; Factor 55 4:1-6:1: 17-26 t)",
       "jack": "2,000 kg rating against about 1.2 t per loaded rear wheel (estimate)",
@@ -58,7 +58,7 @@
     }
   },
   "key_findings": [
-    "With the camper the loaded rig is about 4.3 t (estimate), about 0.6 t more than the 3.7 t used in the first pass: winch, rope and board margins all shrink.",
+    "With the camper the loaded rig is about 4.7 t (estimate), about 1 t more than the 3.7 t used in the first pass: winch, rope and board margins all shrink.",
     "The 12-S winch is about 1.3x the loaded rig; the snatch ring that doubles the line is now a working part of every hard pull, not just a safety margin.",
     "Everything that lived in the bed or canopy goes into the under-tray boxes; the recovery bag stays on the rear cab floor so it can be reached when mud or sand blocks the boxes.",
     "The compressor moves to an under-tray box on the house battery: it runs with the engine off, keeps load off the hybrid's small 12 V battery and fills the rear air helpers.",
@@ -74,7 +74,7 @@
     "Snow chains: the tyres stay at 285/65 R18 (Task 8), which the Konig XG-12 Pro 274 fits; 285/70 R18 has no listed fit."
   ],
   "open_questions": [
-    "Is a heavier kinetic rope (25 mm, about 15 t) wanted for the 4.3 t camper rig? No heavier MAXTRAX rope was sourced.",
+    "Is a heavier kinetic rope (25 mm, about 15 t) wanted for the 4.7 t camper rig? No heavier MAXTRAX rope was sourced.",
     "Can the tray maker add a recovery-board slot under the deck, or should the boards go on pins on a box door?",
     "Is the spare steel or alloy (torque 209 versus 131 N m; wrench range)?",
     "Is a US import of the SDHQ kit and hidden mount acceptable, or should the cable run be built locally?",
