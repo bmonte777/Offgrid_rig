@@ -48,6 +48,13 @@ The research text stays in the item's main fields. What the page prints lives in
 ## Truck locator
 The traced side view (`line-drawings/tundra_side.svg`) cropped to the truck, with the item's `location.zone` filled in translucent orange. Zone rectangles live in `catalogue/zones.json`. Dashed ghosts show the pop-up flatbed camper (Four Wheel Campers Hawk Flatbed), its tray and the under-tray boxes; a ghost is a rect or a polygon (`{"points": [...]}`). The camper rises about 0.8 m above the cab roof and overhangs the stock tail by about 0.5 m, so the viewBox is wider and taller than the bare truck.
 
+## Cover
+Chosen by the user on 2026-12-09 from five concepts (drawing sheet, render contact sheet, key figures, annotated, night sky). Built by `tools/build_cover.py` (`--pdf --png`) into `build/cover/`.
+- **Layout:** kicker line (`CAT-01` in orange, "Gear catalogue", edition right) over a 0.6 pt rule; the rig drawing floats mid-page; title `OFFGRID RIG` (Bahnschrift Bold, width 75, 100 pt, uppercase) and a one-sentence subtitle (12 pt) at the bottom; footer with item and section counts.
+- **Drawing:** the traced side view with the camper, tray and boxes drawn opaque over it (as on page 0.1), plus four camper detail lines (roof seam, side and cabover windows, cabover step).
+- **Callouts:** one per gear section: orange anchor disc on the zone where that section mostly lives, a squared orange leader line (2 units) to a label above or below the drawing, section number and item count in Consolas, a short section name in Bahnschrift SemiBold uppercase. Counts come from the item files at build time.
+- No running head, no page number.
+
 ## Front matter: rig overview and budget pages
 Built by `tools/build_front.py` (`python tools/build_front.py [page ...] --pdf --png`) into `build/pages/`. Six pages, coded `0.1`-`0.6` in the running head; final page numbers are set at PDF assembly.
 
