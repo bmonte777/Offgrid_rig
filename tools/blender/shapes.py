@@ -327,3 +327,70 @@ def spiral(center, r0, r1, turns, z, start_deg=0.0, pts_per_turn=16, clockwise=F
         r = r0 + (r1 - r0) * t
         out.append((center[0] + r * math.cos(a), center[1] + r * math.sin(a), z))
     return out
+
+
+def lathe_bm(profile, center=(0, 0, 0), segs=48):
+    """Solid of revolution about Z from a profile of (r, z) points, bottom to top; r=0 ends close the
+    shape (added in B06 for extinguishers, alarms and nozzles)."""
+    bm = bmesh.new()
+    rings = []
+    for r, z in profile:
+        if r <= 1e-6:
+            rings.append([bm.verts.new((center[0], center[1], center[2] + z))])
+            continue
+        rings.append([bm.verts.new((center[0] + r * math.cos(2 * math.pi * i / segs),
+                                    center[1] + r * math.sin(2 * math.pi * i / segs), center[2] + z))
+                      for i in range(segs)])
+    for a, b in zip(rings, rings[1:]):
+        if len(a) == 1 and len(b) == 1:
+            continue
+        for i in range(segs):
+            j = (i + 1) % segs
+            if len(a) == 1:
+                bm.faces.new((a[0], b[i], b[j]))
+            elif len(b) == 1:
+                bm.faces.new((a[i], b[0], a[j]))
+            else:
+                bm.faces.new((a[i], b[i], b[j], a[j]))
+    for ring in (rings[0], rings[-1]):
+        if len(ring) > 1:
+            bm.faces.new(ring)
+    bmesh.ops.recalc_face_normals(bm, faces=list(bm.faces))
+    return bm
+
+
+def wrap_cyl(ob, r, cx=0.0, cy=0.0, a0_deg=0.0, max_edge=0.003):
+    """Bake a flat -Y facing object (text, sticker plate) into a mesh wrapped round a vertical cylinder
+    of radius r centred at (cx, cy). x along the face becomes arc length; the face centre ends up at
+    angle a0_deg measured from -Y toward +X. Returns the new mesh object (the original is removed)."""
+    dg = bpy.context.evaluated_depsgraph_get()
+    ev = ob.evaluated_get(dg)
+    me = bpy.data.meshes.new_from_object(ev)
+    mw = ob.matrix_world.copy()
+    if ob.type == "MESH":       # plates: split long edges so the wrap bends instead of cutting chords
+        bm = bmesh.new()
+        bm.from_mesh(me)
+        for _ in range(6):
+            long_e = [e for e in bm.edges if e.calc_length() > max_edge]
+            if not long_e:
+                break
+            bmesh.ops.subdivide_edges(bm, edges=long_e, cuts=1, use_grid_fill=True)
+        bm.to_mesh(me)
+        bm.free()
+    a0 = math.radians(a0_deg)
+    for v in me.vertices:
+        w = mw @ v.co
+        out = -(w.y - cy)                 # distance out from the axis (front at -Y)
+        a = (w.x - cx) / r + a0
+        v.co = Vector((cx + out * math.sin(a), cy - out * math.cos(a), w.z))
+    mats = list(ob.data.materials)
+    name = ob.name
+    bpy.data.objects.remove(ob, do_unlink=True)
+    for m in mats:
+        if m and m.name not in [x.name for x in me.materials if x]:
+            me.materials.append(m)
+    for p in me.polygons:
+        p.use_smooth = False
+    nob = bpy.data.objects.new(name, me)
+    prod_coll().objects.link(nob)
+    return nob
