@@ -50,7 +50,7 @@
     "subtitle": "Aluminium flatbed tray, bed delete",
     "install": "Bolts to the chassis on its own subframe once the bed is off. Order the deck to the camper's floor length. The fuel filler, tail lights, plate light, reversing camera and trailer plug all sit in the stock bed and tailgate, so the tray must relocate the filler and carry new lights and camera. Keep the spare wheel and hitch reachable; load the boxes ahead of the rear axle.",
     "runner_up": "Norweld Tundra dual-cab tray, price by quote, from 260 kg. Choose it for a complete tray: 1,986 mm, toolboxes, rear drawer and 58 L water tank.",
-    "data_note": "Price is a US sale price from a search summary, converted from USD 12,950. Tray dimensions and weight for the Tundra were not found.",
+    "data_note": "Price is a US sale price from a search summary, converted from USD 12,950. Weight is the US listing's 'flatbed about 590 lb' (about 790 lb with camper boxes); Tundra tray dimensions were not found.",
     "specs": [
       {
         "label": "Fits",
@@ -74,8 +74,8 @@
       },
       {
         "label": "Weight",
-        "value": "tbc",
-        "note": "not published"
+        "value": "268 kg",
+        "note": "about 590 lb listed; 790 lb with boxes"
       }
     ]
   },
