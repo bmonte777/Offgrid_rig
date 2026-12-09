@@ -329,9 +329,11 @@ def spiral(center, r0, r1, turns, z, start_deg=0.0, pts_per_turn=16, clockwise=F
     return out
 
 
-def lathe_bm(profile, center=(0, 0, 0), segs=48):
+def lathe_bm(profile, center=(0, 0, 0), segs=48, caps=True):
     """Solid of revolution about Z from a profile of (r, z) points, bottom to top; r=0 ends close the
-    shape (added in B06 for extinguishers, alarms and nozzles)."""
+    shape (added in B06 for extinguishers, alarms and nozzles). End rings off the axis get flat n-gon
+    caps; for a ring-shaped section (a closed loop away from the axis) pass caps=False and the last point
+    is joined back to the first instead (B15)."""
     bm = bmesh.new()
     rings = []
     for r, z in profile:
@@ -352,9 +354,15 @@ def lathe_bm(profile, center=(0, 0, 0), segs=48):
                 bm.faces.new((a[i], b[0], a[j]))
             else:
                 bm.faces.new((a[i], b[i], b[j], a[j]))
-    for ring in (rings[0], rings[-1]):
-        if len(ring) > 1:
-            bm.faces.new(ring)
+    if caps:
+        for ring in (rings[0], rings[-1]):
+            if len(ring) > 1:
+                bm.faces.new(ring)
+    elif len(rings[0]) > 1 and len(rings[-1]) > 1:
+        a, b = rings[-1], rings[0]
+        for i in range(segs):
+            j = (i + 1) % segs
+            bm.faces.new((a[i], b[i], b[j], a[j]))
     bmesh.ops.recalc_face_normals(bm, faces=list(bm.faces))
     return bm
 
