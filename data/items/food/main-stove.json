@@ -2,11 +2,11 @@
   "id": "main-stove",
   "category": "food",
   "subcategory": "Stoves",
-  "name": "Main stove (two-burner LPG)",
+  "name": "Outdoor stove, 2-burner",
   "quantity": 1,
-  "priority": "essential",
-  "purpose": "The daily cooker, set up on the tailgate. It runs from screw cartridges or an LPG cylinder, with piezo ignition and windshields for simmering in wind.",
-  "why_this_one": "EU-made stainless two-burner that takes both cartridges and cylinders, and ships with the DIN adapter for cylinders. The US Partner Steel has no EU retailer in the results.",
+  "priority": "recommended",
+  "purpose": "The outdoor cooker, set up on the camp table under the awning in fair weather. Cooking outside keeps steam, grease and smells out of the pop-up's canvas walls; it runs from the Alugas cylinder on the tray or from screw cartridges.",
+  "why_this_one": "EU-made stainless two-burner that takes both cartridges and cylinders, and ships with the DIN adapter for cylinders. The camper's built-in hob covers bad weather; the US Partner Steel has no EU retailer in the results.",
   "pick": {
     "make": "Primus",
     "model": "Tupike Stove II DE",
@@ -33,10 +33,10 @@
     "eu_availability": "Bergfreunde (EUR 233.66), Snowleader (EUR 279.90 list); made in Europe"
   },
   "location": {
-    "zone": "tray_rear",
-    "notes": "Cooks on the lowered tailgate; stows in a Wolf Pack Pro box."
+    "zone": "awning_side",
+    "notes": "On the camp table under the awning, hose to the Alugas cylinder in the under-tray gas box; stows in a Wolf Pack Pro box."
   },
-  "install_notes": "Regulator pressure (30/37/50 mbar) and the hose/regulator for Portuguese and Alugas bottles are unconfirmed; check before travel. At 180-215 g/h, the 200 g/day plan is about one hour of full-power use per day.",
+  "install_notes": "Run a 1.5-2 m hose with a 30 mbar regulator from the Alugas (or a Portuguese exchange bottle) to the stove; regulator pressure (30/37/50 mbar) for the Tupike is unconfirmed, so check before travel. At 180-215 g/h, the 200 g/day plan is about one hour of full-power use per day. Never use it inside the camper.",
   "runner_up": {
     "make": "Partner Steel",
     "model": "18 in two-burner",

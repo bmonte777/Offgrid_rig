@@ -30,8 +30,8 @@
     "eu_availability": "Any pharmacy"
   },
   "location": {
-    "zone": "carried",
-    "notes": "In the kitchen box or first-aid kit."
+    "zone": "camper_rear",
+    "notes": "In a galley cupboard, or with the first-aid kit."
   },
   "install_notes": "Dose and product are not sourced; ask a pharmacist.",
   "runner_up": {

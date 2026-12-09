@@ -2,10 +2,10 @@
   "id": "fridge-freezer",
   "category": "food",
   "subcategory": "Cooling",
-  "name": "Fridge/freezer (75 L dual zone)",
+  "name": "Second fridge/freezer, portable (75 L dual zone)",
   "quantity": 1,
-  "priority": "essential",
-  "purpose": "A 12 V compressor fridge with a separate freezer zone, so meat, fish and bread can be carried frozen on leisure trips and the first weeks of a long stint. It also runs from 230 V at campsites.",
+  "priority": "optional",
+  "purpose": "A portable 12 V compressor fridge with two zones, added on the tray as a second fridge or a deep freezer for long stints, so meat, fish and bread can travel frozen beside the camper's built-in fridge. It also runs from 230 V at campsites and can be lifted out to a base camp.",
   "why_this_one": "The lightest and cheapest of the EU-stocked 69-75 L dual-zone units found, and the only one with a published 12 V consumption figure (2.45 Ah/h at 32 C). The ARB Zero 69 L is 4 kg heavier and about EUR 550 dearer; a 40-55 L single-zone box such as the Engel MT45F-V (about 24 kg) saves only about 3 kg for half the volume.",
   "pick": {
     "make": "Dometic",
@@ -42,25 +42,53 @@
     "eu_availability": "Dometic Portugal store, EUR 1,099; German store EUR 1,099; Finnish store EUR 1,195; Coolblue NL shows it unavailable"
   },
   "location": {
-    "zone": "camper_rear",
-    "notes": "Tailgate end of the bed so the lid can be opened in place (with or without the slide); in the canopy it sits in 35-40 C summer heat."
+    "zone": "tray_boxes",
+    "notes": "On the SLD75U slide in a dedicated under-tray fridge box, pulled out to open; the box must take 892 x 495 x 472 mm plus the slide and be vented. Fit on the Alublack tray not confirmed."
   },
-  "install_notes": "Secure with the Dometic CFX Fixing Kit or the slide's straps. Daily Wh is the notes' calculated 0.71 kWh/day at 12 V (59 Ah) for fridge plus freezer at 32 C ambient; it is not a measurement. Log the fridge with the battery monitor on the first summer trip and size solar to the logged figure; budget 60-100 Ah/day in Iberian summer and under 40 Ah/day in cool weather.",
+  "install_notes": "Mount on the Dometic SLD75U slide inside a vented under-tray box, or strap it with the CFX fixing kit when carried loose at base camp. Feed it from the house battery through its own fused 15 A circuit (6 mm2). Daily Wh is the notes' calculated 0.71 kWh/day at 12 V (59 Ah) for fridge plus freezer at 32 C ambient, not a measurement, and an under-tray box runs hotter than the camper: log it with the battery monitor and run it as a freezer only when solar keeps up. It is optional, so the energy budget lists it apart from the base day.",
   "page": {
-    "subtitle": "Dual-zone fridge/freezer, 75 L",
-    "purpose": "A 12 V compressor fridge with a separate freezer zone, so meat, fish and bread can travel frozen on short trips and through the first weeks of a long stint. At campsites it also runs from 230 V.",
+    "subtitle": "Second fridge or freezer on the tray, 75 L dual zone",
+    "purpose": "A portable dual-zone compressor fridge, added beside the camper's built-in fridge as a second fridge or deep freezer for long stints. Meat, fish and bread can travel frozen, and it lifts out to a base camp or runs from 230 V at campsites.",
     "why_this_one": "The lightest and cheapest of the 69-75 L dual-zone fridges sold in the EU, and the only one with a published 12 V consumption figure. The ARB Zero 69 L is 4 kg heavier and about €550 dearer; a 40-55 L single-zone box saves only about 3 kg for half the volume.",
-    "install": "Sits at the tailgate end of the bed, so the lid opens in place with or without a slide. Strap it down with the Dometic CFX fixing kit or the slide's own straps, and keep its vents clear: inside a closed canopy it works in 35-40 °C summer heat. Budget 60-100 Ah a day in Iberian summer and under 40 Ah in cool weather, then check the real figure on the battery monitor during the first summer trip.",
+    "install": "Rides on the Dometic SLD75U slide in a vented under-tray box and pulls out to open; the box must take the 892 × 495 mm footprint plus the slide. Give it its own fused 15 A circuit from the house battery. An under-tray box runs hotter than the camper, so log its draw and run it as a freezer only when solar keeps up.",
     "runner_up": "ARB Zero 69 L dual zone, €1,649, 31 kg. Choose it if you prefer ARB's build; it is 4 kg heavier and about €550 dearer.",
-    "data_note": "Daily energy is calculated from Dometic's 2.45 Ah/h at 32 °C ambient, not measured. Net weight differs between Dometic stores (27.0-27.7 kg).",
+    "data_note": "Daily energy is calculated from Dometic's 2.45 Ah/h at 32 °C ambient, not measured. Optional, so it is not in the base energy day. Net weight differs between Dometic stores (27.0-27.7 kg).",
     "specs": [
-      {"label": "Weight", "value": "27.0 kg", "note": "empty"},
-      {"label": "Size", "value": "892 × 495 × 472", "note": "mm, L × W × H"},
-      {"label": "Volume", "value": "75 L", "note": "45 L fridge / 30 L freezer"},
-      {"label": "Range", "value": "+20 to −22 °C", "note": "each zone set separately"},
-      {"label": "Supply", "value": "12/24 V DC", "note": "and 100-240 V AC"},
-      {"label": "Draw", "value": "9.8 A", "note": "rated, at 12 V"},
-      {"label": "Energy", "value": "710 Wh/day", "note": "calculated, 32 °C ambient"}
+      {
+        "label": "Weight",
+        "value": "27.0 kg",
+        "note": "empty"
+      },
+      {
+        "label": "Size",
+        "value": "892 × 495 × 472",
+        "note": "mm, L × W × H"
+      },
+      {
+        "label": "Volume",
+        "value": "75 L",
+        "note": "45 L fridge / 30 L freezer"
+      },
+      {
+        "label": "Range",
+        "value": "+20 to −22 °C",
+        "note": "each zone set separately"
+      },
+      {
+        "label": "Supply",
+        "value": "12/24 V DC",
+        "note": "and 100-240 V AC"
+      },
+      {
+        "label": "Draw",
+        "value": "9.8 A",
+        "note": "rated, at 12 V"
+      },
+      {
+        "label": "Energy",
+        "value": "710 Wh/day",
+        "note": "calculated, 32 °C ambient"
+      }
     ]
   },
   "runner_up": {
@@ -76,7 +104,8 @@
     "Net weight differs between Dometic stores (27.04 kg Portugal, 27.70 kg Germany).",
     "No reliability or failure-rate data for any brand.",
     "National Luna and Snomaster: no EU dealer or EUR listing found; treat as not buyable in the EU.",
-    "Part number taken from the product URL."
+    "Part number taken from the product URL.",
+    "Under-tray fridge box size and venting on the Alublack tray not confirmed."
   ],
   "sources": [
     "Dometic PT product page",

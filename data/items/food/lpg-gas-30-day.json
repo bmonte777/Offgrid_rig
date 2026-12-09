@@ -34,7 +34,7 @@
   },
   "location": {
     "zone": "carried",
-    "notes": "Weight is carried inside the LPG cylinder; see the cylinder item."
+    "notes": "Weight is carried inside the camper's two 10 lb bottles (about 9 kg) and the Alugas cylinder; see those items."
   },
   "install_notes": "Quantity is kilograms. Weight is not additional to the filled cylinder's contents; counted here so food-category totals include fuel.",
   "runner_up": {

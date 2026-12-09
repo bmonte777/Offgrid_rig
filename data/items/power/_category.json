@@ -7,12 +7,12 @@
       "note": "Wh/day at the battery, built by tools/energy_budget.py from item daily_wh values. Rows with item null are planning assumptions. Base day = essential + recommended items + assumed rows; optional items are listed separately.",
       "rows": [
         {
-          "consumer": "Fridge/freezer (75 L dual zone)",
-          "item": "food/fridge-freezer",
+          "consumer": "Camper fridge/freezer, 85 L (factory upgrade)",
+          "item": "food/camper-fridge",
           "priority": "essential",
-          "summer": 710,
-          "winter": 355,
-          "basis": "item daily_wh 710; daily_wh is the 32 C ambient figure; winter about half in a cool camper (assumed)"
+          "summer": 600,
+          "winter": 300,
+          "basis": "item daily_wh 600; daily_wh is an estimated summer figure; winter about half in a cool camper (assumed)"
         },
         {
           "consumer": "Satellite internet terminal (Starlink Mini)",
@@ -112,8 +112,8 @@
         }
       ],
       "base_total": {
-        "summer": 1583,
-        "winter": 1361
+        "summer": 1473,
+        "winter": 1306
       },
       "astro_night": {
         "summer": 800,
@@ -121,8 +121,8 @@
         "basis": "100 W design figure (laptop, GoTo mount, dew heaters; astro category range 450-1,000 Wh per winter night); 8 h summer, 11 h winter"
       },
       "astro_day_total": {
-        "summer": 2383,
-        "winter": 2461
+        "summer": 2273,
+        "winter": 2406
       },
       "optional_rows": [
         {
@@ -132,6 +132,14 @@
           "summer": 55,
           "winter": 55,
           "basis": "item daily_wh 55; same all year"
+        },
+        {
+          "consumer": "Second fridge/freezer, portable (75 L dual zone)",
+          "item": "food/fridge-freezer",
+          "priority": "optional",
+          "summer": 710,
+          "winter": 355,
+          "basis": "item daily_wh 710; daily_wh is the 32 C ambient figure; winter about half in a cool camper (assumed)"
         },
         {
           "consumer": "12 V heated blanket (backup bed pre-warmer)",
@@ -214,10 +222,10 @@
       "nominal_kwh": 7.68,
       "usable_kwh_90pct_dod": 6.91,
       "autonomy_days_no_sun": {
-        "base_summer": 4.4,
-        "base_winter": 5.1,
-        "astro_day_summer": 2.9,
-        "astro_day_winter": 2.8
+        "base_summer": 4.7,
+        "base_winter": 5.3,
+        "astro_day_summer": 3.0,
+        "astro_day_winter": 2.9
       }
     },
     "dc_dc_energy": {
@@ -263,7 +271,7 @@
     "FWC Hawk Flatbed power options (Hawk+ sheet, USD): 250 W roof solar 1,875 or 500 W (4 x 125 W) 3,625; 130 W portable panel 650; 1 lithium battery standard, 2 batteries 1,425, 3/4/5 with a REDARC Manager Alpha 75 9,765/11,760/13,545; inverter 2,350. Battery Ah, panel weight and inverter rating are not published.",
     "Hybrid sourcing (user decision 2026-12-09): take FWC's 500 W roof panels and pre-wire, because FWC sizes the pop-up lid's lift struts for their weight. Fit the batteries, chargers, inverter and monitoring aftermarket, so everything stays on one Victron data bus and the DC-DC current can be capped for the hybrid truck.",
     "Two Epoch 300 Ah in parallel give 400 A of combined BMS current, enough for the MultiPlus-II 3000 (about 205 A at full output); a single 300 Ah battery could not feed it.",
-    "Fridge energy dominates the base day: the 75 L Dometic CFX5 at 710 Wh/day (32 C) is about 45 % of the summer base."
+    "Fridge energy dominates the base day: the camper's 85 L factory fridge at an estimated 600 Wh/day (summer) is about 40 % of the 1,473 Wh summer base; the optional CFX5 75DZ second fridge would add 710 Wh (Task 6)."
   ],
   "open_questions": [
     "FWC to confirm: Hawk Flatbed power option prices (the Hawk+ sheet is used), battery bay size for two Epochs side by side, whether the camper can be ordered without the standard battery and inverter, where the solar pre-wire ends, and whether the 500 W option includes a controller.",
@@ -273,7 +281,6 @@
     "Can a dealer or Techstream subscription confirm the i-FORCE MAX 12 V DC-DC converter rating, or should the 30/40/50 A commissioning test be done on the truck?",
     "Heater choice (Task 7): the Truma LPG furnace or a petrol/diesel air heater; the petrol-air-heater item's 160 Wh/day sets the winter row.",
     "The lighting, pump, phone and laptop rows and the 100 W astro night are assumptions until those items carry daily_wh; rerun tools/energy_budget.py --write when they do.",
-    "Fridge: the camper's factory fridge (65 L 2-way standard, 85/130 L options) against the 75 L Dometic (Task 6); a 2-way fridge on LPG would cut the base day by up to 0.7 kWh.",
     "Where will the order be placed for the items not confirmed in Portugal, and are German prices (19 % VAT) acceptable against Portuguese 23 % VAT?"
   ],
   "excluded": [

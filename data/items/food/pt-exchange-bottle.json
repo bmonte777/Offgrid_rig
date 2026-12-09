@@ -31,8 +31,8 @@
     "eu_availability": "Portuguese resellers; adapters hard to find once in Portugal, so buy before travel"
   },
   "location": {
-    "zone": "carried",
-    "notes": "Carried only when needed; upright, ventilated."
+    "zone": "tray_boxes",
+    "notes": "Carried only when needed, upright in the vented gas box in place of or beside the Alugas."
   },
   "install_notes": "Needs a clip-on regulator for Repsol/Cepsa bottles. Weight of Portuguese bottles was not sourced and is not in the totals.",
   "runner_up": {

@@ -4,7 +4,7 @@
   "subcategory": "Kitchen kit",
   "name": "Rinse sink (20 L)",
   "quantity": 1,
-  "priority": "recommended",
+  "priority": "optional",
   "purpose": "A collapsible 20 L basin for rinsing, used with the 10 L washing sink in the wash-up kit.",
   "why_this_one": "Packs to 153 g and gives the two-basin routine that saves water.",
   "pick": {
@@ -32,7 +32,7 @@
   },
   "location": {
     "zone": "carried",
-    "notes": "In a Wolf Pack Pro box with the kitchen kit."
+    "notes": "Folded in the outdoor-kitchen box; for washing up at the camp table, since the camper sink covers indoor washing."
   },
   "install_notes": "A 5 L sink is the lighter option for rinsing.",
   "runner_up": {

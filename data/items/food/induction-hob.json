@@ -34,10 +34,10 @@
     "eu_availability": "IKEA Portugal"
   },
   "location": {
-    "zone": "carried",
-    "notes": "Stowed in a Wolf Pack Pro box; used on the tailgate or camp table."
+    "zone": "camper_rear",
+    "notes": "Stowed in a galley cupboard; used on the galley counter or the camp table."
   },
-  "install_notes": "Needs an inverter and battery bank that can sustain 125-140 A at 12 V. All the Detour and Kuhn Rikon pots in the kit are induction-capable. Draw is the hob's 2,000 W maximum; no daily Wh is set because use is occasional.",
+  "install_notes": "Runs from the MultiPlus-II 3 kVA inverter, which handles the full 2,000 W; at about 165 A from the battery, use it on sunny days with the battery well charged. All the Detour and Kuhn Rikon pots in the kit are induction-capable. Draw is the hob's 2,000 W maximum; no daily Wh is set because use is occasional (the energy budget carries a separate induction-day figure). FWC's own portable induction option (USD 475) is the alternative.",
   "runner_up": {
     "make": "Sterling Power",
     "model": "IHP portable single hob",
@@ -49,8 +49,7 @@
   "gaps": [
     "TILLREDA power step wattages not published.",
     "Sterling IHP weight and EUR price missing (GBP price only).",
-    "No independent test of real minimum power on inverters.",
-    "Whether to carry it depends on the inverter size chosen in the power category."
+    "No independent test of real minimum power on inverters."
   ],
   "sources": [
     "IKEA Portugal",

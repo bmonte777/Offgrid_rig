@@ -1,0 +1,97 @@
+{
+  "id": "camper-fridge",
+  "category": "food",
+  "subcategory": "Cooling",
+  "name": "Camper fridge/freezer, 85 L (factory upgrade)",
+  "quantity": 1,
+  "priority": "essential",
+  "purpose": "The family's main fridge, built into the camper's galley cabinet: a compressor fridge with a freezer compartment that runs from the house battery on 12 V and from 230 V via the inverter or shore power. It sits inside the insulated camper, out of the sun.",
+  "why_this_one": "FWC fits a 65 L compressor fridge/freezer as standard and offers 85 L and 130 L upgrades. The 85 L size gives a family of four a week of fresh food for USD 370 more without the draw and cabinet-fit doubts of the 130 L, and the portable Dometic CFX5 75DZ can be added on the tray as a second fridge or a deep freezer for long stints.",
+  "pick": {
+    "make": "Four Wheel Campers",
+    "model": "Compressor fridge/freezer, 85 L",
+    "part_number": null,
+    "price_eur": 341.14,
+    "price_basis": "converted_usd",
+    "price_source": "Upgrade over the standard 65 L, USD 370 (FWC Hawk+ Flatbed sheet Rev 10.14.25)",
+    "weight_kg": 0,
+    "dimensions_mm": null,
+    "power": {
+      "voltage_v": 12,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": 600
+    },
+    "specs": {
+      "volume_l": 85,
+      "type": "compressor fridge with freezer compartment, AC/DC",
+      "standard_unit": "65 L compressor fridge/freezer, included in the base price (Hawk+ Flatbed build page)",
+      "upgrades": "85 L USD 370; 130 L USD 580 (Hawk+ Flatbed sheet Rev 10.14.25)",
+      "make": "not stated; FWC's owner's manuals carry Dometic (Waeco), Isotherm/Indel and Engel fridge manuals",
+      "daily_wh_basis": "estimate: 600 Wh/day in summer for an 80-90 L built-in compressor fridge inside a shaded, vented cabinet; no maker figure, log it on the battery monitor",
+      "weight_basis": "the standard 65 L unit is in the camper's 612 kg dry weight; the extra weight of the 85 L unit is not published, so the line adds 0 kg"
+    },
+    "eu_availability": "Ordered with the camper through the FWC dealer (Wohnkabinencenter GmbH, Germany)"
+  },
+  "location": {
+    "zone": "camper_rear",
+    "notes": "Built into the galley cabinet next to the hob and sink; the exact position on the Hawk Flatbed is not published."
+  },
+  "install_notes": "Factory fitted and wired to the camper's 12 V system; give it its own fused circuit from the Lynx distribution (6 mm2, 15 A) if the aftermarket Victron stack replaces the factory wiring. Keep the cabinet's vent grilles clear: a built-in fridge loses most efficiency when its condenser cannot breathe. Daily energy is an estimate, so log the fridge with the battery monitor on the first summer trip. Confirm with FWC that the 85 L unit fits the Hawk Flatbed cabinet before ordering.",
+  "runner_up": {
+    "make": "Four Wheel Campers",
+    "model": "Compressor refrigerator/freezer 130 L upgrade",
+    "price_eur": 534.76,
+    "weight_kg": null,
+    "why": "Choose it to carry a family's fresh food for longer without a second fridge on the tray; it draws more power and its fit in the Hawk Flatbed cabinet is not confirmed."
+  },
+  "page": {
+    "subtitle": "Built into the Hawk Flatbed galley, factory upgrade",
+    "purpose": "The family's main fridge, built into the camper's galley: a compressor fridge with a freezer compartment. It runs from the house battery on 12 V or from 230 V, and sits inside the insulated camper, out of the sun.",
+    "why_this_one": "FWC fits a 65 L fridge as standard. The 85 L upgrade gives four people a week of fresh food for USD 370 more, without the bigger draw and fit doubts of the 130 L. For long stints, the portable Dometic CFX5 75DZ adds a second fridge or freezer on the tray.",
+    "install": "Factory fitted and wired. Give it its own fused 15 A circuit if the Victron stack replaces the factory wiring, and keep the cabinet vents clear. Confirm with FWC that the 85 L unit fits the Hawk Flatbed before ordering, then log its real draw on the battery monitor on the first summer trip.",
+    "runner_up": "FWC 130 L upgrade, about €535: more fresh food without a second fridge, but more power and fit not confirmed.",
+    "data_note": "Upgrade price converted from USD 370 (Hawk+ Flatbed sheet). Daily energy is an estimate; FWC does not state the make.",
+    "specs": [
+      {
+        "label": "Volume",
+        "value": "85 L",
+        "note": "fridge with freezer compartment"
+      },
+      {
+        "label": "Supply",
+        "value": "12 V DC / 230 V AC",
+        "note": null
+      },
+      {
+        "label": "Energy",
+        "value": "600 Wh/day",
+        "note": "estimate, summer"
+      },
+      {
+        "label": "Weight",
+        "value": "In camper",
+        "note": "65 L unit in the dry weight"
+      },
+      {
+        "label": "Upgrade",
+        "value": "+USD 370",
+        "note": "over the standard 65 L"
+      }
+    ]
+  },
+  "confidence": "estimate",
+  "gaps": [
+    "Make, model, dimensions and published consumption of FWC's 85 L unit not found.",
+    "daily_wh 600 is an estimate, not a maker or measured figure.",
+    "Upgrade price is from the Hawk+ Flatbed sheet; Hawk Flatbed availability and cabinet fit of the 85 L unit not confirmed.",
+    "Extra weight of the 85 L over the standard 65 L not published."
+  ],
+  "sources": [
+    "FWC Hawk+ Flatbed spec sheet Rev 10.14.25 (fourwheelcampers.com/wp-content/uploads/2025/10/HawkFB-SpecSheet-10.25.pdf)",
+    "FWC Hawk+ Flatbed build page (fourwheelcampers.com/model/hawk-model-pop-up-truck-camper-leader-full-size-trucks/hawk-plus-flatbed-model/build/)",
+    "Mainline Overland, Hawk Flatbed model page (mainlineoverland.com/pages/hawk-flatbed-model)",
+    "FWC owner's manuals index (fourwheelcampers.com/owners-manuals/)"
+  ]
+}

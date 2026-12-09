@@ -1,0 +1,81 @@
+{
+  "id": "camper-hob",
+  "category": "food",
+  "subcategory": "Cooking",
+  "name": "Camper hob, 2-burner propane (factory)",
+  "quantity": 1,
+  "priority": "essential",
+  "purpose": "The camper's flush-mounted two-burner propane hob, in the galley next to the sink. It is the indoor cooker for bad weather, cold mornings and late meals, fed from the camper's own gas bottles.",
+  "why_this_one": "It comes standard with the camper, plumbed to the gas locker and under the roof vent. In fair weather the family cooks outside on the Primus Tupike instead, which keeps steam, grease and smells out of the pop-up's canvas walls.",
+  "pick": {
+    "make": "Four Wheel Campers",
+    "model": "Flush-mount 2-burner propane stove",
+    "part_number": null,
+    "price_eur": 0,
+    "price_basis": "converted_usd",
+    "price_source": "Included in the camper base price (FWC Hawk spec sheet Rev FEB26)",
+    "weight_kg": 0,
+    "dimensions_mm": null,
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {
+      "burners": 2,
+      "fuel": "propane, from the camper's 2 x 10 lb bottles",
+      "weight_basis": "in the camper's 612 kg dry weight, so the line adds 0 kg",
+      "burner_output": "not stated",
+      "flatbed_note": "Listed on the Hawk (slide-in) sheet Rev FEB26; assumed the same on the Hawk Flatbed"
+    },
+    "eu_availability": "Comes with the camper through the FWC dealer (Wohnkabinencenter GmbH, Germany)"
+  },
+  "location": {
+    "zone": "camper_rear",
+    "notes": "Galley counter beside the sink and fridge; cook with the roof up and the roof vent open."
+  },
+  "install_notes": "Nothing to fit. Cook with the roof raised, the roof vent open and a window cracked, and keep the gas and CO alarm (comms/gas-alarm) armed. Close the bottle valves when driving. Pots from the kitchen kit fit both this hob and the Tupike.",
+  "runner_up": {
+    "make": "Four Wheel Campers",
+    "model": "Portable 2-burner induction stove (option, needs the inverter)",
+    "price_eur": 437.95,
+    "weight_kg": null,
+    "why": "Choose it to cook on solar power on sunny days and save gas; it runs from the MultiPlus-II inverter and is a supplement to the gas hob, not a replacement."
+  },
+  "page": {
+    "subtitle": "Built into the Hawk Flatbed galley, standard",
+    "purpose": "The camper's flush-mounted two-burner propane hob, beside the galley sink. It is the indoor cooker for bad weather, cold mornings and late meals.",
+    "why_this_one": "It comes standard, plumbed to the camper's gas bottles and under the roof vent. In fair weather the family cooks outside on the Primus Tupike, which keeps steam, grease and smells out of the canvas walls.",
+    "install": "Nothing to fit. Cook with the roof raised, the roof vent open and a window cracked, with the gas and CO alarm armed. Close the bottle valves when driving.",
+    "runner_up": "FWC portable induction stove, about €440: cooks on solar power on sunny days, run from the inverter.",
+    "data_note": "Listed on the FWC Hawk sheet (Feb 2026); assumed the same on the Hawk Flatbed. Burner output not stated.",
+    "specs": [
+      {
+        "label": "Burners",
+        "value": "2",
+        "note": "flush mount"
+      },
+      {
+        "label": "Fuel",
+        "value": "Propane",
+        "note": "camper's 2 × 10 lb bottles"
+      },
+      {
+        "label": "Weight",
+        "value": "In camper",
+        "note": "dry weight"
+      }
+    ]
+  },
+  "confidence": "partly_sourced",
+  "gaps": [
+    "Burner output and hob make not stated.",
+    "Listed on the Hawk slide-in sheet; Hawk Flatbed fit assumed."
+  ],
+  "sources": [
+    "FWC Hawk spec sheet Rev FEB26 (fourwheelcampers.com/wp-content/uploads/2026/03/Hawk-SpecSheet-FEB26.pdf)",
+    "FWC Hawk+ Flatbed spec sheet Rev 10.14.25 (fourwheelcampers.com/wp-content/uploads/2025/10/HawkFB-SpecSheet-10.25.pdf)"
+  ]
+}

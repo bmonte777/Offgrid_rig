@@ -31,8 +31,8 @@
     "eu_availability": "Solo Stove EU store"
   },
   "location": {
-    "zone": "carried",
-    "notes": "Stowed with the stoves."
+    "zone": "tray_boxes",
+    "notes": "In the outdoor-kitchen Wolf Pack Pro box with the Tupike."
   },
   "install_notes": "Weight comes from the maker's page in pounds (2.2 lb). Use only on bare ground well away from vegetation.",
   "runner_up": {

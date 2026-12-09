@@ -3,10 +3,10 @@
   "category": "food",
   "subcategory": "Bed storage",
   "name": "Aluminium storage boxes, 60 L",
-  "quantity": 6,
-  "priority": "essential",
-  "purpose": "Stackable gasketed aluminium boxes for dry food and bulk supplies, strapped to the bed floor or canopy rails. Metal walls and lids keep out damp and rodents.",
-  "why_this_one": "Stacked boxes hold about 360 L for 27-30 kg, against 91-100 kg for a drawer deck, saving 50-70 kg of payload. The Zarges K470 60 L (5 kg) is the premium pick; the Alutec Comfort 60 L is the value alternative at half the price.",
+  "quantity": 4,
+  "priority": "recommended",
+  "purpose": "Gasketed aluminium boxes for bulk dry food and supplies, stowed in the under-tray boxes. Metal walls and lids keep out damp, dust and rodents, and they lift out to restock the camper's galley cupboards.",
+  "why_this_one": "The Zarges K470 60 L (5 kg) is the premium pick; the Alutec Comfort 60 L is the value alternative at half the price. Four boxes hold about 240 L: two take the 30-day food load for four (about 110 L), the others the ration reserve and dry spares.",
   "pick": {
     "make": "Zarges",
     "model": "K470 60 L (art. 40678)",
@@ -31,10 +31,10 @@
     "eu_availability": "Hoffmann Group (Germany); B2B-style net pricing; no Portuguese stockist checked"
   },
   "location": {
-    "zone": "camper_front",
-    "notes": "Stacked on the bed floor, forward of the fridge; food boxes first. Whether two fit side by side between the wheel arches is untested."
+    "zone": "tray_boxes",
+    "notes": "In the under-tray boxes; daily food lives in the camper's galley cupboards and is restocked from here."
   },
-  "install_notes": "Strap each stack to at least two airline rails or the canopy tie-down points. The 60 L boxes are for food in Mylar pouches (see the food repack kit). Quantity of six is from the notes' 90-day layout (about 330 L); two boxes (110 L) cover 30 days for four.",
+  "install_notes": "Strap each box to airline rails on the under-tray box floor. The 60 L boxes (600 x 400 x 340 mm external, Zarges) are for food in Mylar pouches (see the food repack kit). Quantity cut from six to four (2026-12-09): the camper's cupboards take the daily food, and the 14-day plan load fills about one box.",
   "runner_up": {
     "make": "Alutec",
     "model": "Comfort 60 L aluminium box",
@@ -46,8 +46,7 @@
   "gaps": [
     "Zarges price is net of VAT from a B2B-style shop; no retail price.",
     "Zarges K470 IP rating not shown on the pages read; rodent-proofing is reasoning, not tested.",
-    "Bed width between the wheel arches was not sourced, so the layout is untested.",
-    "Notes' first pass named Alutec/Alubox as the top pick; the follow-up names Zarges as the premium pick and Alutec as the value runner-up."
+    "Under-tray box sizes on the Alublack tray not known, so the four-box layout is untested."
   ],
   "sources": [
     "Hoffmann Group Zarges K470",

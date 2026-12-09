@@ -34,7 +34,7 @@
     "zone": "carried",
     "notes": "Small items kept with the cylinder."
   },
-  "install_notes": "Do not stack adapters: each extra joint adds a leak and cold-burn risk. Buy stainless, not brass, and add an inline filter abroad. Weight shown is the notes' upper bound.",
+  "install_notes": "Do not stack adapters: each extra joint adds a leak and cold-burn risk. Buy stainless, not brass, and add an inline filter abroad. Weight shown is the notes' upper bound. The camper's factory bottles are US-standard, so add an ACME or POL fill adapter for them unless the dealer fits EU bottles.",
   "runner_up": {
     "make": "ProPlus",
     "model": "LPG tank adapter Spain/Portugal",

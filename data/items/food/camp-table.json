@@ -4,7 +4,7 @@
   "subcategory": "Camp furniture",
   "name": "Camp table",
   "quantity": 1,
-  "priority": "optional",
+  "priority": "recommended",
   "purpose": "A light folding lounge table for eating in low chairs. It is not a cooking surface; cooking is done on the tailgate.",
   "why_this_one": "About 1.6 kg and a 76 x 57 cm top for roughly EUR 156.",
   "pick": {
@@ -29,8 +29,8 @@
     "eu_availability": "Bergfreunde"
   },
   "location": {
-    "zone": "carried",
-    "notes": "Stowed with the camp kit."
+    "zone": "awning_side",
+    "notes": "Worktop for the outdoor stove under the awning; packed in an under-tray box when driving."
   },
   "install_notes": "50 cm high: for sitting at in low chairs. No full-height dining table was sourced.",
   "runner_up": {

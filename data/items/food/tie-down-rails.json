@@ -4,7 +4,7 @@
   "subcategory": "Bed storage",
   "name": "Airline tie-down rails",
   "quantity": 2,
-  "priority": "recommended",
+  "priority": "optional",
   "purpose": "Aluminium rails bolted to the bed floor or canopy frame, so boxes and the fridge can be strapped down anywhere along them.",
   "why_this_one": "Two 1 m rails add under 1.1 kg, against 55 kg for the Front Runner Pro Bed frame, and let strapped boxes replace a heavy drawer deck.",
   "pick": {
@@ -31,8 +31,8 @@
     "eu_availability": "Kaiserkraft export shop; EUR 500 minimum order; no retail source found"
   },
   "location": {
-    "zone": "camper_front",
-    "notes": "Along the bed floor or canopy frame, each box stack strapped to at least two rails."
+    "zone": "tray_boxes",
+    "notes": "On the floor of the under-tray boxes, so the aluminium boxes and Wolf Packs can be strapped down."
   },
   "install_notes": "Bolt through the bed floor or canopy frame with backing plates. No load rating was found, so treat capacity as unverified. Single-stud or double-stud fittings are not sourced.",
   "runner_up": {

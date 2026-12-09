@@ -29,8 +29,8 @@
     "eu_availability": "Sea to Summit EU store"
   },
   "location": {
-    "zone": "carried",
-    "notes": "In a Wolf Pack Pro box with the kitchen kit."
+    "zone": "camper_rear",
+    "notes": "In the camper's galley cupboards."
   },
   "install_notes": "Quantity of two sets gives four settings.",
   "runner_up": {

@@ -4,7 +4,7 @@
   "subcategory": "Cooling",
   "name": "Fridge tie-down (fixing kit)",
   "quantity": 1,
-  "priority": "recommended",
+  "priority": "optional",
   "purpose": "Four heavy-duty straps and anchor points that hold the fridge in place on rough tracks. It is the light way to secure the fridge when no slide is fitted.",
   "why_this_one": "Weighs 0.8 kg against 24.7 kg for the slide, and Dometic states it suits all CFX fridges.",
   "pick": {
@@ -29,8 +29,8 @@
     "eu_availability": "Not confirmed; the German store page returned 404"
   },
   "location": {
-    "zone": "camper_rear",
-    "notes": "Anchor points on the bed floor or tie-down rails around the fridge."
+    "zone": "carried",
+    "notes": "Kept with the portable fridge; used to strap it down at base camp or on the camper floor when it is not on the slide."
   },
   "install_notes": "Fit the anchor points into the bed floor or the airline rails with backing plates. Not needed if the slide (which includes straps) is fitted.",
   "runner_up": {

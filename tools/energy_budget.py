@@ -21,6 +21,7 @@ CAT = ROOT / "power" / "_category.json"
 
 # (summer factor, winter factor, basis) for items whose daily_wh is seasonal.
 SEASON = {
+    "camper-fridge": (1.0, 0.5, "daily_wh is an estimated summer figure; winter about half in a cool camper (assumed)"),
     "fridge-freezer": (1.0, 0.5, "daily_wh is the 32 C ambient figure; winter about half in a cool camper (assumed)"),
     "petrol-air-heater": (0.0, 1.0, "winter only"),
     "heated-blanket": (0.0, 1.0, "winter only"),

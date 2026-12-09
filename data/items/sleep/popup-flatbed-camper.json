@@ -38,17 +38,17 @@
       "battery_bay": "One lithium house battery standard; 2 to 5 batteries optional with a Redarc Manager Alpha 75 (Hawk+ sheet). Battery Ah and bay size not stated.",
       "inverter": "Option, USD 2,350 (Hawk+ sheet)",
       "heater": "Truma furnace option, USD 2,300 (Hawk+ sheet). Truma furnaces burn LPG; no diesel heater is offered.",
-      "lpg": "2 x 2.5 US gal (about 2 x 9.5 L) propane bottles",
+      "lpg": "2 x 10 lb (2.5 US gal, about 9 kg of propane) bottles in a vented locker (Hawk sheet Rev FEB26)",
       "fresh_water_l": 76,
       "fresh_water_note": "20 US gal (Hawk Flatbed sheet Rev 11.16.26)",
       "grey_water_l": null,
-      "kitchen": "2-burner propane hob and sink with electric pump (Hawk+ sheet; assumed the same on the Hawk Flatbed)",
-      "fridge": "65 L 2-way fridge/freezer standard on the Hawk+, 85 L and 130 L optional; make not stated; Hawk Flatbed fridge not confirmed",
+      "kitchen": "Flush-mount 2-burner propane hob and sink with electric pump (Hawk sheet Rev FEB26; assumed the same on the Hawk Flatbed). Portable 2-burner induction stove option USD 475, needs the inverter (Hawk+ Flatbed sheet).",
+      "fridge": "65 L compressor fridge/freezer (AC/DC) standard on the Hawk+ Flatbed; 85 L (USD 370) and 130 L (USD 580) upgrades; make not stated (FWC manuals cover Dometic, Isotherm and Engel). Task 6 picks the 85 L upgrade; Hawk Flatbed fit not confirmed.",
       "shower_toilet": "Hawk+ sheet options: Truma water heater with outside and inside shower USD 2,750; with shower and toilet USD 4,410; built-in cassette toilet USD 2,250. Availability on the Hawk Flatbed not confirmed.",
       "insulation": "Insulated aluminium walls and roof on an aluminium frame; quilted thermal pack for the soft walls USD 1,075-1,400 (Hawk+ sheet). No 4-season rating published.",
       "as_optioned_estimate_usd": 50385,
       "as_optioned_estimate_eur": 46455,
-      "as_optioned_note": "Estimate: base USD 43,675 plus Truma furnace 2,300 and water heater with inside shower and toilet 4,410 (Hawk+ prices). Solar, extra batteries and inverter (about USD 7,400 more) belong to the power task.",
+      "as_optioned_note": "Estimate: base USD 43,675 plus Truma furnace 2,300 and water heater with inside shower and toilet 4,410 (Hawk+ prices). Solar, extra batteries and inverter (about USD 7,400 more) belong to the power task. The 85 L fridge upgrade (USD 370) is priced in food/camper-fridge.",
       "eu_dealer": "Wohnkabinencenter GmbH, Germany (FWC showroom listing)"
     },
     "eu_availability": "US maker; German FWC dealer Wohnkabinencenter GmbH lists models on display. EU price not found."
@@ -114,7 +114,7 @@
   "gaps": [
     "Hawk Flatbed option list and prices: the option pages of the official sheet are images; option prices here are from the Hawk+ Flatbed sheet.",
     "Inside shower, cassette toilet and fridge availability on the Hawk Flatbed (not the Hawk+) not confirmed.",
-    "Grey water tank, battery Ah, fridge make and roof area for extra solar not stated.",
+    "Grey water tank, battery Ah, fridge make (85 L unit) and roof area for extra solar not stated.",
     "EU price and delivered cost through the German dealer not found.",
     "No factory diesel heater: choose between the Truma LPG furnace and an aftermarket diesel or petrol air heater.",
     "Tray length and rear overhang on a 5.5 ft Tundra need a fit check with FWC and the tray maker."
@@ -124,6 +124,7 @@
     "FWC Hawk Flatbed model page (fourwheelcampers.com/model/hawk-model-pop-up-truck-camper-leader-full-size-trucks/hawk-flat-bed-model/)",
     "FWC Hawk+ Flatbed spec sheet Rev 10.14.25 (fourwheelcampers.com/wp-content/uploads/2025/10/HawkFB-SpecSheet-10.25.pdf)",
     "FWC dealer listing: Wohnkabinencenter GmbH (fourwheelcampers.com/location/wohnkabinencenter-gmbh/showroom/)",
-    "Truck Camper Magazine pop-up buyer's guide 2026"
+    "Truck Camper Magazine pop-up buyer's guide 2026",
+    "FWC Hawk spec sheet Rev FEB26 (fourwheelcampers.com/wp-content/uploads/2026/03/Hawk-SpecSheet-FEB26.pdf)"
   ]
 }

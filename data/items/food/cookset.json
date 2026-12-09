@@ -31,8 +31,8 @@
     "eu_availability": "Varuste.net; Berger Camping EUR 109.99; Outnorth EUR 109.95; Bergfreunde from EUR 80.71"
   },
   "location": {
-    "zone": "carried",
-    "notes": "In a Wolf Pack Pro box with the kitchen kit."
+    "zone": "camper_rear",
+    "notes": "In the camper's galley cupboards."
   },
   "install_notes": "The 1.8 L pot can boil water, so a separate kettle is optional. The pan diameter was not found.",
   "runner_up": {

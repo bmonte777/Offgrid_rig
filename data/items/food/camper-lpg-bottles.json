@@ -1,0 +1,58 @@
+{
+  "id": "camper-lpg-bottles",
+  "category": "food",
+  "subcategory": "Fuel",
+  "name": "Camper propane bottles, 2 x 10 lb (factory)",
+  "quantity": 2,
+  "priority": "essential",
+  "purpose": "The camper's two propane bottles, in the sealed and vented gas locker, feed the indoor hob (and the Truma furnace and water heater if fitted). Together they hold about 9 kg of gas.",
+  "why_this_one": "They come with the camper and its gas locker. At about 200 g a day for cooking alone, 9 kg lasts about 45 days; the Alugas 11 kg on the tray feeds the outdoor stove and is the reserve for longer legs.",
+  "pick": {
+    "make": "Four Wheel Campers",
+    "model": "10 lb (2.5 US gal) propane bottle",
+    "part_number": null,
+    "price_eur": 0,
+    "price_basis": "converted_usd",
+    "price_source": "Included in the camper base price (FWC Hawk spec sheet Rev FEB26)",
+    "weight_kg": 0,
+    "dimensions_mm": null,
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {
+      "gas_kg_each": 4.5,
+      "gas_kg_total": 9.0,
+      "volume_each": "2.5 US gal (about 9.5 L) water capacity",
+      "valve": "US-standard bottle (POL or ACME outlet, OPD fill valve assumed)",
+      "days_cooking_only": "about 45 at 200 g/day for four",
+      "weight_basis": "bottles are in the camper's 612 kg dry weight; the gas is counted in lpg-gas-30-day"
+    },
+    "eu_availability": "Comes with the camper; ask the EU dealer whether it supplies EU-standard bottles and regulator instead"
+  },
+  "location": {
+    "zone": "camper_wall_left",
+    "notes": "Factory gas locker, sealed from the interior and vented outside; which side it is on the Hawk Flatbed is not published."
+  },
+  "install_notes": "US bottles take US fittings: refilling them in Portugal needs an ACME or POL fill adapter at an autogas pump that allows it, which is not reliable (see lpg-adapters). Ask Wohnkabinencenter whether the camper can be delivered with EU-standard bottles and a 30 mbar regulator; if not, refill the US bottles where possible and lean on the Alugas and Portuguese exchange bottles. Close both valves when driving and check the locker's drain vent is clear.",
+  "runner_up": {
+    "make": "Alugas",
+    "model": "Travelmate 11 kg refillable (see lpg-cylinder)",
+    "price_eur": 404.04,
+    "weight_kg": 5.5,
+    "why": "Choose an EU refillable in the locker if it fits and the dealer converts the gas system; locker size not published."
+  },
+  "confidence": "partly_sourced",
+  "gaps": [
+    "Locker size, side and regulator on the Hawk Flatbed not published.",
+    "Whether the EU dealer supplies EU-standard bottles not known.",
+    "Valve type of the factory bottles assumed (US-standard)."
+  ],
+  "sources": [
+    "FWC Hawk spec sheet Rev FEB26 (fourwheelcampers.com/wp-content/uploads/2026/03/Hawk-SpecSheet-FEB26.pdf)",
+    "Food category notes on Iberian LPG refilling"
+  ]
+}
