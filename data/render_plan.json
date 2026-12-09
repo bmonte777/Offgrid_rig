@@ -1,0 +1,402 @@
+{
+  "about": "Task 12 render plan. One batch per fresh session, in order. Rules: catalogue/DESIGN.md 'Hero renders'. status per item lives in 'done'; an item is done when renders/<id>.jpg exists at full size.",
+  "done": [
+    "fridge-freezer"
+  ],
+  "shared": {
+    "dew-controller": "astro-power-box",
+    "rear-work-light": "ditch-lights",
+    "scene-lights": "ditch-lights",
+    "winter-second-folding-panel": "folding-solar-panel",
+    "lpg-gas-30-day": "lpg-cylinder"
+  },
+  "no_render": {
+    "polar-alignment-aid": "Software (N.I.N.A. plugin)",
+    "dc-cabling-allowance": "Cable and fuse allowance",
+    "solar-mounts-and-roof-cabling": "Cable and mount allowance",
+    "food-staples-30-day": "Supermarket staples",
+    "multivitamins": "Supermarket consumable",
+    "hygiene-consumables": "Supermarket consumables",
+    "toilet-paper": "Supermarket consumable"
+  },
+  "batches": [
+    {
+      "id": "B01",
+      "title": "Victron and battery hardware",
+      "method": "scripted",
+      "items": [
+        "house-battery",
+        "battery-monitor-shunt",
+        "dc-dc-charger",
+        "dc-distribution",
+        "inverter-charger",
+        "mppt-portable-75-15",
+        "mppt-roof-100-50",
+        "system-controller-display",
+        "regulated-12v-converter",
+        "fuse-block"
+      ]
+    },
+    {
+      "id": "B02",
+      "title": "Sockets, panels and portable power",
+      "method": "scripted",
+      "items": [
+        "12v-sockets",
+        "shore-power-inlet-and-lead",
+        "solar-inlet-anderson",
+        "usb-c-outlet-exposed",
+        "usb-c-outlets-interior",
+        "switch-panel",
+        "folding-solar-panel",
+        "winter-fuel-cell",
+        "portable-power-pack",
+        "power-banks",
+        "jump-starter"
+      ]
+    },
+    {
+      "id": "B03",
+      "title": "Astro electronics and small parts",
+      "method": "scripted",
+      "items": [
+        "astro-power-box",
+        "mini-pc",
+        "field-router",
+        "sky-quality-meter",
+        "sony-dummy-battery",
+        "astro-cables-connectors",
+        "astro-power-lead",
+        "dew-straps",
+        "lens-dew-strap",
+        "encrypted-ssd",
+        "ground-plates",
+        "vibration-pads"
+      ]
+    },
+    {
+      "id": "B04",
+      "title": "Radios, antennas and connectivity",
+      "method": "scripted",
+      "items": [
+        "5g-router",
+        "5g-antenna",
+        "starlink-mini",
+        "cb-radio",
+        "cb-antenna",
+        "ham-antenna",
+        "ham-mobile-radio",
+        "ham-handheld",
+        "pmr446-handhelds",
+        "mesh-messengers",
+        "satellite-phone"
+      ]
+    },
+    {
+      "id": "B05",
+      "title": "Navigation and handheld devices",
+      "method": "scripted",
+      "items": [
+        "nav-tablet",
+        "tablet-mount",
+        "handheld-gps-inreach",
+        "inreach-messenger-plus",
+        "plb-406",
+        "gps-tracker",
+        "dashcam",
+        "crank-radio",
+        "shortwave-receiver",
+        "weather-meter",
+        "obd2-scanner"
+      ]
+    },
+    {
+      "id": "B06",
+      "title": "Fire, alarms and safes",
+      "method": "scripted",
+      "items": [
+        "powder-extinguisher",
+        "avd-extinguisher",
+        "fire-safety-stick",
+        "fire-blanket",
+        "gas-alarm",
+        "smoke-co-alarms",
+        "co-alarm",
+        "camper-alarm",
+        "aed",
+        "camper-safe",
+        "console-safe"
+      ]
+    },
+    {
+      "id": "B07",
+      "title": "Lights and red-light kit",
+      "method": "scripted",
+      "items": [
+        "ditch-lights",
+        "driving-lights",
+        "searchlight",
+        "camp-lantern",
+        "headlamp-adult",
+        "headlamp-kids",
+        "red-headlamp",
+        "red-torch",
+        "light-strip-white-red",
+        "red-film-truck-lamps",
+        "red-screen-filter"
+      ]
+    },
+    {
+      "id": "B08",
+      "title": "Medical kits and paper",
+      "method": "scripted+assets",
+      "items": [
+        "first-aid-kit-main",
+        "trauma-bleeding-kit",
+        "medication-pouch",
+        "paediatric-module",
+        "splint-burn-wound-module",
+        "dental-kit",
+        "diagnostics-set",
+        "wildfire-smoke-kit",
+        "signalling-set",
+        "medical-reference",
+        "paper-atlas-compass",
+        "document-pouch"
+      ]
+    },
+    {
+      "id": "B09",
+      "title": "Recovery hardware",
+      "method": "scripted",
+      "items": [
+        "bow-shackle",
+        "winch-ring",
+        "hitch-recovery-point",
+        "recovery-boards",
+        "jack",
+        "jack-base",
+        "wheel-chocks",
+        "ground-anchor",
+        "shovel",
+        "compressor"
+      ]
+    },
+    {
+      "id": "B10",
+      "title": "Hand and power tools, tyre kit",
+      "method": "scripted",
+      "items": [
+        "axe",
+        "folding-saw",
+        "battery-saw",
+        "impact-wrench",
+        "hand-tool-kit",
+        "bead-breaking-kit",
+        "deflators",
+        "tyre-inflation-hose",
+        "tyre-repair-kit",
+        "fuel-siphon"
+      ]
+    },
+    {
+      "id": "B11",
+      "title": "Spares and fittings flat-lays",
+      "method": "scripted+assets",
+      "items": [
+        "spares-engine-oil-filter",
+        "spares-filters-belts-fuses",
+        "spares-fluids",
+        "spares-long-trip-wear",
+        "spares-repair-materials",
+        "spares-wheel-hardware",
+        "lpg-adapters",
+        "plumbing-fittings",
+        "food-repack-kit",
+        "desiccant",
+        "fishing-kit"
+      ]
+    },
+    {
+      "id": "B12",
+      "title": "Ropes, straps and tarps",
+      "method": "assets+cloth",
+      "items": [
+        "kinetic-rope",
+        "static-rope",
+        "soft-shackles",
+        "rope-damper",
+        "tree-trunk-protector",
+        "ratchet-straps",
+        "recovery-bag",
+        "snow-traction",
+        "tarp",
+        "ground-tarp"
+      ]
+    },
+    {
+      "id": "B13",
+      "title": "Sleep soft goods and towels",
+      "method": "assets+cloth",
+      "items": [
+        "adult-sleeping-bag",
+        "kids-sleeping-bag",
+        "sleeping-bag-liner",
+        "pillow",
+        "heated-blanket",
+        "emergency-bivvies",
+        "towels",
+        "ground-mat",
+        "laundry-bag"
+      ]
+    },
+    {
+      "id": "B14",
+      "title": "Bags, covers, nets and fold-flat sinks",
+      "method": "assets+cloth",
+      "items": [
+        "soft-bags",
+        "telescope-cover",
+        "dew-shield",
+        "laptop-hood",
+        "trash-dry-bag",
+        "trasharoo",
+        "awning-mosquito-net",
+        "awning-side-walls",
+        "windbreak-shelter",
+        "wash-basins",
+        "rinse-sink",
+        "water-bladders"
+      ]
+    },
+    {
+      "id": "B15",
+      "title": "Cookware and stoves",
+      "method": "scripted",
+      "items": [
+        "cookset",
+        "cutlery",
+        "tableware",
+        "kettle",
+        "pressure-cooker",
+        "knife-board-kit",
+        "coffee-maker",
+        "washup-kit",
+        "main-stove",
+        "backup-stove-petrol",
+        "twig-stove",
+        "induction-hob"
+      ]
+    },
+    {
+      "id": "B16",
+      "title": "Boxes, cans and cylinders",
+      "method": "scripted",
+      "items": [
+        "aluminium-storage-boxes",
+        "wolf-pack-pro-boxes",
+        "astro-hard-case",
+        "lpg-cylinder",
+        "pt-exchange-bottle",
+        "jerrycans",
+        "jerrycan-holder",
+        "lifesaver-jerrycan",
+        "grey-water-container",
+        "food-rations-reserve-30-day",
+        "vacuum-sealer",
+        "tie-down-rails"
+      ]
+    },
+    {
+      "id": "B17",
+      "title": "Camp furniture, climate and fridge mounts",
+      "method": "scripted+assets",
+      "items": [
+        "camp-chairs-adult",
+        "camp-chairs-kids",
+        "camp-table",
+        "observing-chair",
+        "air-conditioner-12v",
+        "diesel-air-heater",
+        "ventilation-fan",
+        "fridge-slide",
+        "fridge-fixing-kit",
+        "hand-warmer"
+      ]
+    },
+    {
+      "id": "B18",
+      "title": "Water system and purifiers",
+      "method": "scripted",
+      "items": [
+        "water-pump",
+        "accumulator",
+        "exterior-tap",
+        "fill-hose",
+        "level-gauge",
+        "tank-heater",
+        "uv-stage",
+        "msr-guardian",
+        "grayl-geopress",
+        "micropur-forte"
+      ]
+    },
+    {
+      "id": "B19",
+      "title": "Showers, toilet and hygiene",
+      "method": "scripted+assets",
+      "items": [
+        "hot-shower",
+        "shower-cubicle",
+        "dry-toilet",
+        "toilet-bags",
+        "toilet-litter",
+        "hygiene-soap",
+        "insect-repellent-kit",
+        "desiccant-tubs"
+      ]
+    },
+    {
+      "id": "B20",
+      "title": "Front end: bumper, winch, lights control",
+      "method": "scripted",
+      "items": [
+        "front-winch-bumper",
+        "winch",
+        "winch-power-kit",
+        "front-recovery-hooks",
+        "switch-controller",
+        "diff-breather-kit"
+      ]
+    },
+    {
+      "id": "B21",
+      "title": "Chassis: suspension, armour, tyres, tray",
+      "method": "scripted",
+      "items": [
+        "suspension-kit",
+        "rear-helper-springs",
+        "skid-plates",
+        "tyres",
+        "flatbed-tray"
+      ]
+    },
+    {
+      "id": "B22",
+      "title": "FWC Hawk Flatbed camper and factory items (one model, crops)",
+      "method": "scripted, one model",
+      "items": [
+        "popup-flatbed-camper",
+        "camper-fridge",
+        "camper-hob",
+        "camper-lpg-bottles",
+        "fresh-water-tank",
+        "camper-shower-heater",
+        "cassette-toilet",
+        "roof-solar-panels",
+        "awning",
+        "thermal-pack"
+      ]
+    }
+  ]
+}

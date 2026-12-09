@@ -38,6 +38,7 @@ The user's plan limits are the main constraint on how work is done here. On 2026
 - `reports/`: written reports (none yet).
 - `catalogue/`: page design system (`DESIGN.md`, CSS, truck locator zones). `tools/build_pages.py` builds gear pages and `tools/build_front.py` the rig overview and budget pages into `build/` (untracked).
 - `tools/blender/`: shared studio (`studio.py`) and one model script per item; `.blend` files in `blender/`, final hero renders in `renders/<item-id>.jpg`.
+- `data/render_plan.json`: Task 12 render batches, shared renders and not-pictured items; `tools/render_status.py` shows progress. Do one batch per session.
 
 ## Scope rule (from the user)
 Leave out road laws, inspections, homologation, registration and every other legal or regulatory topic.

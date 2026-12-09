@@ -95,13 +95,27 @@ def locator(zone_id):
 
 
 # ---- hero -------------------------------------------------------------------
+RENDER_PLAN = json.loads((ROOT / "data/render_plan.json").read_text(encoding="utf-8"))
+
+
+def _hero_text(line1, line2=""):
+    sub = (f'<text x="300" y="198" text-anchor="middle" font-family="Consolas" font-size="11" '
+           f'fill="#8a8f95">{E(line2)}</text>') if line2 else ""
+    return (f'<svg viewBox="0 0 600 340" width="70%"><text x="300" y="175" text-anchor="middle" '
+            f'font-family="Consolas" font-size="14" fill="#6d7278">{E(line1)}</text>{sub}</svg>')
+
+
 def hero(item):
+    """Render file, else the shared render named in data/render_plan.json, else a text panel."""
+    iid = item["id"]
+    if iid in RENDER_PLAN["no_render"]:
+        return _hero_text("NOT PICTURED", RENDER_PLAN["no_render"][iid])
+    src = RENDER_PLAN["shared"].get(iid, iid)
     for ext in ("jpg", "png"):
-        f = ROOT / "renders" / f"{item['id']}.{ext}"
+        f = ROOT / "renders" / f"{src}.{ext}"
         if f.exists():
             return f'<img src="{f.as_uri()}" alt="{E(item["pick"].get("model") or item["name"])}">'
-    return ('<svg viewBox="0 0 600 340" width="70%"><text x="300" y="175" text-anchor="middle" '
-            'font-family="Consolas" font-size="14" fill="#6d7278">RENDER PENDING</text></svg>')
+    return _hero_text("RENDER PENDING")
 
 
 # ---- spec rows ----------------------------------------------------------------
