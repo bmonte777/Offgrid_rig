@@ -5,7 +5,6 @@
   "name": "Emergency rations and freeze-dried meals (30 days)",
   "quantity": 1,
   "priority": "essential",
-  "carry": "trailer",
   "purpose": "Compact emergency bars as a permanent reserve that needs no water or fuel, plus freeze-dried pouches for no-cook days. This is about 10% of the energy in the 30-day plan.",
   "why_this_one": "Seven Oceans ration is the cheapest and densest long-life calories found: about 5,000 kcal/kg and roughly EUR 4.90 per 2,250 kcal person-day, against EUR 29-52 for freeze-dried pouch meals.",
   "pick": {

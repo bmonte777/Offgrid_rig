@@ -5,7 +5,6 @@
   "name": "Vacuum sealer",
   "quantity": 1,
   "priority": "optional",
-  "carry": "trailer",
   "purpose": "A home vacuum sealer for repacking dry goods before departure, and for resealing opened packs or fish if carried.",
   "why_this_one": "The Caso VC100 (1.8 kg, EUR 110) is enough because sealing happens at home before departure. The Lava V.100 Premium is the best-gear runner-up at about three times the price.",
   "pick": {

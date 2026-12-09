@@ -2,8 +2,7 @@
 
 Usage:
   python tools/budget.py [--days N] [--occupants KG] [--water-l L] [--fuel-l L]
-                         [--consumables truck|trailer] [--tongue-pct P]
-                         [--trailer-tare KG] [--include-cut] [--section NAME ...]
+                         [--include-cut] [--section NAME ...]
 
 Defaults come from data/plan.json (the user's load-out decisions).
 
@@ -18,8 +17,8 @@ Rules
 - The food items already hold 30 days of food (staples + reserve) and
   30 days of LPG (6 x 1 kg). Other trip lengths add or remove the
   difference, scaled linearly.
-- Items with "carry": "trailer" go on the trailer in layout B; the
-  camper-trailer item's own weight is the trailer tare.
+- Payload is a reference figure, not a limit (user decision 2026-12-09:
+  the catalogue is a guide to what is available, not a build that must fit).
 """
 import argparse
 import json
@@ -30,7 +29,6 @@ ROOT = Path(__file__).resolve().parent.parent / "data" / "items"
 PLAN = ROOT.parent / "plan.json"
 TIERS = ["essential", "recommended", "optional"]
 TIER_LABELS = ["essential only", "essential + recommended", "all tiers"]
-TRAILER_ID = "camper-trailer"   # its weight is the trailer tare
 
 # Planning figures taken from the _category.json budgets (cited per line).
 # Defaults below are overridden by data/plan.json, then by command-line flags.
@@ -108,7 +106,6 @@ def payload_section(items, cats, args, tot):
     days = args.days
     food_extra = FOOD_KG_PER_DAY * days - FOOD_IN_ITEMS_KG
     lpg_extra = LPG_KG_PER_DAY * days - LPG_IN_ITEMS_KG
-    cons_where = args.consumables
     consumables = [
         (f"Water carried ({args.water_l:g} L at 1 kg/L)", args.water_l),
         (f"Fuel in jerrycans ({args.fuel_l:g} L petrol)", args.fuel_l * PETROL_KG_PER_L),
@@ -116,50 +113,17 @@ def payload_section(items, cats, args, tot):
         (f"LPG: {days} days vs 30 in items", lpg_extra),
     ]
     cons_kg = sum(kg for _, kg in consumables)
-    rule(f"PAYLOAD: {days}-day load-out vs planning payload {payload} kg")
-    print(f"  {'Occupants (2 adults + 2 kids), truck':48} {args.occupants:7.1f}")
+    rule(f"PAYLOAD: {days}-day load-out vs Tundra planning payload {payload} kg (reference only)")
+    print(f"  {'Occupants (2 adults + 2 kids)':48} {args.occupants:7.1f}")
     for label, kg in consumables:
-        print(f"  {label + ', ' + cons_where:48} {kg:+7.1f}")
+        print(f"  {label:48} {kg:+7.1f}")
 
-    # Gear by tier and vehicle; the trailer item itself is tare, not cargo.
-    gear = {c: defaultdict(float) for c in ("truck", "trailer")}
-    tare = None
-    for d in items:
-        w = line_weight(d)
-        if d["id"] == TRAILER_ID:
-            tare = w
-            continue
-        gear[d.get("carry", "truck")][d["priority"]] += w or 0
-    if tare is None:
-        tare = args.trailer_tare
-    pct = args.tongue_pct / 100
-
-    print("\n  A. Everything on the truck (no trailer)")
-    print(f"  {'Gear tiers included':30} {'gear':>7} {'+ load':>8} {'margin':>8}")
+    print(f"\n  {'Gear tiers included':30} {'gear':>7} {'+ load':>8} {'vs payload':>10}")
     run = 0.0
     for t, label in zip(TIERS, TIER_LABELS):
         run += tot[t]
         total = run + args.occupants + cons_kg
-        print(f"  {label:30} {run:7.1f} {total:8.1f} {payload - total:+8.1f}")
-
-    print(f"\n  B. Camper-trailer layout (items with carry='trailer'; tongue {args.tongue_pct:g} % of trailer gross)")
-    print(f"  {'Gear tiers included':30} {'truck':>7} {'trailer':>8} {'tongue':>7} {'max gross':>9} "
-          f"{'max tare':>8}" + (f" {'margin':>7}" if tare is not None else ""))
-    rt = rl = 0.0
-    for t, label in zip(TIERS, TIER_LABELS):
-        rt += gear["truck"][t]
-        rl += gear["trailer"][t]
-        truck = rt + args.occupants + (cons_kg if cons_where == "truck" else 0)
-        cargo = rl + (cons_kg if cons_where == "trailer" else 0)
-        room = payload - truck
-        line = (f"  {label:30} {truck:7.1f} {cargo:8.1f} {room:7.1f} {room / pct:9.0f} "
-                f"{room / pct - cargo:8.0f}")
-        if tare is not None:
-            line += f" {room - pct * (cargo + tare):+7.1f}"
-        print(line)
-    print("  truck = truck gear + occupants (+ consumables if carried on the truck); trailer = cargo")
-    print("  tongue = payload left for tongue weight; max gross/tare = what the trailer may weigh to fit")
-    print(f"  Trailer tare: {'unknown (no trailer picked yet)' if tare is None else f'{tare:.0f} kg'}")
+        print(f"  {label:30} {run:7.1f} {total:8.1f} {payload - total:+10.1f}")
     print("  (gear excludes lines with unknown weight; see GAPS)")
     print(f"\n  Days of water at {args.water_l:g} L: lean 20 L/day = {args.water_l / 20:.1f} d, "
           f"Sphere minimum 30 L/day = {args.water_l / 30:.1f} d")
@@ -240,17 +204,11 @@ def gaps_section(items):
 
 def main():
     plan = json.loads(PLAN.read_text(encoding="utf-8")) if PLAN.exists() else {}
-    trailer = plan.get("trailer") or {}
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("--days", type=int, default=plan.get("food_days", 30))
     ap.add_argument("--occupants", type=float, default=plan.get("occupants_kg", OCCUPANTS_KG))
     ap.add_argument("--water-l", type=float, default=plan.get("water_l", WATER_L))
     ap.add_argument("--fuel-l", type=float, default=plan.get("fuel_l", FUEL_L))
-    ap.add_argument("--consumables", choices=["truck", "trailer"],
-                    default=plan.get("consumables_carry", "truck"),
-                    help="which vehicle carries water, fuel and food")
-    ap.add_argument("--tongue-pct", type=float, default=trailer.get("tongue_pct", 10))
-    ap.add_argument("--trailer-tare", type=float, default=trailer.get("tare_kg"))
     ap.add_argument("--include-cut", action="store_true")
     ap.add_argument("--section", nargs="*", default=["weight", "payload", "power", "cost", "gaps"])
     args = ap.parse_args()

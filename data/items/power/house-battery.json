@@ -5,7 +5,6 @@
   "name": "House battery",
   "quantity": 1,
   "priority": "essential",
-  "carry": "trailer",
   "purpose": "A single 12 V lithium battery that stores 3.84 kWh to run the fridge, Starlink, lighting and an astrophotography night. It heats itself in the cold so it can still charge on frosty mornings.",
   "why_this_one": "Lightest and cheapest per kWh of the heated options (6.85 kg/kWh) and sized for about 3 days of base load or one astro night plus a base day. A larger 460 Ah battery would add about 12 kg for about 2 extra days, which the payload does not justify.",
   "pick": {

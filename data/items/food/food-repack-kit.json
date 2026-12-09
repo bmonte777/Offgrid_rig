@@ -5,7 +5,6 @@
   "name": "Mylar pouches and oxygen absorbers",
   "quantity": 1,
   "priority": "recommended",
-  "carry": "trailer",
   "purpose": "Foil pouches and oxygen absorbers used at home to repack staples before the trip, so the food is shielded from air and damp.",
   "why_this_one": "Mylar gives the oxygen and moisture barrier, and the aluminium boxes give the rodent barrier that pouches alone lack.",
   "pick": {

@@ -5,7 +5,6 @@
   "name": "Toilet paper (30-day supply)",
   "quantity": 1,
   "priority": "essential",
-  "carry": "trailer",
   "purpose": "A month's supply of toilet paper for four. It is the heaviest and bulkiest consumable, so carry one month and restock at supermarkets.",
   "why_this_one": "No product choice matters here; the quantity is what counts.",
   "pick": {

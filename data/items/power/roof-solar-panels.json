@@ -5,7 +5,6 @@
   "name": "Roof solar panels",
   "quantity": 2,
   "priority": "essential",
-  "carry": "trailer",
   "purpose": "Two fixed panels on the roof-tent lid give 380 W of solar to keep the battery topped up through the day. Together with the portable panel they carry the rig's base load.",
   "why_this_one": "The Victron 190 W glass panels are the only fixed panels fully sourced on weight, size and price, and glass panels remain the durable default for a 1-3 month unsupported trip. Flat panels on the roof give about 2.2 kWh/day in July but only about 0.6 kWh/day in December at Lisbon.",
   "pick": {

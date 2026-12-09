@@ -52,11 +52,10 @@ body {
 .head .code { color: var(--acc); font-weight: 700; margin-right: 3mm }
 .head .tags { display: flex; gap: 1.6mm }
 
-/* tags: priority (essential = filled, recommended = outline, optional = grey) + carry */
+/* tags: priority (essential = filled, recommended = outline, optional = grey) */
 .tag { padding: .6mm 2mm; font-weight: 700; letter-spacing: .12em; border: .8pt solid var(--acc); color: var(--acc) }
 .tag.essential { background: var(--acc); color: #fff }
 .tag.optional { border-color: var(--mute); color: var(--mute) }
-.tag.carry { border-color: var(--ink); color: var(--ink) }
 
 /* ---- hero ---------------------------------------------------------------- */
 .hero {

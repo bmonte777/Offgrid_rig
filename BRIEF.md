@@ -1,9 +1,18 @@
 # Offgrid Rig — Project Brief
 
-Locked in Task 1 (2026-12-08). Every later task builds on this.
+Locked in Task 1 (2026-12-08), revised 2026-12-09 (flatbed camper, see below). Every later task builds on this.
 
 ## Goal
 Equip a Toyota Tundra as an overland rig that can keep a family self-sufficient for a long time (emergency), and that also works for fun trips and astrophotography.
+
+The catalogue is a **guide to what is available** for a future project, not a build that must fit one truck. The user does not own the truck yet.
+
+## Direction change (2026-12-09)
+- **Living space: a pop-up camper on a flatbed tray** (the bed is replaced by an aluminium tray; the camper uses the full truck width). Pop-up only: no hard-side, no slide-in, no topper. Reference: Four Wheel Campers' truck-camper guide (pop-up flatbed about 590-635 kg dry, Hawk / Grandby Flatbed for full-size trucks).
+- **Dropped:** the aluminium canopy, the iKamper rooftop tent and the TPV camper trailer, with their accessories (canopy load bars, tent insulation liner, anti-condensation mat). The trailer layout (`carry` field) is gone from the data and scripts.
+- **Payload:** 680 kg is no longer a limit. Weights stay on every page for information; the Tundra stays as the illustration vehicle (line drawings, locators).
+- **Makers:** EU-sold first; US makers such as Four Wheel Campers are included with converted prices where they lead.
+- **Knock-on effects:** the camper brings its own roof (solar), battery space, heater, water tank and kitchen options, so the gear categories must be checked against what the camper includes. Items still describe canopy, tent and trailer positions until their category task rewrites them.
 
 ## Deliverable
 An A4 PDF laid out like a catalogue: one gear item per page with a **photorealistic** 3D render (no cartoon or AI-looking images) plus text on what it's for. The rig overview pages use the line drawings in `line-drawings/`, edited to show where each piece of gear goes.
@@ -14,9 +23,9 @@ An A4 PDF laid out like a catalogue: one gear item per page with a **photorealis
 | Model | Toyota Tundra, 3rd gen (2022+), **TRD Pro** |
 | Engine | i-FORCE MAX hybrid (3.4 twin-turbo V6 + motor) |
 | Cab / bed | Crew cab, 5.5 ft bed |
-| Payload (door sticker) | **Under 680 kg**, the main limit on the whole build |
+| Payload (door sticker) | Under 680 kg: a reference figure only since 2026-12-09, not a limit |
 | Use | Dedicated rig: permanent mounts and wiring are fine |
-| Truck mods | In scope: suspension for the load, tyres, armour, bumpers + winch, lights |
+| Truck mods | In scope: flatbed tray (replaces the bed), suspension for the load, tyres, armour, bumpers + winch, lights |
 | Origin | Imported (Tundras can be imported into Portugal) |
 
 > **Scope rule (from the user):** the task is to build the rig, and that's it. Leave out road laws, IPO inspections, homologation, registration and other legal or regulatory topics, in research and in the catalogue.
@@ -28,7 +37,7 @@ An A4 PDF laid out like a catalogue: one gear item per page with a **photorealis
 | Autonomy target | **1–3 months** without resupply |
 | Region | Portugal / Europe: 230 V, buy from EU/PT shops |
 | Climate | All of them: hot/dry, cold/snow (Serra da Estrela), temperate/mountain, humid/coastal |
-| Sleeping | Aluminium bed canopy + 3–4 person rooftop tent on top |
+| Sleeping | Pop-up camper on a flatbed tray (was: canopy + rooftop tent, dropped 2026-12-09) |
 | Budget | Best gear, price no object: one top pick per item |
 | Gear owned | None, new build |
 
@@ -58,18 +67,17 @@ An A4 PDF laid out like a catalogue: one gear item per page with a **photorealis
 Updated 2026-12-08 to cut usage: see the usage rules in `CLAUDE.md`, which take precedence. In short: Opus 5.5 at `medium` by default and `high` for the pilot page, design system and hard modelling/lookdev; Sonnet 5.5 for subagents and mechanical batch work, one at a time; no Fable.
 
 ## Task plan
+Renumbered 2026-12-09: the camper comes first because the power, water, kitchen and sleep systems build on it.
 1. Brief (done)
 2. Vehicle constraints + weight budget + design system + **pilot page** (done 2026-12-09: "Technical datasheet" style, fridge pilot approved; see `catalogue/DESIGN.md`)
-3. Power & electrical
-4. Water, hygiene & waste
-5. Food, fridge & kitchen
-6. Sleep, shelter & climate
-7. Recovery & vehicle mods
-8. Comms, navigation, safety, medical & tools
-9. Astro
-10. Rig layout drawings + budgets
-11. Render batches
-12. Final PDF assembly
-
-## Open risk to settle in Task 2
-- **Payload vs. family and 1–3 months:** canopy + RTT + drawers + water + fuel + 4 people quickly approaches 680 kg. Treat this as an engineering limit: a strict weight budget, plus suspension that handles the load.
+3. **Flatbed tray + pop-up camper**: research EU-sold and imported pop-up flatbed campers and trays, pick one of each with runners-up, record what the camper includes (roof solar space, battery bay, heater, tank, kitchen), and redo the truck locator (camper outline and zones in `catalogue/zones.json` and `data/SCHEMA.md`)
+4. Power & electrical (started 2026-12-09, paused: fixed solar now goes on the camper roof; recheck the battery, inverter and outlet positions against the camper; rebuild the energy budget from item `daily_wh`, e.g. the 75 L fridge at 710 Wh/day)
+5. Water, hygiene & waste
+6. Food, fridge & kitchen
+7. Sleep & climate (inside the camper: bedding, heating, awning)
+8. Recovery & vehicle mods
+9. Comms, navigation, safety, medical & tools
+10. Astro
+11. Rig layout drawings + budgets
+12. Render batches
+13. Final PDF assembly

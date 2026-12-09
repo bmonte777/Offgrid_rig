@@ -5,7 +5,6 @@
   "name": "Main stove (two-burner LPG)",
   "quantity": 1,
   "priority": "essential",
-  "carry": "trailer",
   "purpose": "The daily cooker, set up on the tailgate. It runs from screw cartridges or an LPG cylinder, with piezo ignition and windshields for simmering in wind.",
   "why_this_one": "EU-made stainless two-burner that takes both cartridges and cylinders, and ships with the DIN adapter for cylinders. The US Partner Steel has no EU retailer in the results.",
   "pick": {

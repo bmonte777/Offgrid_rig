@@ -5,7 +5,6 @@
   "name": "Methanol fuel cell (winter gap-filler)",
   "quantity": 1,
   "priority": "optional",
-  "carry": "trailer",
   "purpose": "A silent, automatic generator that tops up the battery from methanol in any weather, for long winter stays when solar is not enough.",
   "why_this_one": "Best-fitting gap-filler if price is no object: 6.9 kg, up to 1.8 kWh/day, silent and automatic, and safe to run next to a sleeping family. One 10 L cartridge (8.4 kg, EUR 71) holds about 11.1 kWh.",
   "pick": {

@@ -5,7 +5,6 @@
   "name": "Backup stove (multi-fuel, runs on petrol)",
   "quantity": 1,
   "priority": "recommended",
-  "carry": "trailer",
   "purpose": "A very light stove that burns petrol, so the truck's own fuel tank becomes a reserve of hundreds of stove-days if gas runs out.",
   "why_this_one": "At about 0.4 kg it does the job of the Coleman petrol two-burner, which duplicates the main stove's bulk. Petrol can be drawn from the truck, so no extra fuel is carried.",
   "pick": {

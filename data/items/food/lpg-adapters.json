@@ -5,7 +5,6 @@
   "name": "LPG filling adapters and regulator",
   "quantity": 1,
   "priority": "recommended",
-  "carry": "trailer",
   "purpose": "The fittings that let the cylinder be filled at autogas pumps in Portugal, Spain and France, plus a clip-on regulator for Portuguese bottles.",
   "why_this_one": "The Euroconnector covers Portugal and most of Spain, a bayonet adapter covers older Spanish pumps and a dish adapter covers France and Italy. Three adapters weigh under 0.5 kg.",
   "pick": {

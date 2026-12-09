@@ -5,7 +5,6 @@
   "name": "Carbon monoxide alarm",
   "quantity": 2,
   "priority": "essential",
-  "carry": "trailer",
   "purpose": "A battery CO alarm in the tent and one in the canopy whenever the petrol heater runs.",
   "why_this_one": "Any combustion heater needs one; the notes call it a must-carry item. No specific product was sourced.",
   "pick": {

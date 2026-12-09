@@ -5,7 +5,6 @@
   "name": "Wood-burning stove (zero-fuel backup)",
   "quantity": 1,
   "priority": "optional",
-  "carry": "trailer",
   "purpose": "A small double-wall stove that burns sticks and twigs, for long stays where gas and petrol are not a concern. It is a third-tier backup.",
   "why_this_one": "At about 1.0 kg the family-size Campfire is 5.5 kg lighter than the 6.5 kg rocket stove in the earlier notes, and is rated for four or more people.",
   "pick": {

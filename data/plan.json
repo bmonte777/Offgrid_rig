@@ -1,20 +1,13 @@
 {
-  "decided": "2026-12-08",
+  "decided": "2026-12-09",
   "notes": [
-    "The user does not own the truck yet; the Tundra build is a design. The catalogue is an option set: every item stays in it (no item has status 'cut').",
-    "Layout: camper trailer. Food, water, sleep, power, jerrycans and spares are flagged carry='trailer'; the truck keeps vehicle mods, recovery, comms and astro. The aluminium bed canopy is in the sleep category, so it is on the trailer list too: in this layout it is an option, not on the truck.",
-    "Fit check (budget.py, 2026-12-08): truck gear + people about 513 kg, leaving about 102 kg for tongue weight. At 10 % tongue the loaded trailer must gross about 1,000 kg or less, so its tare must be about 360 kg or less.",
-    "Occupants: 230 kg for 2 adults + 2 kids (planning estimate from the sleep category notes); replace with real weights when known.",
+    "The user does not own the truck yet; the catalogue is a guide to what is available for a future build, so it is an option set: every item stays in it (no item has status 'cut').",
+    "Layout (2026-12-09): a pop-up camper on a flatbed tray replaces the aluminium canopy, rooftop tent and camper trailer, which were dropped. Payload is a reference figure, not a limit: the Tundra stays as the illustration vehicle.",
+    "Occupants: 230 kg for 2 adults + 2 kids (planning estimate); replace with real weights when known.",
     "Food: 14 days carried (the food items hold a 30-day load; budgets scale food and LPG down linearly)."
   ],
   "occupants_kg": 230,
   "food_days": 14,
   "water_l": 60.5,
-  "fuel_l": 40,
-  "consumables_carry": "trailer",
-  "trailer": {
-    "tongue_pct": 10,
-    "tongue_pct_note": "Planning assumption: 10 % of trailer gross; the trailer task should confirm it for the chosen trailer and loading.",
-    "tare_kg": null
-  }
+  "fuel_l": 40
 }

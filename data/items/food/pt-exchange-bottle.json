@@ -5,7 +5,6 @@
   "name": "Portuguese exchange LPG bottle (fallback)",
   "quantity": 1,
   "priority": "recommended",
-  "carry": "trailer",
   "purpose": "A local Repsol or Cepsa bottle that can be swapped at any reseller. It is the dependable gas supply if pumps refuse to fill the refillable cylinder.",
   "why_this_one": "Pump-side refills of portable cylinders are unreliable in Iberia, while exchange bottles are sold and swapped everywhere for about EUR 15-20.",
   "pick": {

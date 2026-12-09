@@ -5,7 +5,6 @@
   "name": "Shore-power inlet and lead",
   "quantity": 1,
   "priority": "recommended",
-  "carry": "trailer",
   "purpose": "A weatherproof mains inlet on the canopy wall with a 15 m cable and adapters, so the rig can plug into campsite hook-up.",
   "why_this_one": "A matched Victron inlet and cord set keeps the 16 A shore connection simple and works with the MultiPlus transfer switch. Adapters cover Schuko and CEE campsite sockets.",
   "pick": {

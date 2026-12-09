@@ -5,7 +5,6 @@
   "name": "DC-DC charger (truck to house battery)",
   "quantity": 1,
   "priority": "essential",
-  "carry": "trailer",
   "purpose": "Charges the house battery from the truck's 12 V system while you drive or when the truck is ready to go. It is adjustable so the load on the hybrid's own 12 V converter can be limited.",
   "why_this_one": "A third of the weight and about a quarter of the price of the REDARC alternative, IP65, 98.5 % efficient, and its input current can be capped anywhere from 1 to 50 A. That cap is what makes it safe to try on a hybrid whose 12 V converter has no published rating.",
   "pick": {

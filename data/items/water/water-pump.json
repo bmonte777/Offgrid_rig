@@ -5,7 +5,6 @@
   "name": "12 V water pump",
   "quantity": 1,
   "priority": "essential",
-  "carry": "trailer",
   "purpose": "Pushes water from the tank to the tap and shower outlet. A small, low-flow diaphragm pump suits a rig where every litre counts.",
   "why_this_one": "The current-production equivalent of the discontinued Trail King 7: 7.6 L/min, safe to run dry, and the 2.0 bar version leaves headroom for a UV unit, a carbon filter or a gas heater.",
   "pick": {

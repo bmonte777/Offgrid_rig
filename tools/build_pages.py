@@ -128,15 +128,10 @@ def render_page(item, code, css):
                    for k, v, n in spec_rows(item))
     secs = "".join(f'<div class="sec"><h2>{h}</h2><p>{E(t)}</p></div>' for h, t in sections if t)
     loc_svg, loc_label = locator(item["location"]["zone"])
-    if item.get("carry") == "trailer":
-        loc_cap = f"<b>{loc_label}.</b> Rides on the camper trailer in the trailer layout; shown here in its truck-only position."
-    else:
-        loc_cap = f"<b>{loc_label}.</b>"
+    loc_cap = f"<b>{loc_label}.</b>"
 
     pri = item["priority"]
     tags = f'<span class="tag {pri}">{pri}</span>'
-    if item.get("carry") == "trailer":
-        tags = f'<span class="tag carry">Trailer</span>' + tags
     dims = " \u00b7 ".join(x for x in (f"{p['dimensions_mm'].replace(' x ', ' \u00d7 ')} mm" if p.get("dimensions_mm") else None,
                                          num(p.get("weight_kg"), "kg")) if x)
     basis = {"incl_vat": "incl. VAT", "ex_vat": "ex VAT", "converted_usd": "from USD", "converted_gbp": "from GBP"}.get(p.get("price_basis"), "")

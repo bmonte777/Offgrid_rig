@@ -5,7 +5,6 @@
   "name": "Inverter / charger",
   "quantity": 1,
   "priority": "recommended",
-  "carry": "trailer",
   "purpose": "Provides 230 V from the battery for induction cooking and chargers, and charges the battery from campsite hook-up. It switches automatically between shore and battery power.",
   "why_this_one": "One box does inverter, 80 A shore charger and changeover, and is the smallest unit that runs a single induction hob. A 3 kVA unit would exceed a single 300 Ah battery's BMS and is not justified.",
   "pick": {

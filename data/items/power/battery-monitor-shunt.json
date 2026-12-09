@@ -5,7 +5,6 @@
   "name": "Battery monitor (shunt)",
   "quantity": 1,
   "priority": "essential",
-  "carry": "trailer",
   "purpose": "Measures every amp in and out of the battery to show state of charge and time remaining. It is the backbone of monitoring through the Victron phone app.",
   "why_this_one": "Accurate state of charge on the phone app for little money, and it networks with the solar controllers for temperature-aware charging. The 500 A rating gives headroom over the 140 A inverter draw.",
   "pick": {

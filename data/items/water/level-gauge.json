@@ -5,7 +5,6 @@
   "name": "Tank level gauge (probe and display)",
   "quantity": 1,
   "priority": "optional",
-  "carry": "trailer",
   "purpose": "Shows how much water is left in the main tank without opening it.",
   "why_this_one": "Standard camper parts from CBE. The cheapest alternative, a sight check on the translucent tank, weighs nothing.",
   "pick": {

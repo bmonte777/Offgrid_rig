@@ -29,7 +29,7 @@ Windows system fonts, embedded in the PDF by Chrome.
 | Figures in the spec table, footer id | Consolas | 8.3 pt |
 
 ## Gear page anatomy (top to bottom)
-1. **Running head**: item code (`03.02` = category 3, item 2, in orange), category title, tags on the right: `TRAILER` (outline, ink) when `carry` is trailer, then priority (Essential = filled orange, Recommended = orange outline, Optional = grey outline). 0.6 pt rule below.
+1. **Running head**: item code (`03.02` = category 3, item 2, in orange), category title, priority tag on the right (Essential = filled orange, Recommended = orange outline, Optional = grey outline). 0.6 pt rule below.
 2. **Hero**: 186 × 112 mm studio render, edge to edge within the margins. Small mono caption bottom-left: dimensions and weight.
 3. **Title block**: make (small caps), model (h1), subtitle; price right-aligned with basis and month. 0.6 pt rule below.
 4. **Body grid**: text column + 66 mm side column, 7 mm gap.
@@ -46,7 +46,7 @@ The research text stays in the item's main fields. What the page prints lives in
 - Caveats, estimates and conflicting figures go in `data_note`, not in the main copy.
 
 ## Truck locator
-The traced side view (`line-drawings/tundra_side.svg`) cropped to the truck, with the canopy and rooftop tent drawn as dashed ghost outlines and the item's `location.zone` filled in translucent orange. Zone rectangles live in `catalogue/zones.json`. Trailer-carried items get a caption saying so.
+The traced side view (`line-drawings/tundra_side.svg`) cropped to the truck, with the item's `location.zone` filled in translucent orange. Zone rectangles live in `catalogue/zones.json`. **To redo in the camper task:** the ghost outlines and the bed, canopy and tent zones still show the dropped canopy + rooftop-tent layout; replace them with the pop-up flatbed camper, its tray and its zones.
 
 ## Hero renders
 - File: `renders/<item-id>.jpg`, 2200 × 1324 px (186 × 112 mm at 300 dpi), sRGB, JPEG quality 92.

@@ -5,7 +5,6 @@
   "name": "Rechargeable lantern with red mode",
   "quantity": 1,
   "priority": "recommended",
-  "carry": "trailer",
   "purpose": "A table lantern for the awning that can start straight in red, so white light never has to come on.",
   "why_this_one": "It is the one lantern verified to enter red directly from off, with 2,000 lm when white is needed and 10,000 mAh of battery.",
   "pick": {

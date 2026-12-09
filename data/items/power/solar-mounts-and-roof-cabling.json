@@ -5,7 +5,6 @@
   "name": "Panel mounts and roof cabling",
   "quantity": 1,
   "priority": "essential",
-  "carry": "trailer",
   "purpose": "Brackets or a carrier plate for the roof panels, plus the cable from the roof down into the canopy.",
   "why_this_one": "Mounts are needed whichever panel type is chosen. Weight shown is the glass-panel case.",
   "pick": {

@@ -5,7 +5,6 @@
   "name": "Portable induction hob (optional second cooker)",
   "quantity": 1,
   "priority": "optional",
-  "carry": "trailer",
   "purpose": "A single-zone electric hob run from the house battery's inverter on sunny days, to save gas. It is a supplement, not the main cooker.",
   "why_this_one": "Bought locally in Portugal at EUR 49.99 with an EU plug, 2,000 W and 2.33 kg. The notes treat it as a sunny-day supplement only: one cooked meal for four needs roughly 40-50 Ah (estimate).",
   "pick": {

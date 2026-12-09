@@ -5,7 +5,6 @@
   "name": "Reusable desiccant tubs",
   "quantity": 3,
   "priority": "optional",
-  "carry": "trailer",
   "purpose": "A few reusable silica tubs kept in the canopy to take up moisture.",
   "why_this_one": "The notes call for them as a nearly weightless humidity measure, instead of a compressor dehumidifier that is not justified on weight and power. No product was sourced.",
   "pick": {
