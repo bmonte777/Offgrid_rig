@@ -91,6 +91,8 @@ def cyl_bm(r, depth, center, axis="Z", segs=40, r2=None):
         elif axis == "Y":
             x, y, z = x, z, y
         v.co = Vector((x + center[0], y + center[1], z + center[2]))
+    if axis == "Y":   # (x, z, y) is a mirror: flip the faces back so normals point outward
+        bmesh.ops.reverse_faces(bm, faces=list(bm.faces))
     return bm
 
 
@@ -163,3 +165,28 @@ def join(name, objs):
     bpy.ops.object.join()
     objs[0].name = name
     return objs[0]
+
+
+def tube(name, pts, r, mat, smooth_pts=True, res=12, bevel_res=6):
+    """Round cable / hose along points (x, y, z); a smooth Bezier through them when smooth_pts."""
+    cu = bpy.data.curves.new(name, "CURVE")
+    cu.dimensions = "3D"
+    cu.bevel_depth = r
+    cu.bevel_resolution = bevel_res
+    cu.resolution_u = res
+    cu.use_fill_caps = True
+    if smooth_pts:
+        sp = cu.splines.new("BEZIER")
+        sp.bezier_points.add(len(pts) - 1)
+        for bp, p in zip(sp.bezier_points, pts):
+            bp.co = p
+            bp.handle_left_type = bp.handle_right_type = "AUTO"
+    else:
+        sp = cu.splines.new("POLY")
+        sp.points.add(len(pts) - 1)
+        for pt, p in zip(sp.points, pts):
+            pt.co = (*p, 1)
+    ob = bpy.data.objects.new(name, cu)
+    prod_coll().objects.link(ob)
+    cu.materials.append(mat)
+    return ob

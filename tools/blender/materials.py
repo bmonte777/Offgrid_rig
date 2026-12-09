@@ -183,3 +183,67 @@ def threaded(name, hexcol="#b8bbbe", rough=0.3, pitch=0.0015, axis="Z"):
     l.new(wave.outputs["Fac"], bump.inputs["Height"])
     l.new(bump.outputs["Normal"], b.inputs["Normal"])
     return m
+
+
+def fabric(name, hexcol, rough=0.85, weave=900.0, strength=0.25, sheen=0.4):
+    """Woven nylon / polyester (Cordura, binding tape): crossed-wave weave bump + sheen."""
+    m, n, l, b = principled(name)
+    b.inputs["Base Color"].default_value = _col(hexcol)
+    b.inputs["Roughness"].default_value = rough
+    b.inputs["Specular IOR Level"].default_value = 0.3
+    try:
+        b.inputs["Sheen Weight"].default_value = sheen
+        b.inputs["Sheen Roughness"].default_value = 0.4
+    except KeyError:
+        pass
+    tc = n.new("ShaderNodeTexCoord")
+    waves = []
+    for d in ("X", "Z"):
+        w = n.new("ShaderNodeTexWave")
+        w.bands_direction = d
+        w.inputs["Scale"].default_value = weave
+        w.inputs["Distortion"].default_value = 1.5
+        l.new(tc.outputs["Object"], w.inputs["Vector"])
+        waves.append(w)
+    mx = n.new("ShaderNodeMath")
+    mx.operation = "MAXIMUM"
+    l.new(waves[0].outputs["Fac"], mx.inputs[0])
+    l.new(waves[1].outputs["Fac"], mx.inputs[1])
+    bump = n.new("ShaderNodeBump")
+    bump.inputs["Strength"].default_value = strength
+    bump.inputs["Distance"].default_value = 0.0003
+    l.new(mx.outputs["Value"], bump.inputs["Height"])
+    l.new(bump.outputs["Normal"], b.inputs["Normal"])
+    return m
+
+
+def carbon(name="Carbon", tow=0.003, coat=1.0, rough=0.32):
+    """Twill carbon fibre under clear coat; tow = width of one weave tow in metres (object space).
+    The weave runs diagonally on faces that look along Y (front/back)."""
+    m, n, l, b = principled(name)
+    tc = n.new("ShaderNodeTexCoord")
+    mp = n.new("ShaderNodeMapping")
+    mp.inputs["Rotation"].default_value = (0, 0.7854, 0)
+    mp.inputs["Scale"].default_value = (1 / tow, 1 / tow, 1 / tow)
+    l.new(tc.outputs["Object"], mp.inputs["Vector"])
+    chk = n.new("ShaderNodeTexChecker")
+    chk.inputs["Scale"].default_value = 1.0
+    chk.inputs["Color1"].default_value = srgb("#16171a")
+    chk.inputs["Color2"].default_value = srgb("#050606")
+    l.new(mp.outputs["Vector"], chk.inputs["Vector"])
+    l.new(chk.outputs["Color"], b.inputs["Base Color"])
+    # the tows run at right angles: rough along one, smoother along the other
+    mr = n.new("ShaderNodeMapRange")
+    mr.inputs["To Min"].default_value = rough - 0.1
+    mr.inputs["To Max"].default_value = rough + 0.1
+    l.new(chk.outputs["Fac"], mr.inputs["Value"])
+    l.new(mr.outputs["Result"], b.inputs["Roughness"])
+    b.inputs["Metallic"].default_value = 0.2
+    b.inputs["Coat Weight"].default_value = coat
+    b.inputs["Coat Roughness"].default_value = 0.12
+    bump = n.new("ShaderNodeBump")
+    bump.inputs["Strength"].default_value = 0.15
+    bump.inputs["Distance"].default_value = 0.0002
+    l.new(chk.outputs["Fac"], bump.inputs["Height"])
+    l.new(bump.outputs["Normal"], b.inputs["Normal"])
+    return m
