@@ -2,17 +2,17 @@
   "id": "plumbing-fittings",
   "category": "water",
   "subcategory": "Pumping & plumbing",
-  "name": "Hoses, strainer and fittings kit",
+  "name": "Spare hoses, strainer and fittings kit",
   "quantity": 1,
-  "priority": "essential",
-  "purpose": "The pipework that joins tank, pump, accumulator, UV unit and outlets: hose, inlet strainer, T-pieces and connectors.",
-  "why_this_one": "Standard camping-shop parts; no single product was sourced, so this line holds the first-pass weight allowance.",
+  "priority": "recommended",
+  "purpose": "Spare hose, T-pieces, clips, connectors and an inlet strainer to repair the camper plumbing and to connect the drain to the grey-water containers.",
+  "why_this_one": "The factory plumbing comes fitted, so the kit is for repairs and drain hoses only; generic parts from any camping shop.",
   "pick": {
     "make": null,
     "model": "Hose, T-pieces, connectors and Shurflo inlet strainer (generic)",
     "price_eur": null,
     "price_source": null,
-    "weight_kg": 3.0,
+    "weight_kg": 1.5,
     "dimensions_mm": null,
     "specs": {
       "strainer_eur": 11.5,
@@ -31,10 +31,10 @@
     "price_basis": "incl_vat"
   },
   "location": {
-    "zone": "camper_front",
-    "notes": "Along the canopy bulkhead between tank, pump and outlets."
+    "zone": "carried",
+    "notes": "In a bag with the spare pump, in an under-tray box or camper cupboard."
   },
-  "install_notes": "Layout: tank outlet (1/2 inch BSP) to inline strainer, pump, T-piece to the exterior outlet and the shower feed. Quick-connects: GEKA on the fill side, Reich plug coupling on the outlet side.",
+  "install_notes": "Match the factory hose sizes before buying. Include a few metres of drain hose from the camper outlet to the grey-water containers.",
   "runner_up": {
     "make": null,
     "model": null,
@@ -44,9 +44,7 @@
   },
   "confidence": "estimate",
   "gaps": [
-    "3.0 kg is an estimate and also covers the exterior tap and fill hose, which now have their own lines, so this overlaps them.",
-    "No price total sourced beyond the strainer and connectors.",
-    "No runner-up named in the notes."
+    "Contents and weight are an estimate; factory hose sizes not known."
   ],
   "sources": [
     "Reimo pump category"

@@ -4,9 +4,9 @@
   "subcategory": "Pumping & plumbing",
   "name": "Tank freeze-protection heater pad",
   "quantity": 1,
-  "priority": "recommended",
-  "purpose": "A thermostatic 12 V heating pad under the main tank that protects it from freezing on cold nights.",
-  "why_this_one": "Cheap (about 89 EUR), rated for frost protection down to -40 C and sized for tanks up to 80 L, so it covers the 42 L tank. It only works if the tank is inside the canopy.",
+  "priority": "optional",
+  "purpose": "A 12 V heater pad under the tank that stops the water freezing on frosty nights when the camper is not heated.",
+  "why_this_one": "It is rated for tanks up to 80 L, which covers the 76 L factory tank. The tank already sits inside the insulated camper, so the pad is only for camps below freezing without the heater on.",
   "pick": {
     "make": "Lilie",
     "model": "Ultraheat 12 V tank heater (up to 80 L)",
@@ -32,9 +32,9 @@
   },
   "location": {
     "zone": "camper_front",
-    "notes": "Under the 42 L tank."
+    "notes": "Under the camper's factory tank, if there is room to fit it."
   },
-  "install_notes": "Also leave 10 % air gap on freezing nights and drain the pump and hoses. Fitting it means a switched 12 V feed from the house battery.",
+  "install_notes": "Fit only if the tank is reachable; check with FWC. Run it from a thermostat so it draws only near 0 C. Keep a 10 % air gap in the tank on freezing nights and keep the pump and heater drained if the camper is left cold.",
   "runner_up": {
     "make": "Reimo",
     "model": "Frostwaechter 12 V / 30 W tank heater",

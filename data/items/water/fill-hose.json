@@ -5,7 +5,7 @@
   "name": "Food-grade fill hose with tap adapters",
   "quantity": 1,
   "priority": "essential",
-  "purpose": "A 10 m drinking-water hose for filling the tank from campsite and village taps, with adapters that fit different tap sizes.",
+  "purpose": "A 10 m food-grade hose with tap adapters to fill the camper's 76 L tank from taps, wells and fountains without carrying cans.",
   "why_this_one": "One set bundles the quick couplings, three tap adapters, spray nozzle and storage bag, so nothing else is needed at the tap.",
   "pick": {
     "make": "Alb Filter",
@@ -31,9 +31,9 @@
   },
   "location": {
     "zone": "carried",
-    "notes": "Coiled in its bag in a drawer or side locker."
+    "notes": "Coiled in its bag in an under-tray box."
   },
-  "install_notes": "A budget build is 10 m of Reimo blue 12/18 mm drinking-water hose plus separate adapters (5 m of 10/15 mm is from 23.90 EUR).",
+  "install_notes": "Run a little water through before filling, and fill only from trusted taps; anything doubtful goes through the LifeSaver first.",
   "runner_up": {
     "make": "GEKA",
     "model": "plus Caravan drinking-water set 1/2 inch, 5 m",

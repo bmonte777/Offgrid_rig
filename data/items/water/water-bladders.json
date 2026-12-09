@@ -5,7 +5,7 @@
   "name": "Collapsible water bladders, 10 L (surge capacity)",
   "quantity": 4,
   "priority": "optional",
-  "purpose": "Rolls up to almost nothing when empty and adds up to 40 L of temporary water for dry stretches. Several small bags can be laid low and forward instead of one heavy lump.",
+  "purpose": "Four soft 10 L bags that add 40 L for dry legs, taking the carried water to 134.5 L. They roll up small when empty.",
   "why_this_one": "The most abrasion-resistant bladder in the group, with lash points for strapping down, and 40 L costs about 1.1 kg of containers against 4.98 kg for the footwell tank.",
   "pick": {
     "make": "MSR",
@@ -34,9 +34,9 @@
   },
   "location": {
     "zone": "camper_front",
-    "notes": "Stow empty in a drawer (bed_rear); when full, lay flat on the bed floor against the front bulkhead."
+    "notes": "Stowed empty in a camper drawer; when full, laid flat on the camper floor ahead of the rear axle, or in the cab rear footwells while driving."
   },
-  "install_notes": "Quantity 4 gives the 100 L mode (60.5 L fixed plus 40 L); two bags (20 L, about 0.5 kg) is the middle option. Soft bladders freeze through quickly: in freezing conditions keep them inside the canopy or in the cab. This replaces the 40 L footwell tank as the 100 L mode in the first pass.",
+  "install_notes": "Quantity 4 gives the 134.5 L dry-leg load (94.5 L standard plus 40 L); two bags (20 L, about 0.5 kg) is the middle option. Soft bladders freeze through quickly: in freezing conditions keep them inside the camper or the cab. They replace the 40 L footwell tank as the dry-leg option.",
   "runner_up": {
     "make": "HydraPak",
     "model": "Seeker 10 L",

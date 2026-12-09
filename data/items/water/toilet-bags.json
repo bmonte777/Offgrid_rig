@@ -4,7 +4,7 @@
   "subcategory": "Toilet",
   "name": "Compostable solids bags (30-day supply)",
   "quantity": 1,
-  "priority": "essential",
+  "priority": "optional",
   "purpose": "Compostable liners for the solids container of the dry toilet. One quantity unit is one pack, about a month's supply.",
   "why_this_one": "Made for all Trelino toilets, tear-resistant and cheap; bags go in the exterior rubbish bag.",
   "pick": {
@@ -32,7 +32,7 @@
   },
   "location": {
     "zone": "camper_rear",
-    "notes": "With the toilet."
+    "notes": "With the Trelino dry toilet."
   },
   "install_notes": "Plan about 2 bag changes per week: 26-30 bags per 13 weeks. Carry about 10 and restock en route.",
   "runner_up": {

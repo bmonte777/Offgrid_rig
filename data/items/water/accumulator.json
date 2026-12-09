@@ -5,7 +5,7 @@
   "name": "Accumulator (pressure vessel)",
   "quantity": 1,
   "priority": "optional",
-  "purpose": "A small pressure vessel that smooths the pump's pulsing and stops it cycling when you draw only a trickle, which matters when water is rationed.",
+  "purpose": "A small pressure vessel on the pump outlet that smooths the flow and stops the pump cycling on and off at low flow. The tap and shower run quieter, which matters at night.",
   "why_this_one": "At 0.3 kg and about 50 EUR it is light enough to justify, and it is a standard camping-shop item.",
   "pick": {
     "make": "Fiamma",
@@ -32,7 +32,7 @@
   },
   "location": {
     "zone": "camper_front",
-    "notes": "On the pump outlet line beside the pump."
+    "notes": "On the factory pump's outlet line, beside the pump."
   },
   "install_notes": "T it into the line between pump and outlets.",
   "runner_up": {

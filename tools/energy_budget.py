@@ -31,7 +31,7 @@ SEASON = {
 ASSUMED = [
     {"consumer": "Camper LED lighting", "draw_from": "canopy-light-strip", "hours": (3, 6),
      "basis": "light strips' draw_w x 3 h summer, 6 h winter (hours assumed)"},
-    {"consumer": "Water pump", "summer": 10, "winter": 10, "basis": "about 60 W x 10 min (assumed)"},
+    {"consumer": "Water pump (camper factory)", "summer": 20, "winter": 20, "basis": "about 60 W x 20 min with short inside showers (assumed)"},
     {"consumer": "Phones x4, tablets x2, camera batteries", "summer": 160, "winter": 160,
      "basis": "about 160 Wh incl. conversion losses (assumed)"},
     {"consumer": "Laptop (general use)", "summer": 120, "winter": 120,

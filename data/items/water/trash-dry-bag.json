@@ -5,7 +5,7 @@
   "name": "Odour-proof interior rubbish bag",
   "quantity": 1,
   "priority": "recommended",
-  "purpose": "Roll-top bag that holds food scraps, wet waste and sealed toilet-solids bags inside the canopy without smell or leaks. Lines with ordinary bin bags.",
+  "purpose": "Roll-top bag that holds food scraps, wet waste and sealed toilet-solids bags inside the camper without smell or leaks. Lines with ordinary bin bags.",
   "why_this_one": "Welded seams and a roll-top closure keep odours in, and it weighs only 109 g.",
   "pick": {
     "make": "Sea to Summit",
@@ -31,7 +31,7 @@
   },
   "location": {
     "zone": "camper_rear",
-    "notes": "Inside the canopy near the tailgate."
+    "notes": "Inside the camper by the entry door."
   },
   "install_notes": "Carry two if the exterior Trasharoo cannot be mounted. Keep one roll of heavy 100-120 L bin bags too (unsourced practice). Bulk dry rubbish goes in the exterior bag.",
   "runner_up": {

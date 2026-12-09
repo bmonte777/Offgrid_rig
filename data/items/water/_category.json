@@ -1,78 +1,89 @@
 {
   "category": "water",
   "title": "Water, hygiene & waste",
-  "summary": "Carried water is capped by payload: a 42 L Front Runner tank plus the 18.5 L LifeSaver jerrycan gives 60.5 L as the standard load, with MSR Dromedary bladders to reach about 100 L for dry legs. Months of autonomy come from purifying 15-30 L a day from rivers, springs and taps with the LifeSaver (backed by an MSR Guardian pump, Micropur tablets and an optional 12 V UV stage), not from storage. A small 12 V Shurflo pump with accumulator feeds an exterior outlet; heated showers use the Joolca HOTTAP Go (heavy) or the Nemo Helio LX (light). Toilet, hygiene and waste are waterless and minimal: a Trelino urine-separating dry toilet, soft-goods basins, a rubbish dry bag and an exterior rubbish bag.",
+  "summary": "The camper's water system is the core: the Hawk Flatbed's built-in 76 L tank and electric pump, plus the factory Truma water heater with inside and outside shower and a built-in cassette toilet (Hawk+ option prices; availability on the Hawk Flatbed unconfirmed). With the 18.5 L LifeSaver jerrycan the standard load is 94.5 L, and 4 x 10 L MSR Dromedary bladders take it to 134.5 L for dry legs: 4.7 and 6.7 days for four at a lean 20 L a day. Months of autonomy still come from purifying at the source: the tank is filled only with LifeSaver-purified or trusted tap water, with the MSR Guardian and Micropur tablets as backups and the 12 V UV-C stage optional at the galley tap. Grey water from the sink and shower drains into two 20 L fold-flat containers, emptied daily. Aftermarket parts are now spares and add-ons: a spare Shurflo pump, accumulator, level gauge and tank heater pad, the portable Joolca shower and privacy cubicle for washing away from the camper, and the Trelino dry toilet for long legs with no disposal point.",
   "budgets": {
-    "litres_per_person_per_day": {
-      "lean_tank_only_washing_at_source": {
+    "litres_per_day_family_4": {
+      "lean_washing_at_source": {
         "per_person_l": "about 5 (drinking 2.5-3, cooking and dishes 1-1.5, washing 1)",
-        "family_3_l_per_day": 15,
         "family_4_l_per_day": 20
       },
       "sphere_survival_minimum": {
         "per_person_l": 7.5,
-        "family_3_l_per_day": 22.5,
         "family_4_l_per_day": 30
       },
       "comfortable": {
-        "per_person_l": "about 10 (drinking 3, cooking 2, washing 3-5)",
-        "family_3_l_per_day": 30,
+        "per_person_l": "about 10 (drinking 3, cooking 2, washing 3-5, short showers every other day)",
         "family_4_l_per_day": 40
       },
       "sphere_standard_target": {
         "per_person_l": 15,
-        "family_3_l_per_day": 45,
         "family_4_l_per_day": 60
       },
-      "note": "Planning figures anchored on Sphere's 7.5 L and 15 L values; add about 1-2 L per person per day for drinking in hot or dry climates."
+      "note": "Planning figures anchored on Sphere's 7.5 L and 15 L values; add about 1-2 L per person per day for drinking in hot or dry climates. The inside shower pushes real use towards the comfortable row: a short shower at 4-6 L/min takes about 6-10 L."
     },
-    "carried_volume_options": {
-      "standard": "60.5 L = 42 L tank + 18.5 L LifeSaver jerrycan; containers about 8.8 kg",
-      "dry_leg_mode": "about 100.5 L = standard + 4 x 10 L MSR Dromedary bladders (about 1.1 kg of bags); the older 40 L footwell tank option would be 4.98 kg",
-      "limit": "More than about 100 L is not compatible with a payload under 680 kg once people, canopy and tent are aboard"
+    "carried_volume": {
+      "tank_only": "76 L factory tank (water 76 kg; tank and pump in the camper's dry weight)",
+      "standard": "94.5 L = 76 L tank + 18.5 L LifeSaver jerrycan (data/plan.json water_l)",
+      "dry_leg": "134.5 L = standard + 4 x 10 L MSR Dromedary bladders (about 1.1 kg of bags)",
+      "bigger_option": "About 118 L fixed with the Front Runner 42 L tank as an under-tray auxiliary (runner-up on the tank page); not in the load-out",
+      "payload_note": "Payload is reference only; 94.5 L adds 94.5 kg and 134.5 L adds 134.5 kg"
     },
-    "days_of_autonomy": {
-      "family_4": {
-        "lean_20_l_day": {
-          "60.5_l": 3.0,
-          "100.5_l": 5.0
-        },
-        "survival_30_l_day": {
-          "60.5_l": 2.0,
-          "100.5_l": 3.4
-        },
-        "comfortable_40_l_day": {
-          "60.5_l": 1.5,
-          "100.5_l": 2.5
-        }
+    "days_of_autonomy_family_4": {
+      "lean_20_l_day": {
+        "76_l": 3.8,
+        "94.5_l": 4.7,
+        "134.5_l": 6.7
       },
-      "family_3": {
-        "lean_15_l_day": {
-          "60.5_l": 4.0,
-          "100.5_l": 6.7
-        },
-        "survival_22.5_l_day": {
-          "60.5_l": 2.7,
-          "100.5_l": 4.5
-        },
-        "comfortable_30_l_day": {
-          "60.5_l": 2.0,
-          "100.5_l": 3.4
-        },
-        "sphere_45_l_day": {
-          "60.5_l": 1.3,
-          "100.5_l": 2.2
-        }
+      "survival_30_l_day": {
+        "76_l": 2.5,
+        "94.5_l": 3.1,
+        "134.5_l": 4.5
       },
-      "note": "Family-of-4 figures are from the notes; the family-of-3 survival, comfortable and Sphere rows are simple divisions (carried litres / litres per day) not printed in the notes."
+      "comfortable_40_l_day": {
+        "76_l": 1.9,
+        "94.5_l": 2.4,
+        "134.5_l": 3.4
+      },
+      "sphere_60_l_day": {
+        "76_l": 1.3,
+        "94.5_l": 1.6,
+        "134.5_l": 2.2
+      },
+      "note": "Carried litres divided by litres per day."
+    },
+    "grey_water": {
+      "capacity": "2 x 20 L fold-flat containers = 40 L, hosed to the camper drain outlet (Hawk Flatbed grey tank not stated; the Hawk+ has a 19 L one)",
+      "lean_20_l_day": {
+        "grey_l_per_day": 8,
+        "days_to_fill_40_l": 5.0
+      },
+      "survival_30_l_day": {
+        "grey_l_per_day": 18,
+        "days_to_fill_40_l": 2.2
+      },
+      "comfortable_40_l_day": {
+        "grey_l_per_day": 28,
+        "days_to_fill_40_l": 1.4
+      },
+      "sphere_60_l_day": {
+        "grey_l_per_day": 48,
+        "days_to_fill_40_l": 0.8
+      },
+      "note": "Grey = litres used minus about 12 L a day drunk or absorbed in food (4 people x 3 L). Plan to empty once a day with inside showers."
+    },
+    "black_water": {
+      "cassette": "about 19 L (Hawk+ figure; Hawk Flatbed size unconfirmed)",
+      "interval_family_4": "about 2-3 days between emptyings (estimate)",
+      "off_grid_alternative": "Trelino Evo L dry toilet: urine every 1.5-2 days, solids bag about twice a week, no disposal point needed"
     },
     "refill_and_purify_strategy_1_to_3_months": {
-      "principle": "Storage gives 3-5 days; duration comes from purification. Plan camps around water and refill every 2-3 days from rivers, lakes, springs, wells or taps.",
-      "routine": "Fill the LifeSaver at the source (18.5 L) and pump purified water into the 42 L tank; allow 1-4 L/min, so 10-40 min per 42 L. Pre-settle or cloth-strain silty water first.",
+      "principle": "Storage gives 3-7 days; duration comes from purification. Plan camps around water and refill every 2-4 days from rivers, lakes, springs, wells or taps.",
+      "routine": "Fill the LifeSaver at the source (18.5 L) and pump purified water into the 76 L tank; at the measured 1.05 L/min a full tank takes about 75 min (about 20 min at the 3.5-4 L/min claim). Trusted taps fill the tank directly through the food-grade hose. Pre-settle or cloth-strain silty water first.",
       "volume_over_90_days": "1,800 L (lean, 4 people) to 3,600 L (comfortable): 9-18 % of one LifeSaver cartridge, 18-36 % of one Guardian cartridge",
-      "redundancy": "MSR Guardian pump as second virus-rated device; optional WM Aquatec UV stage at the tap; Micropur Forte tablets (2 packs, 200 L) for doubtful taps and as final fallback; boiling as last resort",
-      "washing": "Do body washing and laundry at the source with source water so the tank is reserved for drinking and cooking",
-      "winter": "Carry the 100 L configuration, keep cartridges and bladders warm, melt snow only as a fallback",
+      "redundancy": "MSR Guardian pump as second virus-rated device; optional WM Aquatec UV-C stage at the galley tap; Micropur Forte tablets (2 packs, 200 L) for doubtful taps and as final fallback; boiling as last resort",
+      "washing": "Wash at the source where possible (portable Joolca shower or basins) so the tank is kept for drinking, cooking and short inside showers",
+      "winter": "Keep the camper heated or drain the tank, pump and Truma heater; keep cartridges and bladders from freezing; tank heater pad optional",
       "coastal_gap": "Coastal-only scenarios without fresh water are not covered; Katadyn PowerSurvivor 40E (11.3 kg, about 3,900 CHF) is the optional add-on"
     },
     "consumables_30_day_baseline_and_90_day": {
@@ -82,37 +93,36 @@
       "soap": "30 days 1-2 bottles of 250 ml; 90 days 3-4 bottles (0.9-1.2 kg)",
       "other_hygiene": "90 days about 3 kg in total including soap (toothpaste 4-5 tubes, sunscreen 4-6 bottles in summer, period products, small kit)",
       "micropur_forte": "2 packs (200 L) for the whole trip",
-      "spares": "1 LifeSaver cartridge (118.90 EUR) and 1 Grayl cartridge (about 35 EUR) as insurance"
+      "spares": "1 LifeSaver cartridge (118.90 EUR) and 1 Grayl cartridge (about 35 EUR) as insurance",
+      "cassette_additive": "30 days about 1-2 L of toilet additive for four (estimate); prefer formaldehyde-free types"
     },
     "category_weight_kg": {
-      "dry_first_pass": "about 35 (about 22.7 sourced, about 12 estimated; plus or minus 5)",
-      "net_change_from_follow_up": "about +6 to +8 with the Joolca HOTTAP Go; about -2 to -3 with the Nemo Helio LX",
-      "dry_with_follow_up_picks": "about 41-43 with HOTTAP Go; about 32-33 with Helio LX (derived by adding the net change to the first-pass dry weight)",
-      "with_standard_water_full": "about 95-96 (first pass); roughly 101-104 with the HOTTAP Go (derived: dry plus 60.5 kg of water); about 14 % of 680 kg for the first-pass figure",
-      "with_100_l_configuration": "about 140 (first pass, using the 4.98 kg footwell tank); the bladder version is lighter by about 4 kg of containers",
-      "extra_if_3_month_consumables_carried": "+6 to +8 (estimate)"
+      "by_priority_known_only": {
+        "essential": 10.3,
+        "recommended": 3.8,
+        "optional": 23.6
+      },
+      "note": "From item weight_kg x quantity, known weights only (python tools/check_items.py). Factory tank 0 kg (in the camper dry weight); Truma heater, cassette toilet, spare pump, grey containers, fill hose, exterior tap and level gauge weights unknown. Water is counted separately in data/plan.json."
     }
   },
   "key_findings": [
-    "Carried water is a payload decision: 60.5 L is about 9 % of the 680 kg payload and 100 L about 15 %; range must come from purification, not storage.",
-    "The Front Runner 42 L tank weighs about 0.12 kg per litre against 0.41 kg per litre for the Alu-Cab 50 L kit (20.5 kg installed).",
+    "The Hawk Flatbed's 76 L built-in tank replaces the 42 L Front Runner tank as the main store; tank and pump are in the 612 kg dry weight.",
+    "The Hawk+ option sheet prices the Truma water heater with inside and outside shower at USD 2,750 and with a cassette toilet at USD 4,410 (toilet adds USD 1,660; alone USD 2,250). The Hawk Flatbed option list is in images and was not read, so availability on it is unconfirmed.",
+    "The Hawk+ has a 19 L grey tank and a 19 L cassette; older FWC models have no grey tank and drain to an outside container. The Hawk Flatbed grey tank is not stated, so two 20 L fold-flat containers catch the drain.",
+    "Carried water is 94.5 L standard and 134.5 L for dry legs: about 4.7 and 6.7 days for four at a lean 20 L a day, 2.4 and 3.4 days at a comfortable 40 L.",
     "LifeSaver virus claim resolved with the independent BCS report: use '>99.99 % of viruses (log 4), independently tested'; about log 5 was achieved in clean water, log 4.4-4.7 in cold turbid water. Measured flow was about 1.05 L/min at 4.5 PSI, well below the 3.5-4 L/min claim.",
-    "The Trail King 7 is discontinued or sold out in the EU; the Shurflo Aqua King II Junior 2.0 is the current-production equivalent.",
-    "The Joolca HOTTAP Go is the only heated shower with a maker-run EU shop (joolca.eu) but is 9.5-10.5 kg; the Nemo Helio LX (0.9 kg) is the light alternative, and the Geyser System (3.6 kg) was dropped for lack of an EU retailer.",
-    "All camper plumbing and sanitary parts are German camping-shop items (Reimo, Fritz Berger); Reimo's webshop delivers to Germany only and delivery to Portugal was not checked for most shops.",
-    "Freeze protection only works if the tank, pump, bladders and cartridges stay inside the canopy or cab.",
-    "A urine-separating dry toilet beats Clesana bag-sealing (about 8 packs or 200 EUR a month for four, 1,440 EUR toilet) and heavy composting units (Nature's Head 12.7 kg) for this payload.",
-    "No fixed grey-water tank is carried: a foldable 20 L container or the second basin is enough, and the rubbish goes in an interior dry bag plus an exterior spare-wheel bag.",
+    "Filling the tank only with purified or trusted water keeps the fixed tank clean, so the UV-C stage at the tap stays optional.",
+    "The Trail King 7 is discontinued or sold out in the EU; the Shurflo Aqua King II Junior 2.0 is the current-production equivalent and now the carried spare pump.",
+    "The spare wheel is under the body, so the Trasharoo needs a rear bar, ladder or carrier on the tray to strap to.",
+    "Most aftermarket plumbing and sanitary parts are German camping-shop items (Reimo, Fritz Berger); Reimo's webshop delivers to Germany only.",
     "Unresolved weight conflicts: Trelino Evo L 4.9 vs 5.75 kg, Trasharoo 0.5 vs 1.31 kg, and the Dromedary 10 L 241-284 g."
   ],
   "open_questions": [
-    "Camper overlap (Task 3, FWC Hawk Flatbed): 76 L (20 gal) fresh tank with electric pump and sink built in; Truma water heater with outside and inside shower and a cassette toilet are FWC options (prices from the Hawk+ sheet). Grey tank not stated. Recheck water-tank-42l, water-pump, the shower and toilet items against the camper's own plumbing.",
-    "Which shower: the Joolca HOTTAP Go (heated, 9.5-10.5 kg, delivery to Portugal and EU canister type unconfirmed) or the Nemo Helio LX (0.9 kg, stove-warmed water)?",
-    "Is the spare wheel externally mounted? The Trasharoo needs one; otherwise a rear carrier or canopy rear frame must hold the rubbish bag.",
-    "Does the canopy have rack slats or an adapter rail for the Front Runner cubicle and tank cradle, and does the 42 L tank fit the bed under the chosen canopy?",
-    "Is the optional UV stage (493 EUR) wanted, given the LifeSaver plus Guardian already give two virus-rated barriers?",
+    "Confirm with the FWC dealer that the Truma shower package and cassette toilet are offered on the Hawk Flatbed, and which Truma model, toilet and cassette size it uses.",
+    "Does the Hawk Flatbed have a grey tank, and where are its drain outlet, fill port and tank?",
+    "Which shower and toilet extras to keep for long legs: Joolca HOTTAP Go or Nemo Helio LX, and the Trelino in place of the cassette?",
+    "Where does the Trasharoo strap on: a tray rear bar, ladder or swing-out carrier?",
     "Ages of the children (nappies, wipes, potty seat, menstrual products and water needs are not sized).",
-    "Is the plan for 100 L (four Dromedary bladders) for dry legs accepted, given it takes the loaded category weight to roughly 140 kg?",
     "Will any trip be coastal with no fresh water, which would justify the 11.3 kg Katadyn PowerSurvivor 40E desalinator?",
     "Confirm shipping of the German camping-shop parts (Reimo, Fritz Berger) to Portugal."
   ],
@@ -130,6 +140,7 @@
     "Nature's Head and Kildwick composting toilets: 7.5-16.5 kg and bulky.",
     "Boxio Toilet Max+: worst result in AutoBild with a cross-contamination failure; the Boxio Toilet (3.8 kg) is lightest but tested poorly.",
     "Sea to Summit Ultra-Sil Kitchen Sink (55 g) and Ortlieb Folding Bowl as primary basins: thinner or heavier than the pick.",
-    "A fixed grey-water tank: costs payload for no benefit with a basin-based system."
+    "Front Runner Pro Water Tank 42 L as the main tank: replaced by the camper's 76 L factory tank; kept as the runner-up for an under-tray auxiliary tank.",
+    "An aftermarket under-tray grey tank: two fold-flat 20 L containers were chosen instead (user decision, 2026-12-09)."
   ]
 }

@@ -4,9 +4,9 @@
   "subcategory": "Toilet",
   "name": "Urine-separating dry toilet",
   "quantity": 1,
-  "priority": "essential",
-  "purpose": "A waterless, power-free toilet that keeps urine and solids apart, so there are no chemicals and little smell. It stows near the tailgate and is used inside the privacy cubicle.",
-  "why_this_one": "The largest containers (10 L + 10 L) in the light class, a full-size seat for adults and children, sealed lids for transport and the best result in AutoBild's comparison.",
+  "priority": "optional",
+  "purpose": "A waterless, power-free toilet that keeps urine and solids apart, with no chemicals and little smell. It is the alternative to the factory cassette for long legs with no disposal point.",
+  "why_this_one": "The largest containers (10 L + 10 L) in the light class, a full-size seat for adults and children, sealed lids for transport and the best result in AutoBild's comparison. Unlike the cassette it can be emptied anywhere: urine poured away, solids bagged into the rubbish.",
   "pick": {
     "make": "Trelino",
     "model": "Evo L",
@@ -35,7 +35,7 @@
   },
   "location": {
     "zone": "camper_rear",
-    "notes": "Stowed in the bed or canopy near the tailgate."
+    "notes": "In a camper cupboard or under-tray box; used in the wet area in place of the cassette, or outside in the privacy cubicle."
   },
   "install_notes": "For four people expect the 10 L urine canister to be emptied every 1.5-2 days and the solids bag changed about twice a week (estimate). Cover solids with absorbent paper and keep moisture low. Budget 5.75 kg if being conservative.",
   "runner_up": {

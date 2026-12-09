@@ -33,8 +33,8 @@ TIER_LABELS = ["essential only", "essential + recommended", "all tiers"]
 # Planning figures taken from the _category.json budgets (cited per line).
 # Defaults below are overridden by data/plan.json, then by command-line flags.
 OCCUPANTS_KG = 230      # sleep budgets.roof_load.static_load_sleeping_kg.people_about (4 people)
-WATER_L = 60.5          # water budgets.carried_volume_options.standard (42 L tank + 18.5 L jerrycan)
-WATER_L_DRY = 100.5     # water budgets: dry_leg_mode
+WATER_L = 94.5          # water budgets.carried_volume.standard (76 L camper tank + 18.5 L jerrycan)
+WATER_L_DRY = 134.5     # water budgets.carried_volume.dry_leg
 FOOD_KG_PER_DAY = 67 / 30   # food budgets.food_packed_kg_and_litres.four_people (67/134/200 kg at 30/60/90 d)
 LPG_KG_PER_DAY = 0.2        # food budgets.lpg_kg: 200 g/day for four (6/12/18 kg at 30/60/90 d)
 FOOD_IN_ITEMS_KG = 67   # food-staples-30-day 60.3 + food-rations-reserve-30-day 6.7

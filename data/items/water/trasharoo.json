@@ -5,7 +5,7 @@
   "name": "Exterior spare-wheel rubbish bag",
   "quantity": 1,
   "priority": "recommended",
-  "purpose": "A bag that straps around a spare wheel and carries bulk rubbish outside the cab and canopy, keeping smell and leaks out. Dry-toilet solids bags go in here too.",
+  "purpose": "A bag that straps around a spare wheel or rear bar and carries bulk rubbish outside the cab and camper, keeping smell and leaks out. Dry-toilet solids bags go in here too.",
   "why_this_one": "Holds about 113 L (a standard 30 US gallon bin bag) and up to 22.7 kg for about 64 EUR.",
   "pick": {
     "make": "Trasharoo",
@@ -32,9 +32,9 @@
   },
   "location": {
     "zone": "tray_rear",
-    "notes": "Needs an externally mounted spare; otherwise on a rear ladder, swing-out carrier or the canopy rear frame."
+    "notes": "The spare wheel sits under the body, so the bag straps to a tray rear bar, ladder or swing-out carrier instead."
   },
-  "install_notes": "Mounting belongs to the exterior and recovery part of the build: if the spare stays in the factory under-bed position, the bag has to hang from another rear point.",
+  "install_notes": "It is made to strap around a spare wheel; on this rig it needs a rear bar, ladder or carrier on the tray to wrap around. Empty it at every bin and keep food waste in the interior bag first.",
   "runner_up": {
     "make": null,
     "model": "Generic spare-wheel rubbish bag from an EU seller (for example the Tocsho listing)",

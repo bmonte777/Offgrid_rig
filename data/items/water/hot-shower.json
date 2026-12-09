@@ -4,9 +4,9 @@
   "subcategory": "Shower",
   "name": "Heated camp shower",
   "quantity": 1,
-  "priority": "recommended",
-  "purpose": "A self-contained hot shower that heats and recirculates a fixed 12 L tank on a small gas canister. It needs no plumbing and can be filled from untreated source water.",
-  "why_this_one": "The only heated option found with a manufacturer-run EU shop. Because it recirculates a fixed 12 L tank, water use is capped at roughly 6 L per shower if two people share a fill (about 24 L for a family of four).",
+  "priority": "optional",
+  "purpose": "A portable gas-heated shower for washing at a river, beach or campsite away from the camper, and a backup if the factory heater fails.",
+  "why_this_one": "The only heated portable shower with a maker-run EU shop (joolca.eu). With the factory inside shower it is an extra, for washing at the source so the tank is kept for drinking.",
   "pick": {
     "make": "Joolca",
     "model": "HOTTAP Go",
@@ -36,16 +36,16 @@
     "price_basis": "incl_vat"
   },
   "location": {
-    "zone": "camper_rear",
-    "notes": "In the canopy near the tailgate, used beside the rack-mount cubicle."
+    "zone": "tray_boxes",
+    "notes": "In an under-tray box: it is heavy and only used away from the camper."
   },
-  "install_notes": "Runs from a 12 V car connector (included) or the house battery socket. Check the EU canister type and regulator before ordering. The 12 L tank has no watertight lid. The reviewer doubts two full showers per tank.",
+  "install_notes": "Needs its own gas canister and a water source (bucket, stream or the LifeSaver jerrycan). Use it with the privacy cubicle and keep soap biodegradable and well away from watercourses.",
   "runner_up": {
     "make": "Nemo",
     "model": "Helio LX Pressure Shower 22 L",
     "price_eur": 141.75,
     "weight_kg": 0.905,
-    "why": "The much lighter option (0.9 kg, about 142-189 EUR): fill with stove-warmed water, no gas or power, nothing to freeze once emptied. If payload is tight, reverse the order of the two picks."
+    "why": "The much lighter portable option (0.9 kg, about 142-189 EUR): fill with stove-warmed water, no gas or power, nothing to freeze once emptied."
   },
   "confidence": "partly_sourced",
   "gaps": [

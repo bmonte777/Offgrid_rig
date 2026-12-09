@@ -2,11 +2,11 @@
   "id": "grey-water-container",
   "category": "water",
   "subcategory": "Waste",
-  "name": "Foldable grey-water container, 20 L",
-  "quantity": 1,
-  "priority": "recommended",
-  "purpose": "A fold-flat 20 L container with a shut-off tap that catches waste water from the outlet or basin so it can be carried away and poured on soil, well away from watercourses.",
-  "why_this_one": "No fixed grey-water tank is needed in this build; a 15 EUR foldable container saves payload.",
+  "name": "Foldable grey-water containers, 20 L",
+  "quantity": 2,
+  "priority": "essential",
+  "purpose": "Two fold-flat 20 L containers with shut-off taps catch the sink and shower water from the camper's drain outlet, so it can be carried away and emptied at a disposal point or onto soil well away from watercourses.",
+  "why_this_one": "The Hawk Flatbed's grey tank is not stated, and FWC campers without one drain to an outside container. Two 15 EUR containers hold 40 L, about a day of grey water with inside showers, and fold flat for driving.",
   "pick": {
     "make": "Camp4",
     "model": "Foul water boy 20 L, transparent, foldable with shut-off cock",
@@ -29,10 +29,10 @@
     "price_basis": "incl_vat"
   },
   "location": {
-    "zone": "carried",
-    "notes": "Folded in a drawer; used under the outlet or basin."
+    "zone": "tray_boxes",
+    "notes": "Folded in an under-tray box; in camp, set under the camper's drain outlet on a hose."
   },
-  "install_notes": "Strain food scraps into the rubbish and use minimal biodegradable soap.",
+  "install_notes": "Hose them to the drain outlet in camp and empty at least once a day; never drive with them full under the camper. Strain food scraps into the rubbish and use minimal biodegradable soap.",
   "runner_up": {
     "make": "Sea to Summit",
     "model": "Kitchen Sink 10 L (second basin)",

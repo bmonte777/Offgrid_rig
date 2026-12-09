@@ -4,10 +4,11 @@
     "The user does not own the truck yet; the catalogue is a guide to what is available for a future build, so it is an option set: every item stays in it (no item has status 'cut').",
     "Layout (2026-12-09): a pop-up camper on a flatbed tray replaces the aluminium canopy, rooftop tent and camper trailer, which were dropped. Payload is a reference figure, not a limit: the Tundra stays as the illustration vehicle.",
     "Occupants: 230 kg for 2 adults + 2 kids (planning estimate); replace with real weights when known.",
-    "Food: 14 days carried (the food items hold a 30-day load; budgets scale food and LPG down linearly)."
+    "Food: 14 days carried (the food items hold a 30-day load; budgets scale food and LPG down linearly).",
+    "Water (Task 5, 2026-12-09): 94.5 L standard = camper's 76 L tank + 18.5 L LifeSaver jerrycan; 134.5 L on dry legs with 4 x 10 L bladders."
   ],
   "occupants_kg": 230,
   "food_days": 14,
-  "water_l": 60.5,
+  "water_l": 94.5,
   "fuel_l": 40
 }

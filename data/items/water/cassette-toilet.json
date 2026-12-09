@@ -1,0 +1,57 @@
+{
+  "id": "cassette-toilet",
+  "category": "water",
+  "subcategory": "Toilet",
+  "name": "Built-in cassette toilet (camper factory option)",
+  "quantity": 1,
+  "priority": "recommended",
+  "purpose": "A flushing toilet built into the camper, with a sealed cassette that slides out from an outside hatch to be emptied. The family has a proper toilet inside at night and in bad weather.",
+  "why_this_one": "Ordered with the shower package it adds USD 1,660 and comes fitted, vented and plumbed to the fresh tank. Cassette emptying points are common at aires and campsites in Portugal and the rest of Europe. On long legs far from any dump point, the Trelino dry toilet is the alternative.",
+  "pick": {
+    "make": "Four Wheel Campers",
+    "model": "Built-in cassette toilet (option, with the Truma shower package)",
+    "part_number": null,
+    "price_eur": 1530.52,
+    "price_basis": "converted_usd",
+    "price_source": "FWC Hawk+ Flatbed option sheet: USD 4,410 shower and toilet package less USD 2,750 shower option = USD 1,660, converted at 0.922 (Dec 2026); alone USD 2,250",
+    "weight_kg": null,
+    "dimensions_mm": null,
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {
+      "cassette_l": 19,
+      "cassette_basis": "the Hawk+ cassette is 5 US gal (about 19 L); Hawk Flatbed size not confirmed",
+      "fill_interval_4_people_days": "about 2-3 (estimate)",
+      "price_alone_usd": 2250,
+      "make_model": null
+    },
+    "eu_availability": "Ordered with the camper through the FWC dealer (Wohnkabinencenter GmbH, Germany)"
+  },
+  "location": {
+    "zone": "camper_rear",
+    "notes": "In the camper's wet area by the entry door, with the cassette hatch on the outside wall (position on the Hawk Flatbed not published)."
+  },
+  "install_notes": "Order it with the camper. For four people plan to empty the cassette every 2-3 days at an aire, campsite or chemical disposal point; use a toilet additive (formaldehyde-free types are accepted at more disposal points) and fast-dissolving paper. Carry a spare cassette for longer legs if FWC's model has one, or switch to the Trelino.",
+  "runner_up": {
+    "make": "Trelino",
+    "model": "Evo L (urine-separating dry toilet)",
+    "price_eur": 519.0,
+    "weight_kg": 4.9,
+    "why": "Choose it for long legs with no disposal point: no chemicals or water, urine poured away every 1.5-2 days and solids bagged."
+  },
+  "confidence": "partly_sourced",
+  "gaps": [
+    "Offered on the Hawk+ sheet; availability on the Hawk Flatbed not confirmed.",
+    "Toilet make, model, cassette size and weight on the Hawk Flatbed not published (19 L is the Hawk+ figure).",
+    "Whether a spare cassette fits FWC's unit not checked."
+  ],
+  "sources": [
+    "FWC Hawk+ Flatbed option sheet",
+    "We're the Russos, Hawk+ Flatbed review (5 gal cassette and grey tank)"
+  ]
+}

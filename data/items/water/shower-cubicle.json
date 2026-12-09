@@ -2,11 +2,11 @@
   "id": "shower-cubicle",
   "category": "water",
   "subcategory": "Shower",
-  "name": "Shower / toilet privacy cubicle",
+  "name": "Outdoor shower / toilet privacy cubicle",
   "quantity": 1,
-  "priority": "recommended",
-  "purpose": "A pop-up cubicle that gives privacy for the shower and the toilet. The frame slides into two brackets on the canopy rack and the curtain packs into a bag.",
-  "why_this_one": "At 2.9 kg and 259 EUR it is far lighter than the Alu-Cab Shower Cube (9 kg) and deploys quickly.",
+  "priority": "optional",
+  "purpose": "A pop-up cubicle that gives privacy for the outside shower, the portable shower and the dry toilet when used outside the camper.",
+  "why_this_one": "At 2.9 kg and 259 EUR it is far lighter than the Alu-Cab Shower Cube (9 kg) and deploys quickly; with the factory inside shower it is only for outdoor use.",
   "pick": {
     "make": "Front Runner (Dometic)",
     "model": "Rack Mount Shower Cubicle (RRAC178)",
@@ -30,20 +30,20 @@
     "price_basis": "incl_vat"
   },
   "location": {
-    "zone": "camper_wall_left",
-    "notes": "Slides into two rack brackets on the canopy side."
+    "zone": "awning_side",
+    "notes": "Under the awning beside the camper's outside shower point."
   },
-  "install_notes": "Needs Front Runner rack slats or an adapter rail on the canopy side. It is assumed to double as the toilet enclosure. A free-standing alternative is the Joolca ENSUITE Double (199 EUR, weight not published), and generic pop-up tents run about 2.4-2.8 kg for 34-112 EUR.",
+  "install_notes": "It mounts on Front Runner rack slats, which the camper's pop-up roof does not carry: it needs an adapter rail on the camper wall or awning bracket, so check the fit. A free-standing alternative is the Joolca ENSUITE Double (199 EUR, weight not published); generic pop-up tents run about 2.4-2.8 kg for 34-112 EUR.",
   "runner_up": {
     "make": "Alu-Cab",
     "model": "Shower Cube",
     "price_eur": null,
     "weight_kg": 9.0,
-    "why": "Choose it for a hard-case unit that bolts permanently to a canopy or rack and deploys in seconds; it is 6.1 kg heavier. No EUR price found (454 GBP on sale in the UK)."
+    "why": "Choose it for a hard-case unit that bolts permanently to a wall or rack and deploys in seconds; it is 6.1 kg heavier. No EUR price found (454 GBP on sale in the UK)."
   },
   "confidence": "partly_sourced",
   "gaps": [
-    "Fit to the chosen canopy is unverified.",
+    "No mounting point on the FWC camper confirmed; may need an adapter rail or a free-standing tent.",
     "Alu-Cab EUR price not found; one retailer lists 9.9 kg.",
     "Weights of the Joolca ENSUITE tents were not published."
   ],

@@ -137,10 +137,13 @@ def render_page(item, code, css):
     pri = item["priority"]
     tags = f'<span class="tag {pri}">{pri}</span>'
     dims = " \u00b7 ".join(x for x in (f"{p['dimensions_mm'].replace(' x ', ' \u00d7 ')} mm" if p.get("dimensions_mm") else None,
-                                         num(p.get("weight_kg"), "kg")) if x)
+                                         num(p.get("weight_kg") or None, "kg")) if x)
     basis = {"incl_vat": "incl. VAT", "ex_vat": "ex VAT", "converted_usd": "from USD", "converted_gbp": "from GBP"}.get(p.get("price_basis"), "")
     when = re.search(r"(\w{3}) (20\d\d)", p.get("price_source") or "")
     price_b = " \u00b7 ".join(x for x in (basis, f"{when[1]} {when[2]}" if when else None) if x)
+    price_v = eur(p.get("price_eur"))
+    if p.get("price_eur") == 0:   # factory-standard part, priced in the camper
+        price_v, price_b = "Included", "with the camper"
     qty = f" \u00d7 {item['quantity']}" if item.get("quantity", 1) > 1 else ""
     note = f'<div class="note"><b>Data notes.</b> {E(page["data_note"])}</div>' if page.get("data_note") else ""
     foot_l = " \u00b7 ".join(x for x in (p.get("price_source"), f"Part no. {p['part_number']}" if p.get("part_number") else None,
@@ -154,7 +157,7 @@ def render_page(item, code, css):
   <figure class="hero">{hero(item)}<span class="dim">{E(dims)}</span></figure>
   <div class="title">
     <div><div class="make">{E(make)}</div><h1{h1_cls}>{E(model)}</h1><div class="sub">{E(subtitle)}</div></div>
-    <div class="price"><div class="v">{eur(p.get('price_eur'))}{qty}</div><div class="b">{E(price_b)}</div></div>
+    <div class="price"><div class="v">{price_v}{qty}</div><div class="b">{E(price_b)}</div></div>
   </div>
   <div class="grid">
     <div>{secs}{f'<div class="ru"><b>Runner-up.</b> {E(runner)}</div>' if runner else ''}{note}</div>

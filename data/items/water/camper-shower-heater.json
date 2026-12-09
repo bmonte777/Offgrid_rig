@@ -1,0 +1,56 @@
+{
+  "id": "camper-shower-heater",
+  "category": "water",
+  "subcategory": "Shower",
+  "name": "Hot water with inside and outside shower (camper factory option)",
+  "quantity": 1,
+  "priority": "recommended",
+  "purpose": "A Truma LPG water heater gives hot water at the galley tap, a shower inside the camper and a hand shower outside. The family can wash warm in any weather without setting anything up.",
+  "why_this_one": "Four Wheel Campers fits and plumbs it to the 76 L tank at the factory, so it uses the camper's own pump, LPG and drain, and the inside shower works on cold and wet nights when an outdoor shower does not. The portable Joolca HOTTAP Go stays as the option for washing away from the camper.",
+  "pick": {
+    "make": "Four Wheel Campers",
+    "model": "Truma water heater with outside and inside shower (option)",
+    "part_number": null,
+    "price_eur": 2535.5,
+    "price_basis": "converted_usd",
+    "price_source": "FWC Hawk+ Flatbed option sheet, USD 2,750, converted at 0.922 (Dec 2026); with the cassette toilet the package is USD 4,410",
+    "weight_kg": null,
+    "dimensions_mm": null,
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {
+      "fuel": "LPG from the camper's 2 x 9.5 L bottles",
+      "showers": "inside (wet bath) and outside hand shower",
+      "package_with_toilet_usd": 4410,
+      "truma_model": null
+    },
+    "eu_availability": "Ordered with the camper through the FWC dealer (Wohnkabinencenter GmbH, Germany)"
+  },
+  "location": {
+    "zone": "camper_rear",
+    "notes": "Heater and inside shower in the camper's wet area by the entry door; outside shower point on the camper wall (positions on the Hawk Flatbed not published)."
+  },
+  "install_notes": "Order it with the camper. Showers drain to the camper's drain outlet: hose it to the grey-water containers and empty them daily. Keep showers short (wet, stop, soap, rinse): at 4-6 L a minute a long shower empties the tank fast. Drain the heater before frost if the camper is left unheated. It burns LPG, so count it in the gas budget (Task 6).",
+  "runner_up": {
+    "make": "Joolca",
+    "model": "HOTTAP Go (portable, outdoor)",
+    "price_eur": 499.0,
+    "weight_kg": 10.5,
+    "why": "Choose it to skip the factory option or to shower at a river or beach away from the camper; it needs its own gas canister and a privacy cubicle."
+  },
+  "confidence": "partly_sourced",
+  "gaps": [
+    "Offered on the Hawk+ sheet; availability on the Hawk Flatbed not confirmed (its option list is in images and was not read).",
+    "Truma model, tank or tankless type, 12 V draw, LPG use and weight not published.",
+    "Grey-water drain outlet position and size not published."
+  ],
+  "sources": [
+    "FWC Hawk+ Flatbed option sheet",
+    "Expedition Portal FWC indoor shower owner thread"
+  ]
+}

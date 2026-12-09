@@ -31,9 +31,9 @@
   },
   "location": {
     "zone": "camper_front",
-    "notes": "Probe in the tank, display on the canopy wall near the outlet."
+    "notes": "Probe in the factory tank, display by the galley; only if the camper's own monitor panel does not show the tank level."
   },
-  "install_notes": "The 42 L tank is 345 mm tall, so the 33 cm probe fits numerically. Price is the sum of probe and display.",
+  "install_notes": "Fit only if FWC's panel has no fresh-tank reading. Drilling the factory tank for the probe may affect the warranty: ask the dealer first.",
   "runner_up": {
     "make": "Sight check",
     "model": "Translucent tank inside the canopy",

@@ -34,10 +34,10 @@
     "price_basis": "incl_vat"
   },
   "location": {
-    "zone": "camper_front",
-    "notes": "On the bulkhead plumbing run, after the pump and before the outlet."
+    "zone": "camper_rear",
+    "notes": "On the factory plumbing after the pump, just before the galley tap."
   },
-  "install_notes": "Plumb after the pump and before the tap; throttling the tap towards 2-5 L/min reaches 99.99-99.999 %. Energised only while water flows. Draw shown is the stated maximum.",
+  "install_notes": "Optional final barrier against re-contamination in the tank or lines. Fit it on the cold line to the galley tap so drinking water passes it; check FWC's hose sizes. It draws power only while water flows.",
   "runner_up": {
     "make": "Alb Filter",
     "model": "Active cartridge in a Travel or Mobil housing",

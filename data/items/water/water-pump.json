@@ -2,11 +2,11 @@
   "id": "water-pump",
   "category": "water",
   "subcategory": "Pumping & plumbing",
-  "name": "12 V water pump",
+  "name": "Spare 12 V water pump",
   "quantity": 1,
-  "priority": "essential",
-  "purpose": "Pushes water from the tank to the tap and shower outlet. A small, low-flow diaphragm pump suits a rig where every litre counts.",
-  "why_this_one": "The current-production equivalent of the discontinued Trail King 7: 7.6 L/min, safe to run dry, and the 2.0 bar version leaves headroom for a UV unit, a carbon filter or a gas heater.",
+  "priority": "recommended",
+  "purpose": "A spare diaphragm pump for the camper's water system. If the factory pump fails far from a dealer, it can be swapped in so the tap and shower keep working.",
+  "why_this_one": "Shurflo is the most widely stocked camper pump in Europe and the Aqua King II Junior 2.0 is the current-production model. A spare is cheap insurance on a 1-3 month trip where every litre passes through one pump.",
   "pick": {
     "make": "Shurflo (Pentair)",
     "model": "Aqua King II Junior 2.0, 2.0 bar version (4128-110-E04 / A04)",
@@ -33,10 +33,10 @@
     "price_basis": "incl_vat"
   },
   "location": {
-    "zone": "camper_front",
-    "notes": "On the canopy bulkhead beside the 42 L tank, on rubber feet."
+    "zone": "carried",
+    "notes": "Spare, boxed in an under-tray box or camper cupboard with the fittings kit."
   },
-  "install_notes": "Fit the Shurflo screw-on inlet strainer (11.50 EUR) on the inlet and a 12 V switch at the tailgate (the Reich outlet has a built-in pump switch). Hose connectors are 2.90 EUR each. Drain the pump and hoses on freezing nights. Weight is not published; up to 1.9 kg can be assumed from the same-housing Standard model.",
+  "install_notes": "Check the factory pump's hose size and mounting before ordering, and pack adapters so the spare plugs into the same lines; keep the inlet strainer with it. Runs at about 60 W, a few minutes a day.",
   "runner_up": {
     "make": "Shurflo (Pentair)",
     "model": "Trail King 10 / Lilie 'Shurflo Classic'",
