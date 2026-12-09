@@ -30,7 +30,7 @@
   },
   "location": {
     "zone": "carried",
-    "notes": "Flat in the canopy when travelling, with the first folding panel."
+    "notes": "Folded flat (820 x 440 x 20 mm) in an under-tray box or behind the dinette cushions."
   },
   "install_notes": "Needs its own MPPT input or a second controller; put the two panels in parallel only after checking the MPPT 75/15 limits (15 A short-circuit current). The notes do not specify the controller arrangement.",
   "runner_up": {

@@ -6,7 +6,7 @@
   "quantity": 1,
   "priority": "essential",
   "purpose": "Measures every amp in and out of the battery to show state of charge and time remaining. It is the backbone of monitoring through the Victron phone app.",
-  "why_this_one": "Accurate state of charge on the phone app for little money, and it networks with the solar controllers for temperature-aware charging. The 500 A rating gives headroom over the 140 A inverter draw.",
+  "why_this_one": "Accurate state of charge on the phone app for little money, and it networks with the solar controllers for temperature-aware charging. One shunt on the common negative reads both batteries; 500 A covers the MultiPlus-II's 205 A draw.",
   "pick": {
     "make": "Victron",
     "model": "SmartShunt 500A",
@@ -30,7 +30,7 @@
   },
   "location": {
     "zone": "camper_front",
-    "notes": "On the battery negative on the 'power wall' at the canopy front bulkhead."
+    "notes": "In the camper's battery bay under the front dinette seat, on the common negative of the two batteries."
   },
   "install_notes": "Every Victron unit chosen has Bluetooth, so the shunt plus the VictronConnect phone app is the lighter option without a Cerbo and display.",
   "runner_up": {

@@ -5,7 +5,7 @@
   "name": "12 V sockets",
   "quantity": 4,
   "priority": "essential",
-  "purpose": "Waterproof 12 V sockets at the kitchen, fridge slide, roof-tent entry and rear seat for the fridge, lights, pump and astro gear.",
+  "purpose": "Waterproof 12 V sockets at the kitchen, dinette, cabover bed and entry door for the fridge, lights, pump and astro gear.",
   "why_this_one": "A flip-lid socket is simple, waterproof and cheap. Most loads in this rig run directly on 12 V.",
   "pick": {
     "make": "Scanstrut",
@@ -30,9 +30,9 @@
   },
   "location": {
     "zone": "camper_rear",
-    "notes": "Kitchen, fridge slide, roof-tent entry and rear seat."
+    "notes": "Kitchen (fridge), dinette, cabover bed and inside the entry door for outdoor leads."
   },
-  "install_notes": "Run the astro mount, camera, dew heaters and mini PC from a fused 12 V outlet directly (no inverter). A 15-20 m 12 V extension lead of 6 mm2 from the canopy serves a telescope set up away from the truck, for under 2 kg.",
+  "install_notes": "Run the astro mount, camera, dew heaters and mini PC from a fused 12 V outlet directly (no inverter). A 15-20 m 12 V extension lead of 6 mm2 from the camper door socket serves a telescope set up away from the truck, for under 2 kg.",
   "runner_up": {
     "make": "Scanstrut",
     "model": "Ventura 12 V power outlet (SC-V-DC1)",
@@ -42,8 +42,9 @@
   },
   "confidence": "partly_sourced",
   "gaps": [
-    "Quantity of 4 is inferred from the outlet locations in the notes.",
-    "Weight is an estimate."
+    "Quantity of 4 is inferred from the outlet locations.",
+    "Weight is an estimate.",
+    "FWC's factory 12 V outlets on the Hawk not listed; some may already be fitted."
   ],
   "sources": [
     "Tigerexped plugs and sockets",

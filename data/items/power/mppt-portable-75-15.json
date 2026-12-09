@@ -33,9 +33,9 @@
   },
   "location": {
     "zone": "camper_front",
-    "notes": "Next to the roof MPPT on the canopy wall near the battery."
+    "notes": "In the camper's battery bay under the front dinette seat, next to the roof MPPT."
   },
-  "install_notes": "Fed from the Anderson inlet on the canopy rear. Networks over VE.Direct/VE.Smart with the shunt.",
+  "install_notes": "Fed from the Anderson inlet on the camper wall. Networks over VE.Direct/VE.Smart with the shunt.",
   "runner_up": {
     "make": "Victron",
     "model": "BlueSolar MPPT 75/15",

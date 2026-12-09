@@ -2,19 +2,19 @@
   "id": "solar-mounts-and-roof-cabling",
   "category": "power",
   "subcategory": "Solar",
-  "name": "Panel mounts and roof cabling",
+  "name": "Roof-solar cabling and isolator",
   "quantity": 1,
   "priority": "essential",
-  "purpose": "Brackets or a carrier plate for the roof panels, plus the cable from the roof down into the canopy.",
-  "why_this_one": "Mounts are needed whichever panel type is chosen. Weight shown is the glass-panel case.",
+  "purpose": "The short cable run from the end of FWC's solar pre-wire to the solar controller, with a DC isolator so the roof array can be switched off for work on the system.",
+  "why_this_one": "FWC fits the roof mounts and the cable down from the lid, so only the link in the battery bay and an isolator remain. Price and parts are an allowance.",
   "pick": {
     "make": null,
-    "model": "Allowance for brackets/crossbar fixings and roof cabling (est.)",
+    "model": "Allowance: PV isolator, about 2 m of 6-10 mm2 PV cable, MC4 or ring terminals",
     "part_number": null,
     "price_eur": null,
     "price_basis": null,
     "price_source": null,
-    "weight_kg": 2.5,
+    "weight_kg": 1.0,
     "dimensions_mm": null,
     "power": {
       "voltage_v": null,
@@ -30,10 +30,10 @@
     "eu_availability": null
   },
   "location": {
-    "zone": "camper_roof",
-    "notes": "On the roof-tent lid crossbars or a cab-roof rack."
+    "zone": "camper_front",
+    "notes": "In the camper's battery bay under the front dinette seat, between the FWC pre-wire end and the MPPT 100/50."
   },
-  "install_notes": "For Solbian panels: bond to the lid skin or to a thin aluminium/composite carrier plate bolted to the lid crossbars so they can be removed with the plate.",
+  "install_notes": "Fit the isolator where it can be reached without removing the seat cushion. Fuse each parallel string if FWC's wiring does not already do so.",
   "runner_up": {
     "make": "Generic",
     "model": "Lighter mounts for semi-flexible panels",
@@ -43,7 +43,8 @@
   },
   "confidence": "estimate",
   "gaps": [
-    "Estimate only; depends on the tent lid selected in the shelter workstream."
+    "Allowance only: no product pick, price or sourced weight.",
+    "Where FWC's pre-wire ends and what it already includes (fuses, isolator) not confirmed."
   ],
   "sources": [
     "power_electrical.md weight table"

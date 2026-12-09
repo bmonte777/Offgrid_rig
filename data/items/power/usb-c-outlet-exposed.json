@@ -5,7 +5,7 @@
   "name": "USB-C power outlet (weatherproof)",
   "quantity": 1,
   "priority": "optional",
-  "purpose": "A waterproof 100 W USB-C socket for the outside of the canopy or the tent entrance, where interior sockets would be exposed to rain and dust.",
+  "purpose": "A waterproof 100 W USB-C socket on the outside of the camper by the entry door, where interior sockets would be exposed to rain and dust.",
   "why_this_one": "The only sealed (IP68/IP69K front) socket in the notes that reaches 100 W from a 12 V system.",
   "pick": {
     "make": "Scanstrut",
@@ -34,7 +34,7 @@
   },
   "location": {
     "zone": "camper_wall_right",
-    "notes": "Canopy exterior or tent entry."
+    "notes": "Outside the camper by the entry door, under the awning."
   },
   "install_notes": "Own 15 A fused circuit in 2.5-4 mm2 cable. Needs a 32 mm cut-out.",
   "runner_up": {

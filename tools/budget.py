@@ -152,8 +152,9 @@ def power_section(items, cats):
     se = cats.get("power", {}).get("budgets", {}).get("solar_yield_pvgis_lisbon_kwh_per_kwp_per_day", {})
     est = se.get("rig_estimates_kwh_per_day", {})
     if est:
-        print(f"  Solar (Lisbon PVGIS): summer total {est.get('summer total with portable out')} kWh/day; "
-              f"December {est.get('december total (380 W flat + 220 W portable)')} kWh/day")
+        print(f"  Solar (Lisbon PVGIS): July {est.get('summer total (July, roof + folding panel)')} kWh/day; "
+              f"December {est.get('december total (roof + folding panel)')} kWh/day (roof + folding panel, "
+              f"tools/energy_budget.py)")
     # Item-level cross-check: daily_wh fields set on items.
     rows = [(d["category"], d["id"], d["pick"]["power"]["daily_wh"] * d["quantity"])
             for d in items if d["pick"]["power"].get("daily_wh")]

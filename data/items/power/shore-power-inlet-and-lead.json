@@ -5,7 +5,7 @@
   "name": "Shore-power inlet and lead",
   "quantity": 1,
   "priority": "recommended",
-  "purpose": "A weatherproof mains inlet on the canopy wall with a 15 m cable and adapters, so the rig can plug into campsite hook-up.",
+  "purpose": "A weatherproof mains inlet on the camper wall with a 15 m cable and adapters, so the rig can plug into campsite hook-up.",
   "why_this_one": "A matched Victron inlet and cord set keeps the 16 A shore connection simple and works with the MultiPlus transfer switch. Adapters cover Schuko and CEE campsite sockets.",
   "pick": {
     "make": "Victron",
@@ -32,7 +32,7 @@
   },
   "location": {
     "zone": "camper_wall_left",
-    "notes": "On the canopy side wall, driver or passenger side to suit campsite bollards."
+    "notes": "Low on the outside of the camper wall nearest the battery bay and MultiPlus-II."
   },
   "install_notes": "Feeds a small RCD/MCB enclosure ahead of the MultiPlus. Matching 16 A plug EUR 87.36, Schuko-to-CEE adapter EUR 27.30 (ex VAT) are available. A Victron Galvanic Isolator VDI-16 (1.0 kg, EUR 127.76 ex VAT) is an optional extra.",
   "runner_up": {
@@ -46,7 +46,8 @@
   "gaps": [
     "Weight is an estimate (inlet about 0.3 kg, cord about 3 kg).",
     "No sourced pick for the RCD/MCB enclosure or 230 V outlets.",
-    "Price is a sum of three list items, ex VAT, not a single quoted price."
+    "Price is a sum of three list items, ex VAT, not a single quoted price.",
+    "Whether FWC fits a US-spec shore inlet to the Hawk, which this 230 V inlet would replace, not confirmed."
   ],
   "sources": [
     "Victron list EUR CT 2026-Q4"

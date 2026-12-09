@@ -2,14 +2,14 @@
   "id": "house-battery",
   "category": "power",
   "subcategory": "Storage",
-  "name": "House battery",
-  "quantity": 1,
+  "name": "House battery bank",
+  "quantity": 2,
   "priority": "essential",
-  "purpose": "A single 12 V lithium battery that stores 3.84 kWh to run the fridge, Starlink, lighting and an astrophotography night. It heats itself in the cold so it can still charge on frosty mornings.",
-  "why_this_one": "Lightest and cheapest per kWh of the heated options (6.85 kg/kWh) and sized for about 3 days of base load or one astro night plus a base day. A larger 460 Ah battery would add about 12 kg for about 2 extra days, which the payload does not justify.",
+  "purpose": "Two heated 12 V lithium batteries in parallel store 7.68 kWh. That runs the fridge, Starlink, heater and an astrophotography night with room for two or three sunless days. They heat themselves so they can still charge on frosty mornings.",
+  "why_this_one": "Epoch is the lightest and cheapest heated lithium per kWh (6.85 kg/kWh). Two 300 Ah units give 400 A of combined BMS current for the 3 kVA inverter and keep running if one fails. A single 460 Ah unit stores 5.9 kWh for 38 kg but cannot feed a 3 kVA inverter alone.",
   "pick": {
     "make": "Epoch",
-    "model": "12V 300Ah Essential (heated, Bluetooth)",
+    "model": "12V 300Ah Essential",
     "part_number": "12300A-H",
     "price_eur": 1166.95,
     "price_basis": "incl_vat",
@@ -34,36 +34,80 @@
       "ip_rating": "IP54",
       "warranty_years": 11,
       "kg_per_kwh": 6.85,
-      "heating": "Charging blocked below 0 C; a charger supplying at least 0.5 A powers the internal heaters from incoming charge only; charging resumes at 5 C; heating tested to -20 C"
+      "heating": "Charging blocked below 0 C; a charger supplying at least 0.5 A powers the internal heaters from incoming charge only; charging resumes at 5 C; heating tested to -20 C",
+      "bank": "2 in parallel: 600 Ah, 7,680 Wh, 400 A combined continuous discharge",
+      "bank_footprint_mm": "about 394 x 388 side by side, 267 high (with handles and terminal bolts)",
+      "variant": "heated, Bluetooth"
     },
     "eu_availability": "Epoch EU web store, in stock; shipping origin and Portuguese delivery terms not stated"
   },
   "location": {
     "zone": "camper_front",
-    "notes": "Low and forward in the canopy against the cab-side bulkhead. Not under the rear seat: the truck's own 12 V battery is there."
+    "notes": "In the camper's battery bay under the front dinette seat, low and ahead of the rear axle, side by side on a common tray. They replace FWC's standard single lithium battery."
   },
-  "install_notes": "Strap or bolt to the bed floor; an insulated box is worthwhile for frequent winter trips. IP54 means keep it out of standing water and direct spray. The heater runs only from charge current, so it does not drain the battery overnight but takes part of the first solar or DC-DC energy each cold morning. A 200 A BMS supports the 2 kVA inverter (about 135-145 A at full output). Up to 4 can be paralleled.",
+  "install_notes": "Order the camper without FWC's standard battery, or remove it: do not mix it with the Epochs. Parallel the two units with equal-length cables to the Lynx busbar, each with its own fuse at the terminal. Strap them down to the bay floor. IP54: keep them clear of the water tank and pump. The heaters run only from charge current, so the first solar or DC-DC energy on a cold morning goes to warming them.",
   "runner_up": {
-    "make": "Victron",
-    "model": "Lithium SuperPack NG 12.8V/200Ah x2 in parallel (heated, built-in BMS)",
-    "price_eur": 2496,
-    "weight_kg": 41,
-    "why": "Choose it if single-brand Victron integration and support matter more than about 15 kg and about EUR 1,900 (2 x 130 W heaters, 5.12 kWh, IP65, price ex VAT). A single SuperPack 200Ah NG (20.5 kg, 2.56 kWh, EUR 1,248.16 ex VAT) is the lightest heated Victron option, with about 2 days of autonomy and no induction margin. The BullTron Polar 300Ah (about EUR 1,990, 130 W heater, weight unverified) is the best-value EU-supported alternative."
+    "make": "Four Wheel Campers",
+    "model": "Factory 3-battery bank with REDARC Manager Alpha 75",
+    "price_eur": 9003.33,
+    "weight_kg": null,
+    "why": "Choose it to have FWC fit and warranty the whole system (4 and 5 batteries USD 11,760 and 13,545). Battery Ah, heating and weight are not published, and it drops the Victron data bus."
   },
   "confidence": "partly_sourced",
   "gaps": [
-    "Epoch EU shipping origin, stock location, delivery time to Portugal and EU warranty handling not stated.",
+    "Battery bay size in the Hawk Flatbed not published: fit of two units side by side unconfirmed.",
+    "Whether FWC will supply the camper without its standard battery not confirmed.",
+    "Epoch EU shipping origin, delivery time to Portugal and EU warranty handling not stated.",
     "Epoch page quotes a -20 C to 55 C charge range with heating that it does not reconcile with the 0 C / 5 C thresholds.",
-    "Epoch datasheet PDF not opened; low-temperature figures rest on the EU product page.",
-    "Exact hybrid traction-battery location not sourced; under-seat location of the truck 12 V battery is from owner reports.",
     "Heater energy per warm-up (about 0.1-0.2 kWh) is an estimate."
   ],
   "sources": [
     "Epoch EU product page",
     "Epoch EU 12V collection",
-    "Victron price list EUR CT 2026-Q4",
-    "Victron SuperPack NG datasheet",
-    "tundras.com hybrid mod reference",
-    "Maritec (BullTron)"
-  ]
+    "FWC Hawk+ Flatbed option sheet",
+    "Victron price list EUR CT 2026-Q4"
+  ],
+  "page": {
+    "subtitle": "Heated 12 V lithium, 2 × 300 Ah",
+    "install": "Two units side by side in the camper's battery bay under the front dinette, low and ahead of the rear axle, replacing FWC's standard battery. Parallel them with equal-length cables to the Lynx busbar, each fused at the terminal, and strap them down. The heaters run only on charge current, so a cold morning's first solar warms them.",
+    "runner_up": "FWC factory 3-battery bank with REDARC Manager Alpha 75, about €9,000. Choose it to have FWC fit and warranty everything; battery Ah and weight are not published.",
+    "data_note": "Bay size is not published: check both units fit. Warm-up energy (0.1-0.2 kWh) is an estimate.",
+    "specs": [
+      {
+        "label": "Bank",
+        "value": "7,680 Wh",
+        "note": "2 × 300 Ah, 12.8 V, parallel"
+      },
+      {
+        "label": "Usable",
+        "value": "6,910 Wh",
+        "note": "at 90 % depth of discharge"
+      },
+      {
+        "label": "Weight",
+        "value": "26.3 kg",
+        "note": "each, 52.6 kg bank"
+      },
+      {
+        "label": "Size",
+        "value": "349 × 194 × 254",
+        "note": "mm each, body"
+      },
+      {
+        "label": "Discharge",
+        "value": "200 A",
+        "note": "each, 150 A sustained"
+      },
+      {
+        "label": "Heating",
+        "value": "to −20 °C",
+        "note": "charges from 5 °C"
+      },
+      {
+        "label": "Life",
+        "value": "4,000+ cycles",
+        "note": "11-year warranty"
+      }
+    ]
+  }
 }

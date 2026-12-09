@@ -34,7 +34,7 @@
   },
   "location": {
     "zone": "camper_rear",
-    "notes": "Keypad at the kitchen side; control box nearby (1 m USB cable supplied, up to 5 m)."
+    "notes": "Keypad by the kitchen or entry door; control box behind it (1 m USB cable supplied, up to 5 m)."
   },
   "install_notes": "Do not use it for diaphragm pressure pumps (maker warns of back-EMF spikes); wire the pump through an ordinary fused rocker switch or relay.",
   "runner_up": {
@@ -46,7 +46,8 @@
   },
   "confidence": "sourced",
   "gaps": [
-    "Weight of the Blue Sea panel not sourced."
+    "Weight of the Blue Sea panel not sourced.",
+    "The Hawk has its own factory switches for lights, pump and fan; this panel is for the added circuits."
   ],
   "sources": [
     "Tigerexped switch panel",

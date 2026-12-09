@@ -5,62 +5,56 @@
   "name": "Inverter / charger",
   "quantity": 1,
   "priority": "recommended",
-  "purpose": "Provides 230 V from the battery for induction cooking and chargers, and charges the battery from campsite hook-up. It switches automatically between shore and battery power.",
-  "why_this_one": "One box does inverter, 80 A shore charger and changeover, and is the smallest unit that runs a single induction hob. A 3 kVA unit would exceed a single 300 Ah battery's BMS and is not justified.",
+  "purpose": "Provides 230 V from the battery bank for induction cooking, a kettle and chargers, and charges the bank from campsite hook-up. It switches automatically between shore and battery power.",
+  "why_this_one": "2,400 W continuous runs the 2 kW induction hob at full power, and the 120 A charger refills the 7.68 kWh bank from a campsite in about 4-5 hours. The two-battery bank's 400 A BMS limit covers its draw, and it shares the Victron data bus.",
   "pick": {
     "make": "Victron",
-    "model": "MultiPlus 12/2000/80-32",
+    "model": "MultiPlus-II 12/3000/120-32",
     "part_number": null,
-    "price_eur": 971.88,
+    "price_eur": 1219.76,
     "price_basis": "ex_vat",
-    "price_source": "Victron list EUR CT 2026-Q4 (C list EUR 890; retailers about EUR 868-1,025)",
-    "weight_kg": 15.5,
-    "dimensions_mm": "506 x 236 x 147",
+    "price_source": "Victron list EUR CT 2026-Q4",
+    "weight_kg": 19,
+    "dimensions_mm": "546 x 275 x 147",
     "power": {
       "voltage_v": 12,
       "capacity_wh": null,
-      "output_w": 1600,
-      "draw_w": 10,
+      "output_w": 2400,
+      "draw_w": 13,
       "daily_wh": null
     },
     "specs": {
-      "continuous_w_25c": 1600,
-      "continuous_w_40c": 1400,
-      "peak_w": 3500,
-      "charger_a": 80,
+      "rated_va": 3000,
+      "continuous_w_25c": 2400,
+      "charger_a": 120,
       "transfer_switch_a": 32,
-      "efficiency_pct": 93,
-      "zero_load_w": 10,
+      "zero_load_w": 13,
       "search_mode_w": 3,
-      "ip_rating": "IP21",
-      "battery_draw_at_full_output_a": "about 135-145",
-      "price_list_weight_kg": 15
+      "battery_draw_at_full_output_a": "about 205 (calculated, 2,400 W at 12.5 V and 93 %)"
     },
-    "eu_availability": "Solartech, Offgridtec; Portuguese stock not confirmed (order via a Victron dealer such as CCBS Energia)"
+    "eu_availability": "Victron dealer network; Portuguese stock not confirmed (order via a Victron dealer such as CCBS Energia)"
   },
   "location": {
     "zone": "camper_front",
-    "notes": "Vertical on the canopy front bulkhead within about 1 m of the battery, in a dry ventilated spot away from the kitchen and water side."
+    "notes": "Upright beside the battery bay under the dinette, within about 1 m of the batteries, dry and with air around its vents, away from the water tank."
   },
-  "install_notes": "Cables to the Lynx 50-70 mm2 with a 200-250 A fuse. Standby burns 10 W (240 Wh/day, over 20 % of base load), so keep it switched off or in search mode (3 W) when not needed; wire a remote on/off. The 80 A charger (about 1 kW) refills the battery from empty in about 4 hours and PowerAssist copes with weak 6 A bollards. Power feed comes from the shore inlet through a small RCD/MCB enclosure. Fit a Victron VE.Bus Smart dongle (EUR 109.20 ex VAT) only if remote control is wanted.",
+  "install_notes": "Cable to the Lynx in 70-95 mm2 with a 300 A MEGA fuse (calculated; confirm against Victron's manual). Standby burns 13 W (312 Wh/day), so keep it off or in search mode (3 W) and wire a remote on/off. Shore power comes in through the 16 A inlet and a small RCD/MCB enclosure; PowerAssist copes with weak 6 A bollards. Order the camper without FWC's inverter option.",
   "runner_up": {
     "make": "Victron",
-    "model": "MultiPlus 12/1600/70-16",
-    "price_eur": 623.53,
-    "weight_kg": 10,
-    "why": "Choose it if induction cooking is dropped: saves about 5.5 kg versus the 12/2000. Even lighter, the 12/1200/50-16 is 8.2 kg (EUR 539.45). Its continuous rating (about 1,300 W at 25 C) is unverified background knowledge."
+    "model": "MultiPlus 12/2000/80-32",
+    "price_eur": 971.88,
+    "weight_kg": 15.5,
+    "why": "Choose it if induction at reduced power is enough: 1,600 W continuous, 3.5 kg lighter. FWC's own inverter option (USD 2,350) has no published rating."
   },
   "confidence": "sourced",
   "gaps": [
-    "Weight is 15 kg in the price list and 15.5 kg in the technical data; 15.5 kg used.",
-    "12/1600/70-16 continuous rating and zero-load draw not verified.",
+    "Peak output and 40 C rating not checked.",
+    "Fuse and cable sizes are calculated, not taken from Victron's MultiPlus-II manual.",
     "RCD/MCB consumer unit and 230 V Schuko outlets: no sourced pick.",
     "Victron list price is ex VAT."
   ],
   "sources": [
-    "Victron MultiPlus 2 kVA technical data",
-    "Victron list EUR CT 2026-Q4",
-    "Solartech",
-    "Offgridtec"
+    "Victron MultiPlus-II 230 V technical specifications",
+    "Victron list EUR CT 2026-Q4"
   ]
 }

@@ -5,7 +5,7 @@
   "name": "12-way fuse block",
   "quantity": 1,
   "priority": "essential",
-  "purpose": "A labelled blade-fuse block that feeds the fridge, lights, outlets and tent from the main busbar. Each circuit is protected separately.",
+  "purpose": "A labelled blade-fuse block that feeds the fridge, lights, outlets and fans from the main busbar. Each circuit is protected separately.",
   "why_this_one": "A 12-circuit block with a negative bus covers every branch circuit in one place at the kitchen side.",
   "pick": {
     "make": "Blue Sea Systems",
@@ -31,7 +31,7 @@
   },
   "location": {
     "zone": "camper_rear",
-    "notes": "At the kitchen side of the canopy."
+    "notes": "Kitchen side of the camper, near the fridge and switch panel, fed from the Lynx in the battery bay."
   },
   "install_notes": "Feed from the Lynx with 16 mm2 and an 80-100 A fuse. Keep the pressure water pump off the electronic switch panel and on an ordinary fused rocker switch or relay.",
   "runner_up": {
@@ -44,7 +44,8 @@
   "confidence": "estimate",
   "gaps": [
     "No EU retail price confirmed for the Blue Sea 5026 (Blue Sea site and SVB returned HTTP 403).",
-    "Weight is an estimate; ratings unverified."
+    "Weight is an estimate; ratings unverified.",
+    "The Hawk's factory 12 V fuse panel may already cover these circuits; check what FWC fits and add only the missing ones."
   ],
   "sources": [
     "Tigerexped distribution",

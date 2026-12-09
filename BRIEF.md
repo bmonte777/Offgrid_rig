@@ -71,7 +71,7 @@ Renumbered 2026-12-09: the camper comes first because the power, water, kitchen 
 1. Brief (done)
 2. Vehicle constraints + weight budget + design system + **pilot page** (done 2026-12-09: "Technical datasheet" style, fridge pilot approved; see `catalogue/DESIGN.md`)
 3. **Flatbed tray + pop-up camper** (done 2026-12-09: Four Wheel Campers Hawk Flatbed on an Alublack tray; no factory diesel heater, so heater type is open for Task 7): research EU-sold and imported pop-up flatbed campers and trays, pick one of each with runners-up, record what the camper includes (roof solar space, battery bay, heater, tank, kitchen), and redo the truck locator (camper outline and zones in `catalogue/zones.json` and `data/SCHEMA.md`)
-4. Power & electrical (started 2026-12-09, paused: fixed solar now goes on the camper roof; recheck the battery, inverter and outlet positions against the camper; rebuild the energy budget from item `daily_wh`, e.g. the 75 L fridge at 710 Wh/day)
+4. Power & electrical (done 2026-12-09: hybrid sourcing, FWC factory 500 W roof solar plus an aftermarket Victron stack in the camper's battery bay; 2 x Epoch 300 Ah heated (7.68 kWh), MPPT 100/50, Orion XS 50 A, MultiPlus-II 3 kVA; energy budget built from item `daily_wh` by `tools/energy_budget.py`)
 5. Water, hygiene & waste
 6. Food, fridge & kitchen
 7. Sleep & climate (inside the camper: bedding, heating, awning)

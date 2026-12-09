@@ -5,7 +5,7 @@
   "name": "Portable-solar inlet",
   "quantity": 1,
   "priority": "recommended",
-  "purpose": "A weatherproof Anderson connector on the canopy where the folding panel's lead plugs in, so the panel can sit in the sun while the truck sits in shade.",
+  "purpose": "A weatherproof Anderson connector on the camper where the folding panel's lead plugs in, so the panel can sit in the sun while the truck sits in shade.",
   "why_this_one": "A sealed 50 A Anderson inlet matches the Offgridtec panel's Anderson plug and is rated for 600 W at 12 V.",
   "pick": {
     "make": "Scanstrut",
@@ -32,8 +32,8 @@
     "eu_availability": "Tigerexped, in stock"
   },
   "location": {
-    "zone": "tray_rear",
-    "notes": "At the rear of the canopy, labelled."
+    "zone": "camper_wall_left",
+    "notes": "Low on the outside of the camper wall near the battery bay, labelled, so the run to the MPPT 75/15 stays under 2 m."
   },
   "install_notes": "Use a 10 m extension lead from the inlet to the panel. SB50 crimps are available for 16, 10 and 4-6 mm2.",
   "runner_up": {

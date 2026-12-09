@@ -32,7 +32,7 @@
   },
   "location": {
     "zone": "camper_rear",
-    "notes": "Cerbo near the battery wall; the Touch display on the canopy wall by the rear door (or in the cab on a long HDMI/USB lead)."
+    "notes": "Touch display on the camper wall by the entry door; Cerbo in the battery bay under the dinette with the rest of the Victron stack."
   },
   "install_notes": "Orion XS and SmartSolar units report to it over VE.Direct, with DVCC for shared voltage, temperature and a system-wide charge current limit. Cerbo GX MK3 is a newly listed line at EUR 340.20 ex VAT.",
   "runner_up": {

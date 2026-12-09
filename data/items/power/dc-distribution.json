@@ -9,7 +9,7 @@
   "why_this_one": "The Lynx Distributor puts four fused positions in one tidy 2.3 kg block that matches the rest of the Victron stack, with a 275 A isolator and a main fuse at the battery.",
   "pick": {
     "make": "Victron",
-    "model": "Lynx Distributor (M10, 4 MEGA positions) + 275 A battery switch + MEGA fuse holder + MEGA fuses (5-pack)",
+    "model": "Lynx Distributor (M10, 4 MEGA positions) + 275 A battery switch + 2 MEGA fuse holders + MEGA fuses (5-pack)",
     "part_number": null,
     "price_eur": 329.78,
     "price_basis": "ex_vat",
@@ -31,9 +31,9 @@
   },
   "location": {
     "zone": "camper_front",
-    "notes": "On the canopy front bulkhead 'power wall' next to the battery."
+    "notes": "In the camper's battery bay under the front dinette seat, between the two batteries and the MultiPlus-II."
   },
-  "install_notes": "Suggested fusing and cable sizes (calculated at 12.8 V, about 3 % drop): battery to Lynx about 0.5 m of 70 mm2 with 250 A class-T or MEGA; Lynx to MultiPlus about 1 m of 50-70 mm2 with 200-250 A MEGA; Lynx to DC-DC output about 1 m of 16-25 mm2 with 60 A; Lynx to MPPT 100/30 10 mm2 with 40 A; Lynx to the blade fuse block 16 mm2 with 80-100 A; fridge circuit 6 mm2 dedicated 15 A; roof-tent feed 6 mm2 15 A; cab feed 6-10 mm2.",
+  "install_notes": "Suggested fusing and cable sizes (calculated at 12.8 V, about 3 % drop): each battery to the Lynx about 0.5 m of 70 mm2 with its own 250 A MEGA or class-T fuse at the terminal, equal lengths; Lynx to MultiPlus-II about 1 m of 70-95 mm2 with 300 A MEGA; Lynx to DC-DC output about 1 m of 16-25 mm2 with 60 A; Lynx to MPPT 100/50 16 mm2 with 60 A; Lynx to the blade fuse block 16 mm2 with 80-100 A; fridge circuit 6 mm2 dedicated 15 A.",
   "runner_up": {
     "make": "Victron",
     "model": "Busbar 250 A 4P with cover + MEGA fuse holders",
@@ -44,7 +44,8 @@
   "confidence": "partly_sourced",
   "gaps": [
     "Weight other than the Lynx (2.3 kg) is an estimate.",
-    "Price is a sum of list items, ex VAT; class-T main fuse not priced.",
+    "Price is a sum of list items, ex VAT; the second fuse holder and class-T fuses are not priced.",
+    "275 A switch against the MultiPlus-II's full-output draw (about 205 A, more at peak) not checked with Victron.",
     "Portuguese availability of Lynx not confirmed."
   ],
   "sources": [

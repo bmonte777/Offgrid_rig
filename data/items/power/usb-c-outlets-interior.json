@@ -35,7 +35,7 @@
   },
   "location": {
     "zone": "camper_rear",
-    "notes": "Interior points: kitchen, rear seat, laptop point."
+    "notes": "Kitchen, dinette (laptop point) and cabover bed."
   },
   "install_notes": "Each needs its own 15 A fused circuit in 2.5-4 mm2 cable and a 5 A e-marked cable. Power the astrophotography laptop from one by USB-C PD and the mount, camera and dew heaters from a fused 12 V outlet, keeping the night nearer 60-80 W.",
   "runner_up": {

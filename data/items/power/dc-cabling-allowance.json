@@ -9,12 +9,12 @@
   "why_this_one": "This allowance keeps the heavy cable runs short and correctly sized so voltage drop stays near 3 %.",
   "pick": {
     "make": null,
-    "model": "Allowance: 10 m of 25 mm2, 3 m of 50-70 mm2, branch wiring, lugs, conduit",
+    "model": "Allowance: 12 m of 25 mm2, 4 m of 70-95 mm2, Anderson SB120 camper plug, branch wiring, lugs, conduit",
     "part_number": null,
     "price_eur": null,
     "price_basis": null,
     "price_source": null,
-    "weight_kg": 7.0,
+    "weight_kg": 8.0,
     "dimensions_mm": null,
     "power": {
       "voltage_v": null,
@@ -30,9 +30,9 @@
   },
   "location": {
     "zone": "carried",
-    "notes": "Throughout: truck 12 V battery under the rear seat to the canopy, and around the power wall."
+    "notes": "Throughout: from the truck's 12 V battery under the rear seat, out through the cab back and along the tray to a plug at the camper, then around the battery bay."
   },
-  "install_notes": "Truck battery to the Orion input about 5 m of 25 mm2 with 60-80 A fuses. Branch circuits per the distribution notes. No brand or Anderson connector pick is sourced.",
+  "install_notes": "Truck battery to the Orion input about 5-6 m of 25 mm2 with 60-80 A fuses and an Anderson SB120 plug at the tray-camper joint. Battery and inverter runs in 70-95 mm2. Branch circuits per the distribution notes.",
   "runner_up": {
     "make": "Generic",
     "model": "Trimmed cable allowance (lighter variant)",

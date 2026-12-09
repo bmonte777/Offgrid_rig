@@ -1,0 +1,54 @@
+{
+  "id": "mppt-roof-100-50",
+  "category": "power",
+  "subcategory": "Solar",
+  "name": "Solar controller for roof panels (MPPT)",
+  "quantity": 1,
+  "priority": "essential",
+  "purpose": "The solar controller that turns the 500 W roof array's output into safe charging for the battery bank. It reports to the display and phone app and adjusts for battery temperature.",
+  "why_this_one": "50 A at 12 V covers the full 500 W array (Victron rates it 700 W at 12 V), takes up to 100 V in, and networks with the shunt and Cerbo with the rest of the Victron stack. The 100/30 used before tops out at about 430 W.",
+  "pick": {
+    "make": "Victron",
+    "model": "SmartSolar MPPT 100/50",
+    "part_number": null,
+    "price_eur": 215.12,
+    "price_basis": "ex_vat",
+    "price_source": "Victron list EUR CT 2026-Q4 (Mauser PT lists EUR 150.40, VAT basis unclear)",
+    "weight_kg": 1.3,
+    "dimensions_mm": "130 x 186 x 70",
+    "power": {
+      "voltage_v": 12,
+      "capacity_wh": null,
+      "output_w": 700,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {
+      "max_pv_voc_v": 100,
+      "max_charge_a": 50,
+      "array": "FWC 500 W roof, 2 series pairs in parallel"
+    },
+    "eu_availability": "Mauser (Portugal, seven stores plus mauser.pt) lists it"
+  },
+  "location": {
+    "zone": "camper_front",
+    "notes": "In the camper's battery bay under the front dinette seat, next to the Lynx so the output leads stay short."
+  },
+  "install_notes": "Lynx to MPPT: 16 mm2 with a 60 A fuse. Keep the array open-circuit voltage safely under 100 V at the coldest temperature: with 4 panels in series use the 150/35 instead.",
+  "runner_up": {
+    "make": "Victron",
+    "model": "SmartSolar MPPT 150/35",
+    "price_eur": 215.12,
+    "weight_kg": 1.3,
+    "why": "Choose it if FWC wires all four panels in series: 150 V input limit, but 35 A caps output near 500 W."
+  },
+  "confidence": "sourced",
+  "gaps": [
+    "Victron list price is ex VAT; Mauser's displayed price may or may not include 23 % IVA.",
+    "FWC's factory panel wiring (series or parallel) not confirmed."
+  ],
+  "sources": [
+    "Victron list EUR CT 2026-Q4",
+    "Mauser Victron Energy"
+  ]
+}
