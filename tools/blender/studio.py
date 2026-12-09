@@ -128,7 +128,7 @@ def world():
     bpy.context.scene.world = w
 
 
-def frame_camera(target_size, fill=0.70, elev_deg=20, azim_deg=35, lens=85):
+def frame_camera(target_size, fill=0.70, elev_deg=20, azim_deg=35, lens=85, fill_h=0.86):
     """Three-quarter front-right view. target_size = (x, y, z) bounding box in m, on the floor."""
     sx, sy, sz = target_size
     cam = bpy.data.objects.get("Camera")
@@ -143,6 +143,10 @@ def frame_camera(target_size, fill=0.70, elev_deg=20, azim_deg=35, lens=85):
     proj_w = sx * math.cos(a) + sy * math.sin(a)
     fov_w = 2 * math.atan(18 / lens)
     dist = (proj_w / fill) / 2 / math.tan(fov_w / 2)
+    # tall items: also fit the projected height into fill_h of the frame height
+    proj_h = sz * math.cos(e) + (sx * math.sin(a) + sy * math.cos(a)) * math.sin(e)
+    fov_h = 2 * math.atan(18 * RES[1] / RES[0] / lens)
+    dist = max(dist, (proj_h / fill_h) / 2 / math.tan(fov_h / 2))
     target = Vector((0, 0, sz * 0.46))
     dirv = Vector((math.sin(a) * math.cos(e), -math.cos(a) * math.cos(e), math.sin(e)))
     cam.location = target + dirv * dist
@@ -158,3 +162,28 @@ def build_studio(product_scale=1.0, samples=512):
     world()
     build_sweep()
     build_lights(product_scale)
+
+
+ROOT = "K:/Claude Projects/Offgrid Rig/"
+
+
+def thumb(path, pct=20, samples=40):
+    """Small draft render (keeps the scene's final settings)."""
+    s = bpy.context.scene
+    old = (s.render.resolution_percentage, s.cycles.samples)
+    s.render.resolution_percentage, s.cycles.samples = pct, samples
+    s.render.filepath = path
+    bpy.ops.render.render(write_still=True)
+    s.render.resolution_percentage, s.cycles.samples = old
+
+
+def save_blend(item_id):
+    bpy.ops.wm.save_as_mainfile(filepath=f"{ROOT}blender/{item_id}.blend", compress=True)
+
+
+def final(item_id, samples=512):
+    """Full-size hero render to renders/<item_id>.jpg."""
+    s = bpy.context.scene
+    s.render.resolution_percentage, s.cycles.samples = 100, samples
+    s.render.filepath = f"{ROOT}renders/{item_id}.jpg"
+    bpy.ops.render.render(write_still=True)

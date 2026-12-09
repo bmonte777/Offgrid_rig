@@ -1,0 +1,185 @@
+"""Shared materials for catalogue hero renders (spec: catalogue/DESIGN.md, "Hero renders").
+
+Split out of the fridge pilot in Task 12 batch B01. Every item script imports this module:
+
+    import sys, importlib
+    sys.path.insert(0, "K:/Claude Projects/Offgrid Rig/tools/blender")
+    import materials as MAT; importlib.reload(MAT)
+    body = MAT.plastic("X_Body", "#303336", 0.50, 2500, 0.10)
+
+Every function makes a fresh material (an old one with the same name is removed) and returns it.
+Colours are sRGB hex strings; `srgb()` converts to Blender's linear RGBA.
+"""
+import bpy
+
+
+def srgb(h):
+    """'#rrggbb' -> linear RGBA tuple."""
+    def c(v):
+        v /= 255
+        return v / 12.92 if v <= 0.04045 else ((v + 0.055) / 1.055) ** 2.4
+    return (c(int(h[1:3], 16)), c(int(h[3:5], 16)), c(int(h[5:7], 16)), 1)
+
+
+def principled(name):
+    """Fresh node material: returns (material, nodes, links, principled BSDF)."""
+    m = bpy.data.materials.get(name)
+    if m:
+        bpy.data.materials.remove(m)
+    m = bpy.data.materials.new(name)
+    m.use_nodes = True
+    return m, m.node_tree.nodes, m.node_tree.links, m.node_tree.nodes["Principled BSDF"]
+
+
+def _col(c):
+    return srgb(c) if isinstance(c, str) else c
+
+
+def _noise_bump(n, l, b, scale, strength, dist, coord="Object", detail=6):
+    tc = n.new("ShaderNodeTexCoord")
+    noise = n.new("ShaderNodeTexNoise")
+    noise.inputs["Scale"].default_value = scale
+    noise.inputs["Detail"].default_value = detail
+    noise.inputs["Roughness"].default_value = 0.6
+    l.new(tc.outputs[coord], noise.inputs["Vector"])
+    bump = n.new("ShaderNodeBump")
+    bump.inputs["Strength"].default_value = strength
+    bump.inputs["Distance"].default_value = dist
+    l.new(noise.outputs["Fac"], bump.inputs["Height"])
+    l.new(bump.outputs["Normal"], b.inputs["Normal"])
+    return tc
+
+
+def _rough_var(n, l, b, tc, rough, var, scale=18):
+    """Break up roughness with a large noise so reflections are not CG-clean."""
+    big = n.new("ShaderNodeTexNoise")
+    big.inputs["Scale"].default_value = scale
+    l.new(tc.outputs["Object"], big.inputs["Vector"])
+    mr = n.new("ShaderNodeMapRange")
+    mr.inputs["To Min"].default_value = rough - var
+    mr.inputs["To Max"].default_value = rough + var
+    l.new(big.outputs["Fac"], mr.inputs["Value"])
+    l.new(mr.outputs["Result"], b.inputs["Roughness"])
+
+
+def plastic(name, hexcol, rough, bump_scale, bump_strength, rough_var=0.08, bump_dist=0.0004):
+    """Textured (moulded) plastic: fine noise bump + varied roughness."""
+    m, n, l, b = principled(name)
+    b.inputs["Base Color"].default_value = _col(hexcol)
+    tc = _noise_bump(n, l, b, bump_scale, bump_strength, bump_dist)
+    _rough_var(n, l, b, tc, rough, rough_var)
+    b.inputs["Specular IOR Level"].default_value = 0.45
+    return m
+
+
+def brushed_aluminium(name="Alu_Brushed", rgba=(0.80, 0.81, 0.82, 1), rough=0.22, axis="Z"):
+    """Brushed aluminium, grain along `axis` (object space)."""
+    m, n, l, b = principled(name)
+    b.inputs["Base Color"].default_value = _col(rgba)
+    b.inputs["Metallic"].default_value = 1.0
+    b.inputs["Roughness"].default_value = rough
+    b.inputs["Anisotropic"].default_value = 0.7
+    tc = n.new("ShaderNodeTexCoord")
+    mp = n.new("ShaderNodeMapping")
+    mp.inputs["Scale"].default_value = {"X": (400, 1, 1), "Y": (1, 400, 1), "Z": (1, 1, 400)}[axis]
+    noise = n.new("ShaderNodeTexNoise")
+    noise.inputs["Scale"].default_value = 60
+    l.new(tc.outputs["Object"], mp.inputs["Vector"])
+    l.new(mp.outputs["Vector"], noise.inputs["Vector"])
+    bump = n.new("ShaderNodeBump")
+    bump.inputs["Strength"].default_value = 0.08
+    l.new(noise.outputs["Fac"], bump.inputs["Height"])
+    l.new(bump.outputs["Normal"], b.inputs["Normal"])
+    return m
+
+
+def anodised(name, hexcol, rough=0.32, rough_var=0.05):
+    """Anodised aluminium: tinted metal, satin, very fine grain."""
+    m, n, l, b = principled(name)
+    b.inputs["Base Color"].default_value = _col(hexcol)
+    b.inputs["Metallic"].default_value = 1.0
+    tc = _noise_bump(n, l, b, 3000, 0.04, 0.0002)
+    _rough_var(n, l, b, tc, rough, rough_var, scale=40)
+    return m
+
+
+def powder_coat(name, hexcol, rough=0.42, gloss_coat=0.0):
+    """Powder-coated metal: dielectric paint with an orange-peel bump."""
+    m, n, l, b = principled(name)
+    b.inputs["Base Color"].default_value = _col(hexcol)
+    tc = _noise_bump(n, l, b, 700, 0.12, 0.0006, detail=3)
+    _rough_var(n, l, b, tc, rough, 0.04, scale=25)
+    b.inputs["Coat Weight"].default_value = gloss_coat
+    b.inputs["Coat Roughness"].default_value = 0.15
+    return m
+
+
+def rubber(name, hexcol="#1b1c1d", rough=0.85):
+    """Matte rubber or soft-touch elastomer."""
+    m, n, l, b = principled(name)
+    b.inputs["Base Color"].default_value = _col(hexcol)
+    tc = _noise_bump(n, l, b, 1500, 0.2, 0.0003)
+    _rough_var(n, l, b, tc, rough, 0.05)
+    b.inputs["Specular IOR Level"].default_value = 0.3
+    return m
+
+
+def metal(name, hexcol, rough=0.3):
+    """Plain metal (tinned copper, brass, zinc-plated steel, stainless)."""
+    m, n, l, b = principled(name)
+    b.inputs["Base Color"].default_value = _col(hexcol)
+    b.inputs["Metallic"].default_value = 1.0
+    tc = _noise_bump(n, l, b, 2000, 0.05, 0.0002)
+    _rough_var(n, l, b, tc, rough, 0.06, scale=30)
+    return m
+
+
+def clear_plastic(name, tint="#f2f4f5", rough=0.06, ior=1.58):
+    """Clear or smoked polycarbonate (covers, lenses)."""
+    m, n, l, b = principled(name)
+    b.inputs["Base Color"].default_value = _col(tint)
+    b.inputs["Transmission Weight"].default_value = 1.0
+    b.inputs["Roughness"].default_value = rough
+    b.inputs["IOR"].default_value = ior
+    return m
+
+
+def emissive(name, hexcol, strength=4.0):
+    """Lit LED or screen colour."""
+    m, n, l, b = principled(name)
+    c = _col(hexcol)
+    b.inputs["Base Color"].default_value = c
+    b.inputs["Emission Color"].default_value = c
+    b.inputs["Emission Strength"].default_value = strength
+    b.inputs["Roughness"].default_value = 0.3
+    return m
+
+
+def simple(name, rgba, rough, metallic=0.0, coat=0.0):
+    """Untextured principled (prints, glass, small parts)."""
+    m, n, l, b = principled(name)
+    b.inputs["Base Color"].default_value = _col(rgba)
+    b.inputs["Roughness"].default_value = rough
+    b.inputs["Metallic"].default_value = metallic
+    b.inputs["Coat Weight"].default_value = coat
+    return m
+
+
+def threaded(name, hexcol="#b8bbbe", rough=0.3, pitch=0.0015, axis="Z"):
+    """Metal with a thread bump (bolts, studs); pitch in metres along `axis` (object space)."""
+    m, n, l, b = principled(name)
+    b.inputs["Base Color"].default_value = _col(hexcol)
+    b.inputs["Metallic"].default_value = 1.0
+    b.inputs["Roughness"].default_value = rough
+    tc = n.new("ShaderNodeTexCoord")
+    wave = n.new("ShaderNodeTexWave")
+    wave.bands_direction = axis
+    wave.wave_profile = "TRI"
+    wave.inputs["Scale"].default_value = 0.6283 / pitch      # bands: period = 2*pi/10 / scale
+    l.new(tc.outputs["Object"], wave.inputs["Vector"])
+    bump = n.new("ShaderNodeBump")
+    bump.inputs["Strength"].default_value = 0.6
+    bump.inputs["Distance"].default_value = pitch * 0.3
+    l.new(wave.outputs["Fac"], bump.inputs["Height"])
+    l.new(bump.outputs["Normal"], b.inputs["Normal"])
+    return m
