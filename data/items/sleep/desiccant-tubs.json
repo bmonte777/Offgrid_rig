@@ -5,7 +5,7 @@
   "name": "Reusable desiccant tubs",
   "quantity": 3,
   "priority": "optional",
-  "purpose": "A few reusable silica tubs kept in the canopy to take up moisture.",
+  "purpose": "A few reusable silica tubs kept in the camper to take up moisture in cupboards and under the bed edge.",
   "why_this_one": "The notes call for them as a nearly weightless humidity measure, instead of a compressor dehumidifier that is not justified on weight and power. No product was sourced.",
   "pick": {
     "make": null,
@@ -28,9 +28,9 @@
   },
   "location": {
     "zone": "camper_rear",
-    "notes": "Inside the canopy."
+    "notes": "In the camper cupboards and under the cabover mattress edge, where condensation collects."
   },
-  "install_notes": "The quantity of 3 is an assumption ('a few'). Also run the heater 20-30 minutes before packing and air the tent at midday.",
+  "install_notes": "The quantity of 3 is an assumption ('a few'). Also run the heater 20-30 minutes before folding the roof down and air the camper at midday.",
   "runner_up": {
     "make": null,
     "model": null,

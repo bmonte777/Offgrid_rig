@@ -6,7 +6,7 @@
   "quantity": 4,
   "priority": "recommended",
   "purpose": "A small, packable pillow for each person.",
-  "why_this_one": "At about 80 g and packing to 7 x 11 cm, four of them barely take any room inside the closed tent.",
+  "why_this_one": "At about 80 g and packing to 7 x 11 cm, four of them barely take any room in the camper.",
   "pick": {
     "make": "Sea to Summit",
     "model": "Aeros Down Travel Pillow",
@@ -28,7 +28,7 @@
   },
   "location": {
     "zone": "camper_cabover",
-    "notes": "Stays in the tent."
+    "notes": "On the beds: two in the cabover, two on the dinette bed."
   },
   "install_notes": "Bedding set for four (2 adult bags, 2 liners, 2 kids' bags, 4 pillows) is about 6.1 kg and about EUR 1,533 (calculated).",
   "runner_up": {

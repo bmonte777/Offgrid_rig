@@ -6,7 +6,7 @@
   "quantity": 2,
   "priority": "essential",
   "purpose": "A warm bag for each adult. The left-zip and right-zip bags join into a double, and the damp-resistant down copes with coastal humidity.",
-  "why_this_one": "Hydrophobic down gives near-down weight and bulk with better damp tolerance than plain down, and bedding must stay packed inside the closed tent. With the ducted heater and a liner it reaches about -10 C.",
+  "why_this_one": "Hydrophobic down gives near-down weight and bulk with better damp tolerance than plain down, and bedding stays on the cabover bed when the roof is folded down. With the ducted heater and a liner it reaches about -10 C.",
   "pick": {
     "make": "Rab",
     "model": "Ascent -12C/10F, Regular",
@@ -36,7 +36,7 @@
   },
   "location": {
     "zone": "camper_cabover",
-    "notes": "Stays packed inside the closed tent."
+    "notes": "On the cabover queen bed (1956 x 1829 mm), zipped together as a double; stuffed in a storage sack under the dinette in summer."
   },
   "install_notes": "Choose Regular width and zip two together as a double; Wide bags overlap the children's bags on a 196-211 cm bed. In summer, use the 3/4 zip open or the liner alone as a sheet.",
   "runner_up": {

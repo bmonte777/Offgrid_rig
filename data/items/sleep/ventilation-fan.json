@@ -5,8 +5,8 @@
   "name": "12 V gimbal fan",
   "quantity": 2,
   "priority": "recommended",
-  "purpose": "A quiet, low-power fan: one hard-wired in the canopy and one on a plug-in lead clipped inside the tent. Moving air is the cheapest cooling and also reduces condensation.",
-  "why_this_one": "It draws only 0.12-0.35 A and weighs 1.25 kg, against hundreds of watts for air conditioning. A roof vent fan is impractical with the tent sitting on the canopy roof.",
+  "purpose": "A quiet, low-power fan: one hard-wired at the cabover bed and one on a plug-in lead at the dinette. Moving air is the cheapest cooling and also reduces condensation.",
+  "why_this_one": "It draws only 0.12-0.35 A and weighs 1.25 kg, against hundreds of watts for air conditioning. The camper's roof vent extracts hot air; these fans move it across the beds.",
   "pick": {
     "make": "Caframo (SEEKR)",
     "model": "Sirocco II 12/24 V gimbal fan",
@@ -32,9 +32,9 @@
   },
   "location": {
     "zone": "camper_cabover",
-    "notes": "One fan hard-wired in the canopy; one on a plug-in lead clipped inside the tent."
+    "notes": "One hard-wired at the head of the cabover bed; one on a plug-in lead clipped at the dinette or galley."
   },
-  "install_notes": "Park with the awning shading the canopy side and the tent catching the night breeze; keep mesh windows open. A tent fan also helps the heater's dry air circulate.",
+  "install_notes": "The camper's roof vent pulls hot air out; these fans move air across the beds. Park with the awning shading the sunny side and leave the window screens open at night. In winter a fan helps the heater's warm air reach the cabover.",
   "runner_up": {
     "make": null,
     "model": null,

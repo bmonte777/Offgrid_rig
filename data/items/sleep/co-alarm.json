@@ -2,19 +2,19 @@
   "id": "co-alarm",
   "category": "sleep",
   "subcategory": "Heating",
-  "name": "Carbon monoxide alarm",
-  "quantity": 2,
+  "name": "Carbon monoxide alarm, second bed",
+  "quantity": 1,
   "priority": "essential",
-  "purpose": "A battery CO alarm in the tent and one in the canopy whenever the petrol heater runs.",
-  "why_this_one": "Any combustion heater needs one; the notes call it a must-carry item. No specific product was sourced.",
+  "purpose": "A battery CO alarm at the dinette bed, where the children sleep. With a diesel heater, an LPG hob and a water heater in a small camper, every bed gets its own alarm.",
+  "why_this_one": "Same unit as the comms CO alarm at the cabover bed (sealed 10-year battery, EN 50291), so one test routine covers both and no spare batteries are needed.",
   "pick": {
-    "make": null,
-    "model": null,
+    "make": "Ei Electronics",
+    "model": "Ei208D CO alarm",
     "part_number": null,
-    "price_eur": null,
-    "price_basis": null,
-    "price_source": null,
-    "weight_kg": null,
+    "price_eur": 35.96,
+    "price_basis": "incl_vat",
+    "price_source": "heise Preisvergleich (as comms/smoke-co-alarms)",
+    "weight_kg": 0.2,
     "dimensions_mm": null,
     "power": {
       "voltage_v": null,
@@ -23,14 +23,17 @@
       "draw_w": null,
       "daily_wh": null
     },
-    "specs": {},
+    "specs": {
+      "battery": "sealed 10 years",
+      "weight_note": "0.2 kg estimate"
+    },
     "eu_availability": null
   },
   "location": {
-    "zone": "camper_cabover",
-    "notes": "One in the tent, one in the canopy."
+    "zone": "camper_front",
+    "notes": "On the wall by the dinette bed at head height, away from the heater outlet. The comms Ei208D sits at the cabover bed and the Thitronik CO sensor near the ceiling."
   },
-  "install_notes": "Pick a unit with a long-life battery and test it before each trip. Place away from the heater's warm-air outlet.",
+  "install_notes": "Test it before each trip. Keep it at least 1 m from the heater outlet and the hob. Replace the unit at its end-of-life signal.",
   "runner_up": {
     "make": null,
     "model": null,
@@ -38,12 +41,12 @@
     "weight_kg": null,
     "why": null
   },
-  "confidence": "estimate",
+  "confidence": "partly_sourced",
   "gaps": [
-    "No product, price or weight sourced; recommended in the notes but not researched.",
-    "Runner-up left null."
+    "Weight is an estimate."
   ],
   "sources": [
-    "Overland Europe article (recommendation only)"
+    "heise Preisvergleich",
+    "comms/smoke-co-alarms item"
   ]
 }

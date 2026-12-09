@@ -23,15 +23,15 @@ CAT = ROOT / "power" / "_category.json"
 SEASON = {
     "camper-fridge": (1.0, 0.5, "daily_wh is an estimated summer figure; winter about half in a cool camper (assumed)"),
     "fridge-freezer": (1.0, 0.5, "daily_wh is the 32 C ambient figure; winter about half in a cool camper (assumed)"),
-    "petrol-air-heater": (0.0, 1.0, "winter only"),
+    "diesel-air-heater": (0.0, 1.0, "winter only"),
     "heated-blanket": (0.0, 1.0, "winter only"),
     "ventilation-fan": (1.0, 0.0, "summer only"),
 }
 
 # Loads with no item daily_wh yet. draw_from = item whose draw_w x quantity sets the watts.
 ASSUMED = [
-    {"consumer": "Camper LED lighting", "draw_from": "canopy-light-strip", "hours": (3, 6),
-     "basis": "light strips' draw_w x 3 h summer, 6 h winter (hours assumed)"},
+    {"consumer": "Camper LED lighting (factory LEDs + white/red strips)", "summer": 45, "winter": 90,
+     "basis": "about 15 W of factory LEDs and strips x 3 h summer, 6 h winter (assumed; factory LED draw not published)"},
     {"consumer": "Water pump (camper factory)", "summer": 20, "winter": 20, "basis": "about 60 W x 20 min with short inside showers (assumed)"},
     {"consumer": "Phones x4, tablets x2, camera batteries", "summer": 160, "winter": 160,
      "basis": "about 160 Wh incl. conversion losses (assumed)"},

@@ -5,7 +5,7 @@
   "name": "Sand-free ground mat",
   "quantity": 1,
   "priority": "optional",
-  "purpose": "A woven mat that lets sand fall through and keeps it out of the tent and bedding. It goes under the ladder and awning entry.",
+  "purpose": "A woven mat that lets sand fall through, laid in front of the camper door so less sand reaches the floor and the bedding.",
   "why_this_one": "A 2.44 m mat keeps the entry clean for about 2.5 kg. The small size is lighter if weight is tight.",
   "pick": {
     "make": "CGear",
@@ -29,8 +29,8 @@
     "eu_availability": "Importer listings only; no authorised EU retailer found"
   },
   "location": {
-    "zone": "carried",
-    "notes": "Under the ladder and awning entry."
+    "zone": "awning_side",
+    "notes": "Under the awning in front of the entry door, so less sand and mud come inside."
   },
   "install_notes": "A lighter Sandlite version exists but was not sourced.",
   "runner_up": {

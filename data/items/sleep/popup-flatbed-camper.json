@@ -6,7 +6,7 @@
   "quantity": 1,
   "priority": "essential",
   "purpose": "The family's home on the truck: an aluminium-framed camper bolted to the flatbed tray, with a roof that lifts for standing room and a cabover bed over the cab. It carries the beds, kitchen, water, heater and house electrics, so camp is set up in minutes and the rig stays as low as a truck when driving.",
-  "why_this_one": "Four Wheel Campers is the reference maker for pop-up flatbed campers, and the Hawk Flatbed is its model sized for full-size trucks with a 6.5 ft bed: the shortest full-size unit, sleeping 3-4 at 612 kg dry. Its option sheet covers every must-have except a diesel heater: inside shower, cassette toilet, compressor fridge, Truma furnace and roof solar. No EU-built pop-up flatbed camper with these features was found, and FWC has a German dealer.",
+  "why_this_one": "Four Wheel Campers is the reference maker for pop-up flatbed campers, and the Hawk Flatbed is its model sized for full-size trucks with a 6.5 ft bed: the shortest full-size unit, sleeping 3-4 at 612 kg dry. Its option sheet covers inside shower, cassette toilet, compressor fridge, Truma furnace, awning and roof solar; the diesel heater is added aftermarket. No EU-built pop-up flatbed camper with these features was found, and FWC has a German dealer.",
   "pick": {
     "make": "Four Wheel Campers",
     "model": "Hawk Flatbed",
@@ -37,7 +37,7 @@
       "roof_solar": "Pre-wired for solar. Factory roof options on the Hawk+ sheet: 250 W or 500 W (4 x 125 W), plus a 130 W portable panel. Free roof area for extra panels not stated; the pop-up lid carries the panels.",
       "battery_bay": "One lithium house battery standard; 2 to 5 batteries optional with a Redarc Manager Alpha 75 (Hawk+ sheet). Battery Ah and bay size not stated.",
       "inverter": "Option, USD 2,350 (Hawk+ sheet)",
-      "heater": "Truma furnace option, USD 2,300 (Hawk+ sheet). Truma furnaces burn LPG; no diesel heater is offered.",
+      "heater": "Truma furnace option, USD 2,300 (Hawk+ sheet), LPG. No diesel heater is offered; Task 7 picks an aftermarket Webasto Air Top Pro 25 diesel heater with its own tank (sleep/diesel-air-heater), with the Truma as runner-up.",
       "lpg": "2 x 10 lb (2.5 US gal, about 9 kg of propane) bottles in a vented locker (Hawk sheet Rev FEB26)",
       "fresh_water_l": 76,
       "fresh_water_note": "20 US gal (Hawk Flatbed sheet Rev 11.16.26)",
@@ -45,11 +45,12 @@
       "kitchen": "Flush-mount 2-burner propane hob and sink with electric pump (Hawk sheet Rev FEB26; assumed the same on the Hawk Flatbed). Portable 2-burner induction stove option USD 475, needs the inverter (Hawk+ Flatbed sheet).",
       "fridge": "65 L compressor fridge/freezer (AC/DC) standard on the Hawk+ Flatbed; 85 L (USD 370) and 130 L (USD 580) upgrades; make not stated (FWC manuals cover Dometic, Isotherm and Engel). Task 6 picks the 85 L upgrade; Hawk Flatbed fit not confirmed.",
       "shower_toilet": "Hawk+ sheet options: Truma water heater with outside and inside shower USD 2,750; with shower and toilet USD 4,410; built-in cassette toilet USD 2,250. Availability on the Hawk Flatbed not confirmed.",
-      "insulation": "Insulated aluminium walls and roof on an aluminium frame; quilted thermal pack for the soft walls USD 1,075-1,400 (Hawk+ sheet). No 4-season rating published.",
-      "as_optioned_estimate_usd": 50385,
-      "as_optioned_estimate_eur": 46455,
-      "as_optioned_note": "Estimate: base USD 43,675 plus Truma furnace 2,300 and water heater with inside shower and toilet 4,410 (Hawk+ prices). Solar, extra batteries and inverter (about USD 7,400 more) belong to the power task. The 85 L fridge upgrade (USD 370) is priced in food/camper-fridge.",
-      "eu_dealer": "Wohnkabinencenter GmbH, Germany (FWC showroom listing)"
+      "insulation": "Insulated aluminium walls and roof on an aluminium frame; quilted thermal pack for the soft walls USD 1,075-1,400 (Hawk+ sheet; sleep/thermal-pack). No 4-season rating published.",
+      "as_optioned_estimate_usd": 48085,
+      "as_optioned_estimate_eur": 44334,
+      "as_optioned_note": "Estimate: base USD 43,675 plus water heater with inside shower and toilet 4,410 (Hawk+ prices). The heater is an aftermarket diesel (sleep/diesel-air-heater). Solar, extra batteries and inverter (about USD 7,400 more) belong to the power task; the 85 L fridge (food/camper-fridge), thermal pack and awning (sleep) are priced in their own items.",
+      "eu_dealer": "Wohnkabinencenter GmbH, Germany (FWC showroom listing)",
+      "awning": "8 ft side awning with light USD 1,575; Eezi-Awn Bat 270 USD 2,695 (FWC base model price sheet; sleep/awning)."
     },
     "eu_availability": "US maker; German FWC dealer Wohnkabinencenter GmbH lists models on display. EU price not found."
   },
@@ -57,7 +58,7 @@
     "zone": "camper_body",
     "notes": "Bolted to the flatbed tray through the camper's floor tie-downs, with the cabover over the cab roof."
   },
-  "install_notes": "Needs a flatbed tray with a flat deck at least as long as the 2,388 mm floor, or a tray built to that length; on the 5.5 ft Tundra this puts about 0.5 m of camper behind the stock tail and more weight behind the rear axle, so plan the suspension for it. The camper is fixed to the tray at its floor tie-down points; the tray maker drills or T-slots to suit. Keep at least the cab-roof clearance FWC specifies under the cabover with the suspension compressed. Run a 12 V charge feed from the truck (DC-DC charger) and an LPG locker vent to the outside. The factory heater option is an LPG Truma furnace; a diesel or petrol air heater must be fitted aftermarket, and the Tundra is petrol, so a diesel heater needs its own small tank.",
+  "install_notes": "Needs a flatbed tray with a flat deck at least as long as the 2,388 mm floor, or a tray built to that length; on the 5.5 ft Tundra this puts about 0.5 m of camper behind the stock tail and more weight behind the rear axle, so plan the suspension for it. The camper is fixed to the tray at its floor tie-down points; the tray maker drills or T-slots to suit. Keep at least the cab-roof clearance FWC specifies under the cabover with the suspension compressed. Run a 12 V charge feed from the truck (DC-DC charger) and an LPG locker vent to the outside. The factory heater option is an LPG Truma furnace; the picked diesel air heater is fitted aftermarket with its own small tank under the tray, since the Tundra is petrol.",
   "runner_up": {
     "make": "Four Wheel Campers",
     "model": "Hawk+ Flatbed",
@@ -68,10 +69,10 @@
   "page": {
     "subtitle": "Pop-up flatbed camper, sleeps 3-4",
     "purpose": "The family's home on the truck: a camper bolted to the flatbed tray, with a lifting roof for standing room and a bed over the cab. It holds the beds, kitchen, water, heater and house electrics, and drives as low as a truck.",
-    "why_this_one": "Four Wheel Campers leads pop-up flatbed campers, and the Hawk Flatbed is its unit for full-size trucks with a 6.5 ft bed: the shortest full-size model, sleeping 3-4 at 612 kg dry. Its options cover inside shower, cassette toilet, fridge, Truma furnace and roof solar. No EU-built equal was found; FWC has a German dealer.",
-    "install": "Bolts to the tray at its floor tie-downs, cabover over the cab roof. The tray deck must match the 2,388 mm floor, which leaves about 0.5 m behind the stock tail on a 5.5 ft Tundra, so plan the suspension for it. Feed 12 V from the truck through a DC-DC charger. The factory heater is an LPG Truma; a diesel heater is aftermarket and needs its own tank on this petrol truck.",
+    "why_this_one": "Four Wheel Campers leads pop-up flatbed campers, and the Hawk Flatbed is its unit for full-size trucks with a 6.5 ft bed: the shortest full-size model, sleeping 3-4 at 612 kg dry. Its options cover inside shower, cassette toilet, fridge, roof solar and an awning. No EU-built equal was found; FWC has a German dealer.",
+    "install": "Bolts to the tray at its floor tie-downs, cabover over the cab roof. The tray deck must match the 2,388 mm floor, which leaves about 0.5 m behind the stock tail on a 5.5 ft Tundra, so plan the suspension for it. Feed 12 V from the truck through a DC-DC charger. The diesel heater is fitted aftermarket with its own tank, as this truck runs on petrol.",
     "runner_up": "Four Wheel Campers Hawk+ Flatbed, €42,407, 854 kg. Choose it on a truck with a 7 ft tray: more floor, a 151 L tank and every option confirmed, at 242 kg more.",
-    "data_note": "Base shell, converted from USD 43,675. With furnace, inside shower and toilet about €46,500 before shipping and import. Option prices are from the Hawk+ sheet.",
+    "data_note": "Base shell, converted from USD 43,675. With inside shower and toilet about €44,300 before shipping and import; heater, awning, thermal pack and fridge upgrade are priced on their own pages. Option prices are from the Hawk+ sheet.",
     "specs": [
       {
         "label": "Weight",
@@ -100,8 +101,8 @@
       },
       {
         "label": "Heater",
-        "value": "Truma, LPG",
-        "note": "factory option"
+        "value": "Diesel, own tank",
+        "note": "aftermarket; Truma LPG is the factory option"
       },
       {
         "label": "Solar",
@@ -116,7 +117,7 @@
     "Inside shower, cassette toilet and fridge availability on the Hawk Flatbed (not the Hawk+) not confirmed.",
     "Grey water tank, battery Ah, fridge make (85 L unit) and roof area for extra solar not stated.",
     "EU price and delivered cost through the German dealer not found.",
-    "No factory diesel heater: choose between the Truma LPG furnace and an aftermarket diesel or petrol air heater.",
+    "No factory diesel heater: an aftermarket diesel heater with its own tank is picked (Task 7); floor pass-throughs need a dealer check.",
     "Tray length and rear overhang on a 5.5 ft Tundra need a fit check with FWC and the tray maker."
   ],
   "sources": [

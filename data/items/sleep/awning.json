@@ -2,63 +2,58 @@
   "id": "awning",
   "category": "sleep",
   "subcategory": "Awning",
-  "name": "Side awning, 270 degree (2.6 m)",
+  "name": "Side awning, 8 ft with light (camper factory option)",
   "quantity": 1,
   "priority": "recommended",
-  "purpose": "A freestanding quarter-circle awning that gives 10 square metres of shade and a wet-weather living and kitchen area beside the truck. One person can set it up.",
-  "why_this_one": "It is the lightest of the strong 270 awnings (24 kg), has a silver sun-reflective coating that helps in hot weather, and is available from an Iberian dealer in EUR. Alu-Cab brackets fit the canopy load bars.",
+  "purpose": "A roll-out awning along the camper's pop-up roof edge over the entry door. It gives shade and a dry place to cook, eat and take boots off, with a built-in light for the evenings.",
+  "why_this_one": "Four Wheel Campers fits it to the roof lid with brackets made for it, so it works with the pop-up roof and keeps the door side covered. It is the simplest and lightest way to shade the outside kitchen, which cooks on the door side under the awning.",
   "pick": {
-    "make": "Alu-Cab",
-    "model": "270 Shadow Awning 2.6 m (AWN-LHS / AWN-RHS)",
+    "make": "Four Wheel Campers",
+    "model": "8' side awning with light (option)",
     "part_number": null,
-    "price_eur": 1707.0,
-    "price_basis": "incl_vat",
-    "price_source": "Sahara4x4 (Spain, 21 % VAT); EUR 1,410.74 ex VAT",
-    "weight_kg": 24,
+    "price_eur": 1452.15,
+    "price_basis": "converted_usd",
+    "price_source": "FWC base model price sheet (dealer copy, date not stated): USD 1,575, converted at 0.922",
+    "weight_kg": null,
     "dimensions_mm": null,
     "power": {
-      "voltage_v": null,
+      "voltage_v": 12,
       "capacity_wh": null,
       "output_w": null,
       "draw_w": null,
       "daily_wh": null
     },
     "specs": {
-      "shade_m2": 10,
-      "closed_length_mm": 2600,
-      "fabric": "315 gsm polyester, acrylic resin, silver reflective, mould resistant",
-      "setup": "one person",
-      "versions": "left-hand and right-hand",
-      "storm_kit_eur": 96.8,
-      "gutter_kit_eur": 138.0,
-      "lighter_2m_version": "2.0 m Shadow: 18.5 kg, 6.1 m2 shade, closed length 2000 mm"
+      "length_mm": "about 2440 (8 ft)",
+      "side": "entry-door side (curb side on FWC photos)",
+      "light": "built-in LED light (white)",
+      "make_of_awning": null,
+      "factory_270_option": "Eezi-Awn Bat 270 degree awning with light, USD 2,695 (same price sheet)"
     },
-    "eu_availability": "Sahara4x4 (Spain)"
+    "eu_availability": "Ordered with the camper through the FWC dealer (Wohnkabinencenter GmbH, Germany)"
   },
   "location": {
     "zone": "awning_side",
-    "notes": "Along one side of the canopy and tent, bracketed to the load bars or the canopy side; the 2.6 m length overhangs the 5.5 ft canopy."
+    "notes": "Along the pop-up roof edge on the entry-door side, over the door and the outside kitchen."
   },
-  "install_notes": "Bracket to the load bars or tent; put the awning on the side opposite other heavy side-mounted items. Pole and guy it in wind even though it is freestanding; no wind rating is published for the Shadow. Add the storm kit.",
+  "install_notes": "Order it with the camper. Peg and guy the legs in any wind and roll it in before leaving camp or when gusts build. Tilt one end down in rain so water runs off instead of pooling. The awning light is white: use the red strip by the door on astro nights. Roll it in before lowering the roof.",
   "runner_up": {
-    "make": "Darche",
-    "model": "Eclipse 270 Freestanding LED G3",
-    "price_eur": null,
-    "weight_kg": 26,
-    "why": "Choose it for a published freestanding wind rating (30 km/h) and integrated LED lighting. For less weight, take Alu-Cab's own 2 m Shadow (18.5 kg, 6.1 m2) and give up 3.9 m2 of shade. The Bush Company 270 XT MAX is strongest but 33.5 kg."
+    "make": "Alu-Cab",
+    "model": "270 Shadow Awning 2.6 m (AWN-LHS / AWN-RHS)",
+    "price_eur": 1707.0,
+    "weight_kg": 24,
+    "why": "Choose it for about 10 m2 of freestanding shade wrapping round the side and rear, plus Alu-Cab's side walls. It needs custom brackets on the camper body or tray. FWC's own Eezi-Awn Bat 270 (USD 2,695) is the factory-fitted wraparound."
   },
   "confidence": "partly_sourced",
   "gaps": [
-    "Weight of mounting brackets not found.",
-    "No wind rating published for the Shadow.",
-    "No EU price for the Darche runner-up.",
-    "Overhang beyond the 5.5 ft canopy needs checking on the real truck."
+    "Awning make, weight, projection and wind rating not published; price from an undated dealer copy of the base-model price sheet.",
+    "Hawk Flatbed fit of the 8 ft awning assumed from FWC photos of the Hawk+ Flatbed.",
+    "Alu-Cab runner-up brackets for a pop-up camper not available off the shelf."
   ],
   "sources": [
+    "FWC base model price sheet (cdn.shopify.com/s/files/1/0735/4605/files/Base_Model_FWC_Price_Sheet.pdf)",
+    "FWC Hawk+ Flatbed spec sheet photo",
     "Alu-Cab 270 Shadow page",
-    "Sahara4x4",
-    "Darche",
-    "BCF",
-    "4X4 Australia"
+    "Sahara4x4"
   ]
 }

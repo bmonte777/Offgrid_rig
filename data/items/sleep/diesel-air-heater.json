@@ -1,0 +1,69 @@
+{
+  "id": "diesel-air-heater",
+  "category": "sleep",
+  "subcategory": "Heating",
+  "name": "Diesel air heater with its own tank (Webasto Air Top Pro 25 kit)",
+  "quantity": 1,
+  "priority": "recommended",
+  "purpose": "A fixed, externally vented heater that burns diesel from its own small tank and blows dry warm air into the camper. It keeps the family warm through cold nights in the Serra da Estrela or the Alps without using the cooking gas.",
+  "why_this_one": "A night of heat costs about 1-1.5 L of diesel, against roughly 1.6 kg of propane for the Truma furnace, so a month of cold nights fits in a 10 L tank and a jerrycan instead of four extra gas cylinders. With its own tank the camper stays self-contained and the hybrid Tundra's pressurised petrol tank is never tapped. The Pro 25 is Webasto's current air heater: 2.5 kW boost, altitude compensation to 5,500 m and dry heat that keeps condensation down.",
+  "pick": {
+    "make": "Webasto",
+    "model": "Air Top Pro 25 Diesel 12 V kit with MultiControl",
+    "part_number": null,
+    "price_eur": 1123.6,
+    "price_basis": "converted_gbp",
+    "price_source": "Butler Technik UK GBP 795 ex VAT / GBP 954 inc VAT (rotary-control kit GBP 755 ex VAT); EUR is GBP 795 + 23 % Portuguese VAT at 1.149, the rate used for the petrol kit; import extra",
+    "weight_kg": 2.95,
+    "dimensions_mm": "321 x 127 x 124",
+    "power": {
+      "voltage_v": 12,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": 20.1,
+      "daily_wh": 160
+    },
+    "specs": {
+      "heat_output_kw": "0.7-2.0 control range, 2.5 boost (boost limited to 6 h)",
+      "diesel_fuel_l_per_h": "0.09-0.30 (Webasto RV catalogue 2026-27, diesel column)",
+      "power_w": "about 3-20 (petrol column 3.3-20.1; diesel column assumed similar) plus a start-up glow-plug peak",
+      "daily_wh_basis": "upper bound for an 8 h night at 20 W; real use with thermostat cycling is lower",
+      "hot_air_flow_m3_h": 100,
+      "operating_temp_c": "-40 to +40",
+      "altitude": "automatic to 5,500 m, full output to 3,000 m",
+      "fuel": "diesel (EN 590) or HVO",
+      "fuel_per_8h_night_l": "0.7-2.4 calculated; about 1-1.5 realistic at -10 C",
+      "fuel_per_30_cold_nights_l": "30-45",
+      "tank": "Separate heater tank, about 10 L, not in the kit (make, price and weight not sourced): about a week of cold nights; refill from a 20 L diesel jerrycan kept apart from the truck's petrol cans",
+      "kit_contents": "Heater with harness, dosing pump, base seal, fuel hose, flexible stainless exhaust, exhaust silencer, combustion-air pipe, intake silencer, pump bracket, mounting material (as the petrol kit; diesel kit list not checked)"
+    },
+    "eu_availability": "Butler Technik (UK, EU delivery selectable); Webasto RV dealers in the EU; no EU-mainland shop price found"
+  },
+  "location": {
+    "zone": "camper_front",
+    "notes": "Heater under the front dinette seat beside the battery bay, blowing warm air at floor level; exhaust and combustion air through the camper floor and tray; 10 L tank and dosing pump in an under-tray box (tray_boxes)."
+  },
+  "install_notes": "Not offered by FWC: fit it after delivery, or ask the German dealer to fit it before handover. Mount the heater low under the dinette seat and run exhaust and combustion air down through the camper floor and the tray deck, with the exhaust pointing away from the entry door and the awning side. The tank and dosing pump go in a vented under-tray box with a filler reachable from outside; use quick-release fuel and 12 V couplings at the camper floor so the camper can still come off the tray. One 60 mm outlet at the dinette heats the lower body; a second insulated hose up to the cabover is optional. Give make-up air through a cracked window or the roof vent and keep the heater intake away from the outlets. Run a CO alarm at each bed. Run the heater 20-30 minutes before folding the roof down to dry the soft walls. Fire it on boost for 15-20 minutes once a month, also in summer, to keep the burner clean. Installed weight with tank, ducting and 10 L of diesel is roughly 15 kg (estimate).",
+  "runner_up": {
+    "make": "Four Wheel Campers",
+    "model": "Truma LPG furnace (factory option)",
+    "price_eur": 2120.6,
+    "weight_kg": null,
+    "why": "Choose it for factory fit, a wall thermostat and no third fuel: it suits short and mild trips. At about 0.2 kg of propane an hour it uses the kitchen gas fast on long cold stays. The petrol Webasto Air Top Pro 25 on the truck tank is the option if the installer can tap the hybrid tank."
+  },
+  "confidence": "partly_sourced",
+  "gaps": [
+    "No EU mainland shop price; EUR figure is a calculation from a UK price, import extra.",
+    "Diesel power-draw column not confirmed; the petrol figure (3.3-20.1 W) is used.",
+    "Separate 10 L tank: make, price and weight not sourced.",
+    "Floor pass-through positions on the Hawk Flatbed (dinette seat base, tray deck) need checking with the dealer.",
+    "Truma runner-up: model, output, gas use and weight not published by FWC (gas use is the Truma class figure)."
+  ],
+  "sources": [
+    "Webasto Air Top Pro 25 page",
+    "Webasto RV Catalog 2026-27",
+    "Butler Technik",
+    "promobil (Dec 2026)",
+    "FWC Hawk+ Flatbed option sheet (Truma furnace USD 2,300)"
+  ]
+}

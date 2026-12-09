@@ -1,12 +1,12 @@
 {
-  "id": "canopy-light-strip",
+  "id": "light-strip-white-red",
   "category": "sleep",
   "subcategory": "Lighting",
   "name": "12 V white/red strip light",
-  "quantity": 5,
+  "quantity": 3,
   "priority": "recommended",
-  "purpose": "Fixed lights with a switch that picks white or red. Red can be selected before any white comes on, so night vision and astrophotography are not spoiled.",
-  "why_this_one": "It is the only true 12 V white plus red fixture from an EU-available brand; popular tri-colour strips are white/orange with no red. At 75 g and under 3 W each, five weigh about 0.4 kg and draw under 1.2 A.",
+  "purpose": "Switchable white and red 12 V strip lights added to the camper's factory LEDs. Red light keeps night vision for astrophotography and lets the children sleep while adults move about.",
+  "why_this_one": "It is the only true 12 V white plus red fixture from an EU-available brand; popular tri-colour strips are white/orange with no red. At 75 g and under 3 W each, three weigh about 0.23 kg and draw under 0.75 A.",
   "pick": {
     "make": "Hella marine",
     "model": "Surface Mount Strip Lamp with switch, White & Red, 12 V",
@@ -34,10 +34,10 @@
     "eu_availability": "Marine chandlers; Irish retailer price from snippet"
   },
   "location": {
-    "zone": "camper_wall_left",
-    "notes": "Suggested: two inside the canopy, one over the tailgate, two under the awning side."
+    "zone": "camper_wall_right",
+    "notes": "One over the cabover bed, one over the galley, one outside by the entry door under the awning."
   },
-  "install_notes": "Each strip's switch picks white or red. Hella advises against its dimmer on this dual-colour series, so brightness is set by how many strips are on. The Skycamp 4.0's built-in red channel covers the tent.",
+  "install_notes": "Each strip's switch picks white or red. Hella advises against its dimmer on this dual-colour series. Wire them to the added switch panel circuit; the camper's factory LEDs (white) and the awning light stay on their own switches.",
   "runner_up": {
     "make": null,
     "model": "Separate single-colour red 12 V strip on its own PWM dimmer (no product sourced)",
@@ -49,8 +49,8 @@
   "gaps": [
     "Price is from a search snippet (SKU shown without -001 suffix); no German or Portuguese marine-shop price.",
     "Length and red-mode output not captured.",
-    "Whether the Contour canopy's three built-in lights have a red mode is unknown.",
-    "Runner-up has no product."
+    "Runner-up has no product.",
+    "Whether the camper's factory LEDs have a red mode is not published."
   ],
   "sources": [
     "Hella marine",

@@ -4,9 +4,9 @@
   "subcategory": "Awning",
   "name": "Awning side wall kit",
   "quantity": 1,
-  "priority": "recommended",
+  "priority": "optional",
   "purpose": "Zip-on walls with three windows and a door that turn the awning into an enclosed room. It doubles as a wet-weather kitchen and living space.",
-  "why_this_one": "A walled 270 awning replaces a separate family ground tent for a similar weight and is the maker's own kit for the chosen awning. It gives rain and wind shelter, but not insect protection on its own.",
+  "why_this_one": "The maker's own wall kit for the Alu-Cab 270 runner-up awning: it turns the awning into a walled room for rain and wind. It gives no insect protection on its own, and it does not fit the FWC factory awning.",
   "pick": {
     "make": "Alu-Cab",
     "model": "270 Shadow side wall kit",
@@ -31,15 +31,15 @@
   },
   "location": {
     "zone": "awning_side",
-    "notes": "Hangs from the awning arms along the open sides."
+    "notes": "Only with the Alu-Cab 270 runner-up awning: hangs from its arms along the open sides."
   },
-  "install_notes": "Alu-Cab's page also shows 0.66 kg, apparently an error; 15.2 kg is the confirmed figure. Not stated whether windows and door have insect mesh.",
+  "install_notes": "Fits only the Alu-Cab 270 Shadow (the awning runner-up), not the FWC factory awning. Alu-Cab's page also shows 0.66 kg, apparently an error; 15.2 kg is the confirmed figure. Not stated whether windows and door have insect mesh.",
   "runner_up": {
     "make": "Thule",
     "model": "Awning walls (for Approach 2 L tent only)",
     "price_eur": 499.95,
     "weight_kg": null,
-    "why": "Only relevant with the Thule tent, whose awning walls attach to the tent itself; not usable with the Alu-Cab awning."
+    "why": "Only relevant with the Thule tent the old plan used; listed for reference. With the FWC awning, the mosquito net is the walled option."
   },
   "confidence": "sourced",
   "gaps": [

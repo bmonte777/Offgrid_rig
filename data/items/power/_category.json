@@ -23,8 +23,8 @@
           "basis": "item daily_wh 160; same all year"
         },
         {
-          "consumer": "Petrol air heater (Webasto Air Top Pro 25 kit)",
-          "item": "sleep/petrol-air-heater",
+          "consumer": "Diesel air heater with its own tank (Webasto Air Top Pro 25 kit)",
+          "item": "sleep/diesel-air-heater",
           "priority": "recommended",
           "summer": 0,
           "winter": 160,
@@ -71,10 +71,10 @@
           "basis": "item daily_wh 3; same all year"
         },
         {
-          "consumer": "Camper LED lighting",
-          "item": "sleep/canopy-light-strip",
+          "consumer": "Camper LED lighting (factory LEDs + white/red strips)",
+          "item": null,
           "priority": "assumed",
-          "basis": "15 W light strips' draw_w x 3 h summer, 6 h winter (hours assumed)",
+          "basis": "about 15 W of factory LEDs and strips x 3 h summer, 6 h winter (assumed; factory LED draw not published)",
           "summer": 45,
           "winter": 90
         },
@@ -279,7 +279,7 @@
     "Is the optional winter gap-filler wanted (second folding panel first, then the EFOY at about EUR 5,200 or the Honda EU10i at about EUR 880-970)? The second folding panel also needs its own controller or a larger portable MPPT.",
     "Is the Cerbo and touch screen worth EUR 546 and 0.7 kg, or is the shunt and phone app enough?",
     "Can a dealer or Techstream subscription confirm the i-FORCE MAX 12 V DC-DC converter rating, or should the 30/40/50 A commissioning test be done on the truck?",
-    "Heater choice (Task 7): the Truma LPG furnace or a petrol/diesel air heater; the petrol-air-heater item's 160 Wh/day sets the winter row.",
+    "Heater (Task 7): a Webasto Air Top Pro 25 diesel heater with its own tank is the pick; its 160 Wh/day sets the winter row (upper bound, 20 W x 8 h).",
     "The lighting, pump, phone and laptop rows and the 100 W astro night are assumptions until those items carry daily_wh; rerun tools/energy_budget.py --write when they do.",
     "Where will the order be placed for the items not confirmed in Portugal, and are German prices (19 % VAT) acceptable against Portuguese 23 % VAT?"
   ],

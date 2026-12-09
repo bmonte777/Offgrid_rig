@@ -35,9 +35,9 @@
   },
   "location": {
     "zone": "carried",
-    "notes": "Stowed in the canopy only if carried."
+    "notes": "Only if carried: in an under-tray box, run inside the camper on hot nights with the roof up."
   },
-  "install_notes": "Not wired into the truck. It would need a large battery or solar system, and a thin-walled roof tent leaks cooling quickly. Treat as not carried by default.",
+  "install_notes": "Not wired in. At about 640 W it would empty much of the 7.68 kWh bank in one night, and the soft walls leak cooling. Shade, the roof vent and fans come first; treat it as not carried by default.",
   "runner_up": {
     "make": "Zero Breeze",
     "model": "Mark 3",

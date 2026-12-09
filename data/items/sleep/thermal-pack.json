@@ -1,0 +1,52 @@
+{
+  "id": "thermal-pack",
+  "category": "sleep",
+  "subcategory": "Insulation",
+  "name": "Quilted thermal pack for the soft walls (camper factory option)",
+  "quantity": 1,
+  "priority": "recommended",
+  "purpose": "A quilted insulating liner that fastens inside the pop-up's fabric walls. It keeps heat in on frosty nights, cuts condensation on the fabric and dulls wind noise.",
+  "why_this_one": "The soft walls are the weak point of any pop-up in the cold, and FWC's own pack is cut to fit them. It lets the diesel heater cycle less, which saves fuel and battery on long winter stays.",
+  "pick": {
+    "make": "Four Wheel Campers",
+    "model": "Thermal pack (option)",
+    "part_number": null,
+    "price_eur": 1290.8,
+    "price_basis": "converted_usd",
+    "price_source": "FWC Hawk+ Flatbed option sheet: USD 1,075-1,400; the upper figure is used (which variant applies is not stated), converted at 0.922",
+    "weight_kg": null,
+    "dimensions_mm": null,
+    "power": {
+      "voltage_v": null,
+      "capacity_wh": null,
+      "output_w": null,
+      "draw_w": null,
+      "daily_wh": null
+    },
+    "specs": {
+      "price_range_usd": "1,075-1,400",
+      "fit": "inside the pop-up soft walls"
+    },
+    "eu_availability": "Ordered with the camper through the FWC dealer (Wohnkabinencenter GmbH, Germany)"
+  },
+  "location": {
+    "zone": "camper_cabover",
+    "notes": "Fastened inside the pop-up soft walls round the cabover and the raised roof; stays fitted when the roof is lowered."
+  },
+  "install_notes": "Order it with the camper. Leave it fitted from autumn to spring; in summer take it out for airflow and store it dry. Air it at midday on long wet stays.",
+  "runner_up": {
+    "make": null,
+    "model": "Reflective window covers and a door draught curtain (aftermarket)",
+    "price_eur": null,
+    "weight_kg": null,
+    "why": "Choose these alone for mild-climate use; they do nothing for the soft walls, which lose most of the heat."
+  },
+  "confidence": "partly_sourced",
+  "gaps": [
+    "Weight and the variant that fits the Hawk Flatbed not published.",
+    "No published temperature rating."
+  ],
+  "sources": [
+    "FWC Hawk+ Flatbed option sheet"
+  ]
+}

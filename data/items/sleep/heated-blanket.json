@@ -32,9 +32,9 @@
   },
   "location": {
     "zone": "camper_cabover",
-    "notes": "On the bed."
+    "notes": "On the cabover bed, plugged into a 12 V socket by the bed."
   },
-  "install_notes": "Carry at most one.",
+  "install_notes": "Use it to warm the bed before sleep, not all night, so the diesel heater can run low. Plug into a fused 12 V socket by the bed; it is not for unattended use by children.",
   "runner_up": {
     "make": "BougeRV",
     "model": "12 V heated blanket 180 x 130 cm, 48 W",
