@@ -26,5 +26,32 @@
     "awning_side":       {"label": "Awning side",               "rect": [172, 450, 390, 22]},
     "rear_hitch":        {"label": "Rear hitch",                "rect": [255, 790, 60, 25]},
     "carried":           {"label": "Carried, stowed loose",     "rect": null}
+  },
+  "overview": {
+    "_about": "Front-matter rig overview pages (tools/build_front.py). Each page crops the side view to its viewBox and puts a numbered marker per zone at markers[zone] (side-view units). far_side zones are on the camper's right (entry-door, awning) side, hidden in this left-side view, and get hollow markers. fill = zones drawn as tinted areas. Zone numbers run on across the pages in list order.",
+    "pages": {
+      "overview-outside": {"code": "0.1", "title": "Outside the camper", "viewBox": [95, 412, 1212, 484],
+        "sub": "Toyota Tundra TRD Pro CrewMax on an aluminium flatbed tray, carrying the Four Wheel Campers Hawk Flatbed pop-up camper. Numbered zones on the truck, tray, under-tray boxes and camper shell: {listed} of {total} items.",
+        "zones": ["front_bumper", "engine_bay", "roofline_front", "cab_front", "cab_rear", "underbody",
+                  "tray_deck", "tray_boxes", "tray_rear", "rear_hitch", "camper_roof",
+                  "camper_wall_left", "camper_wall_right", "awning_side"]},
+      "overview-camper": {"code": "0.2", "title": "Inside the camper", "viewBox": [140, 418, 715, 312],
+        "sub": "The camper floor (2,388 mm) sits on the tray and the cabover bed reaches over the cab roof. The dinette half holds the battery bay, water tank and heater; the galley half the kitchen, bath and entry door. {listed} of {total} items.",
+        "zones": ["camper_body", "camper_cabover", "camper_front", "camper_rear"],
+        "fill": ["camper_cabover", "camper_front", "camper_rear"]},
+      "overview-carried": {"code": "0.3", "title": "Stowed loose", "viewBox": null,
+        "sub": "Portable kit with no fixed mount: {listed} of {total} items, by category, with where each one rides. Most live in the camper cupboards or the under-tray boxes and come out at camp.",
+        "zones": ["carried"]}
+    },
+    "markers": {
+      "front_bumper": [1224, 742], "engine_bay": [1085, 668], "roofline_front": [905, 566],
+      "cab_front": [868, 690], "cab_rear": [668, 690], "underbody": [745, 832],
+      "tray_deck": [470, 713], "tray_boxes": [266, 752], "tray_rear": [148, 748],
+      "rear_hitch": [292, 812], "camper_roof": [560, 436], "camper_wall_left": [228, 640],
+      "camper_wall_right": [318, 640], "awning_side": [300, 478],
+      "camper_body": [184, 468], "camper_cabover": [640, 500], "camper_front": [464, 642],
+      "camper_rear": [270, 642]
+    },
+    "far_side": ["camper_wall_right", "awning_side"]
   }
 }

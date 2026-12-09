@@ -215,8 +215,8 @@
       "derate": "20-30 % for dirt, partial shading and parking orientation; northern Portugal and mountains in winter will be worse."
     },
     "supply_vs_demand": {
-      "summer": "Roof plus folding panel give about 3.76 kWh/day in July (about 2.6-3.0 after a 20-30 % derate) against a 1583 Wh base day and 2383 Wh astro day: covered, with room for induction cooking (about 0.7 kWh) on sunny days.",
-      "winter": "About 1.43 kWh/day in December (1.0-1.15 after derate) against a 1361 Wh base day: roughly break-even. Each astro night (+1100 Wh) draws on the 6.91 kWh usable reserve, which lasts about 2.8 astro days with no sun. Top up by driving (0.41-0.69 kWh per hour), the second folding panel (2.07 kWh/day total) or shore power (about 1.6 kWh per hour at 120 A)."
+      "summer": "Roof plus folding panel give about 3.76 kWh/day in July (about 2.6-3.0 after a 20-30 % derate) against a 1,473 Wh base day and 2,273 Wh astro day: covered, with room for induction cooking (about 0.7 kWh) on sunny days.",
+      "winter": "About 1.43 kWh/day in December (1.0-1.15 after derate) against a 1,306 Wh base day: roughly break-even. Each astro night (+1100 Wh) draws on the 6.91 kWh usable reserve, which lasts about 2.9 astro days with no sun. Top up by driving (0.41-0.69 kWh per hour), the second folding panel (2.07 kWh/day total) or shore power (about 1.6 kWh per hour at 120 A)."
     },
     "battery_capacity": {
       "nominal_kwh": 7.68,

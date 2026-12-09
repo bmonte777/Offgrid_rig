@@ -60,22 +60,30 @@ def num(v, unit, digits=1):
 
 
 # ---- truck locator ----------------------------------------------------------
-def locator(zone_id):
-    z = json.loads((CAT_DIR / "zones.json").read_text(encoding="utf-8"))
+def side_drawing(viewbox, stroke_mult=2.4, label="Truck locator"):
+    """The traced side view as an inline SVG string, cropped to viewbox [x, y, w, h]."""
     svg = (ROOT / "line-drawings/tundra_side.svg").read_text(encoding="utf-8")
     svg = re.sub(r'<rect[^>]*fill="white"/>', "", svg)
-    # thicken strokes: the drawing is shown about a quarter of its native size
-    svg = re.sub(r'stroke-width="([\d.]+)"', lambda m: f'stroke-width="{float(m[1]) * 2.4:.2f}"', svg)
+    # thicken strokes: the drawing is shown well below its native size
+    svg = re.sub(r'stroke-width="([\d.]+)"', lambda m: f'stroke-width="{float(m[1]) * stroke_mult:.2f}"', svg)
     svg = svg.replace('stroke="black"', 'stroke="#16181a"')
-    vb = " ".join(map(str, z["viewBox"]))
-    svg = re.sub(r'<svg [^>]*>', f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="{vb}" role="img" aria-label="Truck locator">', svg, count=1)
-    # a ghost is a rect [x, y, w, h] or a polygon {"points": [[x, y], ...]}
-    style = 'fill="none" stroke="#8a8f95" stroke-width="2" stroke-dasharray="7 6"'
-    ghosts = "".join(
+    vb = " ".join(map(str, viewbox))
+    return re.sub(r'<svg [^>]*>', f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="{vb}" role="img" aria-label="{label}">', svg, count=1)
+
+
+def ghost_shapes(ghosts, style):
+    """A ghost is a rect [x, y, w, h] or a polygon {"points": [[x, y], ...]}."""
+    return "".join(
         f'<polygon points="{" ".join(f"{px},{py}" for px, py in g["points"])}" stroke-linejoin="round" {style}/>'
         if isinstance(g, dict) else
         f'<rect x="{g[0]}" y="{g[1]}" width="{g[2]}" height="{g[3]}" rx="4" {style}/>'
-        for g in z["ghosts"].values())
+        for g in ghosts.values())
+
+
+def locator(zone_id):
+    z = json.loads((CAT_DIR / "zones.json").read_text(encoding="utf-8"))
+    svg = side_drawing(z["viewBox"])
+    ghosts = ghost_shapes(z["ghosts"], 'fill="none" stroke="#8a8f95" stroke-width="2" stroke-dasharray="7 6"')
     zone = z["zones"].get(zone_id, {"label": zone_id, "rect": None})
     hl = ""
     if zone["rect"]:

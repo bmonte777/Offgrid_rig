@@ -48,6 +48,25 @@ The research text stays in the item's main fields. What the page prints lives in
 ## Truck locator
 The traced side view (`line-drawings/tundra_side.svg`) cropped to the truck, with the item's `location.zone` filled in translucent orange. Zone rectangles live in `catalogue/zones.json`. Dashed ghosts show the pop-up flatbed camper (Four Wheel Campers Hawk Flatbed), its tray and the under-tray boxes; a ghost is a rect or a polygon (`{"points": [...]}`). The camper rises about 0.8 m above the cab roof and overhangs the stock tail by about 0.5 m, so the viewBox is wider and taller than the bare truck.
 
+## Front matter: rig overview and budget pages
+Built by `tools/build_front.py` (`python tools/build_front.py [page ...] --pdf --png`) into `build/pages/`. Six pages, coded `0.1`-`0.6` in the running head; final page numbers are set at PDF assembly.
+
+| Code | Page id | Content |
+|---|---|---|
+| 0.1 | `overview-outside` | Side view with the camper, tray and under-tray boxes drawn solid; numbered zones 1-14 on the truck, tray and camper shell; every item in those zones |
+| 0.2 | `overview-camper` | Camper close-up with the cabover, dinette half and galley half as tinted areas; zones 15-18 |
+| 0.3 | `overview-carried` | Zone 19, kit stowed loose: no drawing, items by category with each item's location note |
+| 0.4 | `budget-weight` | Key figures, weight by category and tier (camper split out), weight and price table, the loaded rig as one stacked bar against the GVWR line |
+| 0.5 | `budget-power` | Key figures, monthly solar (derated) against base and astro day demand, daily energy rows, battery autonomy, optional loads |
+| 0.6 | `budget-water-food` | Key figures, autonomy at a glance (days per resource, log scale), water days per fill, food and gas by trip length, hygiene consumables |
+
+- **Anatomy:** running head, a title block (h1 30 pt, subtitle), then the body. Budget pages open with a four-tile key-figure strip (the orange figure is the one to remember).
+- **Overview drawings:** the traced side view with the camper, tray and boxes painted opaque white over it, so the stock bed disappears. Markers are orange discs with white numbers; hollow discs are on the camper's far (right, entry-door and awning) side, which the left-side view hides. Marker positions, page crops and zone order live in `catalogue/zones.json` under `overview`.
+- **Zone legend:** cards in three columns, one per zone: number, zone name, tier counts, then each item as tier square, item code (mono) and short name. Tier squares follow the page tags: essential filled orange, recommended orange outline, optional grey outline. Short names drop bracketed make and model text but keep short plain notes such as "(adult)".
+- **Charts:** inline SVG drawn in millimetre units, Bahnschrift labels, Consolas figures, legends in HTML under the chart. Tier colours: essential `--acc`, recommended `#f3a77d`, optional `--rule`. Non-tier series use the greys (`--ink`, `--mute`, `#8a8f95`, `#c9ccd0`); orange marks demand or the key series.
+- **Data tables:** labels left in Bahnschrift, figures right in Consolas, 0.6 pt rule under the head and over the total row.
+- Every figure is computed from the item files, `data/plan.json` and the category budgets at build time; planning constants not held in item fields are listed and cited at the top of `tools/build_front.py`.
+
 ## Hero renders
 - File: `renders/<item-id>.jpg`, 2200 × 1324 px (186 × 112 mm at 300 dpi), sRGB, JPEG quality 92.
 - Blender 5.3, Cycles (OptiX), AgX view transform, one `.blend` per item in `blender/` (shared studio in `blender/studio.blend`).

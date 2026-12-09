@@ -36,7 +36,7 @@ The user's plan limits are the main constraint on how work is done here. On 2026
 - `data/items/<category>/<item-id>.json`: one file per gear item, the source of truth for the catalogue. Format: `data/SCHEMA.md`.
 - `line-drawings/` and `tools/`: traced Tundra drawings and the scripts that build them.
 - `reports/`: written reports (none yet).
-- `catalogue/`: page design system (`DESIGN.md`, CSS, truck locator zones). `tools/build_pages.py` builds pages into `build/` (untracked).
+- `catalogue/`: page design system (`DESIGN.md`, CSS, truck locator zones). `tools/build_pages.py` builds gear pages and `tools/build_front.py` the rig overview and budget pages into `build/` (untracked).
 - `tools/blender/`: shared studio (`studio.py`) and one model script per item; `.blend` files in `blender/`, final hero renders in `renders/<item-id>.jpg`.
 
 ## Scope rule (from the user)
