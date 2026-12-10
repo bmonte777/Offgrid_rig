@@ -1,9 +1,10 @@
-"""Deuter Starlight children's sleeping bag, hero model (item: data/items/sleep/kids-sleeping-bag.json).
+"""Deuter Starlight Down children's sleeping bag, hero model (item: data/items/sleep/kids-sleeping-bag.json).
 
-Size from one WebSearch (Deuter's own page): 160-190 x 67 x 44 cm (length by the foot zip, width, loft
-depth); packed 230 x 330-380 mm from the item. Colourways listed include reef-slateblue: shown with a
-slate-blue shell and a reef (teal) hood lining, zip and drawcords. Note: Deuter lists the Starlight with
-synthetic fill, while the item calls it "Starlight Down"; the model does not depend on the fill.
+Size 160-190 x 67 x 44 cm (length by the foot zip, shoulder width, foot width) from the sleep follow-up
+notes and Deuter's page for the plain Starlight, which shares the grow system; packed 230 x 330-380 mm
+from the item; 500 g grey duck down. Colour: shown with a slate-blue shell and a reef (teal) hood
+lining, zip and drawcords, taken from the synthetic Starlight's reef-slateblue colourway; the Starlight
+Down's own colourway was not checked (estimate).
 Shown at its middle length (about 1.75 m) and partly unrolled as asked for soft goods: the head end lies
 open with the hood and its lined opening, the foot rolled up with the length-adjust zip round it; the
 stuffed stuff sack stands in front so the packed size reads. Loft (about 11 cm lying loose) and widths are
