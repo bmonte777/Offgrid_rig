@@ -1,0 +1,62 @@
+name: Offgrid Rig app — Android
+
+# Builds the debug APK on GitHub (no JDK needed on the PC): exports the catalogue assets with
+# tools/build_app_data.py, compiles app/ and publishes OffgridRig-debug.apk to the
+# "app-latest" release, replacing the previous build.
+on:
+  push:
+    branches: [master]
+    paths: ["app/**", "tools/**", "data/**", "renders/**", "catalogue/**", ".github/workflows/android-app.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: android-app-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  RELEASE_TAG: app-latest
+
+jobs:
+  android:
+    name: Debug APK
+    runs-on: ubuntu-24.04
+    env: { GH_TOKEN: "${{ github.token }}" }
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.x" }
+      - uses: actions/setup-java@v5
+        with: { distribution: temurin, java-version: 21 }
+      - uses: gradle/actions/setup-gradle@v4
+        with: { gradle-version: "8.11.1" }
+      - name: Export catalogue assets
+        run: |
+          pip install --quiet pillow
+          python tools/build_app_data.py 2>&1 | tee export.log
+          status=${PIPESTATUS[0]}
+          if [ "$status" -ne 0 ]; then
+            msg=$(tail -40 export.log); msg="${msg//'%'/'%25'}"; msg="${msg//$'\n'/'%0A'}"
+            echo "::error title=build_app_data.py failed::$msg"; exit "$status"
+          fi
+      - name: Build debug APK
+        working-directory: app
+        run: |
+          echo "sdk.dir=${ANDROID_HOME:-$ANDROID_SDK_ROOT}" > local.properties
+          gradle assembleDebug --no-daemon --console=plain 2>&1 | tee build.log
+          status=${PIPESTATUS[0]}
+          if [ "$status" -ne 0 ]; then
+            # One annotation with the compiler errors, readable without signing in.
+            msg=$(grep -E "^e: |error:|What went wrong|FAILED" -A2 build.log | head -80); msg="${msg//'%'/'%25'}"; msg="${msg//$'\n'/'%0A'}"
+            echo "::error title=Gradle failed::$msg"; exit "$status"
+          fi
+          grep -E "^w: " build.log | head -30 || true
+      - name: Publish the APK
+        run: |
+          gh release view "$RELEASE_TAG" >/dev/null 2>&1 || \
+            gh release create "$RELEASE_TAG" --title "Offgrid Rig app — latest debug build" --latest=false \
+              --notes "Debug build of the Offgrid Rig Android app (phone and Xiaomi Pad 7). Every push replaces OffgridRig-debug.apk."
+          cp app/build/outputs/apk/debug/app-debug.apk OffgridRig-debug.apk
+          gh release upload "$RELEASE_TAG" OffgridRig-debug.apk --clobber

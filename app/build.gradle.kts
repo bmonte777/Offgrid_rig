@@ -1,0 +1,56 @@
+// Single-module build: this app/ folder is the Android application itself, so the assets that
+// tools/build_app_data.py writes to app/src/main/assets/ land in the APK unchanged.
+// Same plugin versions as the other Compose apps built on GitHub Actions (AGP 8.7.3, Kotlin 2.1.0, Gradle 8.11.1).
+plugins {
+    id("com.android.application") version "8.7.3"
+    id("org.jetbrains.kotlin.android") version "2.1.0"
+    id("org.jetbrains.kotlin.plugin.compose") version "2.1.0"
+}
+
+android {
+    namespace = "com.example.offgridrig"
+    compileSdk = 35
+
+    defaultConfig {
+        applicationId = "com.example.offgridrig"
+        minSdk = 26
+        targetSdk = 35
+        val run = (System.getenv("GITHUB_RUN_NUMBER") ?: "1").toInt()
+        versionCode = run
+        versionName = "0.2.$run"
+    }
+
+    buildTypes {
+        release {
+            isMinifyEnabled = false
+            signingConfig = signingConfigs.getByName("debug")
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_17
+        targetCompatibility = JavaVersion.VERSION_17
+    }
+    kotlinOptions {
+        jvmTarget = "17"
+    }
+    buildFeatures {
+        compose = true
+    }
+    androidResources {
+        // WebP renders are already compressed; storing them avoids a second pass
+        noCompress += listOf("webp")
+    }
+}
+
+dependencies {
+    val composeBom = platform("androidx.compose:compose-bom:2024.12.01")
+    implementation(composeBom)
+    implementation("androidx.core:core-ktx:1.15.0")
+    implementation("androidx.activity:activity-compose:1.9.3")
+    implementation("androidx.lifecycle:lifecycle-runtime-ktx:2.8.7")
+    implementation("androidx.compose.ui:ui")
+    implementation("androidx.compose.foundation:foundation")
+    implementation("androidx.compose.material3:material3")
+    implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.9.0")
+}
