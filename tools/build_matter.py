@@ -239,6 +239,32 @@ def check_card(label, ds, codes, n=None, notes=False):
     return f'<div class="zc"><div class="zh">{mk}<b>{E(label)}</b><span class="ct">{len(ds)}</span></div><ul>{lis}</ul></div>'
 
 
+def pre_trip_lists(plan):
+    """Fill-and-charge and walk-round lists for the packing checklist."""
+    fill = [
+        f"Fresh water: {bf.fmt(plan['water_l'], 1)} L (camper tank and jerrycan); bladders filled for dry legs",
+        f"Truck fuel tank full; {bf.fmt(plan['fuel_l'])} L in the fuel cans",
+        f"Heater tank: {bf.HEATER_TANK_L} L of diesel",
+        "Propane: both camper bottles and the 11 kg cylinder",
+        f"Food for {plan['food_days']} days, repacked into the boxes",
+        "House battery at 100 %; every power bank, light and tool charged",
+        "Tyre pressures set for the road, spare included",
+        "Cassette and grey water containers empty and rinsed",
+    ]
+    walk = [
+        "Roof down and latched, fabric tucked in",
+        "Roof vent, windows and hatches closed",
+        "Awning rolled and strapped",
+        "Fridge door locked, cupboards latched, loose kit stowed",
+        "Gas off at the bottles; heater off",
+        "Shore lead and fill hose packed",
+        "Under-tray boxes locked; steps and table stowed",
+        "Antennas and Starlink down or stowed",
+        "Walk round: lights, tyres, nothing left on the ground",
+    ]
+    return fill, walk
+
+
 def packing(items, codes, zones, plan, css, foot):
     by = bf.zone_items(items, codes)
     numbers = {z: k + 1 for k, z in enumerate(OUTSIDE + INSIDE + ["carried"])}
@@ -261,27 +287,7 @@ def packing(items, codes, zones, plan, css, foot):
     for d in by["carried"]:
         groups[d["category"]].append(d)
     c2 = "".join(check_card(bp.category_title(c), groups[c], codes) for c in bp.CATEGORIES if groups[c])
-    fill = [
-        f"Fresh water: {bf.fmt(plan['water_l'], 1)} L (camper tank and jerrycan); bladders filled for dry legs",
-        f"Truck fuel tank full; {bf.fmt(plan['fuel_l'])} L in the fuel cans",
-        f"Heater tank: {bf.HEATER_TANK_L} L of diesel",
-        "Propane: both camper bottles and the 11 kg cylinder",
-        f"Food for {plan['food_days']} days, repacked into the boxes",
-        "House battery at 100 %; every power bank, light and tool charged",
-        "Tyre pressures set for the road, spare included",
-        "Cassette and grey water containers empty and rinsed",
-    ]
-    walk = [
-        "Roof down and latched, fabric tucked in",
-        "Roof vent, windows and hatches closed",
-        "Awning rolled and strapped",
-        "Fridge door locked, cupboards latched, loose kit stowed",
-        "Gas off at the bottles; heater off",
-        "Shore lead and fill hose packed",
-        "Under-tray boxes locked; steps and table stowed",
-        "Antennas and Starlink down or stowed",
-        "Walk round: lights, tyres, nothing left on the ground",
-    ]
+    fill, walk = pre_trip_lists(plan)
     li = lambda xs: "".join(f'<li><span class="ck"></span><span>{E(x)}</span></li>' for x in xs)
     side = (f'<div class="zc"><div class="zh"><b>Fill and charge</b></div><ul class="plain">{li(fill)}</ul></div>'
             f'<div class="zc"><div class="zh"><b>Walk-round before driving off</b></div><ul class="plain">{li(walk)}</ul></div>')
@@ -293,6 +299,12 @@ def packing(items, codes, zones, plan, css, foot):
 
 
 # ---- maintenance -------------------------------------------------------------------
+MAINT_NOTE = ("Toyota schedule as compiled by owners from the maintenance guide of a 2023 petrol Tundra; "
+              "the hybrid figures are not confirmed, and miles are converted and rounded. The rig runs heavy on dirt, so the "
+              "severe-use intervals apply. Unmarked tasks are general practice for this kind of gear, from the item data where it "
+              "gives one: where a maker's manual differs, the manual wins. Small grey codes are the items each task covers.")
+
+
 def maintenance(items, codes, css, foot):
     m = json.loads((ROOT / "data/maintenance.json").read_text(encoding="utf-8"))
     missing = sorted({i for t in m["tasks"] for i in t["items"]} - set(items))
@@ -306,10 +318,7 @@ def maintenance(items, codes, css, foot):
             mark = '<sup>T</sup>' if t["basis"] == "toyota" else ""
             rows += f'<li><span class="ck"></span><span>{E(t["task"])}{mark}{f"<small>{cs}</small>" if cs else ""}</span></li>'
         cards += f'<div class="zc"><div class="zh"><b>{E(g["title"])}</b></div><ul class="plain">{rows}</ul></div>'
-    note = ('<p class="fm-note"><b>T</b> Toyota schedule as compiled by owners from the maintenance guide of a 2023 petrol Tundra; '
-            'the hybrid figures are not confirmed, and miles are converted and rounded. The rig runs heavy on dirt, so the '
-            'severe-use intervals apply. Unmarked tasks are general practice for this kind of gear, from the item data where it '
-            'gives one: where a maker\'s manual differs, the manual wins. Small grey codes are the items each task covers.</p>')
+    note = f'<p class="fm-note"><b>T</b> {MAINT_NOTE}</p>'
     body = f'<div class="zones mt">{cards}</div>{note}'
     return shell("maintenance", "9.2", "Back matter", "Maintenance schedule", body, css, foot,
                  sub="What to check and service, from the last evening before a trip to the truck's distance intervals.")

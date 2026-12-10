@@ -471,18 +471,23 @@ def consumables(cats):
             f'<table class="spec cons">{col(rows[half:])}</table></div>')
 
 
-def budget_water_food(items, plan, cats, css, foot):
-    cat = json.loads(eb.CAT.read_text(encoding="utf-8"))
-    energy, est, battery = eb.build(items, cat)
-    aut = battery["autonomy_days_no_sun"]
-    water, dry = plan["water_l"], bg.WATER_L_DRY
+def water_food_basis(items, plan):
+    """Shared figures for the water and food page: tank, under-tray box litres, LPG days (winter, normal)."""
     tank = items["fresh-water-tank"]["pick"]["specs"].get("capacity_l", 76) if "fresh-water-tank" in items else 76
     boxes = items["aluminium-storage-boxes"]
     box_l = boxes["pick"]["specs"]["volume_l"] * boxes["quantity"]
     lpg_lo, lpg_hi = LPG_CARRIED_KG / (bg.LPG_KG_PER_DAY * 1.5), LPG_CARRIED_KG / bg.LPG_KG_PER_DAY
+    return tank, boxes, box_l, lpg_lo, lpg_hi
+
+
+def autonomy_rows(items, plan, battery):
+    """Autonomy at a glance: (label, careful days, easy days, note) per resource."""
+    aut = battery["autonomy_days_no_sun"]
+    water, dry = plan["water_l"], bg.WATER_L_DRY
+    _, boxes, box_l, lpg_lo, lpg_hi = water_food_basis(items, plan)
     r1 = lambda v: round(v, 1)
     days = plan["food_days"]
-    rows = [
+    return [
         (f"Fresh water, {water:g} L", r1(water / 40), r1(water / 20), "comfortable to lean; refill every 2-4 days"),
         (f"Fresh water, {dry:g} L dry leg", r1(dry / 40), r1(dry / 20), "with 4 x 10 L bladders"),
         (f"Grey water, {GREY_L} L", r1(GREY_L / (40 - WATER_DRUNK_L)), r1(GREY_L / (20 - WATER_DRUNK_L)), "2 x 20 L containers"),
@@ -493,6 +498,15 @@ def budget_water_food(items, plan, cats, css, foot):
         (f"Food boxes full, {box_l} L", round(box_l / FOOD_L_PER_DAY), round(box_l / FOOD_L_PER_DAY), f"{boxes['quantity']} x {boxes['pick']['specs']['volume_l']} L under the tray"),
         (f"Cooking gas, {LPG_CARRIED_KG:.0f} kg LPG", round(lpg_lo), round(lpg_hi), "winter +50 % to normal use"),
     ]
+
+
+def budget_water_food(items, plan, cats, css, foot):
+    cat = json.loads(eb.CAT.read_text(encoding="utf-8"))
+    energy, est, battery = eb.build(items, cat)
+    water, dry = plan["water_l"], bg.WATER_L_DRY
+    tank, boxes, box_l, lpg_lo, lpg_hi = water_food_basis(items, plan)
+    days = plan["food_days"]
+    rows = autonomy_rows(items, plan, battery)
     wrows = []
     for label, lpd in WATER_DAY_L:
         grey = lpd - WATER_DRUNK_L

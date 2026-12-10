@@ -105,16 +105,27 @@ def _hero_text(line1, line2=""):
             f'font-family="Consolas" font-size="14" fill="#6d7278">{E(line1)}</text>{sub}</svg>')
 
 
-def hero(item):
-    """Render file, else the shared render named in data/render_plan.json, else a text panel."""
+def render_source(item):
+    """("file", Path) for the item's render or the shared one named in data/render_plan.json,
+    ("none", reason) when not pictured, ("pending", None) when the file is missing."""
     iid = item["id"]
     if iid in RENDER_PLAN["no_render"]:
-        return _hero_text("NOT PICTURED", RENDER_PLAN["no_render"][iid])
+        return "none", RENDER_PLAN["no_render"][iid]
     src = RENDER_PLAN["shared"].get(iid, iid)
     for ext in ("jpg", "png"):
         f = ROOT / "renders" / f"{src}.{ext}"
         if f.exists():
-            return f'<img src="{f.as_uri()}" alt="{E(item["pick"].get("model") or item["name"])}">'
+            return "file", f
+    return "pending", None
+
+
+def hero(item):
+    """Render file, else the shared render named in data/render_plan.json, else a text panel."""
+    kind, src = render_source(item)
+    if kind == "none":
+        return _hero_text("NOT PICTURED", src)
+    if kind == "file":
+        return f'<img src="{src.as_uri()}" alt="{E(item["pick"].get("model") or item["name"])}">'
     return _hero_text("RENDER PENDING")
 
 
@@ -143,28 +154,33 @@ def euro(text):
     return re.sub(r"\bEUR (?=\d)", "€", text)
 
 
-def render_page(item, code, css):
+def page_text(item):
+    """The page copy: the page block where set, else the research fields (data/SCHEMA.md)."""
     page, p = item.get("page", {}), item["pick"]
-    make, model = p.get("make") or "", page.get("model") or p.get("model") or item["name"]
-    subtitle = page.get("subtitle") or item["name"]
-    sections = [("What it\u2019s for", page.get("purpose") or item["purpose"]),
-                ("Why this one", page.get("why_this_one") or item["why_this_one"]),
-                ("Install & mounting", page.get("install") or
-                 " ".join(x for x in (item["location"].get("notes"), item.get("install_notes")) if x))]
     ru = item.get("runner_up")
-    runner = page.get("runner_up") or (
-        f"{ru.get('make') or ''} {ru.get('model') or ''}: {ru.get('why') or ''}".strip() if ru else "")
+    return {
+        "make": p.get("make") or "",
+        "model": page.get("model") or p.get("model") or item["name"],
+        "subtitle": page.get("subtitle") or item["name"],
+        "purpose": page.get("purpose") or item["purpose"],
+        "why_this_one": page.get("why_this_one") or item["why_this_one"],
+        "install": page.get("install") or " ".join(x for x in (item["location"].get("notes"), item.get("install_notes")) if x),
+        "runner_up": page.get("runner_up") or (
+            f"{ru.get('make') or ''} {ru.get('model') or ''}: {ru.get('why') or ''}".strip() if ru else ""),
+        "data_note": page.get("data_note") or "",
+    }
 
-    rows = "".join(f'<tr><td class="k">{E(k)}</td><td class="v">{E(v)}{f"<small>{E(n)}</small>" if n else ""}</td></tr>'
-                   for k, v, n in spec_rows(item))
-    secs = "".join(f'<div class="sec"><h2>{h}</h2><p>{E(euro(t))}</p></div>' for h, t in sections if t)
-    loc_svg, loc_label = locator(item["location"]["zone"])
-    loc_cap = f"<b>{loc_label}.</b>"
 
-    pri = item["priority"]
-    tags = f'<span class="tag {pri}">{pri}</span>'
-    dims = " \u00b7 ".join(x for x in (f"{p['dimensions_mm'].replace(' x ', ' \u00d7 ')} mm" if p.get("dimensions_mm") else None,
+def dims_caption(item):
+    """Hero caption: dimensions and unit weight, e.g. '520 × 269 × 220 mm · 26.3 kg'."""
+    p = item["pick"]
+    return " \u00b7 ".join(x for x in (f"{p['dimensions_mm'].replace(' x ', ' \u00d7 ')} mm" if p.get("dimensions_mm") else None,
                                          num(p.get("weight_kg") or None, "kg")) if x)
+
+
+def price_info(item):
+    """Price as printed: value ('€1,167', 'Free', 'Included', 'price tbc'), the basis line under it, the quantity suffix."""
+    page, p = item.get("page", {}), item["pick"]
     basis = {"incl_vat": "incl. VAT", "ex_vat": "ex VAT", "converted_usd": "from USD", "converted_gbp": "from GBP"}.get(p.get("price_basis"), "")
     when = re.search(r"(\w{3}) (20\d\d)", p.get("price_source") or "")
     price_b = " \u00b7 ".join(x for x in (basis, f"{when[1]} {when[2]}" if when else None) if x)
@@ -174,6 +190,27 @@ def render_page(item, code, css):
         price_v = "Free" if free else "Included"
         price_b = page.get("price_note") or ("open source" if free else "with the camper")
     qty = f" \u00d7 {item['quantity']}" if item.get("quantity", 1) > 1 else ""
+    return {"value": price_v, "basis": price_b, "qty": qty}
+
+
+def render_page(item, code, css):
+    page, p = item.get("page", {}), item["pick"]
+    t = page_text(item)
+    make, model, subtitle = t["make"], t["model"], t["subtitle"]
+    sections = [("What it\u2019s for", t["purpose"]), ("Why this one", t["why_this_one"]), ("Install & mounting", t["install"])]
+    runner = t["runner_up"]
+
+    rows = "".join(f'<tr><td class="k">{E(k)}</td><td class="v">{E(v)}{f"<small>{E(n)}</small>" if n else ""}</td></tr>'
+                   for k, v, n in spec_rows(item))
+    secs = "".join(f'<div class="sec"><h2>{h}</h2><p>{E(euro(t))}</p></div>' for h, t in sections if t)
+    loc_svg, loc_label = locator(item["location"]["zone"])
+    loc_cap = f"<b>{loc_label}.</b>"
+
+    pri = item["priority"]
+    tags = f'<span class="tag {pri}">{pri}</span>'
+    dims = dims_caption(item)
+    pr = price_info(item)
+    price_v, price_b, qty = pr["value"], pr["basis"], pr["qty"]
     note = f'<div class="note"><b>Data notes.</b> {E(euro(page["data_note"]))}</div>' if page.get("data_note") else ""
     foot_l = " \u00b7 ".join(x for x in (p.get("price_source"), f"Part no. {p['part_number']}" if p.get("part_number") else None,
                                           f"Data: {CONFIDENCE.get(item['confidence'], item['confidence'])}") if x)
