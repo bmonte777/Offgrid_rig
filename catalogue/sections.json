@@ -1,0 +1,67 @@
+{
+  "_about": "Catalogue copy for the section divider pages (tools/build_matter.py). Condensed from each category's _category.json summary into catalogue voice: intro up to about 420 characters, three key points. Counts, weights and prices on the dividers are computed from the item files, not written here.",
+  "power": {
+    "intro": "The camper comes with 500 W of factory roof solar; everything else is a Victron system in the battery bay under the front dinette. Two heated 300 Ah lithium batteries store 7.68 kWh, charged by the roof array, a folding panel, the truck through a 50 A DC-DC charger, and campsite hook-up through a 3 kVA inverter-charger that also runs the induction hob.",
+    "points": [
+      "Base day about 1.6 kWh in summer and 1.4 kWh in winter; about 2.5 kWh with an astro night.",
+      "Summer is covered by the sun. In winter the battery holds about three astro days, topped up by driving, a second panel or the optional fuel cell.",
+      "One monitor and one display show every charger, the battery and the loads."
+    ]
+  },
+  "water": {
+    "intro": "The camper's 76 L tank and pump, its Truma water heater with inside and outside shower, and the cassette toilet are the core. A LifeSaver jerrycan brings the standard load to 94.5 L, and four 10 L bladders take it to 134.5 L for dry legs. Long autonomy comes from purifying at the source, not from carrying more.",
+    "points": [
+      "4.7 days for four at a lean 20 L a day, 6.7 days on dry legs.",
+      "The tank is filled only with purified or trusted tap water; MSR Guardian and Micropur tablets are the backups, a UV stage is optional.",
+      "Grey water drains to two 20 L fold-flat containers, emptied daily."
+    ]
+  },
+  "food": {
+    "intro": "The camper's galley does the daily work: an 85 L compressor fridge-freezer, a two-burner propane hob and two 10 lb propane bottles. In fair weather the family cooks outside under the awning on a Primus Tupike, fed from an 11 kg cylinder in a vented gas box under the tray, which keeps steam and smells out of the camper.",
+    "points": [
+      "About 20 kg of propane carried: roughly 100 days of cooking.",
+      "Bulk dry food in four 60 L Zarges boxes under the tray, about 4,000 kcal per packed kg.",
+      "A Dometic CFX5 75DZ on a slide is an optional second fridge or freezer for long stints."
+    ]
+  },
+  "sleep": {
+    "intro": "The camper is the shelter: the adults sleep on the cabover queen bed (1956 × 1829 mm) and the children on the converted dinette, under insulated aluminium walls and a lifting roof. A diesel air heater with its own tank keeps it warm without touching the cooking gas or the truck's fuel.",
+    "points": [
+      "Webasto Air Top Pro 25: about 1-1.5 L of diesel a night from its own 10 L tank.",
+      "A quilted thermal pack lines the soft walls in winter; the 8 ft side awning shades the door and the outside kitchen.",
+      "Heat waves: shade, the roof vent and two fans; the battery air conditioner is optional."
+    ]
+  },
+  "vehicle": {
+    "intro": "A 2022+ Tundra TRD Pro i-FORCE MAX CrewMax with the 5.5 ft bed replaced by an aluminium flatbed tray. Loaded for a 14-day trip the rig is estimated at about 4.7 t, with most of the added mass over the rear axle, so every modification is chosen to carry that load.",
+    "points": [
+      "Dobinsons MRR dampers with a camper-rated rear coil, plus Air Lift air helpers.",
+      "LT 121/118 all-terrain tyres at 285/65 R18, aluminium skid plates, a hidden-winch bumper and Lazer lights.",
+      "Two fuel cans ride in a vented box under the tray, ahead of the rear axle."
+    ]
+  },
+  "recovery": {
+    "intro": "A 12,000 lb synthetic-rope winch is the core, wired to the 12 V battery under the rear seat because the hybrid has none under the bonnet. Soft recovery gear rides in a bag on the rear cab floor, within reach when the truck is stuck; the boards, jack, compressor, tools and spares live in the under-tray boxes.",
+    "points": [
+      "At about 4.7 t loaded, hard pulls are double-lined through the snatch ring.",
+      "The compressor runs from the house battery and also fills the rear air helpers.",
+      "Spares are mostly fluids and consumables: few of the truck's known faults can be fixed with carried parts."
+    ]
+  },
+  "comms": {
+    "intro": "Layered, redundant links: a Starlink Mini and a 7-in-1 antenna on the camper roof feed a 5G router, a Garmin inReach and a GPS handheld give satellite messaging and SOS, and a PLB is the last resort. Fire safety and the medical system are centred on the camper, with a grab bag and the PLB in the cab.",
+    "points": [
+      "PMR446, CB, ham and mesh radios plus two broadcast receivers; the CB and ham antennas sit on the winch bumper.",
+      "AVD extinguisher by the battery bay, powder extinguisher and fire blanket at the door, gas, CO and smoke alarms on the walls.",
+      "Modular medical kit: bleeding control, splints, burns, dental, diagnostics, paediatric and medication modules."
+    ]
+  },
+  "astro": {
+    "intro": "Field support only: the camera, lenses, star tracker, telescope and GoTo mount are already owned. The full rig runs from the camper's 7.68 kWh battery through a fused outlet low on the rear wall and a 5-6 m lead to a powerbox on the scope, so the night is run from the warm dinette.",
+    "points": [
+      "A fanless mini-PC at the mount runs the session; the laptop stays inside on its 100 W USB-C point.",
+      "Tripod on pads 3-5 m away, with the camper on its north side as windbreak and light screen.",
+      "Red light only on the dark side; the mount head rides in an under-tray box, the optics in soft bags."
+    ]
+  }
+}

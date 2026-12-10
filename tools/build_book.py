@@ -1,49 +1,33 @@
 """Combine the built catalogue pages into one A4 PDF.
 
   python tools/build_front.py && python tools/build_pages.py --all && python tools/build_cover.py
+  python tools/build_matter.py
   python tools/build_book.py            # -> build/offgrid-rig-catalogue.pdf
 
 Each built page is a standalone A4 HTML file with its own CSS, so the book is
 one HTML file that shows every page in an A4-sized iframe with a page break
 after it, printed by headless Chrome. Standard library only; no PDF library.
-Order: cover, front matter (0.x titles), then gear pages by their section
-number in the <title> (e.g. "03.28"). Pages in build/pages whose item no
-longer exists in data/items are left out.
+Order: tools/build_matter.py book_order(): cover, contents, how to read,
+overview and budgets, then per section its divider and gear pages, then the
+packing checklist and maintenance schedule. Pages in build/pages whose item
+no longer exists in data/items are left out.
 """
-import glob
-import json
-import re
-import subprocess
 import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
+import build_matter as bm  # noqa: E402
 import build_pages as bp  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 BUILD = ROOT / "build"
-FRONT = ["overview-outside", "overview-camper", "overview-carried",
-         "budget-weight", "budget-power", "budget-water-food"]
-
-
-def title_key(path):
-    m = re.search(r"<title>(\d+)\.(\d+)", path.read_text(encoding="utf-8"))
-    return (int(m.group(1)), int(m.group(2))) if m else (99, 99)
 
 
 def main():
-    ids = {json.load(open(f, encoding="utf-8"))["id"]
-           for f in glob.glob(str(ROOT / "data/items/*/*.json"))
-           if not f.endswith("_category.json")}
-    pages = BUILD / "pages"
-    missing = sorted(i for i in ids if not (pages / f"{i}.html").exists())
+    order = [BUILD / rel for _, rel in bm.book_order()]
+    missing = [p.relative_to(BUILD).as_posix() for p in order if not p.exists()]
     if missing:
-        sys.exit(f"Gear pages not built: {missing}. Run build_pages.py --all first.")
-    gear = sorted((pages / f"{i}.html" for i in ids), key=lambda p: (title_key(p), p.stem))
-    order = [BUILD / "cover" / "cover.html"] + [pages / f"{n}.html" for n in FRONT] + gear
-    for p in order:
-        if not p.exists():
-            sys.exit(f"Missing page: {p}")
+        sys.exit(f"Pages not built: {missing}. Run the build scripts in the docstring first.")
 
     frames = "\n".join(f'<iframe src="{p.relative_to(BUILD).as_posix()}"></iframe>' for p in order)
     book = BUILD / "book.html"

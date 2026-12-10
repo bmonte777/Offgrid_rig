@@ -74,6 +74,20 @@ Built by `tools/build_front.py` (`python tools/build_front.py [page ...] --pdf -
 - **Data tables:** labels left in Bahnschrift, figures right in Consolas, 0.6 pt rule under the head and over the total row.
 - Every figure is computed from the item files, `data/plan.json` and the category budgets at build time; planning constants not held in item fields are listed and cited at the top of `tools/build_front.py`.
 
+## Framing pages: contents, how to read, dividers, checklists
+Built by `tools/build_matter.py` (`python tools/build_matter.py [page ...] --pdf --png`) into `build/pages/`. `book_order()` in the same script sets the page order of the PDF, and `tools/build_book.py` uses it: cover, contents, how to read, 0.1-0.6, then per section its divider and gear pages, then 9.1 and 9.2.
+
+| Code | Page id | Content |
+|---|---|---|
+| none | `contents` | Front matter, the eight sections (code range, tier counts, subcategories, page range) and back matter, with PDF page numbers |
+| 0.0 | `how-to-read` | A live 45 % copy of the pilot page (`fridge-freezer`, nested iframe) with nine numbered parts, then eight short blocks: what this is, codes, priority, prices, weights, data confidence, zones, not pictured. Counts come from the item files |
+| 01-08 | `section-01` ... `section-08` | Divider: 120 pt orange section number, title (27 pt over 26 characters), intro and three key points from `catalogue/sections.json`, four key figures (items, tiers, weight and price of all items), the side view with the section's zones shaded, and the item index (four columns over 30 items) |
+| 9.1 | `packing-1`, `-2`, `-3` | Every item with a tick box: by zone outside (zones 1-14), inside the camper (15-18), and the loose kit by section with fill-and-charge and walk-round lists. Optional items in grey |
+| 9.2 | `maintenance` | Tasks in six interval groups from `data/maintenance.json`, each with the item codes it covers; `T` marks the owner-compiled Toyota schedule (hybrid not confirmed), the rest is general practice |
+
+- Divider copy is catalogue voice, condensed from each `_category.json` summary; edit `catalogue/sections.json` when a section's picks change. Figures on the dividers are computed.
+- Pages do not print page numbers; the contents uses PDF page numbers and the item codes.
+
 ## Hero renders
 - File: `renders/<item-id>.jpg`, 2200 × 1324 px (186 × 112 mm at 300 dpi), sRGB, JPEG quality 92.
 - Blender 5.3, Cycles (OptiX), AgX view transform, one `.blend` per item in `blender/` (shared studio in `blender/studio.blend`).

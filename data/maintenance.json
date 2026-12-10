@@ -1,0 +1,65 @@
+{
+  "_about": "Maintenance schedule for the catalogue back matter (tools/build_matter.py, page 9.2). Each task names the item ids it covers; the page prints their item codes. basis: 'toyota' = owner-compiled Toyota schedule (recovery_tools_spares_followup.md, from the warranty and maintenance guide of a 2023 petrol SR5; hybrid figures not confirmed; miles converted and rounded); 'item' = from the item files or category budgets; 'general' = general practice for this kind of gear, to be checked against each maker's manual.",
+  "groups": [
+    {"id": "before", "title": "Before every trip"},
+    {"id": "road", "title": "On the road: daily to weekly"},
+    {"id": "month", "title": "Monthly"},
+    {"id": "half", "title": "Every 6 months"},
+    {"id": "year", "title": "Yearly"},
+    {"id": "distance", "title": "Truck service, by distance"}
+  ],
+  "tasks": [
+    {"when": "before", "basis": "general", "items": ["tyres", "compressor"], "task": "Tyre pressures cold, spare included; tread and sidewalls checked for cuts."},
+    {"when": "before", "basis": "general", "items": ["popup-flatbed-camper", "flatbed-tray"], "task": "Camper tie-downs and tray mounting bolts tight."},
+    {"when": "before", "basis": "general", "items": ["winch", "winch-power-kit"], "task": "Winch spooled out and back under light tension; rope, hook, fairlead and control lead checked."},
+    {"when": "before", "basis": "general", "items": ["house-battery", "battery-monitor-shunt"], "task": "House battery charged to 100 % on hook-up; the monitor reads full."},
+    {"when": "before", "basis": "general", "items": ["camper-lpg-bottles", "lpg-cylinder", "camper-hob", "main-stove"], "task": "Gas bottles filled; connections leak-tested with soapy water."},
+    {"when": "before", "basis": "general", "items": ["co-alarm", "gas-alarm", "smoke-co-alarms"], "task": "Test button pressed on every alarm."},
+    {"when": "before", "basis": "general", "items": ["inreach-messenger-plus", "handheld-gps-inreach", "plb-406", "starlink-mini"], "task": "Charged, test message sent, PLB self-test run; subscriptions active."},
+    {"when": "before", "basis": "general", "items": ["first-aid-kit-main", "medication-pouch", "paediatric-module", "trauma-bleeding-kit"], "task": "Medical kit restocked; expiry dates checked."},
+    {"when": "before", "basis": "general", "items": ["jump-starter", "power-banks", "impact-wrench", "headlamp-adult", "headlamp-kids"], "task": "Every battery tool, light and power bank charged."},
+    {"when": "before", "basis": "general", "items": ["kinetic-rope", "static-rope", "soft-shackles", "ratchet-straps"], "task": "Ropes and straps checked for cuts, abrasion and UV fading."},
+
+    {"when": "road", "basis": "general", "items": ["popup-flatbed-camper", "flatbed-tray"], "task": "Tie-downs re-checked after every rough day."},
+    {"when": "road", "basis": "general", "items": ["tyres", "spares-wheel-hardware"], "task": "Wheel nuts re-torqued 50-100 km after any wheel change, and weekly on corrugations."},
+    {"when": "road", "basis": "general", "items": ["rear-helper-springs", "compressor"], "task": "Air helper pressure set for the load, in the morning, cold."},
+    {"when": "road", "basis": "general", "items": ["spares-fluids", "spares-filters-belts-fuses"], "task": "Engine oil and coolant levels; air filter checked on dusty days."},
+    {"when": "road", "basis": "item", "items": ["cassette-toilet"], "task": "Cassette emptied and rinsed every 2-3 days for four."},
+    {"when": "road", "basis": "item", "items": ["grey-water-container"], "task": "Grey water containers emptied daily."},
+    {"when": "road", "basis": "general", "items": ["roof-solar-panels", "folding-solar-panel"], "task": "Dust and salt wiped off the solar panels."},
+    {"when": "road", "basis": "general", "items": ["msr-guardian", "lifesaver-jerrycan"], "task": "Filters backflushed or cleaned when the flow drops."},
+
+    {"when": "month", "basis": "general", "items": ["diesel-air-heater"], "task": "Run at full heat for 20-30 minutes, summer too, to burn off carbon."},
+    {"when": "month", "basis": "general", "items": ["camper-fridge", "fridge-freezer"], "task": "Condenser vents cleaned; door seals checked."},
+    {"when": "month", "basis": "general", "items": ["powder-extinguisher", "avd-extinguisher", "fire-safety-stick"], "task": "Gauges in the green; powder extinguisher inverted and shaken."},
+    {"when": "month", "basis": "general", "items": ["aed"], "task": "Status light and pad expiry checked."},
+    {"when": "month", "basis": "general", "items": ["house-battery"], "task": "Terminals tight; cell balance read in the app."},
+    {"when": "month", "basis": "general", "items": ["cassette-toilet"], "task": "Blade seal cleaned and lubricated."},
+    {"when": "month", "basis": "item", "items": ["jump-starter"], "task": "Truck parked: 12 V negative off for storage over 30 days, or the hybrid run in P for 30 minutes every 2 months."},
+
+    {"when": "half", "basis": "general", "items": ["fresh-water-tank", "water-pump", "accumulator", "camper-shower-heater"], "task": "Tank and lines sanitised, then flushed until clear."},
+    {"when": "half", "basis": "general", "items": ["popup-flatbed-camper", "thermal-pack"], "task": "Pop-up roof fabric cleaned and proofed; lift struts and seals checked."},
+    {"when": "half", "basis": "general", "items": ["awning", "awning-side-walls"], "task": "Awning cleaned and fully dried before storage; arms lubricated."},
+    {"when": "half", "basis": "general", "items": ["suspension-kit", "rear-helper-springs"], "task": "Bushes, damper mounts and air lines checked for leaks and wear."},
+    {"when": "half", "basis": "general", "items": ["winch", "winch-power-kit"], "task": "Winch cleaned; cable lugs and isolator checked."},
+    {"when": "half", "basis": "general", "items": ["diff-breather-kit", "skid-plates"], "task": "Breather lines clear; skid plate bolts tight."},
+    {"when": "half", "basis": "general", "items": ["spares-fluids", "micropur-forte", "multivitamins"], "task": "Use-by dates on fluids, tablets and vitamins."},
+
+    {"when": "year", "basis": "general", "items": ["diesel-air-heater"], "task": "Heater service: glow pin, combustion chamber, fuel filter."},
+    {"when": "year", "basis": "general", "items": ["camper-shower-heater", "camper-hob", "camper-lpg-bottles"], "task": "Gas appliances serviced by a gas fitter; regulator and hoses replaced by their date."},
+    {"when": "year", "basis": "general", "items": ["powder-extinguisher", "avd-extinguisher"], "task": "Extinguishers serviced on the maker's schedule."},
+    {"when": "year", "basis": "general", "items": ["winch", "kinetic-rope", "static-rope"], "task": "Synthetic rope replaced if stiff, faded or cut."},
+    {"when": "year", "basis": "general", "items": ["adult-sleeping-bag", "kids-sleeping-bag"], "task": "Down bags washed; stored loose, not compressed."},
+    {"when": "year", "basis": "general", "items": ["house-battery"], "task": "Long storage: left at 50-60 % charge with the chargers off."},
+
+    {"when": "distance", "basis": "toyota", "items": ["spares-engine-oil-filter"], "task": "Engine oil and filter: 8,000 km or 6 months, the dusty-road interval (16,000 km / 12 months on sealed roads)."},
+    {"when": "distance", "basis": "general", "items": ["tyres"], "task": "All five tyres rotated, about every 8,000-10,000 km."},
+    {"when": "distance", "basis": "toyota", "items": [], "task": "Front differential oil: 24,000 km (heavy-load interval)."},
+    {"when": "distance", "basis": "toyota", "items": ["spares-filters-belts-fuses"], "task": "Cabin air filter: 24,000 km."},
+    {"when": "distance", "basis": "toyota", "items": ["spares-filters-belts-fuses"], "task": "Engine air filter: 48,000 km; checked at every oil change on dirt."},
+    {"when": "distance", "basis": "toyota", "items": [], "task": "Rear differential and transfer case oil: 48,000 km (heavy-load interval)."},
+    {"when": "distance", "basis": "toyota", "items": [], "task": "Spark plugs: 64,000 km or 48 months."},
+    {"when": "distance", "basis": "toyota", "items": [], "task": "Automatic transmission fluid: 96,000 km (heavy-load interval)."},
+    {"when": "distance", "basis": "toyota", "items": [], "task": "Engine and intercooler coolant: 160,000 km or 10 years."}
+  ]
+}
