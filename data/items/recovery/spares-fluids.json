@@ -47,5 +47,8 @@
   "sources": [
     "Toyota-Club.net fluids table",
     "tundras.com diff/transfer reference"
-  ]
+  ],
+  "page": {
+    "install": "Upright in a tub in an under-tray box, away from the food boxes. Weights: coolant 2.3, ATF 1.9, gear oil 1.5, brake fluid 0.6, washers 0.1 kg. The transfer case takes ATF WS, not gear oil. Washers: 12157-10010 x4, 90430-24017 x1, 90430-12008 x1; transfer plug 36136-0C020 x1. The rear diff needs 5.5 L, so it is not carried. Coolant type and brake-fluid grade are not sourced."
+  }
 }

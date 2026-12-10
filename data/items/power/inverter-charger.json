@@ -56,5 +56,8 @@
   "sources": [
     "Victron MultiPlus-II 230 V technical specifications",
     "Victron list EUR CT 2026-Q4"
-  ]
+  ],
+  "page": {
+    "install": "Upright beside the battery bay under the dinette, within about 1 m of the batteries, dry, vents clear, away from the water tank. Cable to the Lynx in 70-95 mm2 with a 300 A MEGA fuse (confirm in Victron's manual). Standby burns 13 W (312 Wh/day): keep it off or in search mode (3 W) with a remote switch. Shore power comes in by the 16 A inlet and a small RCD/MCB box; PowerAssist copes with weak 6 A bollards. Order the camper without FWC's inverter."
+  }
 }

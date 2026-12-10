@@ -65,5 +65,9 @@
     "tundras.com Hybrid DC to DC",
     "Victron Community thread (2025 Tundra Hybrid)",
     "4runner6g.com thread"
-  ]
+  ],
+  "page": {
+    "install": "In the battery bay under the front dinette, next to the Lynx. Run 25 mm2 about 5-6 m from the truck's 12 V battery under the rear seat (not the jump post), along the tray into the camper floor, with an Anderson SB120 at the tray joint so the camper can come off. Fuse 60-80 A within 20 cm of the battery and at the busbar. Commission at 30 A, then 40 and 50 A while the truck's 12 V bus stays above about 13.2 V. No 70 A or parallel units; never tap the 288 V battery.",
+    "runner_up": "REDARC BCDC Alpha50 R (BCDC12050R): Choose it only for an all-REDARC system: it has a hybrid input-current limit and an MPPT input, but is not for engine-bay fitting."
+  }
 }

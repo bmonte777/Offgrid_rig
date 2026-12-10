@@ -53,5 +53,8 @@
   ],
   "sources": [
     "Lazer Utility-25"
-  ]
+  ],
+  "page": {
+    "install": "One high on each corner of the camper body, aimed outwards; the factory awning light covers the entry side. Wire them from the camper's DC distribution and house battery, not the Switch-Pros, so they never drain the hybrid's 12 V battery. Ask FWC where the walls can take bolts and a cable gland. Four draw 100 W (6.4 A); a one-hour set-up is about 100 Wh. For astrophotography, put them in pairs on separate, ideally dimmable, circuits."
+  }
 }

@@ -63,5 +63,11 @@
     "TuningSupply",
     "tundras.com camper build threads",
     "2023 Tundra + Four Wheel Camper build list"
-  ]
+  ],
+  "page": {
+    "install": "At all four corners, replacing the factory TRD Pro Fox front coil-overs, rear remote-reservoir shocks and rear coils. With the camper the rear axle carries about 1.2 t more than stock, far above the top coil tier: order camper-rated rear coils with Dobinsons (C97-145VT in their camper build) and keep the rear air helpers. Set ride height loaded, so the cabover keeps FWC's cab-roof clearance at full bump. Check any TRD front recovery hook bracket against the kit's bar spacer.",
+    "runner_up": "ARB / Old Man Emu BP-51 3 in kit with UCAs: The only top-tier kit with a confirmed EU price (€4,236), but its 200 kg rear coil is far under-rated for the camper, so the air helpers work harder.",
+    "model": "MRR 3-way adjustable kit, 2-3 in lift",
+    "why_this_one": "It is the best-documented matched spring-and-damper kit with a published constant-load rear coil range, and a 2023 Tundra carrying a Four Wheel Camper runs Dobinsons dampers with a heavier rear coil plus air bags."
+  }
 }

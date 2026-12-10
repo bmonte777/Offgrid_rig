@@ -138,9 +138,14 @@ def spec_rows(item):
     return [r for r in rows if r[1]]
 
 
+def euro(text):
+    """Catalogue voice prints amounts as €1,099; the research text says EUR 1,099."""
+    return re.sub(r"\bEUR (?=\d)", "€", text)
+
+
 def render_page(item, code, css):
     page, p = item.get("page", {}), item["pick"]
-    make, model = p.get("make") or "", p.get("model") or item["name"]
+    make, model = p.get("make") or "", page.get("model") or p.get("model") or item["name"]
     subtitle = page.get("subtitle") or item["name"]
     sections = [("What it\u2019s for", page.get("purpose") or item["purpose"]),
                 ("Why this one", page.get("why_this_one") or item["why_this_one"]),
@@ -152,7 +157,7 @@ def render_page(item, code, css):
 
     rows = "".join(f'<tr><td class="k">{E(k)}</td><td class="v">{E(v)}{f"<small>{E(n)}</small>" if n else ""}</td></tr>'
                    for k, v, n in spec_rows(item))
-    secs = "".join(f'<div class="sec"><h2>{h}</h2><p>{E(t)}</p></div>' for h, t in sections if t)
+    secs = "".join(f'<div class="sec"><h2>{h}</h2><p>{E(euro(t))}</p></div>' for h, t in sections if t)
     loc_svg, loc_label = locator(item["location"]["zone"])
     loc_cap = f"<b>{loc_label}.</b>"
 
@@ -164,10 +169,12 @@ def render_page(item, code, css):
     when = re.search(r"(\w{3}) (20\d\d)", p.get("price_source") or "")
     price_b = " \u00b7 ".join(x for x in (basis, f"{when[1]} {when[2]}" if when else None) if x)
     price_v = eur(p.get("price_eur"))
-    if p.get("price_eur") == 0:   # factory-standard part, priced in the camper
-        price_v, price_b = "Included", "with the camper"
+    if p.get("price_eur") == 0:   # no price of its own: free, or priced in the camper or another item
+        free = "open source" in (p.get("price_source") or "").lower()
+        price_v = "Free" if free else "Included"
+        price_b = page.get("price_note") or ("open source" if free else "with the camper")
     qty = f" \u00d7 {item['quantity']}" if item.get("quantity", 1) > 1 else ""
-    note = f'<div class="note"><b>Data notes.</b> {E(page["data_note"])}</div>' if page.get("data_note") else ""
+    note = f'<div class="note"><b>Data notes.</b> {E(euro(page["data_note"]))}</div>' if page.get("data_note") else ""
     foot_l = " \u00b7 ".join(x for x in (p.get("price_source"), f"Part no. {p['part_number']}" if p.get("part_number") else None,
                                           f"Data: {CONFIDENCE.get(item['confidence'], item['confidence'])}") if x)
     h1_cls = ' class="long"' if len(model) > 22 else ""
@@ -182,10 +189,10 @@ def render_page(item, code, css):
     <div class="price"><div class="v">{price_v}{qty}</div><div class="b">{E(price_b)}</div></div>
   </div>
   <div class="grid">
-    <div>{secs}{f'<div class="ru"><b>Runner-up.</b> {E(runner)}</div>' if runner else ''}{note}</div>
+    <div>{secs}{f'<div class="ru"><b>Runner-up.</b> {E(euro(runner))}</div>' if runner else ''}{note}</div>
     <aside><table class="spec">{rows}</table><div class="loc">{loc_svg}<div class="cap">{loc_cap}</div></div></aside>
   </div>
-  <footer class="foot"><span>{E(foot_l)}</span><span class="mono">{E(item['id'])}</span></footer>
+  <footer class="foot"><span>{E(euro(foot_l))}</span><span class="mono">{E(item['id'])}</span></footer>
 </article></body></html>"""
 
 

@@ -55,5 +55,8 @@
     "FWC Hawk+ Flatbed option sheet",
     "We're the Russos, Hawk+ Flatbed review (5 gal cassette and grey tank)",
     "Thetford cassette toilet spec sheet 2025 (C223-S 6.8 kg, C223-CS 7.2 kg, C224-CW 8.0 kg net)"
-  ]
+  ],
+  "page": {
+    "model": "Built-in cassette toilet"
+  }
 }

@@ -52,5 +52,8 @@
   "sources": [
     "Switch-Pros store",
     "Newegg: Switch Pros SP-9100 8-switch panel power system (4 x 35 A + 4 x 18 A circuits)"
-  ]
+  ],
+  "page": {
+    "install": "Switch panel on the dash; module in the engine bay near the front lights. The 3 kg is an allowance for all truck lighting harnesses, brackets and the module. It switches the driving, ditch and rear lights from the truck's 12 V; the scene lights run from the camper's house battery."
+  }
 }

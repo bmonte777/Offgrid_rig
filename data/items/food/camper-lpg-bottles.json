@@ -54,5 +54,8 @@
   "sources": [
     "FWC Hawk spec sheet Rev FEB26 (fourwheelcampers.com/wp-content/uploads/2026/03/Hawk-SpecSheet-FEB26.pdf)",
     "Food category notes on Iberian LPG refilling"
-  ]
+  ],
+  "page": {
+    "install": "In the factory gas locker, sealed from the interior and vented outside (its side on the Hawk Flatbed is not published). The US bottles take US fittings: refilling them in Portugal needs an ACME or POL adapter at an autogas pump that allows it, which is unreliable. Ask Wohnkabinencenter for EU bottles and a 30 mbar regulator; if not, refill where possible and lean on the Alugas and exchange bottles. Close both valves when driving and keep the locker drain vent clear."
+  }
 }

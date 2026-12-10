@@ -51,5 +51,8 @@
   "sources": [
     "Victron list EUR CT 2026-Q4",
     "Victron Orion XS datasheet"
-  ]
+  ],
+  "page": {
+    "runner_up": "Victron Ekrano GX (hub and 7-inch screen in one): Choose it when one fewer box matters more than screen placement. Or drop both for the SmartShunt and phone app (saves 0.7 kg and €546)."
+  }
 }

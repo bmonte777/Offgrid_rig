@@ -63,5 +63,10 @@
     "Tyre Reviews/ADAC (snippets)",
     "American Trucks: BFGoodrich KO3 LT285/65R18 125/122S (60.76 lb)",
     "tiresize.com: All-Terrain T/A KO3 285/65R18 (about 60 lb)"
-  ]
+  ],
+  "page": {
+    "install": "Four wheels plus the full-size spare under the body, replacing the factory Falken Wildpeak P285/65R18. Keep the factory BBS wheels, checking their load rating against about 1.2 t per loaded rear wheel. With the camper the rear axle is about 2.4 t, 1.2 t per tyre against the 1,450 kg rating: run near maximum pressure on the road and air down in smaller steps than unladen, using BFGoodrich's load and pressure table. A second spare for remote trips adds about 40 kg.",
+    "runner_up": "BFGoodrich KO3 LT285/70R18 127/124S: Choose it for 9 mm more clearance and 1,751 kg per tyre if a US import is acceptable (about +30 kg for five). The Toyo A/T III is lighter but poor in the wet.",
+    "model": "All-Terrain T/A KO3 285/65 R18"
+  }
 }

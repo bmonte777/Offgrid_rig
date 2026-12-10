@@ -42,7 +42,7 @@ Item codes come from category order (power, water, food, sleep, vehicle, recover
 ## Page copy (`page` block in the item JSON)
 The research text stays in the item's main fields. What the page prints lives in an optional `page` object (see `data/SCHEMA.md`); the builder falls back to the main fields when it is missing.
 - Voice: plain, direct, catalogue English. Metric, `€1,099`, `°C`, en-dash-free ranges (`60-100 Ah`). No shop links, no legal or regulatory topics.
-- Lengths that fit the grid: purpose ≤ 300 characters, why ≤ 400, install ≤ 480, runner-up ≤ 200, data note ≤ 220. Spec table ≤ 8 rows.
+- Lengths that fit the grid: purpose ≤ 300 characters, why ≤ 400, install ≤ 480, runner-up ≤ 200, data note ≤ 220. Spec table ≤ 8 rows. `tools/check_copy.py` lists pages over these limits; a long model name or a dense page can still overflow, so shorten the title with `page.model` and check the built page. `EUR 1,099` in the text prints as `€1,099`.
 - Caveats, estimates and conflicting figures go in `data_note`, not in the main copy.
 
 ## Truck locator

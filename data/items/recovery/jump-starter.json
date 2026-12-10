@@ -50,5 +50,8 @@
     "AutoReviewNest",
     "NHTSA T-SB-0033-22",
     "heise Preisvergleich: Noco GBX155"
-  ]
+  ],
+  "page": {
+    "install": "Behind the rear seat, within reach. Connect positive to the jump terminal (+) in the under-bonnet fuse box and negative to bare metal, then press power with the brake on and look for READY. Never touch the orange high-voltage cables. Per Toyota bulletin T-SB-0033-22, keep the 12 V battery above 12.6 V; for storage of 30 days or more, disconnect its negative or run the hybrid in P for 30 minutes every 2 months. A smaller pack would do, since it only wakes the 12 V system."
+  }
 }

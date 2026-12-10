@@ -58,5 +58,9 @@
     "Wander the West FWC solar threads (lift struts, panel weight)",
     "Hardkorr 120 W fixed panel",
     "Solbian SP series datasheet"
-  ]
+  ],
+  "page": {
+    "install": "On the camper's pop-up roof lid, fitted and wired by FWC. Order the 500 W option and ask FWC to end the pre-wire at the battery bay without a controller, so the Victron MPPT 100/50 takes the array, wired as 2 series pairs in parallel (about 45 V open circuit, well under 100 V). FWC fits stronger lift struts for the weight; check the lid still lifts easily before travel. Derate real yield by 20-30 % for dirt, shade and parking angle.",
+    "runner_up": "Solbian SP 60 (213 W) x2, bonded to the lid: Choose it to keep the lid light: 426 W for 5.2 kg against about 26 kg, but bonded panels run hotter and need FWC to agree the fixings."
+  }
 }

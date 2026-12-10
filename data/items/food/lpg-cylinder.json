@@ -58,5 +58,9 @@
     "myLPG.eu",
     "Selectra FR (R907)",
     "Safefill FAQ"
-  ]
+  ],
+  "page": {
+    "install": "Upright and strapped in a vented under-tray gas box, away from the fridge box and exhaust; the box needs a low vent to the outside, since propane sinks. Pump-side refilling in Portugal and Spain is unreliable (see the adapters item), so fill before every long stint and keep the Portuguese exchange bottle as the fallback. If the dealer converts the camper to EU bottles and the locker is big enough, this cylinder can go in the camper's gas locker instead.",
+    "runner_up": "Campingaz R907, 2.75 kg butane: Widely exchanged small bottle (3.7 kg empty, 6.45 kg full); refill about €24.90 in France. Lighter: Safefill 10 kg composite (5 kg empty), unsure at Iberian pumps."
+  }
 }

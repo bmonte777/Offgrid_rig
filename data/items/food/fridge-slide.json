@@ -54,5 +54,8 @@
     "Dometic DE SLD75U page",
     "Dometic NZ FSLI022D page",
     "Dometic global CFX Series Slide 75DZ page"
-  ]
+  ],
+  "page": {
+    "runner_up": "Dometic CFX Series Slide 75DZ (CFX3 SLD75): The older, lighter slide (19.23 kg, 100 kg rating, suits the CFX5 75DZ); choose it only if an EU shop still has stock, as no price was found."
+  }
 }

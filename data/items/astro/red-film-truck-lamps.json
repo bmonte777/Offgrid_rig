@@ -47,5 +47,8 @@
   "sources": [
     "Thomann",
     "thomann.pt: Lee Colour Filter 027 Medium Red"
-  ]
+  ],
+  "page": {
+    "install": "Sheet rolled in the Peli case lid; cut pieces stay fitted. Tape it over the cab dome and map lenses and switch lights, and in the camper over the fridge, MultiPlus, MPPT and battery-monitor displays, the heater controller and the router, USB socket and switch-panel LEDs. A second layer over the red Hella strip by the door dims it, since Hella advises against a dimmer on that series. Black tape for anything that need not be seen. Rubylith masking film was not found in the EU."
+  }
 }

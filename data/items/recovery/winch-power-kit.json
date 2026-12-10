@@ -57,5 +57,9 @@
     "tundras.com winch wiring 25 hybrid",
     "tacoma4g.com hybrid and a winch",
     "sdhqoffroad.com: 2022+ Tundra Hybrid SDHQ Built Under Hood Power Solution Kit (USD 1,094.65)"
-  ]
+  ],
+  "page": {
+    "install": "Cables run along the driver-side cab edge from the battery under the rear seat to a power mount on three ABS-module studs in the engine bay, with a 500 A fuse at the battery. Kit: 1/0 cables with short leads, billet terminals, sealed bushings and glands; holes of 1-1/4 in in the floor pan and 1-1/8 in in the core support. Allow 2-3 hours plus trim. Use oxygen-free copper, never the fuse-box lug or jump post, and keep the truck in READY. It adds an engine-bay 12 V point.",
+    "runner_up": "DIY copy (two 3.2 m runs of 1/0 oxygen-free copper, 500 A fuse, sealed pass-throughs): Same layout without the import cost; you source every part. Thinner 2 AWG drops about 1.5 V at 466 A."
+  }
 }

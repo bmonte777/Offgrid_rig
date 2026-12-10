@@ -60,5 +60,10 @@
     "Taubenreuther",
     "tundras.com hybrid mod reference",
     "SDHQ hidden winch mount"
-  ]
+  ],
+  "page": {
+    "install": "In the hidden-winch mount behind the front bumper; standard 254.0 x 114.3 mm bolt pattern. Comes with 24.4 m of 9.5 mm Spydura Pro rope, hawse fairlead, corded remote and HUB wireless receiver. Needs the hybrid power kit; confirm the control-pack position with the mount maker and keep the truck in READY while winching. Loaded, the rig is about 4.7 t (estimate), so its 5,443 kg pull is only 1.2 times that: double the line for anything harder than a flat pull.",
+    "runner_up": "Warn ZEON XD 10-S (110010): Same family, 4,536 kg, 9.5 mm x 30 m rope; only if its mount fits better, as it pulls under 1.5 times the loaded weight. In EU stock: the rope-less ZEON XC 12, €2,332.85.",
+    "purpose": "Self-recovery from the front when the truck is stuck with nobody to pull it out. It pulls 5.4 t; with the camper aboard the rig weighs about 4.7 t, so double the line for hard pulls."
+  }
 }

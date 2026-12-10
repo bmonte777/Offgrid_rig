@@ -55,5 +55,8 @@
     "IKEA Portugal",
     "Sterling Power",
     "Victron van induction test (blog 2021)"
-  ]
+  ],
+  "page": {
+    "install": "Stowed in a galley cupboard; used on the galley counter or the camp table. It runs from the MultiPlus-II 3 kVA inverter, which handles the full 2,000 W, but that is about 165 A from the battery: cook on sunny days with the battery well charged. All the Detour and Kuhn Rikon pots in the kit work on induction. Use is occasional, so the energy budget carries it as a separate induction day. FWC's own portable induction option (USD 475) is the alternative."
+  }
 }

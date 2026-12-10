@@ -49,5 +49,8 @@
   "sources": [
     "Tigerexped plugs and sockets",
     "Scanstrut Ventura series"
-  ]
+  ],
+  "page": {
+    "install": "Kitchen (fridge), dinette, cabover bed and inside the entry door for outdoor leads. Run the astro mount, camera, dew heaters and mini PC from a fused 12 V outlet directly (no inverter). The telescope gets its own fused SB50 outlet on the camper's rear wall and a 5-6 m lead (see the astro power lead); a 15-20 m run of 6 mm2 would drop about 0.9-1.2 V at 10 A, too close to the powerbox's 12 V floor."
+  }
 }

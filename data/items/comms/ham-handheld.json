@@ -53,5 +53,9 @@
   "sources": [
     "WiMo",
     "Moonraker EU"
-  ]
+  ],
+  "page": {
+    "why_this_one": "It pairs with the FTM-510DE on the same digital mode and weighs 280 g. The rest of the family stays on the PMR446 radios.",
+    "install": "Day pack or grab bag."
+  }
 }

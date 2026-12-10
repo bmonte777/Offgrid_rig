@@ -61,5 +61,9 @@
     "drohnen.de Mini X test PT",
     "ECO sapo.pt 21 May 2026",
     "drohnen.de Mini 2 article 11 Nov 2026"
-  ]
+  ],
+  "page": {
+    "install": "On a low-profile quick-release mount on the pop-up roof, clear of the solar panels, for use on the move; off the mount it sits on its 15 m cable in a clear spot. Fed from a fused 12 V circuit on the DC distribution: the dish takes 12-48 V, so no inverter. The cable needs a service loop for the roof lift: ask FWC, and route it with the solar wiring. Switch it off overnight, the biggest saving in this category. In-motion use needs a Roam plan, which can be paused.",
+    "runner_up": "Starlink Standard (Gen 3): Choose it only if you accept an inverter and 75-100 W for a bigger dish; the Performance Gen 3 (5.2 kg) only for constant in-motion use."
+  }
 }

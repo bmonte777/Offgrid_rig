@@ -60,5 +60,9 @@
     "heise Preisvergleich",
     "PrimaLuceLab",
     "N.I.N.A. docs"
-  ]
+  ],
+  "page": {
+    "runner_up": "PrimaLuceLab EAGLE6: Merges computer, power hub, dew control, GPS and sky sensors, replacing the Mele and the powerbox at about twice their price.",
+    "install": "Velcroed or bolted beside the powerbox on the scope. Feed from a powerbox 12 V port through a 12 V to USB-C lead (Pegasus 2.1 mm male to USB-C, GBP 11); confirm PD negotiation first. NINA and PHD2 run locally, so a dropped Wi-Fi link does not stop the sequence. Windows Remote Desktop host needs a Pro edition. The laptop sits at the dinette on its 100 W USB-C point as a remote client over the camper's Wi-Fi."
+  }
 }

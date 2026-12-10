@@ -55,5 +55,9 @@
     "SDHQ install instructions PDF",
     "RS Online IE: Wera Click-Torque C 3 (EUR 245.17)",
     "Geizhals AT: Fluke 117 (from EUR 319.35)"
-  ]
+  ],
+  "page": {
+    "install": "Rolls strapped to the tie-down rails of an under-tray box ahead of the rear axle; the multimeter and a small roll can live in the camper. About 14.4 kg: 3/8 in sockets plus 14 mm and deep 10/12/14, 1/4 in bits, a Click-Torque C 3 (40-200 Nm), 600 mm breaker bar and 21/22 mm impact sockets, pliers, 8-19 mm spanners, drivers, striking and cutting tools, electrical kit. Toyota sizes 10/12/14/17/19 mm; wheel nuts M14 x 1.5 at 131 Nm (alloy) or 209 Nm (steel spare: use the C 4).",
+    "model": "Roll kit: SB 6, Click-Torque C 3, Fluke 117"
+  }
 }

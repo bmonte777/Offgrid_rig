@@ -56,5 +56,9 @@
   "sources": [
     "Victron datasheet",
     "Offgridtec"
-  ]
+  ],
+  "page": {
+    "install": "In the battery bay under the front dinette, beside the Victron stack, feeding the astro outlet on the rear wall. Set the output to about 13.0-13.2 V to cover the roughly 0.4 V drop to the scope; the terminals take 16 mm2. At 87 % efficiency it adds about 13 % to the energy drawn. Not for battery charging. The bank seldom charges at night, so it matters most on hook-up nights and for isolating the rig from inverter and fridge noise.",
+    "runner_up": "Victron Orion-Tr 12/12-9 (110 W): Lighter (0.42 kg, 9 A) if peak draw stays under about 8 A. Or skip the converter: a direct fused lead from the house battery, fine at night when nothing charges."
+  }
 }

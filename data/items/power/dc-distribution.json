@@ -50,5 +50,9 @@
   ],
   "sources": [
     "Victron list EUR CT 2026-Q4"
-  ]
+  ],
+  "page": {
+    "install": "In the battery bay under the front dinette, between the two batteries and the MultiPlus-II. Suggested cables (12.8 V, about 3 % drop): each battery to the Lynx 0.5 m of 70 mm2 with its own 250 A MEGA or class-T fuse, equal lengths; Lynx to MultiPlus-II 1 m of 70-95 mm2, 300 A MEGA; DC-DC output 16-25 mm2, 60 A; MPPT 16 mm2, 60 A; blade fuse block 16 mm2, 80-100 A; fridge 6 mm2 on its own 15 A fuse.",
+    "model": "Lynx Distributor, 275 A switch, MEGA fuses"
+  }
 }

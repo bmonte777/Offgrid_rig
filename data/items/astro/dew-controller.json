@@ -50,5 +50,9 @@
     "Pegasus Astro",
     "Astronome.fr",
     "Teleskop-Express"
-  ]
+  ],
+  "page": {
+    "runner_up": "Pegasus Astro DewMaster 2: For a rig without the UPBv3: 5 channels, 11.0-14.5 V input, live current display. Other controllers: TS720 4-channel €99, Hitecastro Mini €110.",
+    "price_note": "with the powerbox"
+  }
 }

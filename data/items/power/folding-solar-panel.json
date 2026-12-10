@@ -59,5 +59,8 @@
     "Fritz Berger (EcoFlow)",
     "OutdoorGearLab",
     "Victron SmartSolar 75/15 datasheet"
-  ]
+  ],
+  "page": {
+    "runner_up": "EcoFlow NextGen 220W bifacial: Choose it for sturdier legs, IP68 and 25 W more; its 18.4 V working voltage is marginal for a 12 V MPPT, so keep the lead to 5 m of 6 mm2."
+  }
 }

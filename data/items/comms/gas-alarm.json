@@ -54,5 +54,8 @@
     "Thitronik",
     "Reimo",
     "promobil"
-  ]
+  ],
+  "page": {
+    "install": "Control unit and LPG sensor low by the galley, 10-30 cm above the floor, away from the heater outlet and the battery bay; CO sensor high on the fixed upper wall below the cabover bed. Follow the maker's positions and wire it from the camper's fuse block (about 86 mA at 12 V). Ask FWC whether the propane system has a factory LP/CO detector; if it does, keep this one only for its louder siren and second sensor."
+  }
 }

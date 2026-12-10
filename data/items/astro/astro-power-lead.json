@@ -56,5 +56,9 @@
   ],
   "sources": [
     "Notes: power section (voltage-drop calculation)"
-  ]
+  ],
+  "page": {
+    "install": "Outlet in a lidded weatherproof housing low on the camper's rear wall, at the corner away from the door and awning; ask FWC where it can go. Feed it from the DC distribution in the battery bay in 6-10 mm2, fused 25-30 A at the distribution end, through the isolated converter if fitted. Permanently live, 12-13.8 V. Keep the drip loop and plugs off the ground. On hook-up, switch the MultiPlus charger off while imaging unless the converter is fitted.",
+    "model": "6 mm2 lead, 5-6 m, fused 25-30 A"
+  }
 }

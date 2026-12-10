@@ -56,5 +56,9 @@
     "Euro4x4parts",
     "ARB USA",
     "GPC Offroad"
-  ]
+  ],
+  "page": {
+    "install": "In a sealed, ventilated under-tray box at the front of the tray, below the battery bay, hard-mounted; air couplings front and rear of the tray also fill the air helpers. Feed it from the house battery through a short cable via the floor, fused 50-70 A (draw 50-69 A, within the 200 A BMS), so it runs with the engine off and never loads the hybrid's small 12 V battery. Comes with loom, relay, pressure switch and bracket. Keep the box dry and the intake filter clear of dust.",
+    "why_this_one": "174 L/min free flow, 100% duty cycle and 8.8 kg, enough for 285-section tyres. Four tyres from 1.2 to 2.5 bar take roughly 8-12 minutes (estimate)."
+  }
 }

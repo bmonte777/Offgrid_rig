@@ -48,5 +48,8 @@
   "sources": [
     "Notes: mini-PC section",
     "store-us.gl-inet.com: Beryl AX GL-MT3000 (USD 98.99)"
-  ]
+  ],
+  "page": {
+    "install": "Clipped to the tripod beside the mini-PC; only needed if the camper router's Wi-Fi does not reach the scope. Try the camper's Teltonika RUTM50 Wi-Fi first (in the battery bay): the scope stands only 3-5 m away, but aluminium walls weaken Wi-Fi. Use this router, or the mini-PC's own hotspot, if the link drops. Power from USB."
+  }
 }

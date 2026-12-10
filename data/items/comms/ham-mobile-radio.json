@@ -54,5 +54,9 @@
     "Wimo",
     "RigReference",
     "DX Engineering"
-  ]
+  ],
+  "page": {
+    "purpose": "A 50 W VHF/UHF mobile radio for long-range voice, digital C4FM and position reporting, reaching repeaters and other vehicles well beyond walkie-talkie range.",
+    "install": "Body under the passenger seat or in the centre console (the hybrid battery fills the space under the rear seat); detachable head on the dash. Needs the antenna item and a 15 A fused feed. Range figures of 20-50 km are unverified. Its 55 Wh receive day is counted in the camper's energy budget; for long listening at camp, use the handheld so the hybrid's small 12 V battery is not drained."
+  }
 }
