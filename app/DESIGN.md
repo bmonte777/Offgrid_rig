@@ -11,7 +11,7 @@ The PDF catalogue as an offline Android app. It reads the item data (`data/items
 - Native Kotlin, Jetpack Compose, Material 3, one activity, in this `app/` folder. Material dynamic colour off.
 - `tools/build_app_data.py` (Python, standard library only, reusing `tools/build_pages.py`, `build_front.py`, `budget.py`, `energy_budget.py`, `build_matter.py`) exports items, zones, budgets, packing groups and the maintenance schedule to one `catalogue.json`, and the renders to WebP (about 1600 px full, 400 px thumbnails) and the rig drawings to app assets. Target app size about 25-35 MB.
 - Ticks (packing), stars (load-out) and the Day/Night setting are stored on the device (DataStore or Room). No account, no backend.
-- SDK: platforms 35 and 36 are installed. Building needs JDK 17+ (only Java 8 is on this PC): ask the user before installing Temurin 21 or Android Studio.
+- Builds run on GitHub (user's choice, 2026-12-11; this PC has only Java 8): `.github/workflows/android-app.yml` exports the assets, compiles with Gradle 8.11.1 / AGP 8.7.3 / Kotlin 2.1.0 and keeps the debug APK as the private workflow artifact `OffgridRig-debug` (the repo is public, so no releases). The user saves the artifact zip into `build/`; emulators `rig_phone` and `rig_tablet` (1280 × 854 dp) are in `~/.android/avd`. Each CI debug build has its own key: uninstall before installing a newer one.
 
 ## Look: "Technical datasheet" on a phone
 | Token | Day | Night (astro, red on black) | Use |

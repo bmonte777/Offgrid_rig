@@ -6,7 +6,7 @@ name: Offgrid Rig app — Android
 on:
   push:
     branches: [master]
-    paths: ["app/**", "tools/**", "data/**", "renders/**", "catalogue/**", ".github/workflows/android-app.yml"]
+    paths: ["app/**", "!app/**/*.md", "tools/**", "data/**", "renders/**", "catalogue/**", ".github/workflows/android-app.yml"]
   workflow_dispatch:
 
 permissions:
