@@ -50,18 +50,22 @@ enum class Tab(val label: String, val glyph: Glyph) {
 @Stable
 class AppState(val catalogue: Catalogue) {
     var night by mutableStateOf(false)
-    // Gear opens first until the Rig home screen exists (build step 3), then Rig becomes the start tab.
-    var tab by mutableStateOf(Tab.Gear)
+    var tab by mutableStateOf(Tab.Rig)
     /** The item page that is open (phone) or selected in the detail pane (tablet). */
     var openItem by mutableStateOf<String?>(null)
-    /** The zone to show on the Rig screen when it is opened from an item's locator. */
+    /** The zone selected on the Rig screen; set by an item's locator to preselect it. */
     var rigZone by mutableStateOf<String?>(null)
+    /** Which drawing the Rig screen shows: "outside" (zones 1-14) or "camper" (15-18). */
+    var rigView by mutableStateOf("outside")
+    var budgetTab by mutableStateOf(BudgetTab.Weight)
     val loadOut = mutableStateListOf<String>()
 
     // Gear list filters
     var query by mutableStateOf("")
     var section by mutableStateOf<String?>(null)
     var tiers by mutableStateOf(setOf<String>())
+    /** Gear filtered to one rig zone ("See all N items" on the Rig screen). */
+    var zone by mutableStateOf<String?>(null)
     val recentSearches = mutableStateListOf<String>()
 
     fun toggleLoadOut(id: String): Boolean {
@@ -75,8 +79,26 @@ class AppState(val catalogue: Catalogue) {
 
     fun openRig(zone: String?) {
         rigZone = zone
+        val z = zone?.let { catalogue.zoneById[it] }
+        if (z != null) rigView = if (z.on["outside"]?.marker == null && z.on["camper"] != null) "camper" else "outside"
         openItem = null
         tab = Tab.Rig
+    }
+
+    /** Gear with only this filter set: one zone or one section (null clears it). */
+    fun openGear(zone: String? = null, section: String? = null) {
+        query = ""; tiers = emptySet()
+        this.zone = zone; this.section = section
+        openItem = null
+        tab = Tab.Gear
+    }
+
+    /** An item page: over the tabs on phone; on tablet in Gear's detail pane, the list showing its zone. */
+    fun showItem(id: String, tablet: Boolean, zone: String? = null) {
+        if (tablet) {
+            openGear(zone = zone)
+        }
+        openItem = id
     }
 }
 
@@ -95,7 +117,7 @@ fun OffgridApp(state: AppState) {
 private fun PhoneShell(state: AppState) {
     val c = LocalRigColors.current
     BackHandler(enabled = state.openItem != null) { state.openItem = null }
-    BackHandler(enabled = state.openItem == null && state.tab != Tab.Gear) { state.tab = Tab.Gear }
+    BackHandler(enabled = state.openItem == null && state.tab != Tab.Rig) { state.tab = Tab.Rig }
     Box(Modifier.fillMaxSize()) {
         Column(Modifier.fillMaxSize()) {
             Box(
@@ -171,13 +193,8 @@ private fun NavItem(tab: Tab, active: Boolean, modifier: Modifier = Modifier, pi
 private fun TabContent(state: AppState, tablet: Boolean) {
     when (state.tab) {
         Tab.Gear -> GearScreen(state, tablet)
-        Tab.Rig -> PlaceholderScreen(
-            state, tablet, "Rig",
-            "The traced rig with its numbered zones, key figures and section cards arrive in build step 3." +
-                (state.rigZone?.let { z -> "\n\nOpened from an item: zone " + (state.catalogue.zoneById[z]?.let { "${it.number} ${it.label}" } ?: z) + "." } ?: ""),
-            drawingZone = state.rigZone,
-        )
-        Tab.Budgets -> PlaceholderScreen(state, tablet, "Budgets", "Weight, power and water & food charts arrive in build step 3.")
+        Tab.Rig -> RigScreen(state, tablet)
+        Tab.Budgets -> BudgetsScreen(state, tablet)
         Tab.Lists -> PlaceholderScreen(state, tablet, "Lists", "Load-out, packing and service lists arrive in build step 4.\n\nLoad-out so far: ${state.loadOut.size} items · ${kg(state.loadOutWeightKg())} · ${euro(state.loadOutCostEur())}.")
     }
 }
@@ -195,16 +212,12 @@ fun ScreenHeader(title: String, state: AppState, tablet: Boolean, modifier: Modi
 }
 
 @Composable
-private fun PlaceholderScreen(state: AppState, tablet: Boolean, title: String, text: String, drawingZone: String? = null) {
+private fun PlaceholderScreen(state: AppState, tablet: Boolean, title: String, text: String) {
     val c = LocalRigColors.current
     val margin = if (tablet) 32.dp else 16.dp
     Column(Modifier.fillMaxSize().padding(horizontal = margin)) {
         ScreenHeader(title, state, tablet)
         Spacer(Modifier.height(16.dp))
-        if (title == "Rig") {
-            RigDrawing(state.catalogue, "outside", Modifier.padding(vertical = 8.dp), zoneId = drawingZone)
-            Spacer(Modifier.height(16.dp))
-        }
         Text(text, style = RigType.body, color = c.ink2)
     }
 }

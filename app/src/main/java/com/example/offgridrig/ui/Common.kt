@@ -53,6 +53,10 @@ import androidx.compose.ui.unit.dp
 import com.example.offgridrig.data.AssetImages
 import com.example.offgridrig.data.Catalogue
 import com.example.offgridrig.data.SvgLoader
+import com.example.offgridrig.data.Zone
+import androidx.compose.foundation.gestures.detectTapGestures
+import androidx.compose.ui.input.pointer.pointerInput
+import androidx.compose.ui.text.TextStyle
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 import java.util.Locale
@@ -303,6 +307,8 @@ fun NotPicturedPanel(reason: String?, modifier: Modifier = Modifier, compact: Bo
 /**
  * One of the traced rig drawings (assets/drawings/rig_<key>.svg) with an optional zone: its rect
  * dashed in orange and its numbered marker (filled near side, hollow far side).
+ * With [markers] every listed zone gets its marker (the selected [zoneId] in ink with a ring)
+ * and [onZoneTap] reports the zone nearest a tap.
  */
 @Composable
 fun RigDrawing(
@@ -310,6 +316,10 @@ fun RigDrawing(
     key: String,
     modifier: Modifier = Modifier,
     zoneId: String? = null,
+    markers: List<Zone> = emptyList(),
+    markerRadius: Dp = 11.dp,
+    markerText: TextStyle = RigType.monoBold,
+    onZoneTap: ((String) -> Unit)? = null,
 ) {
     val c = LocalRigColors.current
     val context = LocalContext.current
@@ -318,7 +328,19 @@ fun RigDrawing(
     val zone = zoneId?.let { catalogue.zoneById[it] }
     val place = zone?.on?.get(key)
     val measurer = rememberTextMeasurer()
-    Canvas(modifier.fillMaxWidth().aspectRatio(meta.aspect.toFloat())) {
+    val shown = if (markers.isEmpty()) listOfNotNull(zone) else markers
+    val tap = if (onZoneTap == null || markers.isEmpty()) Modifier else Modifier.pointerInput(markers, key) {
+        detectTapGestures { pos ->
+            val reach = maxOf(24.dp.toPx(), markerRadius.toPx() + 12.dp.toPx())
+            markers.mapNotNull { z ->
+                val m = z.on[key]?.marker ?: return@mapNotNull null
+                if (m.size != 2) return@mapNotNull null
+                val d = (Offset(m[0].toFloat() * size.width, m[1].toFloat() * size.height) - pos).getDistance()
+                if (d <= reach) z to d else null
+            }.minByOrNull { it.second }?.let { onZoneTap(it.first.id) }
+        }
+    }
+    Canvas(modifier.fillMaxWidth().aspectRatio(meta.aspect.toFloat()).then(tap)) {
         val s = size.width / svg.width
         val minStroke = 1.dp.toPx() / s
         withTransform({
@@ -344,15 +366,32 @@ fun RigDrawing(
                 style = Stroke(2.dp.toPx(), pathEffect = PathEffect.dashPathEffect(floatArrayOf(6.dp.toPx(), 4.dp.toPx()))),
             )
         }
-        val marker = place?.marker
-        if (zone != null && marker != null && marker.size == 2) {
-            val center = Offset(marker[0].toFloat() * size.width, marker[1].toFloat() * size.height)
-            val rad = 11.dp.toPx()
-            if (zone.farSide) {
-                drawCircle(c.bg, rad, center)
-                drawCircle(c.acc, rad, center, style = Stroke(2.dp.toPx()))
-            } else drawCircle(c.acc, rad, center)
-            val layout = measurer.measure(zone.number.toString(), RigType.monoBold.copy(color = if (zone.farSide) c.acct else c.onAcct))
+        val rad = markerRadius.toPx()
+        // the selected marker last, so it sits on top of any neighbour
+        for (z in shown.sortedBy { if (it.id == zoneId) 1 else 0 }) {
+            val m = z.on[key]?.marker ?: continue
+            if (m.size != 2) continue
+            val center = Offset(m[0].toFloat() * size.width, m[1].toFloat() * size.height)
+            val selected = markers.isNotEmpty() && z.id == zoneId
+            val fg: Color
+            when {
+                selected -> {
+                    drawCircle(c.acc.copy(alpha = 0.3f), rad + 5.dp.toPx(), center)
+                    drawCircle(c.ink, rad, center)
+                    drawCircle(c.acc, rad - 1.dp.toPx(), center, style = Stroke(2.dp.toPx()))
+                    fg = c.bg
+                }
+                z.farSide -> {
+                    drawCircle(c.bg, rad, center)
+                    drawCircle(c.acc, rad - 1.dp.toPx(), center, style = Stroke(2.dp.toPx()))
+                    fg = c.acct
+                }
+                else -> {
+                    drawCircle(c.acc, rad, center)
+                    fg = c.onAcct
+                }
+            }
+            val layout = measurer.measure(z.number.toString(), markerText.copy(color = fg))
             drawText(layout, topLeft = center - Offset(layout.size.width / 2f, layout.size.height / 2f))
         }
     }

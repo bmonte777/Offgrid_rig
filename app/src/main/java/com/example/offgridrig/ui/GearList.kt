@@ -72,6 +72,7 @@ fun matches(item: Item, catalogue: Catalogue, query: String): Boolean {
 
 fun filteredItems(state: AppState): List<Item> = state.catalogue.items.filter { i ->
     (state.section == null || i.section == state.section) &&
+        (state.zone == null || i.zone == state.zone) &&
         (state.tiers.isEmpty() || i.tier in state.tiers) &&
         matches(i, state.catalogue, state.query)
 }
@@ -127,9 +128,13 @@ private fun GearListPane(state: AppState, tablet: Boolean, selectedId: String?, 
         out
     }
     val listState = rememberLazyListState()
-    LaunchedEffect(state.section, state.tiers, state.query) { listState.scrollToItem(0) }
+    LaunchedEffect(state.section, state.tiers, state.query, state.zone) { listState.scrollToItem(0) }
     val section = state.section?.let { cat.sectionById[it] }
-    val sectionTotal = section?.itemCount ?: cat.items.size
+    val zone = state.zone?.let { cat.zoneById[it] }
+    val sectionTotal = when {
+        zone != null -> cat.items.count { it.zone == zone.id && (section == null || it.section == section.id) }
+        else -> section?.itemCount ?: cat.items.size
+    }
 
     Column(modifier) {
         // fixed header: search (+ Day/Night on phone), section chips, tier chips
@@ -168,6 +173,7 @@ private fun GearListPane(state: AppState, tablet: Boolean, selectedId: String?, 
             Modifier.horizontalScroll(rememberScrollState()).padding(start = 16.dp, end = 16.dp, top = if (tablet) 0.dp else 4.dp, bottom = 16.dp),
             horizontalArrangement = Arrangement.spacedBy(8.dp),
         ) {
+            if (zone != null) SectionChip(zone.number.toString(), zone.label + "  ×", true) { state.zone = null }
             for (t in cat.tiers) TierChip(t, t in state.tiers) {
                 state.tiers = if (t in state.tiers) state.tiers - t else state.tiers + t
             }
@@ -177,7 +183,7 @@ private fun GearListPane(state: AppState, tablet: Boolean, selectedId: String?, 
         Column(Modifier.padding(start = 16.dp, end = 16.dp, top = 16.dp, bottom = 8.dp)) {
             Row(verticalAlignment = Alignment.Bottom) {
                 Text(
-                    (section?.title ?: "All gear").uppercase(), style = RigType.title.copy(letterSpacing = 0.8.sp), color = c.ink,
+                    (section?.title ?: zone?.label ?: "All gear").uppercase(), style = RigType.title.copy(letterSpacing = 0.8.sp), color = c.ink,
                     modifier = Modifier.weight(1f), maxLines = 1, overflow = TextOverflow.Ellipsis,
                 )
                 Text("${visible.size} of $sectionTotal", style = RigType.label, color = c.mute)
@@ -191,7 +197,7 @@ private fun GearListPane(state: AppState, tablet: Boolean, selectedId: String?, 
             Column(Modifier.padding(16.dp)) {
                 Text("No items match.", style = RigType.body, color = c.ink2)
                 Spacer(Modifier.height(8.dp))
-                SectionChip(null, "Clear filters", false) { state.query = ""; state.section = null; state.tiers = emptySet() }
+                SectionChip(null, "Clear filters", false) { state.query = ""; state.section = null; state.tiers = emptySet(); state.zone = null }
             }
             return@Column
         }

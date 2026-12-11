@@ -6,8 +6,8 @@ import org.json.JSONObject
 
 /**
  * The catalogue as tools/build_app_data.py exports it to assets/catalogue.json (schema 1).
- * Only the parts the current screens use are mapped; budgets, packing and maintenance stay
- * as raw JSON until the Budgets and Lists screens need them (build steps 3 and 4).
+ * Only the parts the current screens use are mapped; packing and maintenance stay as raw JSON
+ * until the Lists screen needs them (build step 4).
  */
 data class Catalogue(
     val built: String,
@@ -17,6 +17,7 @@ data class Catalogue(
     val drawings: Map<String, Drawing>,
     val zones: List<Zone>,
     val keyFigures: List<KeyFigure>,
+    val budgets: Budgets,
     val raw: JSONObject,
 ) {
     val itemById: Map<String, Item> = items.associateBy { it.id }
@@ -107,6 +108,64 @@ data class Zone(
 
 data class KeyFigure(val key: String, val label: String, val value: String, val unit: String, val note: String, val accent: Boolean)
 
+// ---- budgets (catalogue.json "budgets": weight, power, water & food) -------------------------
+
+data class Budgets(val weight: WeightBudget, val power: PowerBudget, val waterFood: WaterFoodBudget)
+
+data class WeightSegment(val label: String, val kg: Double)
+
+data class SectionWeight(
+    val key: String, val label: String,
+    val essential: Double, val recommended: Double, val optional: Double, val totalKg: Double, val priceEur: Double,
+)
+
+data class WeightBudget(
+    val kpis: List<KeyFigure>,
+    val foodDays: Int,
+    val totalKg: Double,
+    val gvwrKg: Double,
+    val gvwrLabel: String,
+    val segments: List<WeightSegment>,
+    val bySection: List<SectionWeight>,
+)
+
+data class SolarMonth(
+    val month: String, val season: String,
+    val totalKwh: Double, val deratedKwh: Double, val baseDayKwh: Double, val astroDayKwh: Double,
+)
+
+data class DailyLoad(val consumer: String, val item: String?, val tier: String, val summerWh: Double, val winterWh: Double, val basis: String)
+
+/** Days the usable battery lasts with no sun, for one kind of day. */
+data class NoSunDays(val label: String, val summer: Double, val winter: Double)
+
+data class PowerBudget(
+    val kpis: List<KeyFigure>,
+    val derate: Double,
+    val months: List<SolarMonth>,
+    val baseDayWh: Map<String, Double>,
+    val astroDayWh: Map<String, Double>,
+    val loads: List<DailyLoad>,
+    val optionalLoads: List<DailyLoad>,
+    val nominalKwh: Double,
+    val usableKwh: Double,
+    val noSun: List<NoSunDays>,
+)
+
+/** Days of autonomy from careful use (max) to easy use (min). */
+data class AutonomySpan(val label: String, val minDays: Double, val maxDays: Double, val note: String)
+
+data class WaterFoodBudget(
+    val kpis: List<KeyFigure>,
+    val autonomy: List<AutonomySpan>,
+    val logScale: Boolean,
+    val axisMin: Double,
+    val axisMax: Double,
+    val ticks: List<Double>,
+    val waterL: Double,
+    val dryLegL: Double,
+)
+
 // ---- parsing ----------------------------------------------------------------------------------
 
 private fun JSONObject.str(key: String): String = if (isNull(key)) "" else optString(key, "")
@@ -185,7 +244,73 @@ object CatalogueLoader {
         return Catalogue(
             built = o.str("built"), tiers = o.optJSONArray("tiers").strings(),
             sections = sections, items = items, drawings = drawings, zones = zones,
-            keyFigures = keyFigures, raw = o,
+            keyFigures = keyFigures, budgets = parseBudgets(o.optJSONObject("budgets") ?: JSONObject()), raw = o,
         )
+    }
+
+    private fun kpis(a: JSONArray?): List<KeyFigure> = a.objects().mapIndexed { i, f ->
+        KeyFigure(i.toString(), f.str("label"), f.str("value"), f.str("unit"), f.str("note"), f.optBoolean("accent"))
+    }
+
+    private fun numMap(o: JSONObject?): Map<String, Double> =
+        if (o == null) emptyMap() else o.keys().asSequence().associateWith { o.optDouble(it, 0.0) }
+
+    private fun loads(a: JSONArray?): List<DailyLoad> = a.objects().map {
+        DailyLoad(it.str("consumer"), it.strOrNull("item"), it.str("tier"), it.dbl("summer_wh") ?: 0.0, it.dbl("winter_wh") ?: 0.0, it.str("basis"))
+    }
+
+    fun parseBudgets(b: JSONObject): Budgets {
+        val w = b.optJSONObject("weight") ?: JSONObject()
+        val lr = w.optJSONObject("loaded_rig") ?: JSONObject()
+        val weight = WeightBudget(
+            kpis = kpis(w.optJSONArray("kpis")),
+            foodDays = lr.optInt("food_days"),
+            totalKg = lr.dbl("total_kg") ?: 0.0,
+            gvwrKg = lr.dbl("gvwr_kg") ?: 0.0,
+            gvwrLabel = lr.str("gvwr_label").ifEmpty { "reference" },
+            segments = lr.optJSONArray("segments").objects().map { WeightSegment(it.str("label"), it.dbl("kg") ?: 0.0) },
+            bySection = w.optJSONArray("by_section").objects().map {
+                SectionWeight(
+                    it.str("key"), it.str("label"), it.dbl("essential") ?: 0.0, it.dbl("recommended") ?: 0.0,
+                    it.dbl("optional") ?: 0.0, it.dbl("total_kg") ?: 0.0, it.dbl("price_eur") ?: 0.0,
+                )
+            },
+        )
+        val p = b.optJSONObject("power") ?: JSONObject()
+        val bat = p.optJSONObject("battery") ?: JSONObject()
+        val power = PowerBudget(
+            kpis = kpis(p.optJSONArray("kpis")),
+            derate = p.dbl("derate") ?: 0.0,
+            months = p.optJSONArray("months").objects().map {
+                SolarMonth(
+                    it.str("month"), it.str("season"), it.dbl("total_kwh") ?: 0.0, it.dbl("derated_kwh") ?: 0.0,
+                    it.dbl("base_day_kwh") ?: 0.0, it.dbl("astro_day_kwh") ?: 0.0,
+                )
+            },
+            baseDayWh = numMap(p.optJSONObject("base_day_wh")),
+            astroDayWh = numMap(p.optJSONObject("astro_day_wh")),
+            loads = loads(p.optJSONArray("loads")),
+            optionalLoads = loads(p.optJSONArray("optional_loads")),
+            nominalKwh = bat.dbl("nominal_kwh") ?: 0.0,
+            usableKwh = bat.dbl("usable_kwh") ?: 0.0,
+            noSun = bat.optJSONArray("autonomy_days_no_sun").objects().map {
+                NoSunDays(it.str("label"), it.dbl("summer") ?: 0.0, it.dbl("winter") ?: 0.0)
+            },
+        )
+        val wf = b.optJSONObject("water_food") ?: JSONObject()
+        val ax = wf.optJSONObject("autonomy_axis") ?: JSONObject()
+        val waterFood = WaterFoodBudget(
+            kpis = kpis(wf.optJSONArray("kpis")),
+            autonomy = wf.optJSONArray("autonomy").objects().map {
+                AutonomySpan(it.str("label"), it.dbl("min_days") ?: 0.0, it.dbl("max_days") ?: 0.0, it.str("note"))
+            },
+            logScale = ax.str("scale") == "log",
+            axisMin = ax.dbl("min_days") ?: 1.0,
+            axisMax = ax.dbl("max_days") ?: 120.0,
+            ticks = ax.optJSONArray("ticks").doubles(),
+            waterL = wf.dbl("water_l") ?: 0.0,
+            dryLegL = wf.dbl("water_dry_leg_l") ?: 0.0,
+        )
+        return Budgets(weight, power, waterFood)
     }
 }
