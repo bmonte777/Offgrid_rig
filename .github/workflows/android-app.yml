@@ -20,6 +20,9 @@ jobs:
   android:
     name: Debug APK
     runs-on: ubuntu-24.04
+    env:
+      # The signed release APK is built only when the signing secrets exist (see app/DESIGN.md).
+      HAS_SIGNING_KEY: ${{ secrets.RIG_KEYSTORE_B64 != '' }}
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-python@v7
@@ -56,3 +59,28 @@ jobs:
           path: app/build/outputs/apk/debug/*.apk
           if-no-files-found: error
           retention-days: 30
+      - name: Build the signed release APK
+        if: env.HAS_SIGNING_KEY == 'true'
+        working-directory: app
+        env:
+          RIG_KEYSTORE_B64: ${{ secrets.RIG_KEYSTORE_B64 }}
+          RIG_KEYSTORE_PASSWORD: ${{ secrets.RIG_KEYSTORE_PASSWORD }}
+        run: |
+          echo "$RIG_KEYSTORE_B64" | base64 -d > "$RUNNER_TEMP/offgridrig-release.p12"
+          printf 'storeFile=%s\nstorePassword=%s\nkeyAlias=offgridrig\nkeyPassword=%s\n' \
+            "$RUNNER_TEMP/offgridrig-release.p12" "$RIG_KEYSTORE_PASSWORD" "$RIG_KEYSTORE_PASSWORD" > "$RUNNER_TEMP/signing.properties"
+          RIG_SIGNING="$RUNNER_TEMP/signing.properties" gradle assembleRelease --no-daemon --console=plain 2>&1 | tee release.log
+          status=${PIPESTATUS[0]}
+          rm -f "$RUNNER_TEMP/offgridrig-release.p12" "$RUNNER_TEMP/signing.properties"
+          if [ "$status" -ne 0 ]; then
+            msg=$(grep -E "^e: |error:|What went wrong|FAILED" -A2 release.log | head -80); msg="${msg//'%'/'%25'}"; msg="${msg//$'\n'/'%0A'}"
+            echo "::error title=Release build failed::$msg"; exit "$status"
+          fi
+      - name: Upload the signed APK as a private artifact
+        if: env.HAS_SIGNING_KEY == 'true'
+        uses: actions/upload-artifact@v7
+        with:
+          name: OffgridRig-release
+          path: app/build/outputs/apk/release/*.apk
+          if-no-files-found: error
+          retention-days: 90

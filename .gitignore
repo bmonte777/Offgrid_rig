@@ -12,3 +12,7 @@ app/src/main/assets/
 .gradle/
 .kotlin/
 local.properties
+
+# Android Studio (opening app/ creates these)
+.idea/
+*.iml

@@ -6,8 +6,7 @@ import org.json.JSONObject
 
 /**
  * The catalogue as tools/build_app_data.py exports it to assets/catalogue.json (schema 1).
- * Only the parts the current screens use are mapped; packing and maintenance stay as raw JSON
- * until the Lists screen needs them (build step 4).
+ * Only the parts the screens use are mapped; the rest stays in [Catalogue.raw].
  */
 data class Catalogue(
     val built: String,
@@ -18,6 +17,8 @@ data class Catalogue(
     val zones: List<Zone>,
     val keyFigures: List<KeyFigure>,
     val budgets: Budgets,
+    val packing: Packing,
+    val maintenance: Maintenance,
     val raw: JSONObject,
 ) {
     val itemById: Map<String, Item> = items.associateBy { it.id }
@@ -166,6 +167,29 @@ data class WaterFoodBudget(
     val dryLegL: Double,
 )
 
+// ---- lists (catalogue.json "packing" and "maintenance") -------------------------------------
+
+/** One block of the packing checklist: a rig zone (numbered) or a section of the loose kit (no number). */
+data class PackBlock(val zone: String, val number: Int?, val label: String, val items: List<String>)
+
+data class PackGroup(val title: String, val blocks: List<PackBlock>)
+
+data class Packing(
+    val groups: List<PackGroup>,
+    val fillAndCharge: List<String>,
+    val walkRound: List<String>,
+    val optionalNote: String,
+) {
+    /** Every item on the checklist, once each, in checklist order. */
+    val itemIds: List<String> = groups.flatMap { g -> g.blocks.flatMap { it.items } }.distinct()
+}
+
+data class ServiceTask(val task: String, val basis: String, val items: List<String>, val codes: List<String>)
+
+data class ServiceGroup(val id: String, val title: String, val tasks: List<ServiceTask>)
+
+data class Maintenance(val groups: List<ServiceGroup>, val note: String)
+
 // ---- parsing ----------------------------------------------------------------------------------
 
 private fun JSONObject.str(key: String): String = if (isNull(key)) "" else optString(key, "")
@@ -244,9 +268,39 @@ object CatalogueLoader {
         return Catalogue(
             built = o.str("built"), tiers = o.optJSONArray("tiers").strings(),
             sections = sections, items = items, drawings = drawings, zones = zones,
-            keyFigures = keyFigures, budgets = parseBudgets(o.optJSONObject("budgets") ?: JSONObject()), raw = o,
+            keyFigures = keyFigures, budgets = parseBudgets(o.optJSONObject("budgets") ?: JSONObject()),
+            packing = parsePacking(o.optJSONObject("packing") ?: JSONObject()),
+            maintenance = parseMaintenance(o.optJSONObject("maintenance") ?: JSONObject()),
+            raw = o,
         )
     }
+
+    /** Groups hold rig zones ("zones") or, for the loose kit, one zone split by section ("sections"). */
+    fun parsePacking(p: JSONObject): Packing = Packing(
+        groups = p.optJSONArray("groups").objects().map { g ->
+            val blocks = if (g.has("zones")) g.optJSONArray("zones").objects().map {
+                PackBlock(it.str("zone"), it.int("number"), it.str("label"), it.optJSONArray("items").strings())
+            } else g.optJSONArray("sections").objects().map {
+                PackBlock(g.str("zone"), null, it.str("label"), it.optJSONArray("items").strings())
+            }
+            PackGroup(g.str("title"), blocks)
+        },
+        fillAndCharge = p.optJSONArray("fill_and_charge").strings(),
+        walkRound = p.optJSONArray("walk_round").strings(),
+        optionalNote = p.str("optional_note"),
+    )
+
+    fun parseMaintenance(m: JSONObject): Maintenance = Maintenance(
+        groups = m.optJSONArray("groups").objects().map { g ->
+            ServiceGroup(
+                g.str("id"), g.str("title"),
+                g.optJSONArray("tasks").objects().map {
+                    ServiceTask(it.str("task"), it.str("basis"), it.optJSONArray("items").strings(), it.optJSONArray("codes").strings())
+                },
+            )
+        },
+        note = m.str("toyota_note"),
+    )
 
     private fun kpis(a: JSONArray?): List<KeyFigure> = a.objects().mapIndexed { i, f ->
         KeyFigure(i.toString(), f.str("label"), f.str("value"), f.str("unit"), f.str("note"), f.optBoolean("accent"))

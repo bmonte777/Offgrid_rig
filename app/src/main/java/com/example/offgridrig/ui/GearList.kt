@@ -1,5 +1,7 @@
 package com.example.offgridrig.ui
 
+import androidx.activity.compose.BackHandler
+import java.text.Normalizer
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
@@ -60,14 +62,26 @@ private sealed interface ListRow {
     data class Entry(val item: Item) : ListRow
 }
 
+/** Lower case without accents, so "dometic" finds "Dométic" and "ozark" finds "Özark". */
+private fun fold(text: String): String =
+    Normalizer.normalize(text.lowercase(), Normalizer.Form.NFD).replace(Regex("\\p{Mn}+"), "")
+
+private val searchText = HashMap<String, String>()
+
+/** Every word of the query must appear in the item's text (code, make, model, names, section, zone). */
 fun matches(item: Item, catalogue: Catalogue, query: String): Boolean {
-    val q = query.trim().lowercase()
-    if (q.isEmpty()) return true
-    val hay = listOf(
-        item.code, item.make, item.model, item.modelFull, item.name, item.subcategory, item.tier,
-        catalogue.sectionById[item.section]?.title ?: "", item.zoneLabel, item.partNumber,
-    ).joinToString(" ").lowercase()
-    return q.split(Regex("\\s+")).all { it in hay }
+    val words = fold(query).trim().split(Regex("[\\s,;]+")).filter { it.isNotEmpty() }
+    if (words.isEmpty()) return true
+    val hay = searchText.getOrPut(item.id) {
+        fold(
+            listOf(
+                item.code, item.code.replace(".", ""), item.code.trimStart('0'),
+                item.make, item.model, item.modelFull, item.name, item.shortName, item.subtitle, item.subcategory, item.tier,
+                catalogue.sectionById[item.section]?.title ?: "", item.zoneLabel, item.partNumber,
+            ).joinToString(" "),
+        )
+    }
+    return words.all { it in hay }
 }
 
 fun filteredItems(state: AppState): List<Item> = state.catalogue.items.filter { i ->
@@ -113,6 +127,8 @@ private fun GearListPane(state: AppState, tablet: Boolean, selectedId: String?, 
     val c = LocalRigColors.current
     val cat = state.catalogue
     var searchFocused by remember { mutableStateOf(false) }
+    // phone: back clears the search before it leaves Gear
+    BackHandler(enabled = !tablet && state.openItem == null && state.query.isNotBlank()) { state.query = "" }
     val visible = filteredItems(state)
     val rows = remember(visible) {
         val out = ArrayList<ListRow>()
@@ -183,7 +199,7 @@ private fun GearListPane(state: AppState, tablet: Boolean, selectedId: String?, 
         Column(Modifier.padding(start = 16.dp, end = 16.dp, top = 16.dp, bottom = 8.dp)) {
             Row(verticalAlignment = Alignment.Bottom) {
                 Text(
-                    (section?.title ?: zone?.label ?: "All gear").uppercase(), style = RigType.title.copy(letterSpacing = 0.8.sp), color = c.ink,
+                    (section?.title ?: zone?.label ?: if (state.query.isNotBlank()) "Results for “${state.query.trim()}”" else "All gear").uppercase(), style = RigType.title.copy(letterSpacing = 0.8.sp), color = c.ink,
                     modifier = Modifier.weight(1f), maxLines = 1, overflow = TextOverflow.Ellipsis,
                 )
                 Text("${visible.size} of $sectionTotal", style = RigType.label, color = c.mute)
@@ -211,7 +227,7 @@ private fun GearListPane(state: AppState, tablet: Boolean, selectedId: String?, 
                     is ListRow.Entry -> GearRow(
                         r.item, selected = r.item.id == selectedId, compact = tablet,
                         starred = r.item.id in state.loadOut,
-                    ) { state.openItem = r.item.id }
+                    ) { state.rememberSearch(); state.openItem = r.item.id }
                 }
             }
         }
@@ -329,11 +345,7 @@ private fun SearchField(state: AppState, placeholder: String, modifier: Modifier
                 cursorBrush = SolidColor(c.acc),
                 keyboardOptions = KeyboardOptions(imeAction = ImeAction.Search),
                 keyboardActions = KeyboardActions(onSearch = {
-                    val q = state.query.trim()
-                    if (q.isNotEmpty()) {
-                        state.recentSearches.remove(q); state.recentSearches.add(0, q)
-                        while (state.recentSearches.size > 6) state.recentSearches.removeAt(state.recentSearches.lastIndex)
-                    }
+                    state.rememberSearch()
                     focus.clearFocus()
                 }),
                 modifier = Modifier.fillMaxWidth().onFocusChanged { onFocus(it.isFocused) },

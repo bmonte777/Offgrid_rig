@@ -38,18 +38,20 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.unit.dp
 import com.example.offgridrig.data.Catalogue
+import com.example.offgridrig.data.Saved
 
 enum class Tab(val label: String, val glyph: Glyph) {
     Rig("Rig", Glyph.Rig), Gear("Gear", Glyph.Gear), Budgets("Budgets", Glyph.Budgets), Lists("Lists", Glyph.Lists)
 }
 
 /**
- * App-wide UI state. Day/Night and the load-out live in memory for now; build step 4 stores them
- * on the device (DataStore) together with the packing ticks.
+ * App-wide UI state. Day/Night, the load-out, the packing ticks and the recent searches start from
+ * what is saved on the device ([Saved]); MainActivity writes them back whenever they change.
+ * Everything else lives in memory.
  */
 @Stable
-class AppState(val catalogue: Catalogue) {
-    var night by mutableStateOf(false)
+class AppState(val catalogue: Catalogue, saved: Saved = Saved()) {
+    var night by mutableStateOf(saved.night)
     var tab by mutableStateOf(Tab.Rig)
     /** The item page that is open (phone) or selected in the detail pane (tablet). */
     var openItem by mutableStateOf<String?>(null)
@@ -58,7 +60,10 @@ class AppState(val catalogue: Catalogue) {
     /** Which drawing the Rig screen shows: "outside" (zones 1-14) or "camper" (15-18). */
     var rigView by mutableStateOf("outside")
     var budgetTab by mutableStateOf(BudgetTab.Weight)
-    val loadOut = mutableStateListOf<String>()
+    var listsTab by mutableStateOf(ListTab.LoadOut)
+    val loadOut = mutableStateListOf<String>().apply { addAll(saved.loadOut.filter { it in catalogue.itemById }) }
+    /** Packing ticks: item ids, plus "fill:N" / "walk:N" for the fill-and-charge and walk-round lines. */
+    var ticks by mutableStateOf(saved.ticks)
 
     // Gear list filters
     var query by mutableStateOf("")
@@ -66,7 +71,28 @@ class AppState(val catalogue: Catalogue) {
     var tiers by mutableStateOf(setOf<String>())
     /** Gear filtered to one rig zone ("See all N items" on the Rig screen). */
     var zone by mutableStateOf<String?>(null)
-    val recentSearches = mutableStateListOf<String>()
+    val recentSearches = mutableStateListOf<String>().apply { addAll(saved.recentSearches) }
+
+    /** What MainActivity stores on the device. */
+    fun saved() = Saved(night, loadOut.toList(), ticks, recentSearches.toList())
+
+    fun toggleTick(key: String) {
+        ticks = if (key in ticks) ticks - key else ticks + key
+    }
+
+    /** Keeps the current search among the recent ones (newest first, six at most). */
+    fun rememberSearch() {
+        val q = query.trim()
+        if (q.isEmpty()) return
+        recentSearches.remove(q); recentSearches.add(0, q)
+        while (recentSearches.size > 6) recentSearches.removeAt(recentSearches.lastIndex)
+    }
+
+    fun openLists(tab: ListTab) {
+        listsTab = tab
+        openItem = null
+        this.tab = Tab.Lists
+    }
 
     fun toggleLoadOut(id: String): Boolean {
         val added = id !in loadOut
@@ -195,7 +221,7 @@ private fun TabContent(state: AppState, tablet: Boolean) {
         Tab.Gear -> GearScreen(state, tablet)
         Tab.Rig -> RigScreen(state, tablet)
         Tab.Budgets -> BudgetsScreen(state, tablet)
-        Tab.Lists -> PlaceholderScreen(state, tablet, "Lists", "Load-out, packing and service lists arrive in build step 4.\n\nLoad-out so far: ${state.loadOut.size} items · ${kg(state.loadOutWeightKg())} · ${euro(state.loadOutCostEur())}.")
+        Tab.Lists -> ListsScreen(state, tablet)
     }
 }
 
@@ -208,16 +234,5 @@ fun ScreenHeader(title: String, state: AppState, tablet: Boolean, modifier: Modi
             if (sub != null) Text(sub, style = RigType.label, color = c.mute)
         }
         if (!tablet) DayNightPill(state.night, { state.night = !state.night })
-    }
-}
-
-@Composable
-private fun PlaceholderScreen(state: AppState, tablet: Boolean, title: String, text: String) {
-    val c = LocalRigColors.current
-    val margin = if (tablet) 32.dp else 16.dp
-    Column(Modifier.fillMaxSize().padding(horizontal = margin)) {
-        ScreenHeader(title, state, tablet)
-        Spacer(Modifier.height(16.dp))
-        Text(text, style = RigType.body, color = c.ink2)
     }
 }

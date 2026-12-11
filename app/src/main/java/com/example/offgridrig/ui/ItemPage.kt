@@ -116,7 +116,7 @@ fun ItemPage(state: AppState, item: Item, tablet: Boolean, onClose: (() -> Unit)
             visible = t != null, enter = fadeIn() + slideInVertically { it / 2 }, exit = fadeOut() + slideOutVertically { it / 2 },
             modifier = Modifier.align(Alignment.BottomCenter).padding(bottom = 96.dp, start = 16.dp, end = 16.dp),
         ) {
-            if (t != null) LoadOutToast(t, tablet) { toast = null; state.openItem = null; state.tab = Tab.Lists }
+            if (t != null) LoadOutToast(t, tablet) { toast = null; state.openLists(ListTab.LoadOut) }
         }
     }
 }

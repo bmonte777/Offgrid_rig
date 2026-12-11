@@ -8,7 +8,9 @@ import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.material3.Text
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.SideEffect
+import androidx.compose.runtime.snapshotFlow
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.produceState
 import androidx.compose.runtime.remember
@@ -18,12 +20,16 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.core.view.WindowCompat
 import com.example.offgridrig.data.Catalogue
 import com.example.offgridrig.data.CatalogueLoader
+import com.example.offgridrig.data.RigPrefs
+import com.example.offgridrig.data.Saved
 import com.example.offgridrig.ui.AppState
 import com.example.offgridrig.ui.LocalRigColors
 import com.example.offgridrig.ui.OffgridApp
 import com.example.offgridrig.ui.RigTheme
 import com.example.offgridrig.ui.RigType
 import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.flow.collectLatest
+import kotlinx.coroutines.flow.drop
 import kotlinx.coroutines.withContext
 
 class MainActivity : ComponentActivity() {
@@ -32,14 +38,22 @@ class MainActivity : ComponentActivity() {
         enableEdgeToEdge()
         setContent {
             val context = LocalContext.current
+            // The saved settings first (small), so the loading screen is already red at night.
+            val saved by produceState<Saved?>(null) { value = RigPrefs.load(context.applicationContext) }
             val catalogue by produceState<Catalogue?>(null) {
                 value = withContext(Dispatchers.IO) { CatalogueLoader.load(context) }
             }
             val cat = catalogue
-            if (cat == null) {
-                RigTheme(night = false) { Loading() }
+            val sv = saved
+            val pair = if (cat != null && sv != null) cat to sv else null
+            if (pair == null) {
+                RigTheme(night = sv?.night ?: false) { Loading() }
             } else {
-                val state = remember(cat) { AppState(cat) }
+                val state = remember(pair) { AppState(pair.first, pair.second) }
+                // Day/Night, load-out, ticks and recent searches go back to the device as they change.
+                LaunchedEffect(state) {
+                    snapshotFlow { state.saved() }.drop(1).collectLatest { RigPrefs.save(context.applicationContext, it) }
+                }
                 RigTheme(night = state.night) {
                     SideEffect {
                         val ctl = WindowCompat.getInsetsController(window, window.decorView)
