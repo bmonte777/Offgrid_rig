@@ -165,7 +165,11 @@ private fun ZoneSheet(state: AppState, zone: Zone) {
         }
         Spacer(Modifier.height(8.dp))
         for (item in items.take(4)) ZoneItemRow(item, rowHeight = 48.dp, wrap = false) { state.showItem(item.id, tablet = false) }
-        SeeAllButton(items.size, Modifier.padding(top = 8.dp)) { state.openGear(zone = zone.id) }
+        SeeAllButton(items.size, Modifier.padding(top = 8.dp)) {
+            // close the sheet, so Rig opens clean when the user comes back
+            state.rigZone = null
+            state.openGear(zone = zone.id)
+        }
     }
 }
 
@@ -242,9 +246,11 @@ private fun TabletRig(state: AppState) {
                 }
             }
             Column(Modifier.fillMaxWidth().clip(RoundedCornerShape(24.dp)).background(c.tint).padding(24.dp)) {
-                ViewToggle(state)
-                Spacer(Modifier.height(8.dp))
-                ZoneDrawing(state, markerRadius = 16.dp, Modifier.padding(horizontal = 24.dp, vertical = 8.dp), default = defaultZone(state))
+                // the view switch sits in the drawing's empty top-right corner, so the page fits the screen
+                Box(Modifier.fillMaxWidth()) {
+                    ZoneDrawing(state, markerRadius = 16.dp, Modifier.padding(horizontal = 24.dp, vertical = 8.dp), default = defaultZone(state))
+                    ViewToggle(state, Modifier.align(Alignment.TopEnd))
+                }
                 Spacer(Modifier.height(8.dp))
                 Legend(state, tablet = true)
             }
@@ -304,9 +310,15 @@ private fun ZonePanel(state: AppState, modifier: Modifier) {
 
 @Composable
 private fun ViewToggle(state: AppState, modifier: Modifier = Modifier) {
+    val pick: (String) -> Unit = { view ->
+        state.rigView = view
+        // a picked zone with no marker on the new view would leave a sheet with nothing lit behind it
+        val z = state.rigZone?.let { state.catalogue.zoneById[it] }
+        if (z != null && z.on.isNotEmpty() && z.on[view]?.marker == null) state.rigZone = null
+    }
     Row(modifier, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-        SectionChip("1-14", "Outside", state.rigView == "outside") { state.rigView = "outside" }
-        SectionChip("15-18", "Camper", state.rigView == "camper") { state.rigView = "camper" }
+        SectionChip("1-14", "Outside", state.rigView == "outside") { pick("outside") }
+        SectionChip("15-18", "Camper", state.rigView == "camper") { pick("camper") }
     }
 }
 
