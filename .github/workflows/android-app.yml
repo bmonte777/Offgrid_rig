@@ -49,7 +49,7 @@ jobs:
             echo "::error title=Gradle failed::$msg"; exit "$status"
           fi
           grep -E "^w: " build.log | head -30 || true
-      - name: Upload the APK (private: a GitHub sign-in is needed to download it)
+      - name: Upload the APK as a private artifact (sign-in needed to download)
         uses: actions/upload-artifact@v7
         with:
           name: OffgridRig-debug
