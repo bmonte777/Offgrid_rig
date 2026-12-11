@@ -28,6 +28,7 @@ import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.draw.shadow
 import androidx.compose.ui.geometry.CornerRadius
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.geometry.Size
@@ -225,21 +226,32 @@ fun TierTag(tier: String) {
 // ---- Day / Night pill ------------------------------------------------------------------------
 
 @Composable
-fun DayNightPill(night: Boolean, onToggle: () -> Unit, modifier: Modifier = Modifier, vertical: Boolean = false) {
+fun DayNightPill(night: Boolean, onToggle: () -> Unit, modifier: Modifier = Modifier, vertical: Boolean = false, floating: Boolean = false) {
     val c = LocalRigColors.current
+    // As on the mockup: a tinted pill with two 44 dp buttons; the active one is lifted onto the page colour.
+    // Floating on a render (item hero) the pill itself takes the page colour and a shadow by day.
     val shape = RoundedCornerShape(24.dp)
-    val content: @Composable (Glyph, Boolean) -> Unit = { g, active ->
+    val container = if (floating && !c.night) c.bg else c.tint
+    val activeBg = if (container == c.bg) c.tint else c.bg
+    val segment: @Composable (Glyph, Boolean, String, () -> Unit) -> Unit = { g, active, label, select ->
         Box(
-            Modifier.size(40.dp).clip(CircleShape)
-                .background(if (active) c.acc.copy(alpha = 0.16f) else Color.Transparent),
+            Modifier.size(44.dp)
+                .then(if (active && !c.night && !floating) Modifier.shadow(2.dp, CircleShape) else Modifier)
+                .clip(CircleShape)
+                .background(if (active) activeBg else Color.Transparent)
+                .clickable(role = Role.RadioButton, onClickLabel = label) { if (!active) select() },
             contentAlignment = Alignment.Center,
-        ) { LineIcon(g, if (active) c.ink else c.mute, size = 20.dp) }
+        ) { LineIcon(g, if (active) c.ink else c.mute) }
     }
-    val base = modifier.clip(shape).border(1.dp, c.rule, shape)
-        .clickable(role = Role.Switch, onClickLabel = if (night) "Switch to Day" else "Switch to Night") { onToggle() }
-        .padding(4.dp)
-    if (vertical) Column(base, verticalArrangement = Arrangement.spacedBy(4.dp)) { content(Glyph.Sun, !night); content(Glyph.Moon, night) }
-    else Row(base, horizontalArrangement = Arrangement.spacedBy(4.dp)) { content(Glyph.Sun, !night); content(Glyph.Moon, night) }
+    val base = modifier
+        .then(if (floating && !c.night) Modifier.shadow(4.dp, shape) else Modifier)
+        .clip(shape).background(container).padding(2.dp)
+    if (vertical) Column(base) {
+        segment(Glyph.Sun, !night, "Day mode", onToggle); segment(Glyph.Moon, night, "Night mode", onToggle)
+    }
+    else Row(base) {
+        segment(Glyph.Sun, !night, "Day mode", onToggle); segment(Glyph.Moon, night, "Night mode", onToggle)
+    }
 }
 
 // ---- images ------------------------------------------------------------------------------------

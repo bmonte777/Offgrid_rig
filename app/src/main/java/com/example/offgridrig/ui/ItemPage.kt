@@ -5,6 +5,7 @@ import androidx.compose.animation.fadeIn
 import androidx.compose.animation.fadeOut
 import androidx.compose.animation.slideInVertically
 import androidx.compose.animation.slideOutVertically
+import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
@@ -16,10 +17,11 @@ import androidx.compose.foundation.gestures.detectTapGestures
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
-import androidx.compose.foundation.layout.ColumnScope
+import androidx.compose.foundation.layout.IntrinsicSize
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.aspectRatio
+import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
@@ -28,6 +30,7 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.Text
@@ -44,6 +47,7 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.draw.clipToBounds
+import androidx.compose.ui.draw.shadow
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.asImageBitmap
@@ -53,18 +57,27 @@ import androidx.compose.ui.input.pointer.positionChanged
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.layout.onSizeChanged
 import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.text.SpanStyle
+import androidx.compose.ui.text.buildAnnotatedString
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.withStyle
 import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.IntSize
 import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
 import com.example.offgridrig.data.AssetImages
 import com.example.offgridrig.data.Item
 import kotlinx.coroutines.delay
 
 private data class Toast(val id: Int, val added: Boolean, val count: Int, val kg: String, val eur: String)
 
+private const val RENDER_ASPECT = 1600f / 963f
+
 /**
- * One gear item, as on its catalogue page. Phone: a full screen over the tabs with its own bottom
- * action bar. Tablet: the detail pane beside the list, hero and title block in a row.
+ * One gear item, as on its catalogue page (app/DESIGN.md, mockup Item / TabletGear).
+ * Phone: a full screen over the tabs, hero at the top with back and Day/Night floating on it,
+ * and its own bottom action bar. Tablet: the detail pane beside the list.
  */
 @Composable
 fun ItemPage(state: AppState, item: Item, tablet: Boolean, onClose: (() -> Unit)?) {
@@ -76,37 +89,20 @@ fun ItemPage(state: AppState, item: Item, tablet: Boolean, onClose: (() -> Unit)
     val next = siblings.getOrNull(idx + 1)
     var toast by remember { mutableStateOf<Toast?>(null) }
     var toastSeq by remember { mutableIntStateOf(0) }
-    val margin = if (tablet) 32.dp else 16.dp
 
     Box(Modifier.fillMaxSize()) {
         Column(Modifier.fillMaxSize()) {
-            // top bar
-            Row(
-                Modifier.fillMaxWidth().height(64.dp).padding(horizontal = if (tablet) 24.dp else 4.dp),
-                verticalAlignment = Alignment.CenterVertically,
-            ) {
-                if (onClose != null) IconButton(Glyph.Back, "Back", onClose)
-                Spacer(Modifier.width(if (onClose != null) 4.dp else 8.dp))
-                val section = cat.sectionById[item.section]
-                Column(Modifier.weight(1f)) {
-                    Text(
-                        "${section?.number ?: ""} ${section?.shortTitle ?: ""}".uppercase(), style = RigType.labelBold, color = c.mute,
-                        maxLines = 1, overflow = TextOverflow.Ellipsis,
-                    )
-                    Text("${idx + 1} of ${siblings.size} in this section", style = RigType.label, color = c.mute)
-                }
-                if (!tablet) DayNightPill(state.night, { state.night = !state.night }, Modifier.padding(end = 8.dp))
-            }
-            Hairline()
             key(item.id) {
                 val scroll = rememberScrollState()
-                Column(Modifier.weight(1f).fillMaxWidth().verticalScroll(scroll).padding(bottom = 32.dp)) {
-                    if (tablet) TabletBody(state, item, margin) else PhoneBody(state, item, margin)
+                Column(Modifier.weight(1f).fillMaxWidth().verticalScroll(scroll)) {
+                    if (tablet) TabletBody(state, item) else PhoneBody(state, item, onClose)
                 }
             }
             Hairline()
+            val section = cat.sectionById[item.section]
             ActionBar(
-                state, item, prev, next, margin,
+                state, item, prev, next,
+                position = if (tablet && section != null) "${idx + 1} of ${siblings.size} in ${chipTitle(section)}" else null,
                 onToggle = {
                     val added = state.toggleLoadOut(item.id)
                     toastSeq += 1
@@ -115,63 +111,76 @@ fun ItemPage(state: AppState, item: Item, tablet: Boolean, onClose: (() -> Unit)
             )
         }
         val t = toast
-        LaunchedEffect(t?.id) { if (t != null) { delay(2800); if (toast?.id == t.id) toast = null } }
+        LaunchedEffect(t?.id) { if (t != null) { delay(3000); if (toast?.id == t.id) toast = null } }
         AnimatedVisibility(
             visible = t != null, enter = fadeIn() + slideInVertically { it / 2 }, exit = fadeOut() + slideOutVertically { it / 2 },
-            modifier = Modifier.align(Alignment.BottomCenter).padding(bottom = 88.dp, start = margin, end = margin),
+            modifier = Modifier.align(Alignment.BottomCenter).padding(bottom = 96.dp, start = 16.dp, end = 16.dp),
         ) {
-            if (t != null) LoadOutToast(t, tablet)
+            if (t != null) LoadOutToast(t, tablet) { toast = null; state.openItem = null; state.tab = Tab.Lists }
         }
     }
 }
 
 @Composable
-private fun PhoneBody(state: AppState, item: Item, margin: androidx.compose.ui.unit.Dp) {
-    Hero(item, Modifier.fillMaxWidth())
-    Caption(item, Modifier.padding(horizontal = margin, vertical = 8.dp))
-    Column(Modifier.padding(horizontal = margin)) {
-        Spacer(Modifier.height(8.dp))
-        TitleBlock(state, item)
+private fun PhoneBody(state: AppState, item: Item, onClose: (() -> Unit)?) {
+    val c = LocalRigColors.current
+    Box(Modifier.fillMaxWidth()) {
+        Hero(item, Modifier.fillMaxWidth())
+        Row(Modifier.fillMaxWidth().padding(8.dp), verticalAlignment = Alignment.CenterVertically) {
+            if (onClose != null) FloatingBack(onClose)
+            Spacer(Modifier.weight(1f))
+            DayNightPill(state.night, { state.night = !state.night }, floating = true)
+        }
+        Caption(item, Modifier.align(Alignment.BottomStart).padding(start = 16.dp, bottom = 8.dp))
+    }
+    Column(Modifier.padding(horizontal = 16.dp)) {
         Spacer(Modifier.height(16.dp))
-        PriceBlock(item)
+        CodeRow(state, item)
+        Spacer(Modifier.height(16.dp))
+        TitleBlock(item)
+        Spacer(Modifier.height(16.dp))
+        PriceRow(item)
+    }
+    Spacer(Modifier.height(24.dp))
+    Hairline()
+    Column(Modifier.padding(horizontal = 16.dp)) {
         Spacer(Modifier.height(24.dp))
         SpecTiles(item, columns = 2)
-        Spacer(Modifier.height(24.dp))
+        Spacer(Modifier.height(16.dp))
         TextBlocks(item)
-        Spacer(Modifier.height(24.dp))
-        Locator(state, item)
+        Locator(state, item, link = "Open on the rig")
         Spacer(Modifier.height(24.dp))
         RunnerUp(item)
-        Spacer(Modifier.height(24.dp))
         DataNotes(item)
+        Spacer(Modifier.height(24.dp))
     }
 }
 
 @Composable
-private fun TabletBody(state: AppState, item: Item, margin: androidx.compose.ui.unit.Dp) {
-    Column(Modifier.padding(horizontal = margin)) {
-        Spacer(Modifier.height(24.dp))
-        Row(horizontalArrangement = Arrangement.spacedBy(24.dp)) {
-            Column(Modifier.weight(1.15f)) {
-                Hero(item, Modifier.fillMaxWidth().clip(RoundedCornerShape(16.dp)))
-                Caption(item, Modifier.padding(vertical = 8.dp))
+private fun TabletBody(state: AppState, item: Item) {
+    Column(Modifier.padding(horizontal = 32.dp, vertical = 24.dp)) {
+        Row(Modifier.height(IntrinsicSize.Min), horizontalArrangement = Arrangement.spacedBy(24.dp)) {
+            Box(Modifier.width(380.dp).clip(RoundedCornerShape(16.dp))) {
+                Hero(item, Modifier.fillMaxWidth())
+                Caption(item, Modifier.align(Alignment.BottomStart).padding(start = 12.dp, bottom = 8.dp))
             }
-            Column(Modifier.weight(1f)) {
-                TitleBlock(state, item)
+            Column(Modifier.weight(1f).fillMaxHeight()) {
+                CodeRow(state, item)
                 Spacer(Modifier.height(16.dp))
-                PriceBlock(item)
+                TitleBlock(item)
+                Spacer(Modifier.weight(1f).heightIn(min = 16.dp))
+                PriceRow(item, stacked = true)
             }
         }
         Spacer(Modifier.height(24.dp))
         SpecTiles(item, columns = 4)
         Spacer(Modifier.height(32.dp))
         Row(horizontalArrangement = Arrangement.spacedBy(32.dp)) {
-            Column(Modifier.weight(1.5f)) { TextBlocks(item) }
-            Column(Modifier.weight(1f)) {
-                Locator(state, item)
-                Spacer(Modifier.height(24.dp))
+            Column(Modifier.weight(1f)) { TextBlocks(item) }
+            Column(Modifier.width(280.dp)) {
+                Locator(state, item, link = "On the rig")
+                Spacer(Modifier.height(16.dp))
                 RunnerUp(item)
-                Spacer(Modifier.height(24.dp))
                 DataNotes(item)
             }
         }
@@ -184,11 +193,10 @@ private fun TabletBody(state: AppState, item: Item, margin: androidx.compose.ui.
 private fun Hero(item: Item, modifier: Modifier) {
     val c = LocalRigColors.current
     if (item.image == null) {
-        NotPicturedPanel(item.notPictured, modifier.aspectRatio(1600f / 963f))
+        NotPicturedPanel(item.notPictured, modifier.aspectRatio(RENDER_ASPECT))
         return
     }
     val bmp = rememberAssetBitmap(AssetImages.render(item.image))
-    val aspect = bmp?.let { it.width.toFloat() / it.height } ?: (1600f / 963f)
     var scale by remember(item.id) { mutableFloatStateOf(1f) }
     var offset by remember(item.id) { mutableStateOf(Offset.Zero) }
     var box by remember { mutableStateOf(IntSize.Zero) }
@@ -198,7 +206,7 @@ private fun Hero(item: Item, modifier: Modifier) {
         return Offset(o.x.coerceIn(-mx, mx), o.y.coerceIn(-my, my))
     }
     Box(
-        modifier.aspectRatio(aspect).background(c.tint).clipToBounds()
+        modifier.aspectRatio(RENDER_ASPECT).background(c.tint).clipToBounds()
             .onSizeChanged { box = it }
             // One finger scrolls the page; two fingers zoom. Once zoomed, one finger pans the render.
             .pointerInput(item.id) {
@@ -208,11 +216,9 @@ private fun Hero(item: Item, modifier: Modifier) {
                         val event = awaitPointerEvent()
                         val fingers = event.changes.count { it.pressed }
                         if (fingers >= 2 || scale > 1.01f) {
-                            val zoom = event.calculateZoom()
-                            val pan = event.calculatePan()
-                            val s = (scale * zoom).coerceIn(1f, 4f)
+                            val s = (scale * event.calculateZoom()).coerceIn(1f, 4f)
                             scale = s
-                            offset = if (s <= 1.01f) Offset.Zero else clamp(offset + pan, s)
+                            offset = if (s <= 1.01f) Offset.Zero else clamp(offset + event.calculatePan(), s)
                             event.changes.forEach { if (it.positionChanged()) it.consume() }
                         }
                     } while (event.changes.any { it.pressed })
@@ -231,8 +237,8 @@ private fun Hero(item: Item, modifier: Modifier) {
     ) {
         if (bmp != null) {
             val img = remember(bmp) { bmp.asImageBitmap() }
-            androidx.compose.foundation.Image(
-                img, contentDescription = "${item.make} ${item.model}", contentScale = ContentScale.Fit,
+            Image(
+                img, contentDescription = "${item.make} ${item.model}, studio render", contentScale = ContentScale.Crop,
                 colorFilter = if (c.night) NightImageFilter else null,
                 modifier = Modifier.fillMaxSize().graphicsLayer {
                     scaleX = scale; scaleY = scale; translationX = offset.x; translationY = offset.y
@@ -245,57 +251,81 @@ private fun Hero(item: Item, modifier: Modifier) {
 @Composable
 private fun Caption(item: Item, modifier: Modifier) {
     val c = LocalRigColors.current
-    val text = item.weight.caption.ifBlank { kg(item.weight.unitKg) }
+    val text = item.weight.caption.ifBlank { kg(item.weight.unitKg) } + if (item.quantity > 1) " each" else ""
     Text(text, style = RigType.mono, color = c.mute, modifier = modifier)
+}
+
+@Composable
+private fun FloatingBack(onClick: () -> Unit) {
+    val c = LocalRigColors.current
+    Box(
+        Modifier.size(48.dp).clip(CircleShape).clickable(role = Role.Button, onClickLabel = "Back to gear list", onClick = onClick),
+        contentAlignment = Alignment.Center,
+    ) {
+        Box(
+            Modifier.size(40.dp).then(if (c.night) Modifier else Modifier.shadow(4.dp, CircleShape))
+                .clip(CircleShape).background(if (c.night) c.tint else c.bg),
+            contentAlignment = Alignment.Center,
+        ) { LineIcon(Glyph.Back, c.ink) }
+    }
 }
 
 // ---- title, price, specs ---------------------------------------------------------------------
 
 @Composable
-private fun TitleBlock(state: AppState, item: Item) {
+private fun CodeRow(state: AppState, item: Item) {
     val c = LocalRigColors.current
     val section = state.catalogue.sectionById[item.section]
     Row(verticalAlignment = Alignment.CenterVertically) {
         Text(item.code, style = RigType.monoBold, color = c.acct)
         Spacer(Modifier.width(8.dp))
         Text(
-            "${section?.shortTitle ?: ""} · ${item.subcategory}", style = RigType.label, color = c.mute,
-            modifier = Modifier.weight(1f, fill = false), maxLines = 1, overflow = TextOverflow.Ellipsis,
+            "${section?.let { chipTitle(it) } ?: ""} · ${item.subcategory}".uppercase(),
+            style = RigType.label.copy(letterSpacing = 1.4.sp), color = c.mute,
+            modifier = Modifier.weight(1f), maxLines = 1, overflow = TextOverflow.Ellipsis,
         )
         Spacer(Modifier.width(8.dp))
         TierTag(item.tier)
     }
-    Spacer(Modifier.height(12.dp))
-    if (item.make.isNotBlank()) Text(item.make.uppercase(), style = RigType.labelBold, color = c.mute)
-    Text(item.modelFull.ifBlank { item.model.ifBlank { item.shortName } }, style = RigType.display, color = c.ink)
-    if (item.subtitle.isNotBlank() && item.subtitle != item.modelFull) {
-        Spacer(Modifier.height(4.dp))
-        Text(item.subtitle, style = RigType.body, color = c.ink2)
-    }
 }
 
 @Composable
-private fun PriceBlock(item: Item) {
+private fun TitleBlock(item: Item) {
     val c = LocalRigColors.current
-    val p = item.price
-    Row(verticalAlignment = Alignment.Bottom) {
-        Text(p.display, style = RigType.figure, color = c.acc)
-        if (p.qtySuffix.isNotBlank()) Text(p.qtySuffix, style = RigType.title, color = c.mute, modifier = Modifier.padding(start = 4.dp, bottom = 2.dp))
-    }
-    Spacer(Modifier.height(4.dp))
-    val perUnit = if (item.quantity > 1) "${euro(p.unitEur)} each × ${item.quantity} · line ${euro(p.lineEur)}" else "Line total ${euro(p.lineEur)}"
-    Text(perUnit, style = RigType.mono, color = c.ink2)
-    val basis = listOfNotNull(
-        p.basis.ifBlank { null },
-        p.month?.takeIf { m -> !p.basis.contains(m) },
-    ).joinToString(" · ")
-    if (basis.isNotBlank()) Text(basis, style = RigType.label, color = c.mute)
-    val w = item.weight
-    Spacer(Modifier.height(4.dp))
+    if (item.make.isNotBlank()) Text(item.make.uppercase(), style = RigType.label.copy(letterSpacing = 1.9.sp), color = c.mute)
     Text(
-        if (item.quantity > 1) "${kg(w.unitKg)} each · line ${kg(w.lineKg)}" else "Weight ${kg(w.lineKg)}",
-        style = RigType.mono, color = c.ink2,
+        item.model.ifBlank { item.shortName }.uppercase(), style = RigType.display.copy(lineHeight = 34.sp), color = c.ink,
+        modifier = Modifier.padding(top = 4.dp),
     )
+    if (item.subtitle.isNotBlank()) Text(item.subtitle, style = RigType.body, color = c.mute, modifier = Modifier.padding(top = 4.dp))
+}
+
+private fun priceNote(item: Item): String {
+    val p = item.price
+    val basis = buildString {
+        append(p.basis)
+        val m = p.month
+        if (m != null && !p.basis.contains(m)) append(if (isEmpty()) m else ", $m")
+    }
+    return listOfNotNull(
+        if (item.quantity > 1) "each · ${item.quantity} needed, ${euro(p.lineEur)}" else null,
+        basis.ifBlank { null },
+    ).joinToString(" · ")
+}
+
+@Composable
+private fun PriceRow(item: Item, stacked: Boolean = false) {
+    val c = LocalRigColors.current
+    if (stacked) {
+        Text(item.price.display, style = RigType.figure, color = c.acct)
+        Text(priceNote(item), style = RigType.label, color = c.mute, modifier = Modifier.padding(top = 4.dp))
+    } else {
+        Row(verticalAlignment = Alignment.Bottom) {
+            Text(item.price.display, style = RigType.figure, color = c.acct)
+            Spacer(Modifier.width(12.dp))
+            Text(priceNote(item), style = RigType.label, color = c.mute, modifier = Modifier.padding(bottom = 3.dp))
+        }
+    }
 }
 
 @Composable
@@ -304,33 +334,34 @@ private fun SpecTiles(item: Item, columns: Int) {
     var all by remember(item.id) { mutableStateOf(false) }
     val first = item.specs.take(4)
     if (first.isEmpty()) return
-    Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
+    Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
         for (rowSpecs in first.chunked(columns)) {
-            Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+            Row(Modifier.height(IntrinsicSize.Min), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                 for (s in rowSpecs) {
-                    Column(
-                        Modifier.weight(1f).heightIn(min = 88.dp).clip(RoundedCornerShape(16.dp)).background(c.tint).padding(16.dp),
-                        verticalArrangement = Arrangement.SpaceBetween,
-                    ) {
-                        Text(
-                            s.value + if (s.note.isNotBlank() && s.note.length <= 4) " ${s.note}" else "",
-                            style = RigType.monoLarge, color = c.ink, maxLines = 2, overflow = TextOverflow.Ellipsis,
-                        )
+                    Column(Modifier.weight(1f).fillMaxHeight().clip(RoundedCornerShape(16.dp)).background(c.tint).padding(16.dp)) {
+                        // Long values (sizes) step down to 16 so they are never cut.
+                        val style = if (s.value.length > 11) RigType.monoLarge.copy(fontSize = 16.sp, lineHeight = 20.sp) else RigType.monoLarge
+                        Text(s.value, style = style, color = c.ink)
                         Spacer(Modifier.height(8.dp))
-                        Text(s.label.uppercase(), style = RigType.labelBold, color = c.mute)
+                        Text(
+                            buildAnnotatedString {
+                                withStyle(SpanStyle(fontWeight = FontWeight.Bold, letterSpacing = 1.sp)) { append(s.label.uppercase()) }
+                                if (s.note.isNotBlank()) append(" · ${s.note}")
+                            },
+                            style = RigType.label, color = c.mute,
+                        )
                     }
                 }
                 repeat(columns - rowSpecs.size) { Spacer(Modifier.weight(1f)) }
             }
         }
     }
-    if (item.specs.size > 4 || item.specs.any { it.note.length > 4 }) {
-        Spacer(Modifier.height(8.dp))
+    if (item.specs.size > 4) {
         Text(
-            if (all) "Hide specs" else "See all specs (${item.specs.size})",
+            if (all) "Hide specs" else "See all ${item.specs.size} specs",
             style = RigType.bodyBold, color = c.acct,
-            modifier = Modifier.clip(RoundedCornerShape(8.dp)).clickable(role = Role.Button) { all = !all }
-                .heightIn(min = 48.dp).padding(vertical = 12.dp, horizontal = 4.dp),
+            modifier = Modifier.padding(top = 8.dp).clip(RoundedCornerShape(8.dp)).clickable(role = Role.Button) { all = !all }
+                .heightIn(min = 48.dp).padding(vertical = 12.dp),
         )
         if (all) {
             Column {
@@ -352,6 +383,17 @@ private fun SpecTiles(item: Item, columns: Int) {
 // ---- text, locator, runner-up, notes ---------------------------------------------------------
 
 @Composable
+private fun BlockHeading(title: String, modifier: Modifier = Modifier, trailing: (@Composable () -> Unit)? = null) {
+    val c = LocalRigColors.current
+    Row(modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
+        Box(Modifier.size(8.dp).background(c.acc))
+        Spacer(Modifier.width(8.dp))
+        Text(title.uppercase(), style = RigType.labelBold.copy(letterSpacing = 1.7.sp), color = c.ink, modifier = Modifier.weight(1f))
+        trailing?.invoke()
+    }
+}
+
+@Composable
 private fun TextBlocks(item: Item) {
     Paragraph("What it's for", item.purpose)
     Paragraph("Why this one", item.whyThisOne)
@@ -362,177 +404,155 @@ private fun TextBlocks(item: Item) {
 private fun Paragraph(title: String, text: String) {
     val c = LocalRigColors.current
     if (text.isBlank()) return
-    SectionHeading(title)
-    Spacer(Modifier.height(6.dp))
+    BlockHeading(title)
+    Spacer(Modifier.height(8.dp))
     Text(text, style = RigType.body, color = c.ink2)
-    Spacer(Modifier.height(20.dp))
+    Spacer(Modifier.height(24.dp))
 }
 
 @Composable
-private fun Locator(state: AppState, item: Item) {
+private fun Locator(state: AppState, item: Item, link: String) {
     val c = LocalRigColors.current
     val zone = state.catalogue.zoneById[item.zone]
     val onDrawing = zone?.on?.get("outside")?.rect != null
-    SectionHeading("Where it goes")
-    Spacer(Modifier.height(8.dp))
     Column(
         Modifier.fillMaxWidth().clip(RoundedCornerShape(16.dp)).background(c.tint)
             .clickable(role = Role.Button, onClickLabel = "Open the Rig") { state.openRig(item.zone) }
             .padding(16.dp),
     ) {
-        if (onDrawing) RigDrawing(state.catalogue, "outside", zoneId = item.zone)
-        Spacer(Modifier.height(12.dp))
         Row(verticalAlignment = Alignment.CenterVertically) {
-            if (item.zoneNumber != null) {
-                Box(Modifier.size(24.dp).clip(RoundedCornerShape(12.dp)).background(c.acc), contentAlignment = Alignment.Center) {
-                    Text(item.zoneNumber.toString(), style = RigType.monoBold, color = c.onAcct)
+            Text("WHERE IT GOES", style = RigType.labelBold.copy(letterSpacing = 1.7.sp), color = c.ink, modifier = Modifier.weight(1f))
+            Text(link, style = RigType.labelBold, color = c.acct)
+        }
+        if (onDrawing) {
+            Spacer(Modifier.height(12.dp))
+            RigDrawing(state.catalogue, "outside", zoneId = item.zone)
+        }
+        Spacer(Modifier.height(12.dp))
+        Text(
+            buildAnnotatedString {
+                withStyle(SpanStyle(fontWeight = FontWeight.Bold, color = c.ink)) {
+                    append(item.zoneLabel.ifBlank { zone?.label ?: item.zone }.trimEnd('.') + ".")
                 }
-                Spacer(Modifier.width(8.dp))
-            } else {
-                LineIcon(Glyph.Pin, c.acc, size = 20.dp)
-                Spacer(Modifier.width(8.dp))
-            }
-            Text(item.zoneLabel.ifBlank { zone?.label ?: item.zone }, style = RigType.bodyBold, color = c.ink, modifier = Modifier.weight(1f))
-            LineIcon(Glyph.Next, c.mute, size = 20.dp)
-        }
-        if (item.locationNote.isNotBlank()) {
-            Spacer(Modifier.height(6.dp))
-            Text(item.locationNote, style = RigType.label, color = c.ink2)
-        }
+                if (item.locationNote.isNotBlank()) append(" " + item.locationNote)
+            },
+            style = RigType.label, color = c.mute,
+        )
     }
 }
 
 @Composable
 private fun RunnerUp(item: Item) {
     val c = LocalRigColors.current
-    if (item.runnerUp.isBlank() && item.runnerUpPick.model == null) return
+    if (item.runnerUp.isBlank()) return
     val pick = item.runnerUpPick
-    val name = listOfNotNull(pick.make, pick.model).joinToString(" ")
-    // The text repeats the runner-up's name before a colon; the card shows the name as its title.
-    val body = if (name.isNotBlank() && item.runnerUp.startsWith(name)) item.runnerUp.substringAfter(": ", item.runnerUp) else item.runnerUp
-    SectionHeading("Runner-up")
-    Spacer(Modifier.height(8.dp))
+    // The text reads "Name: why"; the card shows "Name. Why" with the name in bold.
+    val colon = item.runnerUp.indexOf(": ")
+    val name = if (colon in 1..120) item.runnerUp.substring(0, colon) else ""
+    val rest = if (name.isNotEmpty()) item.runnerUp.substring(colon + 2) else item.runnerUp
     Column(Modifier.fillMaxWidth().border(1.dp, c.rule, RoundedCornerShape(16.dp)).padding(16.dp)) {
-        if (name.isNotBlank()) Text(name, style = RigType.title, color = c.ink)
-        if (pick.priceEur != null || pick.weightKg != null) {
-            Text(
-                listOfNotNull(pick.priceEur?.let { euro(it) }, pick.weightKg?.let { kg(it) }).joinToString("  ·  "),
-                style = RigType.mono, color = c.acct,
-            )
+        Row(verticalAlignment = Alignment.CenterVertically) {
+            Text("RUNNER-UP", style = RigType.labelBold.copy(letterSpacing = 1.7.sp), color = c.ink, modifier = Modifier.weight(1f))
+            val fig = listOfNotNull(pick.priceEur?.let { euro(it) }, pick.weightKg?.let { kg(it) }).joinToString(" · ")
+            if (fig.isNotBlank()) Text(fig, style = RigType.monoBold, color = c.ink)
         }
-        if (body.isNotBlank()) {
-            Spacer(Modifier.height(8.dp))
-            Text(body, style = RigType.body, color = c.ink2)
-        }
+        Spacer(Modifier.height(8.dp))
+        Text(
+            buildAnnotatedString {
+                if (name.isNotEmpty()) {
+                    withStyle(SpanStyle(fontWeight = FontWeight.Bold)) { append(name.trimEnd('.') + ". ") }
+                }
+                append(rest)
+            },
+            style = RigType.body, color = c.ink2,
+        )
     }
+    Spacer(Modifier.height(24.dp))
 }
 
 @Composable
 private fun DataNotes(item: Item) {
     val c = LocalRigColors.current
-    SectionHeading("Data notes")
-    Spacer(Modifier.height(8.dp))
-    if (item.dataNote.isNotBlank()) {
-        Text(item.dataNote, style = RigType.body, color = c.ink2)
-        Spacer(Modifier.height(8.dp))
+    val note = item.dataNote.trim().let { n ->
+        if (n.length > 1 && n[0].isUpperCase() && n[1].isLowerCase()) n.replaceFirstChar { it.lowercase() } else n
     }
-    NoteLine("Confidence", item.confidence)
-    NoteLine("Price source", item.price.source)
-    NoteLine("Part number", item.partNumber)
-    NoteLine("Catalogue page", item.pdfPage?.toString() ?: "")
-}
-
-@Composable
-private fun NoteLine(label: String, value: String) {
-    val c = LocalRigColors.current
-    if (value.isBlank()) return
-    Row(Modifier.fillMaxWidth().padding(vertical = 4.dp)) {
-        Text(label, style = RigType.label, color = c.mute, modifier = Modifier.width(112.dp))
-        Text(value, style = RigType.mono, color = c.ink2, modifier = Modifier.weight(1f))
-    }
+    val parts = listOfNotNull(
+        note.ifBlank { null }?.let { if (it.endsWith(".")) it else "$it." },
+        listOf(item.price.source, item.confidence).filter { it.isNotBlank() }.joinToString(" · ").ifBlank { null }?.let { "$it." },
+        item.partNumber.ifBlank { null }?.let { "Part no. $it." },
+        item.pdfPage?.let { "Catalogue page $it." },
+    )
+    Text("Data notes: " + parts.joinToString(" "), style = RigType.label, color = c.mute)
 }
 
 // ---- bottom action bar and toast -------------------------------------------------------------
 
 @Composable
-private fun ActionBar(state: AppState, item: Item, prev: Item?, next: Item?, margin: androidx.compose.ui.unit.Dp, onToggle: () -> Unit) {
+private fun ActionBar(state: AppState, item: Item, prev: Item?, next: Item?, position: String?, onToggle: () -> Unit) {
     val c = LocalRigColors.current
     val starred = item.id in state.loadOut
     Row(
-        Modifier.fillMaxWidth().height(72.dp).background(c.bg).padding(horizontal = margin - 8.dp),
+        Modifier.fillMaxWidth().height(88.dp).background(c.bg).padding(horizontal = if (position != null) 32.dp else 16.dp),
         verticalAlignment = Alignment.CenterVertically,
+        horizontalArrangement = Arrangement.spacedBy(8.dp),
     ) {
-        StepButton(Glyph.Prev, prev?.code, "Previous item", enabled = prev != null) { prev?.let { state.openItem = it.id } }
-        StepButton(Glyph.Next, next?.code, "Next item", enabled = next != null, trailing = true) { next?.let { state.openItem = it.id } }
-        Spacer(Modifier.weight(1f))
-        val shape = RoundedCornerShape(24.dp)
+        StepButton(Glyph.Prev, prev?.let { "Previous item, ${it.code}" }) { prev?.let { state.openItem = it.id } }
+        StepButton(Glyph.Next, next?.let { "Next item, ${it.code}" }) { next?.let { state.openItem = it.id } }
+        if (position != null) {
+            Text(position, style = RigType.label, color = c.mute, modifier = Modifier.weight(1f).padding(start = 8.dp))
+        }
+        val shape = RoundedCornerShape(28.dp)
         Row(
-            Modifier.height(48.dp).clip(shape)
-                .then(if (starred) Modifier.border(1.5.dp, c.acct, shape) else Modifier.background(c.acct, shape))
-                .clickable(role = Role.Button, onClick = onToggle).padding(horizontal = 20.dp),
-            verticalAlignment = Alignment.CenterVertically,
+            Modifier.then(if (position != null) Modifier.width(280.dp) else Modifier.weight(1f)).height(56.dp)
+                .then(if (!starred && !c.night) Modifier.shadow(6.dp, shape, ambientColor = c.acct, spotColor = c.acct) else Modifier)
+                .clip(shape)
+                .background(if (starred) Color.Transparent else c.acct, shape)
+                .border(2.dp, c.acct, shape)
+                .clickable(role = Role.Button, onClick = onToggle),
+            verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.Center,
         ) {
-            LineIcon(if (starred) Glyph.StarFilled else Glyph.Star, if (starred) c.acct else c.onAcct, size = 20.dp)
+            val fg = if (starred) c.acct else c.onAcct
+            LineIcon(if (starred) Glyph.StarFilled else Glyph.Star, fg)
             Spacer(Modifier.width(8.dp))
-            Text(
-                if (starred) "In load-out" else "Add to load-out",
-                style = RigType.bodyBold, color = if (starred) c.acct else c.onAcct,
-            )
+            Text(if (starred) "In your load-out" else "Add to load-out", style = RigType.bodyBold, color = fg)
         }
     }
 }
 
 @Composable
-private fun StepButton(glyph: Glyph, code: String?, label: String, enabled: Boolean, trailing: Boolean = false, onClick: () -> Unit) {
+private fun StepButton(glyph: Glyph, label: String?, onClick: () -> Unit) {
     val c = LocalRigColors.current
-    val color = if (enabled) c.ink else c.rule
+    val enabled = label != null
+    Box(
+        Modifier.size(48.dp).clip(CircleShape).border(1.dp, c.rule, CircleShape)
+            .clickable(enabled = enabled, role = Role.Button, onClickLabel = label, onClick = onClick),
+        contentAlignment = Alignment.Center,
+    ) { LineIcon(glyph, if (enabled) c.ink else c.rule) }
+}
+
+@Composable
+private fun LoadOutToast(t: Toast, tablet: Boolean, onView: () -> Unit) {
+    val c = LocalRigColors.current
+    // The peak moment: the load-out totals right after adding.
+    val bg = if (c.night) Color(0xFF2A0907) else c.ink
+    val fg = if (c.night) c.ink else Color.White
     Row(
-        Modifier.height(48.dp).clip(RoundedCornerShape(24.dp))
-            .clickable(enabled = enabled, role = Role.Button, onClickLabel = label, onClick = onClick)
-            .padding(horizontal = 8.dp),
+        Modifier.then(if (tablet) Modifier.width(440.dp) else Modifier.fillMaxWidth())
+            .then(if (c.night) Modifier else Modifier.shadow(12.dp, RoundedCornerShape(16.dp)))
+            .clip(RoundedCornerShape(16.dp)).background(bg)
+            .padding(start = 16.dp, end = 8.dp, top = 12.dp, bottom = 12.dp),
         verticalAlignment = Alignment.CenterVertically,
     ) {
-        if (!trailing) LineIcon(glyph, color, size = 20.dp)
-        Text(code ?: "—", style = RigType.mono, color = if (enabled) c.ink2 else c.rule, modifier = Modifier.padding(horizontal = 4.dp))
-        if (trailing) LineIcon(glyph, color, size = 20.dp)
-    }
-}
-
-@Composable
-private fun LoadOutToast(t: Toast, tablet: Boolean) {
-    val c = LocalRigColors.current
-    // The peak moment: the load-out totals right after adding. Dark card by day, red outline at night.
-    val bg = if (c.night) Color.Black else c.ink
-    val fg = if (c.night) c.ink else Color.White
-    Column(
-        Modifier.then(if (tablet) Modifier.width(420.dp) else Modifier.fillMaxWidth())
-            .clip(RoundedCornerShape(24.dp)).background(bg)
-            .then(if (c.night) Modifier.border(1.dp, c.rule, RoundedCornerShape(24.dp)) else Modifier)
-            .padding(horizontal = 20.dp, vertical = 16.dp),
-    ) {
-        Text(if (t.added) "ADDED TO LOAD-OUT" else "REMOVED FROM LOAD-OUT", style = RigType.labelBold, color = if (c.night) c.mute else c.tierLight)
-        Spacer(Modifier.height(8.dp))
-        Row(horizontalArrangement = Arrangement.spacedBy(24.dp)) {
-            ToastFigure(t.count.toString(), if (t.count == 1) "item" else "items", fg)
-            ToastFigure(t.kg, "weight", fg)
-            ToastFigure(t.eur, "cost", fg)
+        LineIcon(if (t.added) Glyph.StarFilled else Glyph.Star, c.acc)
+        Spacer(Modifier.width(12.dp))
+        Column(Modifier.weight(1f)) {
+            Text(if (t.added) "Added to your load-out" else "Removed from your load-out", style = RigType.bodyBold, color = fg)
+            Text("${t.count} ${if (t.count == 1) "item" else "items"} · ${t.kg} · ${t.eur}", style = RigType.label, color = fg)
         }
+        Box(
+            Modifier.heightIn(min = 48.dp).clip(RoundedCornerShape(24.dp)).clickable(role = Role.Button, onClick = onView)
+                .padding(horizontal = 12.dp),
+            contentAlignment = Alignment.Center,
+        ) { Text("View", style = RigType.bodyBold, color = c.acc) }
     }
-}
-
-@Composable
-private fun ToastFigure(value: String, label: String, fg: Color) {
-    Column {
-        Text(value, style = RigType.title, color = fg)
-        Text(label, style = RigType.label, color = fg.copy(alpha = 0.7f))
-    }
-}
-
-@Composable
-private fun IconButton(glyph: Glyph, label: String, onClick: () -> Unit) {
-    val c = LocalRigColors.current
-    Box(
-        Modifier.size(48.dp).clip(RoundedCornerShape(24.dp)).clickable(role = Role.Button, onClickLabel = label, onClick = onClick),
-        contentAlignment = Alignment.Center,
-    ) { LineIcon(glyph, c.ink) }
 }

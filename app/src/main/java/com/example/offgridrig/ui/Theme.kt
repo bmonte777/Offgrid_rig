@@ -56,9 +56,11 @@ val LocalRigColors = staticCompositionLocalOf { DayColors }
 val NightImageFilter: ColorFilter = ColorFilter.colorMatrix(
     ColorMatrix(
         floatArrayOf(
-            0.2126f * 0.75f, 0.7152f * 0.75f, 0.0722f * 0.75f, 0f, 0f,
+            // like the mockup's grayscale + sepia + hue-rotate + brightness(0.55): a light studio grey
+            // (about 217) comes out near #6e1712, dim enough beside the red-on-black text
+            0.2126f * 0.50f, 0.7152f * 0.50f, 0.0722f * 0.50f, 0f, 0f,
             0.2126f * 0.10f, 0.7152f * 0.10f, 0.0722f * 0.10f, 0f, 0f,
-            0.2126f * 0.06f, 0.7152f * 0.06f, 0.0722f * 0.06f, 0f, 0f,
+            0.2126f * 0.08f, 0.7152f * 0.08f, 0.0722f * 0.08f, 0f, 0f,
             0f, 0f, 0f, 1f, 0f,
         ),
     ),

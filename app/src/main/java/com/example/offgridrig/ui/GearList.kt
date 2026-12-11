@@ -1,6 +1,5 @@
 package com.example.offgridrig.ui
 
-import androidx.compose.foundation.ExperimentalFoundationApi
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
@@ -40,24 +39,25 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
-import androidx.compose.ui.focus.FocusRequester
-import androidx.compose.ui.focus.focusRequester
 import androidx.compose.ui.focus.onFocusChanged
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalFocusManager
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.text.input.ImeAction
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
 import com.example.offgridrig.data.AssetImages
 import com.example.offgridrig.data.Catalogue
 import com.example.offgridrig.data.Item
+import com.example.offgridrig.data.Section
 
-private sealed interface Row_ {
-    data class Header(val key: String, val sectionLine: String, val subcategory: String) : Row_
-    data class Entry(val item: Item) : Row_
+private sealed interface ListRow {
+    data class Header(val key: String, val subcategory: String) : ListRow
+    data class Entry(val item: Item) : ListRow
 }
 
 fun matches(item: Item, catalogue: Catalogue, query: String): Boolean {
@@ -76,6 +76,15 @@ fun filteredItems(state: AppState): List<Item> = state.catalogue.items.filter { 
         matches(i, state.catalogue, state.query)
 }
 
+/** One-word chip title, as on the mockup: "Power", "Water", "Food" … */
+fun chipTitle(s: Section): String = s.shortTitle.split(' ').first().trim(',', '&').ifBlank { s.shortTitle }
+
+/** The first sentence of a section intro, for the heading under the chips. */
+fun firstSentence(text: String): String {
+    val i = text.indexOf(". ")
+    return if (i in 1..220) text.substring(0, i + 1) else text
+}
+
 @Composable
 fun GearScreen(state: AppState, tablet: Boolean) {
     val c = LocalRigColors.current
@@ -86,7 +95,7 @@ fun GearScreen(state: AppState, tablet: Boolean) {
     val visible = filteredItems(state)
     val selected = state.openItem?.let { state.catalogue.itemById[it] } ?: visible.firstOrNull()
     Row(Modifier.fillMaxSize()) {
-        GearListPane(state, tablet = true, selectedId = selected?.id, modifier = Modifier.width(440.dp).fillMaxHeight())
+        GearListPane(state, tablet = true, selectedId = selected?.id, modifier = Modifier.width(380.dp).fillMaxHeight())
         Box(Modifier.width(1.dp).fillMaxHeight().background(c.rule))
         Box(Modifier.weight(1f).fillMaxHeight()) {
             if (selected != null) ItemPage(state, selected, tablet = true, onClose = null)
@@ -97,74 +106,104 @@ fun GearScreen(state: AppState, tablet: Boolean) {
     }
 }
 
-@OptIn(ExperimentalFoundationApi::class)
+@OptIn(ExperimentalLayoutApi::class)
 @Composable
 private fun GearListPane(state: AppState, tablet: Boolean, selectedId: String?, modifier: Modifier) {
     val c = LocalRigColors.current
     val cat = state.catalogue
-    val margin = if (tablet) 32.dp else 16.dp
     var searchFocused by remember { mutableStateOf(false) }
     val visible = filteredItems(state)
     val rows = remember(visible) {
-        val out = ArrayList<Row_>()
+        val out = ArrayList<ListRow>()
         var lastKey = ""
         for (i in visible) {
             val key = i.section + "|" + i.subcategory
             if (key != lastKey) {
-                val s = cat.sectionById[i.section]
-                out += Row_.Header(key + "|" + out.size, "${s?.number ?: ""} ${s?.shortTitle ?: i.section}", i.subcategory)
+                out += ListRow.Header(key + "|" + out.size, i.subcategory)
                 lastKey = key
             }
-            out += Row_.Entry(i)
+            out += ListRow.Entry(i)
         }
         out
     }
     val listState = rememberLazyListState()
     LaunchedEffect(state.section, state.tiers, state.query) { listState.scrollToItem(0) }
+    val section = state.section?.let { cat.sectionById[it] }
+    val sectionTotal = section?.itemCount ?: cat.items.size
 
     Column(modifier) {
-        Column(Modifier.padding(horizontal = margin)) {
-            ScreenHeader("Gear", state, tablet, sub = "${visible.size} of ${cat.items.size} items")
-            SearchField(state, onFocus = { searchFocused = it })
+        // fixed header: search (+ Day/Night on phone), section chips, tier chips
+        Column(Modifier.padding(start = 16.dp, end = 16.dp, top = if (tablet) 24.dp else 16.dp)) {
+            Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                SearchField(
+                    state, if (tablet) "Search ${cat.items.size} items, makes, codes" else "Search ${cat.items.size} items",
+                    Modifier.weight(1f), onFocus = { searchFocused = it },
+                )
+                if (!tablet) DayNightPill(state.night, { state.night = !state.night })
+            }
         }
         if (searchFocused && state.query.isBlank()) {
-            SearchSuggestions(state, Modifier.padding(horizontal = margin))
+            Hairline(Modifier.padding(top = 16.dp))
+            SearchSuggestions(state, Modifier.padding(horizontal = 16.dp))
             return@Column
         }
-        Spacer(Modifier.height(12.dp))
-        Row(
-            Modifier.horizontalScroll(rememberScrollState()).padding(horizontal = margin),
-            horizontalArrangement = Arrangement.spacedBy(8.dp),
-        ) {
-            Chip("All", state.section == null) { state.section = null }
-            for (s in cat.sections) Chip("${s.number} ${s.shortTitle}", state.section == s.id) {
+        val sectionChips: @Composable () -> Unit = {
+            SectionChip(null, "All", state.section == null) { state.section = null }
+            for (s in cat.sections) SectionChip(s.number, chipTitle(s), state.section == s.id) {
                 state.section = if (state.section == s.id) null else s.id
             }
         }
-        Spacer(Modifier.height(8.dp))
+        if (tablet) {
+            FlowRow(
+                Modifier.padding(16.dp), horizontalArrangement = Arrangement.spacedBy(8.dp),
+                verticalArrangement = Arrangement.spacedBy(8.dp),
+            ) { sectionChips() }
+        } else {
+            Row(
+                Modifier.horizontalScroll(rememberScrollState()).padding(start = 16.dp, end = 16.dp, top = 16.dp, bottom = 8.dp),
+                horizontalArrangement = Arrangement.spacedBy(8.dp),
+            ) { sectionChips() }
+        }
         Row(
-            Modifier.horizontalScroll(rememberScrollState()).padding(horizontal = margin),
+            Modifier.horizontalScroll(rememberScrollState()).padding(start = 16.dp, end = 16.dp, top = if (tablet) 0.dp else 4.dp, bottom = 16.dp),
             horizontalArrangement = Arrangement.spacedBy(8.dp),
         ) {
-            for (t in cat.tiers) Chip(tierLabel(t), t in state.tiers, tier = t) {
+            for (t in cat.tiers) TierChip(t, t in state.tiers) {
                 state.tiers = if (t in state.tiers) state.tiers - t else state.tiers + t
             }
         }
-        Spacer(Modifier.height(8.dp))
+        Hairline()
+        // section heading
+        Column(Modifier.padding(start = 16.dp, end = 16.dp, top = 16.dp, bottom = 8.dp)) {
+            Row(verticalAlignment = Alignment.Bottom) {
+                Text(
+                    (section?.title ?: "All gear").uppercase(), style = RigType.title.copy(letterSpacing = 0.8.sp), color = c.ink,
+                    modifier = Modifier.weight(1f), maxLines = 1, overflow = TextOverflow.Ellipsis,
+                )
+                Text("${visible.size} of $sectionTotal", style = RigType.label, color = c.mute)
+            }
+            if (section != null && !tablet) {
+                Spacer(Modifier.height(8.dp))
+                Text(firstSentence(section.intro), style = RigType.label, color = c.mute)
+            }
+        }
         if (visible.isEmpty()) {
-            Column(Modifier.padding(margin)) {
+            Column(Modifier.padding(16.dp)) {
                 Text("No items match.", style = RigType.body, color = c.ink2)
                 Spacer(Modifier.height(8.dp))
-                Chip("Clear filters", false) { state.query = ""; state.section = null; state.tiers = emptySet() }
+                SectionChip(null, "Clear filters", false) { state.query = ""; state.section = null; state.tiers = emptySet() }
             }
             return@Column
         }
-        LazyColumn(state = listState, contentPadding = PaddingValues(bottom = 24.dp), modifier = Modifier.fillMaxSize()) {
-            items(rows, key = { r -> if (r is Row_.Header) r.key else (r as Row_.Entry).item.id }) { r ->
+        LazyColumn(state = listState, contentPadding = PaddingValues(bottom = 16.dp), modifier = Modifier.fillMaxSize()) {
+            items(rows, key = { r -> if (r is ListRow.Header) r.key else (r as ListRow.Entry).item.id }) { r ->
                 when (r) {
-                    is Row_.Header -> GroupHeader(r, margin)
-                    is Row_.Entry -> GearRow(
-                        r.item, selected = r.item.id == selectedId, margin = margin,
+                    is ListRow.Header -> Text(
+                        r.subcategory.uppercase(), style = RigType.labelBold.copy(letterSpacing = 1.4.sp), color = c.mute,
+                        modifier = Modifier.fillMaxWidth().padding(start = 16.dp, end = 16.dp, top = 16.dp, bottom = 8.dp),
+                    )
+                    is ListRow.Entry -> GearRow(
+                        r.item, selected = r.item.id == selectedId, compact = tablet,
                         starred = r.item.id in state.loadOut,
                     ) { state.openItem = r.item.id }
                 }
@@ -174,96 +213,110 @@ private fun GearListPane(state: AppState, tablet: Boolean, selectedId: String?, 
 }
 
 @Composable
-private fun GroupHeader(h: Row_.Header, margin: Dp) {
+private fun GearRow(item: Item, selected: Boolean, compact: Boolean, starred: Boolean, onClick: () -> Unit) {
     val c = LocalRigColors.current
-    Column(Modifier.fillMaxWidth().background(c.bg).padding(start = margin, end = margin, top = 20.dp, bottom = 8.dp)) {
-        Text(h.sectionLine.uppercase(), style = RigType.labelBold, color = c.mute)
-        Text(h.subcategory.uppercase(), style = RigType.title, color = c.ink)
+    Row(
+        Modifier.fillMaxWidth()
+            .background(if (selected) c.acc.copy(alpha = 0.12f) else Color.Transparent)
+            .clickable(onClick = onClick)
+            .heightIn(min = if (compact) 64.dp else 72.dp)
+            .padding(horizontal = 16.dp, vertical = 8.dp),
+        verticalAlignment = Alignment.CenterVertically,
+    ) {
+        val thumbMod = Modifier.size(width = if (compact) 64.dp else 72.dp, height = if (compact) 48.dp else 56.dp)
+            .clip(RoundedCornerShape(8.dp))
+        if (item.image != null) AssetImage(AssetImages.thumb(item.image), thumbMod, contentScale = ContentScale.Crop)
+        else NotPicturedPanel(item.notPictured, thumbMod, compact = true)
+        Spacer(Modifier.width(12.dp))
+        Column(Modifier.weight(1f)) {
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                TierMark(item.tier, size = 12.dp)
+                Spacer(Modifier.width(8.dp))
+                Text(item.code, style = RigType.mono, color = c.mute)
+                Spacer(Modifier.width(8.dp))
+                Text(
+                    item.make.uppercase(), style = RigType.label.copy(letterSpacing = 1.sp), color = c.mute,
+                    maxLines = 1, overflow = TextOverflow.Ellipsis, modifier = Modifier.weight(1f, fill = false),
+                )
+                if (starred) {
+                    Spacer(Modifier.width(6.dp))
+                    LineIcon(Glyph.StarFilled, c.acc, size = 14.dp)
+                }
+            }
+            Text(
+                item.model.ifBlank { item.shortName }, style = RigType.bodyBold, color = c.ink,
+                maxLines = 1, overflow = TextOverflow.Ellipsis, modifier = Modifier.padding(top = 4.dp),
+            )
+            if (!compact) {
+                val sub = kg(item.weight.lineKg) + if (item.image == null) " · not pictured" else ""
+                Text(sub, style = RigType.mono, color = c.mute, modifier = Modifier.padding(top = 4.dp))
+            }
+        }
+        Spacer(Modifier.width(12.dp))
+        Text(item.price.display + item.price.qtySuffix, style = RigType.title, color = c.acct)
     }
 }
 
+/** Section chip: 32 dp pill inside a 48 dp touch target; code in mono, title in caps. */
 @Composable
-private fun GearRow(item: Item, selected: Boolean, margin: Dp, starred: Boolean, onClick: () -> Unit) {
+fun SectionChip(code: String?, title: String, active: Boolean, onClick: () -> Unit) {
     val c = LocalRigColors.current
-    Column(
-        Modifier.fillMaxWidth()
-            .background(if (selected) c.acc.copy(alpha = 0.10f) else Color.Transparent)
-            .clickable(onClick = onClick),
+    val shape = RoundedCornerShape(16.dp)
+    Box(
+        Modifier.height(48.dp).clip(shape).clickable(role = Role.Checkbox, onClick = onClick),
+        contentAlignment = Alignment.Center,
     ) {
         Row(
-            Modifier.fillMaxWidth().heightIn(min = 72.dp).padding(horizontal = margin, vertical = 10.dp),
+            Modifier.height(32.dp).clip(shape)
+                .background(if (active) c.ink else c.bg, shape).border(1.dp, if (active) c.ink else c.rule, shape)
+                .padding(horizontal = 16.dp),
             verticalAlignment = Alignment.CenterVertically,
         ) {
-            val thumbMod = Modifier.size(width = 80.dp, height = 48.dp).clip(RoundedCornerShape(8.dp))
-            if (item.image != null) AssetImage(AssetImages.thumb(item.image), thumbMod)
-            else NotPicturedPanel(item.notPictured, thumbMod, compact = true)
-            Spacer(Modifier.width(12.dp))
-            Column(Modifier.weight(1f)) {
-                Row(verticalAlignment = Alignment.CenterVertically) {
-                    TierMark(item.tier)
-                    Spacer(Modifier.width(6.dp))
-                    Text(item.code, style = RigType.monoBold, color = c.acct)
-                    Spacer(Modifier.width(8.dp))
-                    Text(
-                        item.make.uppercase(), style = RigType.label, color = c.mute,
-                        maxLines = 1, overflow = TextOverflow.Ellipsis, modifier = Modifier.weight(1f, fill = false),
-                    )
-                    if (starred) {
-                        Spacer(Modifier.width(6.dp))
-                        LineIcon(Glyph.StarFilled, c.acc, size = 14.dp)
-                    }
-                }
-                Text(
-                    item.model.ifBlank { item.shortName }, style = RigType.bodyBold, color = c.ink,
-                    maxLines = 2, overflow = TextOverflow.Ellipsis,
-                )
-                if (item.image == null && item.notPictured != null) {
-                    Text("Not pictured · ${item.notPictured}", style = RigType.label, color = c.mute, maxLines = 1, overflow = TextOverflow.Ellipsis)
-                }
+            val fg = if (active) c.bg else c.ink
+            if (code != null) {
+                Text(code, style = RigType.monoBold, color = fg)
+                Spacer(Modifier.width(6.dp))
             }
-            Spacer(Modifier.width(12.dp))
-            Column(horizontalAlignment = Alignment.End) {
-                Text(item.price.display + item.price.qtySuffix, style = RigType.monoBold, color = c.acct)
-                Text(kg(item.weight.lineKg), style = RigType.mono, color = c.ink2)
-            }
+            Text(title.uppercase(), style = RigType.labelBold.copy(letterSpacing = 0.7.sp), color = fg)
         }
-        Hairline(Modifier.padding(start = margin + 92.dp))
     }
 }
 
 @Composable
-fun Chip(text: String, active: Boolean, tier: String? = null, onClick: () -> Unit) {
+private fun TierChip(tier: String, active: Boolean, onClick: () -> Unit) {
     val c = LocalRigColors.current
-    val shape = RoundedCornerShape(24.dp)
-    Row(
-        Modifier.height(40.dp).clip(shape)
-            .then(if (active) Modifier.background(c.ink, shape) else Modifier.border(1.dp, c.rule, shape))
-            .clickable(role = Role.Checkbox, onClick = onClick)
-            .padding(horizontal = 14.dp),
-        verticalAlignment = Alignment.CenterVertically,
+    val shape = RoundedCornerShape(8.dp)
+    Box(
+        Modifier.height(48.dp).clip(shape).clickable(role = Role.Checkbox, onClick = onClick),
+        contentAlignment = Alignment.Center,
     ) {
-        if (tier != null) {
-            if (active) Box(Modifier.size(10.dp).background(c.bg)) { } else TierMark(tier)
+        Row(
+            Modifier.height(32.dp).clip(shape)
+                .background(if (active) c.acc.copy(alpha = 0.08f) else c.bg, shape)
+                .border(1.dp, if (active) c.acc else c.rule, shape)
+                .padding(horizontal = 12.dp),
+            verticalAlignment = Alignment.CenterVertically,
+        ) {
+            TierMark(tier, size = 12.dp)
             Spacer(Modifier.width(8.dp))
+            Text(tierLabel(tier), style = RigType.label, color = c.ink)
         }
-        Text(text, style = RigType.labelBold, color = if (active) c.bg else c.ink)
     }
 }
 
 @Composable
-private fun SearchField(state: AppState, onFocus: (Boolean) -> Unit) {
+private fun SearchField(state: AppState, placeholder: String, modifier: Modifier, onFocus: (Boolean) -> Unit) {
     val c = LocalRigColors.current
     val focus = LocalFocusManager.current
-    val requester = remember { FocusRequester() }
     val shape = RoundedCornerShape(24.dp)
     Row(
-        Modifier.fillMaxWidth().height(48.dp).clip(shape).background(c.tint, shape).padding(start = 14.dp, end = 4.dp),
+        modifier.height(48.dp).clip(shape).background(c.tint, shape).padding(start = 16.dp, end = 4.dp),
         verticalAlignment = Alignment.CenterVertically,
     ) {
-        LineIcon(Glyph.Search, c.mute, size = 20.dp)
-        Spacer(Modifier.width(10.dp))
+        LineIcon(Glyph.Search, c.mute)
+        Spacer(Modifier.width(12.dp))
         Box(Modifier.weight(1f), contentAlignment = Alignment.CenterStart) {
-            if (state.query.isEmpty()) Text("Search make, model, code…", style = RigType.body, color = c.mute)
+            if (state.query.isEmpty()) Text(placeholder, style = RigType.body, color = c.mute, maxLines = 1, overflow = TextOverflow.Ellipsis)
             BasicTextField(
                 value = state.query, onValueChange = { state.query = it },
                 singleLine = true, textStyle = RigType.body.copy(color = c.ink),
@@ -277,7 +330,7 @@ private fun SearchField(state: AppState, onFocus: (Boolean) -> Unit) {
                     }
                     focus.clearFocus()
                 }),
-                modifier = Modifier.fillMaxWidth().focusRequester(requester).onFocusChanged { onFocus(it.isFocused) },
+                modifier = Modifier.fillMaxWidth().onFocusChanged { onFocus(it.isFocused) },
             )
         }
         if (state.query.isNotEmpty()) {
@@ -302,19 +355,17 @@ private fun SearchSuggestions(state: AppState, modifier: Modifier) {
     Column(modifier.fillMaxWidth().verticalScroll(rememberScrollState()).padding(top = 16.dp, bottom = 24.dp)) {
         if (state.recentSearches.isNotEmpty()) {
             SectionHeading("Recent")
-            Spacer(Modifier.height(8.dp))
-            FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
-                for (r in state.recentSearches) Chip(r, false) { state.query = r }
+            FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                for (r in state.recentSearches) SectionChip(null, r, false) { state.query = r }
             }
-            Spacer(Modifier.height(20.dp))
+            Spacer(Modifier.height(16.dp))
         }
         SectionHeading("Quick filters")
-        Spacer(Modifier.height(8.dp))
-        FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
-            Chip("Essential only", false, tier = "essential") { state.tiers = setOf("essential"); focus.clearFocus() }
-            for (m in makes) Chip(m, false) { state.query = m }
+        FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+            TierChip("essential", false) { state.tiers = setOf("essential"); focus.clearFocus() }
+            for (m in makes) SectionChip(null, m, false) { state.query = m }
         }
-        Spacer(Modifier.height(20.dp))
+        Spacer(Modifier.height(16.dp))
         SectionHeading("Sections")
         Spacer(Modifier.height(8.dp))
         for (s in cat.sections) {

@@ -128,13 +128,13 @@ private fun TabletShell(state: AppState) {
     val c = LocalRigColors.current
     Row(Modifier.fillMaxSize().windowInsetsPadding(WindowInsets.safeDrawing)) {
         Column(
-            Modifier.width(96.dp).fillMaxHeight().padding(vertical = 24.dp),
+            Modifier.width(88.dp).fillMaxHeight().padding(vertical = 24.dp),
             horizontalAlignment = Alignment.CenterHorizontally,
             verticalArrangement = Arrangement.spacedBy(12.dp),
         ) {
-            Text("OGR", style = RigType.title, color = c.acc)
+            Text("CAT-01", style = RigType.monoBold, color = c.acct)
             Spacer(Modifier.height(12.dp))
-            for (t in Tab.entries) NavItem(t, state.tab == t, Modifier.width(80.dp)) { state.tab = t }
+            for (t in Tab.entries) NavItem(t, state.tab == t, Modifier.width(80.dp), pill = 56.dp) { state.tab = t }
             Spacer(Modifier.weight(1f))
             DayNightPill(state.night, { state.night = !state.night }, vertical = true)
         }
@@ -144,7 +144,7 @@ private fun TabletShell(state: AppState) {
 }
 
 @Composable
-private fun NavItem(tab: Tab, active: Boolean, modifier: Modifier = Modifier, onClick: () -> Unit) {
+private fun NavItem(tab: Tab, active: Boolean, modifier: Modifier = Modifier, pill: androidx.compose.ui.unit.Dp = 64.dp, onClick: () -> Unit) {
     val c = LocalRigColors.current
     Column(
         modifier.clip(RoundedCornerShape(16.dp)).clickable(role = Role.Tab, onClick = onClick).padding(vertical = 6.dp),
@@ -152,7 +152,7 @@ private fun NavItem(tab: Tab, active: Boolean, modifier: Modifier = Modifier, on
         verticalArrangement = Arrangement.spacedBy(4.dp),
     ) {
         Box(
-            Modifier.size(width = 64.dp, height = 32.dp).clip(RoundedCornerShape(24.dp))
+            Modifier.size(width = pill, height = 32.dp).clip(RoundedCornerShape(16.dp))
                 .background(if (active) c.acc.copy(alpha = 0.12f) else Color.Transparent),
             contentAlignment = Alignment.Center,
         ) { LineIcon(tab.glyph, if (active) c.ink else c.mute) }
