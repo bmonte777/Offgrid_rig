@@ -48,7 +48,7 @@ jobs:
           status=${PIPESTATUS[0]}
           if [ "$status" -ne 0 ]; then
             # One annotation with the compiler errors, readable without signing in.
-            msg=$(grep -E "^e: |error:|What went wrong|FAILED" -A2 build.log | head -80); msg="${msg//'%'/'%25'}"; msg="${msg//$'\n'/'%0A'}"
+            msg=$(grep -E "^e: |error:|What went wrong|FAILED|Could not|> Failed" -A4 build.log | head -100); msg="${msg//'%'/'%25'}"; msg="${msg//$'\n'/'%0A'}"
             echo "::error title=Gradle failed::$msg"; exit "$status"
           fi
           grep -E "^w: " build.log | head -30 || true
@@ -73,7 +73,7 @@ jobs:
           status=${PIPESTATUS[0]}
           rm -f "$RUNNER_TEMP/offgridrig-release.p12" "$RUNNER_TEMP/signing.properties"
           if [ "$status" -ne 0 ]; then
-            msg=$(grep -E "^e: |error:|What went wrong|FAILED" -A2 release.log | head -80); msg="${msg//'%'/'%25'}"; msg="${msg//$'\n'/'%0A'}"
+            msg=$(grep -E "^e: |error:|What went wrong|FAILED|Could not|> Failed" -A4 release.log | head -100); msg="${msg//'%'/'%25'}"; msg="${msg//$'\n'/'%0A'}"
             echo "::error title=Release build failed::$msg"; exit "$status"
           fi
       - name: Upload the signed APK as a private artifact
