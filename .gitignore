@@ -7,3 +7,8 @@ Thumbs.db
 build/
 assets/
 app/src/main/assets/
+
+# Gradle (local builds)
+.gradle/
+.kotlin/
+local.properties
