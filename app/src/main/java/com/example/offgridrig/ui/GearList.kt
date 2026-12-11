@@ -76,8 +76,8 @@ fun filteredItems(state: AppState): List<Item> = state.catalogue.items.filter { 
         matches(i, state.catalogue, state.query)
 }
 
-/** One-word chip title, as on the mockup: "Power", "Water", "Food" … */
-fun chipTitle(s: Section): String = s.shortTitle.split(' ').first().trim(',', '&').ifBlank { s.shortTitle }
+/** One-word chip title, as on the mockup: "Power", "Water", … "Astro" (the section id). */
+fun chipTitle(s: Section): String = s.id.replaceFirstChar { it.uppercase() }
 
 /** The first sentence of a section intro, for the heading under the chips. */
 fun firstSentence(text: String): String {
@@ -155,8 +155,8 @@ private fun GearListPane(state: AppState, tablet: Boolean, selectedId: String?, 
         }
         if (tablet) {
             FlowRow(
-                Modifier.padding(16.dp), horizontalArrangement = Arrangement.spacedBy(8.dp),
-                verticalArrangement = Arrangement.spacedBy(8.dp),
+                Modifier.padding(horizontal = 16.dp, vertical = 8.dp), horizontalArrangement = Arrangement.spacedBy(8.dp),
+                verticalArrangement = Arrangement.spacedBy(0.dp),
             ) { sectionChips() }
         } else {
             Row(

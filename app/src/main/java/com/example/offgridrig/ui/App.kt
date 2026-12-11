@@ -33,6 +33,7 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.input.pointer.pointerInput
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.unit.dp
@@ -115,6 +116,9 @@ private fun PhoneShell(state: AppState) {
         if (open != null) {
             Box(
                 Modifier.fillMaxSize().background(c.bg)
+                    // Any pointer input makes the item screen the hit target, so taps on its blank
+                    // parts no longer fall through to the Gear list drawn underneath.
+                    .pointerInput(Unit) { awaitPointerEventScope { while (true) awaitPointerEvent() } }
                     .windowInsetsPadding(WindowInsets.safeDrawing),
             ) {
                 ItemPage(state, open, tablet = false, onClose = { state.openItem = null })
