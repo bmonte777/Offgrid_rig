@@ -58,7 +58,7 @@ jobs:
           set -o pipefail
           note() { m="$1"; m="${m//'%'/'%25'}"; m="${m//$'\n'/'%0A'}"; echo "::error title=$2::$m"; }
           ls -la app/build/outputs/apk/debug/
-          cp app/build/outputs/apk/debug/app-debug.apk OffgridRig-debug.apk || { note "$(ls -R app/build/outputs 2>&1 | head -40)" "APK not found"; exit 1; }
+          cp app/build/outputs/apk/debug/*.apk OffgridRig-debug.apk || { note "$(ls -R app/build/outputs 2>&1 | head -40)" "APK not found"; exit 1; }
           if ! gh release view "$RELEASE_TAG" -R "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
             out=$(gh release create "$RELEASE_TAG" -R "$GITHUB_REPOSITORY" --title "Offgrid Rig app — latest debug build" --latest=false \
               --notes "Debug build of the Offgrid Rig Android app (phone and Xiaomi Pad 7). Every push replaces OffgridRig-debug.apk." 2>&1) \
