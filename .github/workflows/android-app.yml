@@ -1,8 +1,8 @@
 name: Offgrid Rig app — Android
 
 # Builds the debug APK on GitHub (no JDK needed on the PC): exports the catalogue assets with
-# tools/build_app_data.py, compiles app/ and publishes OffgridRig-debug.apk to the
-# "app-latest" release, replacing the previous build.
+# tools/build_app_data.py, compiles app/ and keeps OffgridRig-debug.apk as a workflow artifact.
+# The repo is public, so the APK is not published as a release: an artifact needs a sign-in.
 on:
   push:
     branches: [master]
@@ -10,27 +10,23 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: write
+  contents: read
 
 concurrency:
   group: android-app-${{ github.ref }}
   cancel-in-progress: true
 
-env:
-  RELEASE_TAG: app-latest
-
 jobs:
   android:
     name: Debug APK
     runs-on: ubuntu-24.04
-    env: { GH_TOKEN: "${{ github.token }}" }
     steps:
-      - uses: actions/checkout@v5
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
         with: { python-version: "3.x" }
-      - uses: actions/setup-java@v5
+      - uses: actions/setup-java@v6
         with: { distribution: temurin, java-version: 21 }
-      - uses: gradle/actions/setup-gradle@v4
+      - uses: gradle/actions/setup-gradle@v6
         with: { gradle-version: "8.11.1" }
       - name: Export catalogue assets
         run: |
@@ -53,17 +49,10 @@ jobs:
             echo "::error title=Gradle failed::$msg"; exit "$status"
           fi
           grep -E "^w: " build.log | head -30 || true
-      - name: Publish the APK
-        run: |
-          set -o pipefail
-          note() { m="$1"; m="${m//'%'/'%25'}"; m="${m//$'\n'/'%0A'}"; echo "::error title=$2::$m"; }
-          ls -la app/build/outputs/apk/debug/
-          cp app/build/outputs/apk/debug/*.apk OffgridRig-debug.apk || { note "$(ls -R app/build/outputs 2>&1 | head -40)" "APK not found"; exit 1; }
-          if ! gh release view "$RELEASE_TAG" -R "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
-            out=$(gh release create "$RELEASE_TAG" -R "$GITHUB_REPOSITORY" --title "Offgrid Rig app — latest debug build" --latest=false \
-              --notes "Debug build of the Offgrid Rig Android app (phone and Xiaomi Pad 7). Every push replaces OffgridRig-debug.apk." 2>&1) \
-              || { note "$out" "release create failed"; exit 1; }
-          fi
-          out=$(gh release upload "$RELEASE_TAG" OffgridRig-debug.apk --clobber -R "$GITHUB_REPOSITORY" 2>&1) \
-            || { note "$out" "release upload failed"; exit 1; }
-          echo "$out"
+      - name: Upload the APK (private: a GitHub sign-in is needed to download it)
+        uses: actions/upload-artifact@v7
+        with:
+          name: OffgridRig-debug
+          path: app/build/outputs/apk/debug/*.apk
+          if-no-files-found: error
+          retention-days: 30
